@@ -1,0 +1,1351 @@
+{
+ "episode": "fr-a2-ep06",
+ "ext": "mp3",
+ "count": 224,
+ "lines": [
+  {
+   "n": 1,
+   "speaker": "Sara",
+   "bytes": 48237,
+   "duration_sec": 5.95
+  },
+  {
+   "n": 2,
+   "speaker": "Sara",
+   "bytes": 27117,
+   "duration_sec": 3.31
+  },
+  {
+   "n": 3,
+   "speaker": "Sara",
+   "bytes": 45741,
+   "duration_sec": 5.64
+  },
+  {
+   "n": 4,
+   "speaker": "Sara",
+   "bytes": 57645,
+   "duration_sec": 7.13
+  },
+  {
+   "n": 5,
+   "speaker": "Sara",
+   "bytes": 41709,
+   "duration_sec": 5.14
+  },
+  {
+   "n": 6,
+   "speaker": "Sara",
+   "bytes": 60909,
+   "duration_sec": 7.54
+  },
+  {
+   "n": 7,
+   "speaker": "Sara",
+   "bytes": 33645,
+   "duration_sec": 4.13
+  },
+  {
+   "n": 8,
+   "speaker": "Sara",
+   "bytes": 55149,
+   "duration_sec": 6.82
+  },
+  {
+   "n": 9,
+   "speaker": "Sara",
+   "bytes": 34029,
+   "duration_sec": 4.18
+  },
+  {
+   "n": 10,
+   "speaker": "Sara",
+   "bytes": 27501,
+   "duration_sec": 3.36
+  },
+  {
+   "n": 11,
+   "speaker": "Nadia",
+   "bytes": 46317,
+   "duration_sec": 5.71
+  },
+  {
+   "n": 12,
+   "speaker": "Sara",
+   "bytes": 34605,
+   "duration_sec": 4.25
+  },
+  {
+   "n": 13,
+   "speaker": "Nadia",
+   "bytes": 24429,
+   "duration_sec": 2.98
+  },
+  {
+   "n": 14,
+   "speaker": "Sara",
+   "bytes": 35565,
+   "duration_sec": 4.37
+  },
+  {
+   "n": 15,
+   "speaker": "Sara",
+   "bytes": 29229,
+   "duration_sec": 3.58
+  },
+  {
+   "n": 16,
+   "speaker": "Sara",
+   "bytes": 29037,
+   "duration_sec": 3.55
+  },
+  {
+   "n": 17,
+   "speaker": "Nadia",
+   "bytes": 19245,
+   "duration_sec": 2.33
+  },
+  {
+   "n": 18,
+   "speaker": "Sara",
+   "bytes": 32301,
+   "duration_sec": 3.96
+  },
+  {
+   "n": 19,
+   "speaker": "Nadia",
+   "bytes": 31149,
+   "duration_sec": 3.82
+  },
+  {
+   "n": 20,
+   "speaker": "Sara",
+   "bytes": 44205,
+   "duration_sec": 5.45
+  },
+  {
+   "n": 21,
+   "speaker": "Nadia",
+   "bytes": 37677,
+   "duration_sec": 4.63
+  },
+  {
+   "n": 22,
+   "speaker": "Sara",
+   "bytes": 15597,
+   "duration_sec": 1.87
+  },
+  {
+   "n": 23,
+   "speaker": "Nadia",
+   "bytes": 36141,
+   "duration_sec": 4.44
+  },
+  {
+   "n": 24,
+   "speaker": "Sara",
+   "bytes": 24237,
+   "duration_sec": 2.95
+  },
+  {
+   "n": 25,
+   "speaker": "Nadia",
+   "bytes": 36717,
+   "duration_sec": 4.51
+  },
+  {
+   "n": 26,
+   "speaker": "Sara",
+   "bytes": 38637,
+   "duration_sec": 4.75
+  },
+  {
+   "n": 27,
+   "speaker": "Nadia",
+   "bytes": 27501,
+   "duration_sec": 3.36
+  },
+  {
+   "n": 28,
+   "speaker": "Sara",
+   "bytes": 48237,
+   "duration_sec": 5.95
+  },
+  {
+   "n": 29,
+   "speaker": "Nadia",
+   "bytes": 34221,
+   "duration_sec": 4.2
+  },
+  {
+   "n": 30,
+   "speaker": "Sara",
+   "bytes": 35565,
+   "duration_sec": 4.37
+  },
+  {
+   "n": 31,
+   "speaker": "Nadia",
+   "bytes": 15597,
+   "duration_sec": 1.87
+  },
+  {
+   "n": 32,
+   "speaker": "Sara",
+   "bytes": 39405,
+   "duration_sec": 4.85
+  },
+  {
+   "n": 33,
+   "speaker": "Nadia",
+   "bytes": 38637,
+   "duration_sec": 4.75
+  },
+  {
+   "n": 34,
+   "speaker": "Sara",
+   "bytes": 33261,
+   "duration_sec": 4.08
+  },
+  {
+   "n": 35,
+   "speaker": "Nadia",
+   "bytes": 31533,
+   "duration_sec": 3.86
+  },
+  {
+   "n": 36,
+   "speaker": "Sara",
+   "bytes": 62445,
+   "duration_sec": 7.73
+  },
+  {
+   "n": 37,
+   "speaker": "Sara",
+   "bytes": 19245,
+   "duration_sec": 2.33
+  },
+  {
+   "n": 38,
+   "speaker": "Sara",
+   "bytes": 19821,
+   "duration_sec": 2.4
+  },
+  {
+   "n": 39,
+   "speaker": "Sara",
+   "bytes": 24429,
+   "duration_sec": 2.98
+  },
+  {
+   "n": 40,
+   "speaker": "Sara",
+   "bytes": 21165,
+   "duration_sec": 2.57
+  },
+  {
+   "n": 41,
+   "speaker": "Sara",
+   "bytes": 25197,
+   "duration_sec": 3.07
+  },
+  {
+   "n": 42,
+   "speaker": "Sara",
+   "bytes": 17709,
+   "duration_sec": 2.14
+  },
+  {
+   "n": 43,
+   "speaker": "Sara",
+   "bytes": 23661,
+   "duration_sec": 2.88
+  },
+  {
+   "n": 44,
+   "speaker": "Sara",
+   "bytes": 26925,
+   "duration_sec": 3.29
+  },
+  {
+   "n": 45,
+   "speaker": "Sara",
+   "bytes": 36909,
+   "duration_sec": 4.54
+  },
+  {
+   "n": 46,
+   "speaker": "Agent",
+   "bytes": 47661,
+   "duration_sec": 5.88
+  },
+  {
+   "n": 47,
+   "speaker": "Sara",
+   "bytes": 55917,
+   "duration_sec": 6.91
+  },
+  {
+   "n": 48,
+   "speaker": "Agent",
+   "bytes": 33261,
+   "duration_sec": 4.08
+  },
+  {
+   "n": 49,
+   "speaker": "Sara",
+   "bytes": 22509,
+   "duration_sec": 2.74
+  },
+  {
+   "n": 50,
+   "speaker": "Agent",
+   "bytes": 45549,
+   "duration_sec": 5.62
+  },
+  {
+   "n": 51,
+   "speaker": "Agent",
+   "bytes": 42669,
+   "duration_sec": 5.26
+  },
+  {
+   "n": 52,
+   "speaker": "Sara",
+   "bytes": 29037,
+   "duration_sec": 3.55
+  },
+  {
+   "n": 53,
+   "speaker": "Agent",
+   "bytes": 39789,
+   "duration_sec": 4.9
+  },
+  {
+   "n": 54,
+   "speaker": "Sara",
+   "bytes": 21357,
+   "duration_sec": 2.59
+  },
+  {
+   "n": 55,
+   "speaker": "Agent",
+   "bytes": 32301,
+   "duration_sec": 3.96
+  },
+  {
+   "n": 56,
+   "speaker": "Sara",
+   "bytes": 42285,
+   "duration_sec": 5.21
+  },
+  {
+   "n": 57,
+   "speaker": "Agent",
+   "bytes": 34221,
+   "duration_sec": 4.2
+  },
+  {
+   "n": 58,
+   "speaker": "Sara",
+   "bytes": 20397,
+   "duration_sec": 2.47
+  },
+  {
+   "n": 59,
+   "speaker": "Agent",
+   "bytes": 46509,
+   "duration_sec": 5.74
+  },
+  {
+   "n": 60,
+   "speaker": "Sara",
+   "bytes": 34221,
+   "duration_sec": 4.2
+  },
+  {
+   "n": 61,
+   "speaker": "Agent",
+   "bytes": 41133,
+   "duration_sec": 5.06
+  },
+  {
+   "n": 62,
+   "speaker": "Sara",
+   "bytes": 43437,
+   "duration_sec": 5.35
+  },
+  {
+   "n": 63,
+   "speaker": "Agent",
+   "bytes": 31725,
+   "duration_sec": 3.89
+  },
+  {
+   "n": 64,
+   "speaker": "Sara",
+   "bytes": 37869,
+   "duration_sec": 4.66
+  },
+  {
+   "n": 65,
+   "speaker": "Agent",
+   "bytes": 42861,
+   "duration_sec": 5.28
+  },
+  {
+   "n": 66,
+   "speaker": "Sara",
+   "bytes": 23469,
+   "duration_sec": 2.86
+  },
+  {
+   "n": 67,
+   "speaker": "Agent",
+   "bytes": 43245,
+   "duration_sec": 5.33
+  },
+  {
+   "n": 68,
+   "speaker": "Sara",
+   "bytes": 38637,
+   "duration_sec": 4.75
+  },
+  {
+   "n": 69,
+   "speaker": "Agent",
+   "bytes": 15597,
+   "duration_sec": 1.87
+  },
+  {
+   "n": 70,
+   "speaker": "Sara",
+   "bytes": 43821,
+   "duration_sec": 5.4
+  },
+  {
+   "n": 71,
+   "speaker": "Nadia",
+   "bytes": 42285,
+   "duration_sec": 5.21
+  },
+  {
+   "n": 72,
+   "speaker": "Sara",
+   "bytes": 41517,
+   "duration_sec": 5.11
+  },
+  {
+   "n": 73,
+   "speaker": "Sara",
+   "bytes": 27885,
+   "duration_sec": 3.41
+  },
+  {
+   "n": 74,
+   "speaker": "Sara",
+   "bytes": 23469,
+   "duration_sec": 2.86
+  },
+  {
+   "n": 75,
+   "speaker": "Sara",
+   "bytes": 22317,
+   "duration_sec": 2.71
+  },
+  {
+   "n": 76,
+   "speaker": "Sara",
+   "bytes": 24813,
+   "duration_sec": 3.02
+  },
+  {
+   "n": 77,
+   "speaker": "Sara",
+   "bytes": 21357,
+   "duration_sec": 2.59
+  },
+  {
+   "n": 78,
+   "speaker": "Sara",
+   "bytes": 23469,
+   "duration_sec": 2.86
+  },
+  {
+   "n": 79,
+   "speaker": "Sara",
+   "bytes": 23469,
+   "duration_sec": 2.86
+  },
+  {
+   "n": 80,
+   "speaker": "Sara",
+   "bytes": 22125,
+   "duration_sec": 2.69
+  },
+  {
+   "n": 81,
+   "speaker": "Agent",
+   "bytes": 44013,
+   "duration_sec": 5.42
+  },
+  {
+   "n": 82,
+   "speaker": "Sara",
+   "bytes": 28269,
+   "duration_sec": 3.46
+  },
+  {
+   "n": 83,
+   "speaker": "Agent",
+   "bytes": 57261,
+   "duration_sec": 7.08
+  },
+  {
+   "n": 84,
+   "speaker": "Sara",
+   "bytes": 34029,
+   "duration_sec": 4.18
+  },
+  {
+   "n": 85,
+   "speaker": "Agent",
+   "bytes": 27501,
+   "duration_sec": 3.36
+  },
+  {
+   "n": 86,
+   "speaker": "Sara",
+   "bytes": 20013,
+   "duration_sec": 2.42
+  },
+  {
+   "n": 87,
+   "speaker": "Agent",
+   "bytes": 39021,
+   "duration_sec": 4.8
+  },
+  {
+   "n": 88,
+   "speaker": "Sara",
+   "bytes": 24621,
+   "duration_sec": 3.0
+  },
+  {
+   "n": 89,
+   "speaker": "Agent",
+   "bytes": 41517,
+   "duration_sec": 5.11
+  },
+  {
+   "n": 90,
+   "speaker": "Sara",
+   "bytes": 46125,
+   "duration_sec": 5.69
+  },
+  {
+   "n": 91,
+   "speaker": "Agent",
+   "bytes": 22509,
+   "duration_sec": 2.74
+  },
+  {
+   "n": 92,
+   "speaker": "Sara",
+   "bytes": 58413,
+   "duration_sec": 7.22
+  },
+  {
+   "n": 93,
+   "speaker": "Agent",
+   "bytes": 35757,
+   "duration_sec": 4.39
+  },
+  {
+   "n": 94,
+   "speaker": "Sara",
+   "bytes": 29037,
+   "duration_sec": 3.55
+  },
+  {
+   "n": 95,
+   "speaker": "Agent",
+   "bytes": 25581,
+   "duration_sec": 3.12
+  },
+  {
+   "n": 96,
+   "speaker": "Sara",
+   "bytes": 28845,
+   "duration_sec": 3.53
+  },
+  {
+   "n": 97,
+   "speaker": "Agent",
+   "bytes": 39981,
+   "duration_sec": 4.92
+  },
+  {
+   "n": 98,
+   "speaker": "Nadia",
+   "bytes": 24621,
+   "duration_sec": 3.0
+  },
+  {
+   "n": 99,
+   "speaker": "Agent",
+   "bytes": 39021,
+   "duration_sec": 4.8
+  },
+  {
+   "n": 100,
+   "speaker": "Nadia",
+   "bytes": 33837,
+   "duration_sec": 4.15
+  },
+  {
+   "n": 101,
+   "speaker": "Sara",
+   "bytes": 41517,
+   "duration_sec": 5.11
+  },
+  {
+   "n": 102,
+   "speaker": "Agent",
+   "bytes": 44973,
+   "duration_sec": 5.54
+  },
+  {
+   "n": 103,
+   "speaker": "Sara",
+   "bytes": 34605,
+   "duration_sec": 4.25
+  },
+  {
+   "n": 104,
+   "speaker": "Agent",
+   "bytes": 46701,
+   "duration_sec": 5.76
+  },
+  {
+   "n": 105,
+   "speaker": "Sara",
+   "bytes": 40365,
+   "duration_sec": 4.97
+  },
+  {
+   "n": 106,
+   "speaker": "Nadia",
+   "bytes": 29997,
+   "duration_sec": 3.67
+  },
+  {
+   "n": 107,
+   "speaker": "Sara",
+   "bytes": 42285,
+   "duration_sec": 5.21
+  },
+  {
+   "n": 108,
+   "speaker": "Sara",
+   "bytes": 24045,
+   "duration_sec": 2.93
+  },
+  {
+   "n": 109,
+   "speaker": "Sara",
+   "bytes": 16941,
+   "duration_sec": 2.04
+  },
+  {
+   "n": 110,
+   "speaker": "Sara",
+   "bytes": 22125,
+   "duration_sec": 2.69
+  },
+  {
+   "n": 111,
+   "speaker": "Sara",
+   "bytes": 18093,
+   "duration_sec": 2.18
+  },
+  {
+   "n": 112,
+   "speaker": "Sara",
+   "bytes": 24621,
+   "duration_sec": 3.0
+  },
+  {
+   "n": 113,
+   "speaker": "Sara",
+   "bytes": 21357,
+   "duration_sec": 2.59
+  },
+  {
+   "n": 114,
+   "speaker": "Sara",
+   "bytes": 25965,
+   "duration_sec": 3.17
+  },
+  {
+   "n": 115,
+   "speaker": "Sara",
+   "bytes": 17901,
+   "duration_sec": 2.16
+  },
+  {
+   "n": 116,
+   "speaker": "Sara",
+   "bytes": 34029,
+   "duration_sec": 4.18
+  },
+  {
+   "n": 117,
+   "speaker": "Agent",
+   "bytes": 32877,
+   "duration_sec": 4.03
+  },
+  {
+   "n": 118,
+   "speaker": "Sara",
+   "bytes": 31725,
+   "duration_sec": 3.89
+  },
+  {
+   "n": 119,
+   "speaker": "Agent",
+   "bytes": 34029,
+   "duration_sec": 4.18
+  },
+  {
+   "n": 120,
+   "speaker": "Sara",
+   "bytes": 35565,
+   "duration_sec": 4.37
+  },
+  {
+   "n": 121,
+   "speaker": "Agent",
+   "bytes": 27885,
+   "duration_sec": 3.41
+  },
+  {
+   "n": 122,
+   "speaker": "Sara",
+   "bytes": 39021,
+   "duration_sec": 4.8
+  },
+  {
+   "n": 123,
+   "speaker": "Agent",
+   "bytes": 37293,
+   "duration_sec": 4.58
+  },
+  {
+   "n": 124,
+   "speaker": "Sara",
+   "bytes": 18285,
+   "duration_sec": 2.21
+  },
+  {
+   "n": 125,
+   "speaker": "Agent",
+   "bytes": 41901,
+   "duration_sec": 5.16
+  },
+  {
+   "n": 126,
+   "speaker": "Sara",
+   "bytes": 15597,
+   "duration_sec": 1.87
+  },
+  {
+   "n": 127,
+   "speaker": "Agent",
+   "bytes": 40749,
+   "duration_sec": 5.02
+  },
+  {
+   "n": 128,
+   "speaker": "Sara",
+   "bytes": 15597,
+   "duration_sec": 1.87
+  },
+  {
+   "n": 129,
+   "speaker": "Agent",
+   "bytes": 25965,
+   "duration_sec": 3.17
+  },
+  {
+   "n": 130,
+   "speaker": "Sara",
+   "bytes": 49197,
+   "duration_sec": 6.07
+  },
+  {
+   "n": 131,
+   "speaker": "Sara",
+   "bytes": 43821,
+   "duration_sec": 5.4
+  },
+  {
+   "n": 132,
+   "speaker": "Agent",
+   "bytes": 22701,
+   "duration_sec": 2.76
+  },
+  {
+   "n": 133,
+   "speaker": "Sara",
+   "bytes": 42477,
+   "duration_sec": 5.23
+  },
+  {
+   "n": 134,
+   "speaker": "Agent",
+   "bytes": 37869,
+   "duration_sec": 4.66
+  },
+  {
+   "n": 135,
+   "speaker": "Sara",
+   "bytes": 37677,
+   "duration_sec": 4.63
+  },
+  {
+   "n": 136,
+   "speaker": "Agent",
+   "bytes": 42477,
+   "duration_sec": 5.23
+  },
+  {
+   "n": 137,
+   "speaker": "Sara",
+   "bytes": 35565,
+   "duration_sec": 4.37
+  },
+  {
+   "n": 138,
+   "speaker": "Nadia",
+   "bytes": 29613,
+   "duration_sec": 3.62
+  },
+  {
+   "n": 139,
+   "speaker": "Sara",
+   "bytes": 44973,
+   "duration_sec": 5.54
+  },
+  {
+   "n": 140,
+   "speaker": "Nadia",
+   "bytes": 31341,
+   "duration_sec": 3.84
+  },
+  {
+   "n": 141,
+   "speaker": "Sara",
+   "bytes": 35565,
+   "duration_sec": 4.37
+  },
+  {
+   "n": 142,
+   "speaker": "Sara",
+   "bytes": 40941,
+   "duration_sec": 5.04
+  },
+  {
+   "n": 143,
+   "speaker": "Sara",
+   "bytes": 22893,
+   "duration_sec": 2.78
+  },
+  {
+   "n": 144,
+   "speaker": "Sara",
+   "bytes": 17517,
+   "duration_sec": 2.11
+  },
+  {
+   "n": 145,
+   "speaker": "Sara",
+   "bytes": 21549,
+   "duration_sec": 2.62
+  },
+  {
+   "n": 146,
+   "speaker": "Sara",
+   "bytes": 19629,
+   "duration_sec": 2.38
+  },
+  {
+   "n": 147,
+   "speaker": "Sara",
+   "bytes": 24813,
+   "duration_sec": 3.02
+  },
+  {
+   "n": 148,
+   "speaker": "Sara",
+   "bytes": 25197,
+   "duration_sec": 3.07
+  },
+  {
+   "n": 149,
+   "speaker": "Sara",
+   "bytes": 25773,
+   "duration_sec": 3.14
+  },
+  {
+   "n": 150,
+   "speaker": "Sara",
+   "bytes": 26349,
+   "duration_sec": 3.22
+  },
+  {
+   "n": 151,
+   "speaker": "Nadia",
+   "bytes": 36141,
+   "duration_sec": 4.44
+  },
+  {
+   "n": 152,
+   "speaker": "Omar",
+   "bytes": 43053,
+   "duration_sec": 5.3
+  },
+  {
+   "n": 153,
+   "speaker": "Sara",
+   "bytes": 50733,
+   "duration_sec": 6.26
+  },
+  {
+   "n": 154,
+   "speaker": "Omar",
+   "bytes": 27885,
+   "duration_sec": 3.41
+  },
+  {
+   "n": 155,
+   "speaker": "Sara",
+   "bytes": 30957,
+   "duration_sec": 3.79
+  },
+  {
+   "n": 156,
+   "speaker": "Omar",
+   "bytes": 33837,
+   "duration_sec": 4.15
+  },
+  {
+   "n": 157,
+   "speaker": "Sara",
+   "bytes": 52077,
+   "duration_sec": 6.43
+  },
+  {
+   "n": 158,
+   "speaker": "Omar",
+   "bytes": 39597,
+   "duration_sec": 4.87
+  },
+  {
+   "n": 159,
+   "speaker": "Sara",
+   "bytes": 39981,
+   "duration_sec": 4.92
+  },
+  {
+   "n": 160,
+   "speaker": "Nadia",
+   "bytes": 27693,
+   "duration_sec": 3.38
+  },
+  {
+   "n": 161,
+   "speaker": "Sara",
+   "bytes": 29613,
+   "duration_sec": 3.62
+  },
+  {
+   "n": 162,
+   "speaker": "Nadia",
+   "bytes": 52653,
+   "duration_sec": 6.5
+  },
+  {
+   "n": 163,
+   "speaker": "Sara",
+   "bytes": 29997,
+   "duration_sec": 3.67
+  },
+  {
+   "n": 164,
+   "speaker": "Omar",
+   "bytes": 36141,
+   "duration_sec": 4.44
+  },
+  {
+   "n": 165,
+   "speaker": "Sara",
+   "bytes": 39213,
+   "duration_sec": 4.82
+  },
+  {
+   "n": 166,
+   "speaker": "Nadia",
+   "bytes": 29613,
+   "duration_sec": 3.62
+  },
+  {
+   "n": 167,
+   "speaker": "Sara",
+   "bytes": 38829,
+   "duration_sec": 4.78
+  },
+  {
+   "n": 168,
+   "speaker": "Omar",
+   "bytes": 22701,
+   "duration_sec": 2.76
+  },
+  {
+   "n": 169,
+   "speaker": "Sara",
+   "bytes": 47469,
+   "duration_sec": 5.86
+  },
+  {
+   "n": 170,
+   "speaker": "Sara",
+   "bytes": 36141,
+   "duration_sec": 4.44
+  },
+  {
+   "n": 171,
+   "speaker": "Nadia",
+   "bytes": 39981,
+   "duration_sec": 4.92
+  },
+  {
+   "n": 172,
+   "speaker": "Omar",
+   "bytes": 31341,
+   "duration_sec": 3.84
+  },
+  {
+   "n": 173,
+   "speaker": "Sara",
+   "bytes": 44205,
+   "duration_sec": 5.45
+  },
+  {
+   "n": 174,
+   "speaker": "Sara",
+   "bytes": 40365,
+   "duration_sec": 4.97
+  },
+  {
+   "n": 175,
+   "speaker": "Sara",
+   "bytes": 40941,
+   "duration_sec": 5.04
+  },
+  {
+   "n": 176,
+   "speaker": "Sara",
+   "bytes": 18285,
+   "duration_sec": 2.21
+  },
+  {
+   "n": 177,
+   "speaker": "Sara",
+   "bytes": 23085,
+   "duration_sec": 2.81
+  },
+  {
+   "n": 178,
+   "speaker": "Sara",
+   "bytes": 19629,
+   "duration_sec": 2.38
+  },
+  {
+   "n": 179,
+   "speaker": "Sara",
+   "bytes": 22509,
+   "duration_sec": 2.74
+  },
+  {
+   "n": 180,
+   "speaker": "Sara",
+   "bytes": 18861,
+   "duration_sec": 2.28
+  },
+  {
+   "n": 181,
+   "speaker": "Sara",
+   "bytes": 24621,
+   "duration_sec": 3.0
+  },
+  {
+   "n": 182,
+   "speaker": "Sara",
+   "bytes": 18093,
+   "duration_sec": 2.18
+  },
+  {
+   "n": 183,
+   "speaker": "Sara",
+   "bytes": 16941,
+   "duration_sec": 2.04
+  },
+  {
+   "n": 184,
+   "speaker": "Sara",
+   "bytes": 44397,
+   "duration_sec": 5.47
+  },
+  {
+   "n": 185,
+   "speaker": "Sara",
+   "bytes": 48045,
+   "duration_sec": 5.93
+  },
+  {
+   "n": 186,
+   "speaker": "Sara",
+   "bytes": 38637,
+   "duration_sec": 4.75
+  },
+  {
+   "n": 187,
+   "speaker": "Sara",
+   "bytes": 42285,
+   "duration_sec": 5.21
+  },
+  {
+   "n": 188,
+   "speaker": "Sara",
+   "bytes": 44397,
+   "duration_sec": 5.47
+  },
+  {
+   "n": 189,
+   "speaker": "Sara",
+   "bytes": 47085,
+   "duration_sec": 5.81
+  },
+  {
+   "n": 190,
+   "speaker": "Sara",
+   "bytes": 40173,
+   "duration_sec": 4.94
+  },
+  {
+   "n": 191,
+   "speaker": "Sara",
+   "bytes": 41517,
+   "duration_sec": 5.11
+  },
+  {
+   "n": 192,
+   "speaker": "Sara",
+   "bytes": 42093,
+   "duration_sec": 5.18
+  },
+  {
+   "n": 193,
+   "speaker": "Sara",
+   "bytes": 43821,
+   "duration_sec": 5.4
+  },
+  {
+   "n": 194,
+   "speaker": "Sara",
+   "bytes": 44781,
+   "duration_sec": 5.52
+  },
+  {
+   "n": 195,
+   "speaker": "Sara",
+   "bytes": 45741,
+   "duration_sec": 5.64
+  },
+  {
+   "n": 196,
+   "speaker": "Sara",
+   "bytes": 32493,
+   "duration_sec": 3.98
+  },
+  {
+   "n": 197,
+   "speaker": "Sara",
+   "bytes": 34221,
+   "duration_sec": 4.2
+  },
+  {
+   "n": 198,
+   "speaker": "Sara",
+   "bytes": 39789,
+   "duration_sec": 4.9
+  },
+  {
+   "n": 199,
+   "speaker": "Sara",
+   "bytes": 40749,
+   "duration_sec": 5.02
+  },
+  {
+   "n": 200,
+   "speaker": "Sara",
+   "bytes": 36333,
+   "duration_sec": 4.46
+  },
+  {
+   "n": 201,
+   "speaker": "Sara",
+   "bytes": 38061,
+   "duration_sec": 4.68
+  },
+  {
+   "n": 202,
+   "speaker": "Sara",
+   "bytes": 44013,
+   "duration_sec": 5.42
+  },
+  {
+   "n": 203,
+   "speaker": "Sara",
+   "bytes": 44781,
+   "duration_sec": 5.52
+  },
+  {
+   "n": 204,
+   "speaker": "Sara",
+   "bytes": 39789,
+   "duration_sec": 4.9
+  },
+  {
+   "n": 205,
+   "speaker": "Sara",
+   "bytes": 41133,
+   "duration_sec": 5.06
+  },
+  {
+   "n": 206,
+   "speaker": "Sara",
+   "bytes": 43053,
+   "duration_sec": 5.3
+  },
+  {
+   "n": 207,
+   "speaker": "Sara",
+   "bytes": 24429,
+   "duration_sec": 2.98
+  },
+  {
+   "n": 208,
+   "speaker": "Sara",
+   "bytes": 67821,
+   "duration_sec": 8.4
+  },
+  {
+   "n": 209,
+   "speaker": "Sara",
+   "bytes": 62061,
+   "duration_sec": 7.68
+  },
+  {
+   "n": 210,
+   "speaker": "Sara",
+   "bytes": 72045,
+   "duration_sec": 8.93
+  },
+  {
+   "n": 211,
+   "speaker": "Sara",
+   "bytes": 75117,
+   "duration_sec": 9.31
+  },
+  {
+   "n": 212,
+   "speaker": "Sara",
+   "bytes": 49197,
+   "duration_sec": 6.07
+  },
+  {
+   "n": 213,
+   "speaker": "Sara",
+   "bytes": 37677,
+   "duration_sec": 4.63
+  },
+  {
+   "n": 214,
+   "speaker": "Sara",
+   "bytes": 47085,
+   "duration_sec": 5.81
+  },
+  {
+   "n": 215,
+   "speaker": "Sara",
+   "bytes": 47469,
+   "duration_sec": 5.86
+  },
+  {
+   "n": 216,
+   "speaker": "Sara",
+   "bytes": 16749,
+   "duration_sec": 2.02
+  },
+  {
+   "n": 217,
+   "speaker": "Sara",
+   "bytes": 42861,
+   "duration_sec": 5.28
+  },
+  {
+   "n": 218,
+   "speaker": "Sara",
+   "bytes": 44973,
+   "duration_sec": 5.54
+  },
+  {
+   "n": 219,
+   "speaker": "Sara",
+   "bytes": 36717,
+   "duration_sec": 4.51
+  },
+  {
+   "n": 220,
+   "speaker": "Sara",
+   "bytes": 33453,
+   "duration_sec": 4.1
+  },
+  {
+   "n": 221,
+   "speaker": "Sara",
+   "bytes": 40941,
+   "duration_sec": 5.04
+  },
+  {
+   "n": 222,
+   "speaker": "Sara",
+   "bytes": 46125,
+   "duration_sec": 5.69
+  },
+  {
+   "n": 223,
+   "speaker": "Sara",
+   "bytes": 39981,
+   "duration_sec": 4.92
+  },
+  {
+   "n": 224,
+   "speaker": "Sara",
+   "bytes": 24621,
+   "duration_sec": 3.0
+  }
+ ]
+}
