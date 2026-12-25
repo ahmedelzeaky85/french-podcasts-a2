@@ -1,0 +1,42 @@
+{
+ "id": "fr-a2-ep07",
+ "order": 7,
+ "level": "A2",
+ "language": "fr",
+ "titleFr": "Un bagage perdu",
+ "titleAr": "شنطة ضايعة",
+ "durationSeconds": 992.98,
+ "renditions": {
+  "720p": {
+   "file": "720.mp4",
+   "bytes": 21600132,
+   "sha256": "7ea3ab001536219bc2327d5250086c30777f5ed8c664c73b4796733886f71333"
+  },
+  "480p": {
+   "file": "480.mp4",
+   "bytes": 17464543,
+   "sha256": "0f078b9f7e731f7c31803dcd7218c7504294381d7b7b493e44e81e664c5fd553"
+  },
+  "240p": {
+   "file": "240.mp4",
+   "bytes": 14007378,
+   "sha256": "e2e0d12a1219798e94f0e637375fe95e1eb65b43ef7daedd758a91015ceb4e53"
+  }
+ },
+ "width": 720,
+ "height": 1280,
+ "fps": 15,
+ "lines": 192,
+ "lineAudio": {
+  "base": "https://raw.githubusercontent.com/ahmedelzeaky85/french-podcasts-a2/main/ep07/lines/",
+  "ext": "mp3",
+  "count": 192,
+  "ver": "44c394e7",
+  "prefix": "fr-a2-ep07",
+  "bytes": 6696192
+ },
+ "arVtt": "ep07.ar.vtt",
+ "arVttBytes": 20287,
+ "arVttSha256": "319d802c2443b253144471472c0c79b9c31bf3eb999164ca6bf00b2ae1b3a3f0",
+ "arabicLatinLines": []
+}

@@ -1,0 +1,42 @@
+{
+ "id": "fr-a2-ep12",
+ "order": 12,
+ "level": "A2",
+ "language": "fr",
+ "titleFr": "Mon enfance au Caire",
+ "titleAr": "طفولتي في القاهرة",
+ "durationSeconds": 1064.92,
+ "renditions": {
+  "720p": {
+   "file": "720.mp4",
+   "bytes": 31283988,
+   "sha256": "4ba3f72c87fc0bbc7a164f533aa22bf615cc579b6f5c4764bfeb06b4181982bc"
+  },
+  "480p": {
+   "file": "480.mp4",
+   "bytes": 21970233,
+   "sha256": "5355fe872bc4b6b62b0f9ddb56aa6c4b84107cd242643f0d4914165a7b967087"
+  },
+  "240p": {
+   "file": "240.mp4",
+   "bytes": 16079594,
+   "sha256": "1d67f6e362ffd3e474a9b15ed5a36dd30bd607e14813ad1b63314552ccf6192b"
+  }
+ },
+ "width": 720,
+ "height": 1280,
+ "fps": 15,
+ "lines": 197,
+ "lineAudio": {
+  "base": "https://raw.githubusercontent.com/ahmedelzeaky85/french-podcasts-a2/main/ep12/lines/",
+  "ext": "mp3",
+  "count": 197,
+  "ver": "2a3381ab",
+  "prefix": "fr-a2-ep12",
+  "bytes": 7243809
+ },
+ "arVtt": "ep12.ar.vtt",
+ "arVttBytes": 21652,
+ "arVttSha256": "6704ac9737b5ef4c97bfe79c2d3f7be154467a99acf97af5de189b72f78609f9",
+ "arabicLatinLines": []
+}

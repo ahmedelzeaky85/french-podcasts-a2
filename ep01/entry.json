@@ -1,0 +1,1691 @@
+{
+ "id": "fr-a2-ep01",
+ "kind": "podcast",
+ "level": "A2",
+ "order": 1,
+ "titleEn": "Un appartement à louer",
+ "titleAr": "شقة للإيجار",
+ "productionStatus": "ready",
+ "voiceRevision": "fr-aoede-charon-1",
+ "producerReleaseHold": false,
+ "releaseStatus": "preview_ready",
+ "holdReasons": [],
+ "durationSeconds": 1055.72,
+ "renditions": [],
+ "missing": [
+  "quizzes"
+ ],
+ "sentences": [],
+ "quiz": [],
+ "quizAvailable": false,
+ "arVtt": null,
+ "mediaNeedsReverify": false,
+ "contentMissing": false,
+ "format": "dialogue",
+ "transcript": [
+  {
+   "n": 1,
+   "speaker": "Sara",
+   "en": "Bonjour et bienvenue dans Français Facile, le podcast pour apprendre le français pas à pas.",
+   "ar": "أهلاً بكم في «فرنسي فاسيل»، البودكاست لتعلّم الفرنسية خطوة بخطوة.",
+   "start": 0.0,
+   "end": 6.56
+  },
+  {
+   "n": 2,
+   "speaker": "Sara",
+   "en": "C'est le niveau A2, épisode un.",
+   "ar": "هذا المستوى المبتدئ الثاني، الحلقة الأولى.",
+   "start": 7.462,
+   "end": 11.059
+  },
+  {
+   "n": 3,
+   "speaker": "Sara",
+   "en": "Vous avez terminé le niveau A1, et aujourd'hui les phrases deviennent un peu plus longues.",
+   "ar": "أنهيتم المستوى المبتدئ الأول، واليوم تصبح الجمل أطول قليلاً.",
+   "start": 11.963,
+   "end": 18.872
+  },
+  {
+   "n": 4,
+   "speaker": "Sara",
+   "en": "Dans cet épisode, Sara cherche un appartement plus grand, et elle visite deux appartements avec une agente.",
+   "ar": "في هذه الحلقة، تبحث سارة عن شقة أكبر، وتزور شقتين مع وكيلة.",
+   "start": 19.782,
+   "end": 27.42
+  },
+  {
+   "n": 5,
+   "speaker": "Sara",
+   "en": "Écoutez la conversation, puis écoutez encore et répétez à voix haute.",
+   "ar": "استمعوا إلى المحادثة، ثم استمعوا مرة أخرى وكرّروا بصوت عالٍ.",
+   "start": 28.325,
+   "end": 33.675
+  },
+  {
+   "n": 6,
+   "speaker": "Sara",
+   "en": "Nous allons comparer deux appartements avec plus, moins et aussi.",
+   "ar": "سنقارن شقتين باستخدام «plus» و«moins» و«aussi».",
+   "start": 34.583,
+   "end": 40.147
+  },
+  {
+   "n": 7,
+   "speaker": "Sara",
+   "en": "Nous allons aussi utiliser deux petits mots très utiles, y et en, pour ne pas répéter le nom.",
+   "ar": "وسنستخدم أيضاً كلمتين صغيرتين مفيدتين جداً، «y» و«en»، لكي لا نكرّر الاسم.",
+   "start": 41.042,
+   "end": 48.355
+  },
+  {
+   "n": 8,
+   "speaker": "Sara",
+   "en": "Et nous allons dire depuis combien de temps Sara habite dans son appartement.",
+   "ar": "وسنقول منذ كم من الوقت تسكن سارة في شقتها.",
+   "start": 49.263,
+   "end": 54.14
+  },
+  {
+   "n": 9,
+   "speaker": "Sara",
+   "en": "L'histoire a quatre parties. Après chaque partie, je répète les phrases importantes.",
+   "ar": "تتكوّن القصة من أربعة أجزاء. وبعد كل جزء أكرّر الجمل المهمة.",
+   "start": 55.043,
+   "end": 61.08
+  },
+  {
+   "n": 10,
+   "speaker": "Sara",
+   "en": "À la fin, nous allons réviser dix phrases clés ensemble. Vous êtes prêts ? Commençons.",
+   "ar": "في النهاية، سنراجع عشر جمل أساسية معاً. هل أنتم مستعدون؟ لنبدأ.",
+   "start": 61.983,
+   "end": 68.613
+  },
+  {
+   "n": 11,
+   "speaker": "Agent",
+   "en": "Bonjour, vous êtes bien madame Sara ? Je suis l'agente de l'agence El Nasr.",
+   "ar": "صباح الخير، أنتم السيدة سارة، أليس كذلك؟ أنا وكيلة مكتب النصر.",
+   "start": 69.525,
+   "end": 75.22
+  },
+  {
+   "n": 12,
+   "speaker": "Sara",
+   "en": "Oui, c'est moi. Voici mon amie Nadia, elle vient visiter avec moi.",
+   "ar": "نعم، أنا هي. هذه صديقتي ندى، جاءت لتزور معي.",
+   "start": 76.144,
+   "end": 81.14
+  },
+  {
+   "n": 13,
+   "speaker": "Nadia",
+   "en": "Bonjour.",
+   "ar": "صباح الخير.",
+   "start": 82.045,
+   "end": 83.316
+  },
+  {
+   "n": 14,
+   "speaker": "Nadia",
+   "en": "J'habite dans le même quartier que Sara, alors je connais bien les rues.",
+   "ar": "أسكن في الحيّ نفسه الذي تسكن فيه سارة، لذلك أعرف الشوارع جيداً.",
+   "start": 84.221,
+   "end": 88.696
+  },
+  {
+   "n": 15,
+   "speaker": "Agent",
+   "en": "Très bien. L'appartement est au quatrième étage, et il y a un ascenseur.",
+   "ar": "جيد جداً. الشقة في الطابق الرابع، وفيها مصعد.",
+   "start": 89.603,
+   "end": 95.84
+  },
+  {
+   "n": 16,
+   "speaker": "Sara",
+   "en": "Il est plus grand que mon appartement actuel ?",
+   "ar": "هل هي أكبر من شقتي الحالية؟",
+   "start": 96.742,
+   "end": 100.22
+  },
+  {
+   "n": 17,
+   "speaker": "Agent",
+   "en": "Beaucoup plus grand.",
+   "ar": "أكبر بكثير.",
+   "start": 101.124,
+   "end": 103.36
+  },
+  {
+   "n": 18,
+   "speaker": "Agent",
+   "en": "Il fait quatre-vingt-dix mètres carrés, avec deux chambres et un grand salon.",
+   "ar": "مساحتها تسعون متراً مربعاً، مع غرفتي نوم وصالون كبير.",
+   "start": 104.264,
+   "end": 110.496
+  },
+  {
+   "n": 19,
+   "speaker": "Nadia",
+   "en": "Deux chambres ? C'est mieux pour les enfants de Sara, ils sont deux.",
+   "ar": "غرفتان؟ هذا أفضل لأطفال سارة، فهما اثنان.",
+   "start": 111.403,
+   "end": 115.8
+  },
+  {
+   "n": 20,
+   "speaker": "Agent",
+   "en": "Oui, les deux chambres sont au calme, loin de la rue.",
+   "ar": "نعم، الغرفتان هادئتان، بعيدتان عن الشارع.",
+   "start": 116.703,
+   "end": 120.695
+  },
+  {
+   "n": 21,
+   "speaker": "Sara",
+   "en": "Et le loyer, il est de combien par mois ?",
+   "ar": "والإيجار، كم هو في الشهر؟",
+   "start": 121.603,
+   "end": 124.56
+  },
+  {
+   "n": 22,
+   "speaker": "Agent",
+   "en": "Le loyer est de six mille livres par mois, et les charges sont comprises.",
+   "ar": "الإيجار ستة آلاف جنيه في الشهر، والمصاريف مشمولة.",
+   "start": 125.471,
+   "end": 130.82
+  },
+  {
+   "n": 23,
+   "speaker": "Sara",
+   "en": "Les charges sont comprises ? Donc je ne paie rien de plus pour l'eau et l'électricité ?",
+   "ar": "المصاريف مشمولة؟ إذن لا أدفع شيئاً إضافياً عن الماء والكهرباء؟",
+   "start": 131.73,
+   "end": 137.3
+  },
+  {
+   "n": 24,
+   "speaker": "Agent",
+   "en": "Vous payez l'électricité à part, mais l'eau et l'entretien de l'immeuble sont dans les charges.",
+   "ar": "تدفعين الكهرباء على حدة، أما الماء وصيانة المبنى فداخل المصاريف.",
+   "start": 138.225,
+   "end": 145.02
+  },
+  {
+   "n": 25,
+   "speaker": "Nadia",
+   "en": "C'est correct.",
+   "ar": "هذا معقول.",
+   "start": 145.93,
+   "end": 147.236
+  },
+  {
+   "n": 26,
+   "speaker": "Nadia",
+   "en": "Dans mon immeuble, les charges ne sont pas comprises, et je paie sept cents livres en plus.",
+   "ar": "في مبناي، المصاريف غير مشمولة، وأدفع سبعمئة جنيه إضافية.",
+   "start": 148.143,
+   "end": 154.02
+  },
+  {
+   "n": 27,
+   "speaker": "Sara",
+   "en": "Sept cents livres ? Alors cet appartement est moins cher que le tien.",
+   "ar": "سبعمئة جنيه؟ إذن هذه الشقة أرخص من شقتك.",
+   "start": 154.932,
+   "end": 160.0
+  },
+  {
+   "n": 28,
+   "speaker": "Agent",
+   "en": "Il y a un balcon à l'est, avec le soleil toute la matinée.",
+   "ar": "هناك شرفة من الشرق، مع الشمس طوال الصباح.",
+   "start": 160.904,
+   "end": 165.693
+  },
+  {
+   "n": 29,
+   "speaker": "Sara",
+   "en": "J'aime beaucoup les appartements lumineux. Et la cuisine, elle est grande ?",
+   "ar": "أحبّ الشقق المضيئة كثيراً. والمطبخ، هل هو كبير؟",
+   "start": 166.605,
+   "end": 171.64
+  },
+  {
+   "n": 30,
+   "speaker": "Agent",
+   "en": "La cuisine est petite, mais elle est neuve et très pratique.",
+   "ar": "المطبخ صغير، لكنه جديد وعملي جداً.",
+   "start": 172.544,
+   "end": 177.136
+  },
+  {
+   "n": 31,
+   "speaker": "Sara",
+   "en": "Petite comment ? Plus petite que ma cuisine actuelle ?",
+   "ar": "صغير كيف؟ أصغر من مطبخي الحالي؟",
+   "start": 178.045,
+   "end": 181.995
+  },
+  {
+   "n": 32,
+   "speaker": "Agent",
+   "en": "Non, un peu plus grande que la vôtre, je pense. Environ huit mètres carrés.",
+   "ar": "لا، أكبر قليلاً من مطبخك، كما أظنّ. حوالي ثمانية أمتار مربعة.",
+   "start": 182.904,
+   "end": 188.06
+  },
+  {
+   "n": 33,
+   "speaker": "Sara",
+   "en": "Et l'immeuble, il est calme ? J'ai deux enfants, ils dorment tôt.",
+   "ar": "والمبنى، هل هو هادئ؟ لديّ طفلان، وينامان مبكراً.",
+   "start": 188.962,
+   "end": 193.44
+  },
+  {
+   "n": 34,
+   "speaker": "Agent",
+   "en": "L'immeuble est très calme. Il y a quatre familles et deux personnes âgées.",
+   "ar": "المبنى هادئ جداً. فيه أربع عائلات وشخصان مسنّان.",
+   "start": 194.343,
+   "end": 200.175
+  },
+  {
+   "n": 35,
+   "speaker": "Nadia",
+   "en": "Deux personnes âgées, c'est bon signe.",
+   "ar": "شخصان مسنّان، هذه علامة جيدة.",
+   "start": 201.084,
+   "end": 204.0
+  },
+  {
+   "n": 36,
+   "speaker": "Nadia",
+   "en": "Elles restent chez elles et elles font attention au bruit.",
+   "ar": "يبقيان في بيتهما وينتبهان للضوضاء.",
+   "start": 204.904,
+   "end": 209.335
+  },
+  {
+   "n": 37,
+   "speaker": "Sara",
+   "en": "Depuis combien de temps l'appartement est libre ?",
+   "ar": "منذ متى والشقة فارغة؟",
+   "start": 210.241,
+   "end": 213.24
+  },
+  {
+   "n": 38,
+   "speaker": "Agent",
+   "en": "Depuis deux mois.",
+   "ar": "منذ شهرين.",
+   "start": 214.144,
+   "end": 216.138
+  },
+  {
+   "n": 39,
+   "speaker": "Agent",
+   "en": "Le propriétaire habite à Alexandrie et il cherche un locataire sérieux.",
+   "ar": "صاحب البيت يسكن في الإسكندرية، ويبحث عن مستأجر جدّي.",
+   "start": 217.05,
+   "end": 222.141
+  },
+  {
+   "n": 40,
+   "speaker": "Sara",
+   "en": "Moi, j'habite dans mon appartement depuis quatre ans, et je n'ai jamais eu de problème.",
+   "ar": "أنا أسكن في شقتي منذ أربع سنوات، ولم أواجه مشكلة قطّ.",
+   "start": 223.063,
+   "end": 228.932
+  },
+  {
+   "n": 41,
+   "speaker": "Agent",
+   "en": "Quatre ans dans le même appartement, c'est une bonne référence pour le propriétaire.",
+   "ar": "أربع سنوات في الشقة نفسها مرجع جيد لصاحب البيت.",
+   "start": 229.845,
+   "end": 235.0
+  },
+  {
+   "n": 42,
+   "speaker": "Sara",
+   "en": "Est-ce que je peux voir les chambres maintenant ?",
+   "ar": "هل يمكنني أن أرى الغرف الآن؟",
+   "start": 235.903,
+   "end": 238.615
+  },
+  {
+   "n": 43,
+   "speaker": "Agent",
+   "en": "Bien sûr. Suivez-moi, elles sont au bout du couloir.",
+   "ar": "بالتأكيد. اتبعوني، إنها في نهاية الممر.",
+   "start": 239.521,
+   "end": 243.72
+  },
+  {
+   "n": 44,
+   "speaker": "Agent",
+   "en": "Voici la première chambre.",
+   "ar": "هذه الغرفة الأولى.",
+   "start": 244.623,
+   "end": 246.655
+  },
+  {
+   "n": 45,
+   "speaker": "Agent",
+   "en": "Elle est plus petite que la deuxième, mais elle a une armoire.",
+   "ar": "إنها أصغر من الثانية، لكن فيها خزانة.",
+   "start": 247.564,
+   "end": 251.84
+  },
+  {
+   "n": 46,
+   "speaker": "Sara",
+   "en": "Elle est bien pour ma fille. Et la deuxième chambre ?",
+   "ar": "إنها مناسبة لابنتي. والغرفة الثانية؟",
+   "start": 252.745,
+   "end": 256.372
+  },
+  {
+   "n": 47,
+   "speaker": "Agent",
+   "en": "La deuxième est plus grande, avec une fenêtre sur le balcon.",
+   "ar": "الثانية أكبر، وفيها نافذة على الشرفة.",
+   "start": 257.293,
+   "end": 261.472
+  },
+  {
+   "n": 48,
+   "speaker": "Sara",
+   "en": "Celle-ci est parfaite pour mon fils. Il aime beaucoup les balcons.",
+   "ar": "هذه مثالية لابني. يحبّ الشرفات كثيراً.",
+   "start": 262.384,
+   "end": 267.06
+  },
+  {
+   "n": 49,
+   "speaker": "Nadia",
+   "en": "Sara, tu as vu la salle de bain ? Elle est où ?",
+   "ar": "سارة، هل رأيت الحمام؟ أين هو؟",
+   "start": 267.963,
+   "end": 271.28
+  },
+  {
+   "n": 50,
+   "speaker": "Agent",
+   "en": "La salle de bain est à côté des chambres. Elle est refaite depuis un an.",
+   "ar": "الحمام بجانب الغرف. أُعيد تجديده منذ سنة.",
+   "start": 272.182,
+   "end": 277.82
+  },
+  {
+   "n": 51,
+   "speaker": "Sara",
+   "en": "Refaite depuis un an, c'est très bien. Je n'ai pas envie de faire des travaux.",
+   "ar": "مجدَّد منذ سنة، هذا جيد جداً. لا أريد القيام بأعمال ترميم.",
+   "start": 278.724,
+   "end": 283.76
+  },
+  {
+   "n": 52,
+   "speaker": "Agent",
+   "en": "Il n'y a pas de travaux à faire. Vous pouvez entrer quand vous voulez.",
+   "ar": "لا توجد أعمال ترميم. يمكنكم الدخول متى أردتم.",
+   "start": 284.663,
+   "end": 289.582
+  },
+  {
+   "n": 53,
+   "speaker": "Nadia",
+   "en": "Attends, Sara. Avant de décider, on va voir le deuxième appartement, non ?",
+   "ar": "انتظري يا سارة. قبل أن نقرّر، سنرى الشقة الثانية، أليس كذلك؟",
+   "start": 290.482,
+   "end": 295.36
+  },
+  {
+   "n": 54,
+   "speaker": "Sara",
+   "en": "Tu as raison. Il est où, le deuxième appartement ?",
+   "ar": "أنت محقّة. أين الشقة الثانية؟",
+   "start": 296.262,
+   "end": 299.54
+  },
+  {
+   "n": 55,
+   "speaker": "Agent",
+   "en": "Il est dans le même immeuble, au premier étage. Il est un peu plus cher.",
+   "ar": "إنها في المبنى نفسه، في الطابق الأول. وهي أغلى قليلاً.",
+   "start": 300.444,
+   "end": 305.715
+  },
+  {
+   "n": 56,
+   "speaker": "Sara",
+   "en": "Plus cher ? Pourquoi ?",
+   "ar": "أغلى؟ لماذا؟",
+   "start": 306.623,
+   "end": 308.82
+  },
+  {
+   "n": 57,
+   "speaker": "Agent",
+   "en": "Parce qu'il est plus grand et qu'il est meublé.",
+   "ar": "لأنها أكبر، ولأنها مفروشة.",
+   "start": 309.722,
+   "end": 312.72
+  },
+  {
+   "n": 58,
+   "speaker": "Nadia",
+   "en": "Meublé, c'est intéressant. Sara, tu as déjà des meubles ?",
+   "ar": "مفروشة، هذا مهم. سارة، هل لديك أثاث بالفعل؟",
+   "start": 313.63,
+   "end": 318.34
+  },
+  {
+   "n": 59,
+   "speaker": "Sara",
+   "en": "J'ai des meubles, mais ils sont vieux.",
+   "ar": "لديّ أثاث، لكنه قديم.",
+   "start": 319.243,
+   "end": 322.0
+  },
+  {
+   "n": 60,
+   "speaker": "Sara",
+   "en": "Un appartement meublé, c'est plus simple.",
+   "ar": "شقة مفروشة أسهل.",
+   "start": 322.905,
+   "end": 325.735
+  },
+  {
+   "n": 61,
+   "speaker": "Sara",
+   "en": "On y va. Nadia, tu viens ?",
+   "ar": "لنذهب. ندى، هل تأتين؟",
+   "start": 326.643,
+   "end": 329.4
+  },
+  {
+   "n": 62,
+   "speaker": "Nadia",
+   "en": "J'y vais avec vous. Je veux voir la différence.",
+   "ar": "سأذهب معكم. أريد أن أرى الفرق.",
+   "start": 330.305,
+   "end": 334.1
+  },
+  {
+   "n": 63,
+   "speaker": "Agent",
+   "en": "Voici le deuxième appartement.",
+   "ar": "هذه الشقة الثانية.",
+   "start": 335.003,
+   "end": 337.32
+  },
+  {
+   "n": 64,
+   "speaker": "Agent",
+   "en": "Il fait cent dix mètres carrés, avec trois pièces.",
+   "ar": "مساحتها مئة وعشرة أمتار مربعة، وفيها ثلاث غرف.",
+   "start": 338.224,
+   "end": 342.412
+  },
+  {
+   "n": 65,
+   "speaker": "Nadia",
+   "en": "Cent dix mètres ? C'est beaucoup plus grand que le premier.",
+   "ar": "مئة وعشرة أمتار؟ هذا أكبر بكثير من الأولى.",
+   "start": 343.32,
+   "end": 347.16
+  },
+  {
+   "n": 66,
+   "speaker": "Sara",
+   "en": "Oui, mais il est au premier étage, au-dessus de la rue.",
+   "ar": "نعم، لكنها في الطابق الأول، فوق الشارع.",
+   "start": 348.067,
+   "end": 352.34
+  },
+  {
+   "n": 67,
+   "speaker": "Agent",
+   "en": "La rue est calme le soir. Il y a peu de voitures après neuf heures.",
+   "ar": "الشارع هادئ في المساء. هناك سيارات قليلة بعد التاسعة.",
+   "start": 353.247,
+   "end": 358.995
+  },
+  {
+   "n": 68,
+   "speaker": "Nadia",
+   "en": "Quand même, avec deux enfants, le premier étage, ce n'est pas l'idéal.",
+   "ar": "ومع ذلك، مع طفلين، الطابق الأول ليس مثالياً.",
+   "start": 359.904,
+   "end": 365.06
+  },
+  {
+   "n": 69,
+   "speaker": "Sara",
+   "en": "C'est vrai. Et le loyer de celui-ci ?",
+   "ar": "صحيح. وإيجار هذه الشقة؟",
+   "start": 365.964,
+   "end": 369.04
+  },
+  {
+   "n": 70,
+   "speaker": "Agent",
+   "en": "Sept mille cinq cents livres, mais il est meublé, avec la cuisine équipée.",
+   "ar": "سبعة آلاف وخمسمئة جنيه، لكنها مفروشة، مع مطبخ مجهّز.",
+   "start": 369.944,
+   "end": 375.053
+  },
+  {
+   "n": 71,
+   "speaker": "Sara",
+   "en": "Donc il est plus cher de mille cinq cents livres par mois.",
+   "ar": "إذن هي أغلى بألف وخمسمئة جنيه في الشهر.",
+   "start": 375.962,
+   "end": 380.84
+  },
+  {
+   "n": 72,
+   "speaker": "Nadia",
+   "en": "Et il est moins lumineux. Regarde, il n'y a que deux fenêtres dans le salon.",
+   "ar": "وهي أقل إضاءة. انظري، في الصالون نافذتان فقط.",
+   "start": 381.742,
+   "end": 386.98
+  },
+  {
+   "n": 73,
+   "speaker": "Sara",
+   "en": "Tu as raison, il est plus sombre que l'autre.",
+   "ar": "أنت محقّة، إنها أكثر ظلمة من الأخرى.",
+   "start": 387.883,
+   "end": 391.32
+  },
+  {
+   "n": 74,
+   "speaker": "Agent",
+   "en": "Mais les meubles sont neufs, et il y a une machine à laver.",
+   "ar": "لكن الأثاث جديد، وفيها غسّالة.",
+   "start": 392.223,
+   "end": 396.055
+  },
+  {
+   "n": 75,
+   "speaker": "Sara",
+   "en": "Une machine à laver, c'est utile. Est-ce qu'il y a un balcon ?",
+   "ar": "غسّالة، هذا مفيد. هل هناك شرفة؟",
+   "start": 396.962,
+   "end": 401.942
+  },
+  {
+   "n": 76,
+   "speaker": "Agent",
+   "en": "Non, il n'y a pas de balcon dans cet appartement.",
+   "ar": "لا، لا توجد شرفة في هذه الشقة.",
+   "start": 402.863,
+   "end": 406.993
+  },
+  {
+   "n": 77,
+   "speaker": "Nadia",
+   "en": "Sans balcon, avec deux enfants, ce n'est pas pratique.",
+   "ar": "بلا شرفة، مع طفلين، هذا غير عملي.",
+   "start": 407.889,
+   "end": 412.002
+  },
+  {
+   "n": 78,
+   "speaker": "Sara",
+   "en": "Je pense la même chose. Et les chambres, elles sont grandes ?",
+   "ar": "أظنّ الشيء نفسه. والغرف، هل هي كبيرة؟",
+   "start": 412.904,
+   "end": 417.22
+  },
+  {
+   "n": 79,
+   "speaker": "Agent",
+   "en": "Les chambres sont grandes, plus grandes que dans l'autre appartement.",
+   "ar": "الغرف كبيرة، أكبر من الشقة الأخرى.",
+   "start": 418.123,
+   "end": 422.53
+  },
+  {
+   "n": 80,
+   "speaker": "Sara",
+   "en": "Plus grandes, mais plus sombres. C'est dommage.",
+   "ar": "أكبر، لكن أكثر ظلمة. هذا مؤسف.",
+   "start": 423.425,
+   "end": 427.255
+  },
+  {
+   "n": 81,
+   "speaker": "Agent",
+   "en": "Il y a une petite fenêtre dans chaque chambre, et la lumière du matin entre bien.",
+   "ar": "في كل غرفة نافذة صغيرة، وضوء الصباح يدخل جيداً.",
+   "start": 428.164,
+   "end": 434.28
+  },
+  {
+   "n": 82,
+   "speaker": "Nadia",
+   "en": "Sara, tu as vu le prix des meubles ? Si tu prends le premier, tu dois acheter des meubles.",
+   "ar": "سارة، هل رأيت سعر الأثاث؟ إذا أخذت الأولى، فعليك شراء أثاث.",
+   "start": 435.182,
+   "end": 441.54
+  },
+  {
+   "n": 83,
+   "speaker": "Sara",
+   "en": "Je sais. Mais j'en ai déjà, des meubles. Ils sont vieux, mais ils sont à moi.",
+   "ar": "أعرف. لكن لديّ أثاث بالفعل. إنه قديم، لكنه لي.",
+   "start": 442.44,
+   "end": 447.96
+  },
+  {
+   "n": 84,
+   "speaker": "Sara",
+   "en": "Peut-être. Mais je veux comparer les deux encore une fois, tranquillement.",
+   "ar": "ربما. لكنني أريد أن أقارن الاثنتين مرة أخرى، بهدوء.",
+   "start": 448.863,
+   "end": 453.54
+  },
+  {
+   "n": 85,
+   "speaker": "Agent",
+   "en": "Bien sûr. Asseyez-vous. Vous voulez de l'eau ?",
+   "ar": "بالتأكيد. تفضّلوا بالجلوس. تريدون ماءً؟",
+   "start": 454.446,
+   "end": 458.24
+  },
+  {
+   "n": 86,
+   "speaker": "Sara",
+   "en": "Oui, merci. J'en veux bien un verre.",
+   "ar": "نعم، شكراً. أريد كأساً.",
+   "start": 459.142,
+   "end": 462.255
+  },
+  {
+   "n": 87,
+   "speaker": "Nadia",
+   "en": "Moi aussi, j'en prends un. Merci beaucoup.",
+   "ar": "وأنا أيضاً، سآخذ واحداً. شكراً جزيلاً.",
+   "start": 463.163,
+   "end": 466.08
+  },
+  {
+   "n": 88,
+   "speaker": "Agent",
+   "en": "Voilà. Prenez votre temps. Le propriétaire n'est pas pressé, il cherche quelqu'un de sérieux.",
+   "ar": "تفضّلوا. خذوا وقتكم. صاحب البيت غير مستعجل، وهو يبحث عن شخص جدّي.",
+   "start": 466.989,
+   "end": 473.22
+  },
+  {
+   "n": 89,
+   "speaker": "Sara",
+   "en": "C'est important pour moi aussi. Je ne veux pas déménager encore dans un an.",
+   "ar": "هذا مهم لي أيضاً. لا أريد أن أنتقل مرة أخرى بعد سنة.",
+   "start": 474.123,
+   "end": 479.36
+  },
+  {
+   "n": 90,
+   "speaker": "Nadia",
+   "en": "Tu habites dans ton appartement depuis quatre ans, et tu as changé deux fois de travail.",
+   "ar": "تسكنين في شقتك منذ أربع سنوات، وقد غيّرت عملك مرتين.",
+   "start": 480.26,
+   "end": 486.697
+  },
+  {
+   "n": 91,
+   "speaker": "Sara",
+   "en": "Oui, mais l'appartement, c'est autre chose.",
+   "ar": "نعم، لكن الشقة أمر آخر.",
+   "start": 487.603,
+   "end": 490.88
+  },
+  {
+   "n": 92,
+   "speaker": "Sara",
+   "en": "Mes enfants sont à l'école du quartier.",
+   "ar": "أطفالي في مدرسة الحيّ.",
+   "start": 491.784,
+   "end": 494.881
+  },
+  {
+   "n": 93,
+   "speaker": "Agent",
+   "en": "Le premier appartement est à deux rues de l'école. C'est très proche.",
+   "ar": "الشقة الأولى على بُعد شارعين من المدرسة. قريبة جداً.",
+   "start": 495.81,
+   "end": 500.996
+  },
+  {
+   "n": 94,
+   "speaker": "Sara",
+   "en": "Deux rues ? Donc mes enfants peuvent y aller à pied.",
+   "ar": "شارعان؟ إذن يستطيع أطفالي الذهاب سيراً.",
+   "start": 501.903,
+   "end": 505.336
+  },
+  {
+   "n": 95,
+   "speaker": "Sara",
+   "en": "C'est décidé pour l'école. Maintenant, parlons du prix du premier appartement.",
+   "ar": "إذن الأمر محسوم من ناحية المدرسة. الآن، لنتحدّث عن سعر الشقة الأولى.",
+   "start": 506.245,
+   "end": 511.52
+  },
+  {
+   "n": 96,
+   "speaker": "Agent",
+   "en": "Le loyer est de six mille livres, charges comprises, comme je vous ai dit.",
+   "ar": "الإيجار ستة آلاف جنيه، والمصاريف مشمولة، كما قلت لكم.",
+   "start": 512.422,
+   "end": 517.46
+  },
+  {
+   "n": 97,
+   "speaker": "Sara",
+   "en": "Est-ce que le propriétaire peut baisser un peu ? Cinq mille huit cents, par exemple ?",
+   "ar": "هل يمكن لصاحب البيت أن يخفّض قليلاً؟ خمسة آلاف وثمانمئة، مثلاً؟",
+   "start": 518.365,
+   "end": 523.955
+  },
+  {
+   "n": 98,
+   "speaker": "Agent",
+   "en": "Je peux lui demander.",
+   "ar": "أستطيع أن أسأله.",
+   "start": 524.864,
+   "end": 526.376
+  },
+  {
+   "n": 99,
+   "speaker": "Agent",
+   "en": "Mais avec les charges comprises, six mille, c'est déjà correct.",
+   "ar": "لكن مع المصاريف المشمولة، ستة آلاف معقولة بالفعل.",
+   "start": 527.285,
+   "end": 531.52
+  },
+  {
+   "n": 100,
+   "speaker": "Sara",
+   "en": "Donc ici, j'économise sept cents livres chaque mois. Ce n'est pas rien.",
+   "ar": "إذن هنا أوفّر سبعمئة جنيه كل شهر. هذا ليس قليلاً.",
+   "start": 532.423,
+   "end": 538.016
+  },
+  {
+   "n": 101,
+   "speaker": "Sara",
+   "en": "Combien de mois de caution le propriétaire demande ?",
+   "ar": "كم شهر تأمين يطلب صاحب البيت؟",
+   "start": 538.922,
+   "end": 542.556
+  },
+  {
+   "n": 102,
+   "speaker": "Agent",
+   "en": "Deux mois de caution, et le bail est d'un an, renouvelable.",
+   "ar": "شهرا تأمين، والعقد سنة، قابل للتجديد.",
+   "start": 543.463,
+   "end": 548.46
+  },
+  {
+   "n": 103,
+   "speaker": "Agent",
+   "en": "Et vous pouvez visiter l'appartement une deuxième fois avec votre famille avant de signer.",
+   "ar": "ويمكنكم زيارة الشقة مرة ثانية مع عائلتكم قبل التوقيع.",
+   "start": 549.36,
+   "end": 554.798
+  },
+  {
+   "n": 104,
+   "speaker": "Sara",
+   "en": "C'est une bonne idée. Je veux que mes enfants voient les chambres.",
+   "ar": "هذه فكرة جيدة. أريد أن يرى أطفالي الغرف.",
+   "start": 555.703,
+   "end": 560.138
+  },
+  {
+   "n": 105,
+   "speaker": "Agent",
+   "en": "Alors on peut faire la visite samedi matin, si vous voulez.",
+   "ar": "إذن يمكننا الزيارة صباح السبت، إن أردتم.",
+   "start": 561.048,
+   "end": 564.96
+  },
+  {
+   "n": 106,
+   "speaker": "Sara",
+   "en": "Samedi matin, c'est parfait.",
+   "ar": "صباح السبت، هذا ممتاز.",
+   "start": 565.863,
+   "end": 568.455
+  },
+  {
+   "n": 107,
+   "speaker": "Sara",
+   "en": "J'y pense depuis ce matin, et je crois que c'est le bon appartement.",
+   "ar": "أفكّر في الأمر منذ هذا الصباح، وأظنّ أنها الشقة المناسبة.",
+   "start": 569.365,
+   "end": 573.88
+  },
+  {
+   "n": 108,
+   "speaker": "Agent",
+   "en": "Asseyez-vous, je vais préparer le dossier. Vous avez une pièce d'identité ?",
+   "ar": "تفضّلي بالجلوس، سأُعدّ الملف. هل معك بطاقة هوية؟",
+   "start": 574.784,
+   "end": 579.415
+  },
+  {
+   "n": 109,
+   "speaker": "Sara",
+   "en": "Oui, voilà ma carte. Et j'ai aussi une attestation de travail.",
+   "ar": "نعم، هذه بطاقتي. ولديّ أيضاً شهادة عمل.",
+   "start": 580.322,
+   "end": 585.32
+  },
+  {
+   "n": 110,
+   "speaker": "Agent",
+   "en": "Parfait. Il faut aussi un justificatif de salaire du mois dernier.",
+   "ar": "ممتاز. نحتاج أيضاً إثبات راتب الشهر الماضي.",
+   "start": 586.223,
+   "end": 590.94
+  },
+  {
+   "n": 111,
+   "speaker": "Sara",
+   "en": "Je l'ai sur mon téléphone. Je peux vous l'envoyer ce soir.",
+   "ar": "إنه على هاتفي. أستطيع أن أرسله لكم هذه الليلة.",
+   "start": 591.844,
+   "end": 595.432
+  },
+  {
+   "n": 112,
+   "speaker": "Agent",
+   "en": "Très bien. Alors, la caution est de deux mois, donc douze mille livres.",
+   "ar": "جيد جداً. إذن التأمين شهران، أي اثنا عشر ألف جنيه.",
+   "start": 596.343,
+   "end": 602.66
+  },
+  {
+   "n": 113,
+   "speaker": "Sara",
+   "en": "Douze mille livres, c'est beaucoup pour moi, ce mois-ci.",
+   "ar": "اثنا عشر ألف جنيه مبلغ كبير بالنسبة لي هذا الشهر.",
+   "start": 603.566,
+   "end": 607.0
+  },
+  {
+   "n": 114,
+   "speaker": "Nadia",
+   "en": "Est-ce qu'on peut payer en deux fois ?",
+   "ar": "هل يمكن أن ندفع على قسطين؟",
+   "start": 607.904,
+   "end": 610.46
+  },
+  {
+   "n": 115,
+   "speaker": "Agent",
+   "en": "Le propriétaire accepte deux fois, mais il faut signer le bail cette semaine.",
+   "ar": "صاحب البيت يقبل قسطين، لكن يجب توقيع العقد هذا الأسبوع.",
+   "start": 611.364,
+   "end": 617.0
+  },
+  {
+   "n": 116,
+   "speaker": "Sara",
+   "en": "Cette semaine ? Je dois en parler chez moi d'abord.",
+   "ar": "هذا الأسبوع؟ يجب أن أتحدّث في البيت أولاً.",
+   "start": 617.907,
+   "end": 621.38
+  },
+  {
+   "n": 117,
+   "speaker": "Agent",
+   "en": "Je comprends. Vous pouvez me donner une réponse avant jeudi.",
+   "ar": "أفهم. يمكنكم أن تعطوني جواباً قبل يوم الخميس.",
+   "start": 622.284,
+   "end": 626.48
+  },
+  {
+   "n": 118,
+   "speaker": "Sara",
+   "en": "Jeudi, c'est possible. Et le bail commence quand ?",
+   "ar": "الخميس ممكن. ومتى يبدأ العقد؟",
+   "start": 627.384,
+   "end": 631.292
+  },
+  {
+   "n": 119,
+   "speaker": "Agent",
+   "en": "Le premier décembre, si vous voulez. Ou le quinze, comme vous préférez.",
+   "ar": "في الأول من ديسمبر، إن أردتم. أو في الخامس عشر، كما تفضّلون.",
+   "start": 632.202,
+   "end": 637.275
+  },
+  {
+   "n": 120,
+   "speaker": "Sara",
+   "en": "Le premier décembre, c'est mieux.",
+   "ar": "الأول من ديسمبر أفضل.",
+   "start": 638.182,
+   "end": 640.7
+  },
+  {
+   "n": 121,
+   "speaker": "Sara",
+   "en": "J'ai un préavis d'un mois dans mon appartement.",
+   "ar": "لديّ إشعار قبل شهر واحد في شقتي.",
+   "start": 641.609,
+   "end": 644.84
+  },
+  {
+   "n": 122,
+   "speaker": "Nadia",
+   "en": "Un mois de préavis, c'est la loi. Tu as déjà envoyé la lettre ?",
+   "ar": "إشعار قبل شهر هو القانون. هل أرسلتِ الرسالة بعد؟",
+   "start": 645.744,
+   "end": 650.641
+  },
+  {
+   "n": 123,
+   "speaker": "Sara",
+   "en": "Pas encore. Je vais l'envoyer quand je signe ici.",
+   "ar": "ليس بعد. سأرسلها عندما أوقّع هنا.",
+   "start": 651.563,
+   "end": 655.076
+  },
+  {
+   "n": 124,
+   "speaker": "Agent",
+   "en": "C'est la bonne méthode. Et pour l'état des lieux, on le fait le jour des clés.",
+   "ar": "هذه هي الطريقة الصحيحة. أما محضر حالة الشقة، فنعمله يوم استلام المفاتيح.",
+   "start": 655.983,
+   "end": 660.256
+  },
+  {
+   "n": 125,
+   "speaker": "Sara",
+   "en": "L'état des lieux, c'est important.",
+   "ar": "محضر حالة الشقة مهم.",
+   "start": 661.164,
+   "end": 663.475
+  },
+  {
+   "n": 126,
+   "speaker": "Sara",
+   "en": "Il y a des choses à réparer dans l'appartement ?",
+   "ar": "هل هناك أشياء تحتاج إلى إصلاح في الشقة؟",
+   "start": 664.385,
+   "end": 667.78
+  },
+  {
+   "n": 127,
+   "speaker": "Agent",
+   "en": "Il y a une prise dans la cuisine qui ne marche pas.",
+   "ar": "هناك مقبس في المطبخ لا يعمل.",
+   "start": 668.683,
+   "end": 672.584
+  },
+  {
+   "n": 128,
+   "speaker": "Agent",
+   "en": "Le propriétaire va la réparer.",
+   "ar": "صاحب البيت سيصلحه.",
+   "start": 673.505,
+   "end": 676.02
+  },
+  {
+   "n": 129,
+   "speaker": "Sara",
+   "en": "Une prise, ce n'est pas grave. Et les clés, il y en a combien ?",
+   "ar": "مقبس، هذا ليس خطيراً. والمفاتيح، كم عددها؟",
+   "start": 676.921,
+   "end": 681.2
+  },
+  {
+   "n": 130,
+   "speaker": "Agent",
+   "en": "Il y en a deux : une pour la porte de l'immeuble et une pour l'appartement.",
+   "ar": "هناك اثنان: واحد لباب المبنى وواحد للشقة.",
+   "start": 682.101,
+   "end": 688.055
+  },
+  {
+   "n": 131,
+   "speaker": "Nadia",
+   "en": "Deux clés, ce n'est pas assez pour une famille de trois personnes.",
+   "ar": "مفتاحان لا يكفيان لعائلة من ثلاثة أشخاص.",
+   "start": 688.963,
+   "end": 693.291
+  },
+  {
+   "n": 132,
+   "speaker": "Sara",
+   "en": "J'en veux une troisième, pour ma sœur. Elle garde les enfants quelquefois.",
+   "ar": "أريد مفتاحاً ثالثاً لأختي. هي تعتني بالأطفال أحياناً.",
+   "start": 694.184,
+   "end": 699.06
+  },
+  {
+   "n": 133,
+   "speaker": "Agent",
+   "en": "Je vais demander. Une clé en plus, ce n'est pas un problème, je pense.",
+   "ar": "سأسأل. مفتاح إضافي ليس مشكلة، كما أظنّ.",
+   "start": 699.964,
+   "end": 704.876
+  },
+  {
+   "n": 134,
+   "speaker": "Sara",
+   "en": "Merci. Et l'assurance de l'appartement, elle est comprise ?",
+   "ar": "شكراً. وتأمين الشقة، هل هو مشمول؟",
+   "start": 705.783,
+   "end": 710.537
+  },
+  {
+   "n": 135,
+   "speaker": "Agent",
+   "en": "Non, l'assurance, c'est pour vous. Elle coûte environ deux cents livres par an.",
+   "ar": "لا، التأمين عليكم. يكلّف حوالي مئتي جنيه في السنة.",
+   "start": 711.444,
+   "end": 716.92
+  },
+  {
+   "n": 136,
+   "speaker": "Sara",
+   "en": "Je vais la prendre. Je préfère être tranquille.",
+   "ar": "سآخذه. أفضّل أن أكون مطمئنة.",
+   "start": 717.822,
+   "end": 721.162
+  },
+  {
+   "n": 137,
+   "speaker": "Agent",
+   "en": "Vous avez raison. Beaucoup de locataires oublient l'assurance.",
+   "ar": "أنت محقّة. كثير من المستأجرين ينسون التأمين.",
+   "start": 722.085,
+   "end": 726.56
+  },
+  {
+   "n": 138,
+   "speaker": "Sara",
+   "en": "Une dernière question : est-ce que je peux repeindre le salon ?",
+   "ar": "سؤال أخير: هل يمكنني أن أدهن الصالون؟",
+   "start": 727.462,
+   "end": 731.531
+  },
+  {
+   "n": 139,
+   "speaker": "Agent",
+   "en": "Oui, si vous choisissez une couleur claire.",
+   "ar": "نعم، إذا اخترتم لوناً فاتحاً.",
+   "start": 732.445,
+   "end": 735.755
+  },
+  {
+   "n": 140,
+   "speaker": "Agent",
+   "en": "Le propriétaire aime les couleurs claires.",
+   "ar": "صاحب البيت يحبّ الألوان الفاتحة.",
+   "start": 736.664,
+   "end": 740.012
+  },
+  {
+   "n": 141,
+   "speaker": "Sara",
+   "en": "Parfait. J'aime le blanc et le beige.",
+   "ar": "ممتاز. أحبّ الأبيض والبيج.",
+   "start": 740.923,
+   "end": 744.08
+  },
+  {
+   "n": 142,
+   "speaker": "Agent",
+   "en": "Alors, je prépare le bail pour jeudi ?",
+   "ar": "إذن أُعدّ العقد ليوم الخميس؟",
+   "start": 744.981,
+   "end": 747.62
+  },
+  {
+   "n": 143,
+   "speaker": "Sara",
+   "en": "Oui, préparez-le. Mais je veux le lire tranquillement avant de signer.",
+   "ar": "نعم، أعدّه. لكنني أريد قراءته بهدوء قبل التوقيع.",
+   "start": 748.523,
+   "end": 753.24
+  },
+  {
+   "n": 144,
+   "speaker": "Agent",
+   "en": "Bien sûr. Vous pouvez le lire ici, ou l'emporter chez vous.",
+   "ar": "بالتأكيد. يمكنكم قراءته هنا، أو أخذه إلى البيت.",
+   "start": 754.145,
+   "end": 758.133
+  },
+  {
+   "n": 145,
+   "speaker": "Sara",
+   "en": "Je vais l'emporter. J'en ai besoin pour le montrer à ma sœur.",
+   "ar": "سآخذه. أحتاجه لأريه لأختي.",
+   "start": 759.043,
+   "end": 763.4
+  },
+  {
+   "n": 146,
+   "speaker": "Omar",
+   "en": "Sara ! Qu'est-ce que tu fais ici ? Tu cherches un appartement ?",
+   "ar": "سارة! ماذا تفعلين هنا؟ هل تبحثين عن شقة؟",
+   "start": 764.302,
+   "end": 768.456
+  },
+  {
+   "n": 147,
+   "speaker": "Sara",
+   "en": "Omar ! Oui, je visite deux appartements. Celui-ci est très bien.",
+   "ar": "عمر! نعم، أزور شقتين. هذه جيدة جداً.",
+   "start": 769.365,
+   "end": 774.8
+  },
+  {
+   "n": 148,
+   "speaker": "Omar",
+   "en": "Je travaille dans la rue d'à côté. L'immeuble est bon, je le connais.",
+   "ar": "أعمل في الشارع المجاور. المبنى جيد، وأنا أعرفه.",
+   "start": 775.703,
+   "end": 780.42
+  },
+  {
+   "n": 149,
+   "speaker": "Sara",
+   "en": "Vraiment ? Tu connais quelqu'un dans cet immeuble ?",
+   "ar": "حقاً؟ هل تعرف أحداً في هذا المبنى؟",
+   "start": 781.322,
+   "end": 784.716
+  },
+  {
+   "n": 150,
+   "speaker": "Omar",
+   "en": "Oui, mon collègue habite au troisième étage depuis six ans. Il est content.",
+   "ar": "نعم، زميلي يسكن في الطابق الثالث منذ ست سنوات. وهو راضٍ.",
+   "start": 785.627,
+   "end": 791.521
+  },
+  {
+   "n": 151,
+   "speaker": "Omar",
+   "en": "Et le quartier est calme le soir.",
+   "ar": "والحيّ هادئ في المساء.",
+   "start": 792.445,
+   "end": 795.52
+  },
+  {
+   "n": 152,
+   "speaker": "Omar",
+   "en": "Il y a une pharmacie et une boulangerie en bas.",
+   "ar": "هناك صيدلية ومخبز في الأسفل.",
+   "start": 796.424,
+   "end": 800.16
+  },
+  {
+   "n": 153,
+   "speaker": "Sara",
+   "en": "Une pharmacie en bas ? C'est pratique avec deux enfants.",
+   "ar": "صيدلية في الأسفل؟ هذا عملي مع طفلين.",
+   "start": 801.043,
+   "end": 805.16
+  },
+  {
+   "n": 154,
+   "speaker": "Omar",
+   "en": "Très pratique. Et l'école, elle est loin ?",
+   "ar": "عملي جداً. والمدرسة، هل هي بعيدة؟",
+   "start": 806.067,
+   "end": 809.62
+  },
+  {
+   "n": 155,
+   "speaker": "Sara",
+   "en": "Deux rues. Ils peuvent y aller à pied.",
+   "ar": "شارعان. يستطيعان الذهاب سيراً.",
+   "start": 810.526,
+   "end": 813.44
+  },
+  {
+   "n": 156,
+   "speaker": "Sara",
+   "en": "C'est ce que je pense aussi.",
+   "ar": "هذا ما أظنّه أيضاً.",
+   "start": 814.343,
+   "end": 816.295
+  },
+  {
+   "n": 157,
+   "speaker": "Sara",
+   "en": "Mais le loyer est plus cher que mon appartement actuel.",
+   "ar": "لكن الإيجار أغلى من شقتي الحالية.",
+   "start": 817.201,
+   "end": 820.92
+  },
+  {
+   "n": 158,
+   "speaker": "Omar",
+   "en": "Combien ?",
+   "ar": "كم؟",
+   "start": 821.824,
+   "end": 822.98
+  },
+  {
+   "n": 159,
+   "speaker": "Sara",
+   "en": "Six mille livres, avec les charges.",
+   "ar": "ستة آلاف جنيه، مع المصاريف.",
+   "start": 823.883,
+   "end": 826.6
+  },
+  {
+   "n": 160,
+   "speaker": "Sara",
+   "en": "Mais l'appartement est plus grand et plus lumineux.",
+   "ar": "لكن الشقة أكبر وأكثر إضاءة.",
+   "start": 827.503,
+   "end": 831.178
+  },
+  {
+   "n": 161,
+   "speaker": "Omar",
+   "en": "Alors, qu'est-ce que tu attends ?",
+   "ar": "إذن ماذا تنتظرين؟",
+   "start": 832.081,
+   "end": 834.56
+  },
+  {
+   "n": 162,
+   "speaker": "Sara",
+   "en": "Je dois en parler à ma sœur, et je veux que les enfants voient les chambres.",
+   "ar": "يجب أن أتحدّث مع أختي، وأريد أن يرى الأطفال الغرف.",
+   "start": 835.465,
+   "end": 840.21
+  },
+  {
+   "n": 163,
+   "speaker": "Omar",
+   "en": "Bien sûr. Tu as raison. On décide mieux quand on a vu deux fois.",
+   "ar": "بالطبع. أنت محقّة. نقرّر أفضل عندما نرى مرتين.",
+   "start": 841.125,
+   "end": 846.08
+  },
+  {
+   "n": 164,
+   "speaker": "Sara",
+   "en": "Samedi matin, on fait une deuxième visite. Tu peux venir ?",
+   "ar": "صباح السبت، لدينا زيارة ثانية. هل يمكنك أن تأتي؟",
+   "start": 846.985,
+   "end": 851.62
+  },
+  {
+   "n": 165,
+   "speaker": "Omar",
+   "en": "Samedi matin, je travaille. Mais je peux venir à midi.",
+   "ar": "صباح السبت أعمل. لكنني أستطيع أن آتي في الظهر.",
+   "start": 852.525,
+   "end": 857.0
+  },
+  {
+   "n": 166,
+   "speaker": "Sara",
+   "en": "À midi, c'est bien. L'agente sera là ?",
+   "ar": "في الظهر جيد. هل ستكون الوكيلة هناك؟",
+   "start": 857.904,
+   "end": 860.98
+  },
+  {
+   "n": 167,
+   "speaker": "Agent",
+   "en": "Oui, je serai là à midi. Je prépare les clés et le bail.",
+   "ar": "نعم، سأكون هناك في الظهر. سأُعدّ المفاتيح والعقد.",
+   "start": 861.885,
+   "end": 866.31
+  },
+  {
+   "n": 168,
+   "speaker": "Sara",
+   "en": "Alors c'est décidé. Samedi, on visite, et je signe après.",
+   "ar": "إذن الأمر محسوم. السبت نزور، وأوقّع بعدها.",
+   "start": 867.223,
+   "end": 872.335
+  },
+  {
+   "n": 169,
+   "speaker": "Nadia",
+   "en": "Et le balcon, avec le soleil du matin, c'est parfait pour le café.",
+   "ar": "والشرفة، مع شمس الصباح، مثالية للقهوة.",
+   "start": 873.244,
+   "end": 878.16
+  },
+  {
+   "n": 170,
+   "speaker": "Sara",
+   "en": "Le café sur le balcon, j'y pense déjà.",
+   "ar": "القهوة على الشرفة، أنا أفكّر فيها بالفعل.",
+   "start": 879.063,
+   "end": 882.735
+  },
+  {
+   "n": 171,
+   "speaker": "Omar",
+   "en": "Moi aussi, j'en veux un, de café. Mais pas maintenant, je travaille.",
+   "ar": "وأنا أيضاً أريد قهوة. لكن ليس الآن، أنا أعمل.",
+   "start": 883.645,
+   "end": 888.6
+  },
+  {
+   "n": 172,
+   "speaker": "Sara",
+   "en": "Merci Omar. Merci Nadia. Vous m'avez beaucoup aidée aujourd'hui.",
+   "ar": "شكراً يا عمر. شكراً يا ندى. ساعدتماني كثيراً اليوم.",
+   "start": 889.505,
+   "end": 895.172
+  },
+  {
+   "n": 173,
+   "speaker": "Omar",
+   "en": "C'est normal. À samedi !",
+   "ar": "هذا طبيعي. إلى السبت!",
+   "start": 896.083,
+   "end": 898.497
+  },
+  {
+   "n": 174,
+   "speaker": "Sara",
+   "en": "Allô ? Salut, c'est moi. Tu es à la maison ?",
+   "ar": "ألو؟ مرحباً، أنا. هل أنتِ في البيت؟",
+   "start": 899.385,
+   "end": 902.96
+  },
+  {
+   "n": 175,
+   "speaker": "Sœur",
+   "en": "Oui, je suis là. Ça va ?",
+   "ar": "نعم، أنا هنا. كيف حالك؟",
+   "start": 903.883,
+   "end": 906.276
+  },
+  {
+   "n": 176,
+   "speaker": "Sara",
+   "en": "Ça va. J'ai trouvé un appartement, et je veux ton avis.",
+   "ar": "بخير. وجدت شقة، وأريد رأيك.",
+   "start": 907.184,
+   "end": 911.38
+  },
+  {
+   "n": 177,
+   "speaker": "Sœur",
+   "en": "Raconte-moi. Il est où ?",
+   "ar": "احكي لي. أين هي؟",
+   "start": 912.284,
+   "end": 914.48
+  },
+  {
+   "n": 178,
+   "speaker": "Sara",
+   "en": "Près de l'école, à deux rues.",
+   "ar": "قرب المدرسة، على بُعد شارعين.",
+   "start": 915.385,
+   "end": 917.815
+  },
+  {
+   "n": 179,
+   "speaker": "Sara",
+   "en": "Deux chambres, un balcon, quatre-vingt-dix mètres.",
+   "ar": "غرفتان، وشرفة، وتسعون متراً.",
+   "start": 918.721,
+   "end": 922.44
+  },
+  {
+   "n": 180,
+   "speaker": "Sœur",
+   "en": "Et le loyer ?",
+   "ar": "والإيجار؟",
+   "start": 923.346,
+   "end": 924.78
+  },
+  {
+   "n": 181,
+   "speaker": "Sara",
+   "en": "Six mille livres, avec les charges.",
+   "ar": "ستة آلاف جنيه، مع المصاريف.",
+   "start": 925.684,
+   "end": 928.915
+  },
+  {
+   "n": 182,
+   "speaker": "Sœur",
+   "en": "Six mille, c'est plus que ton appartement actuel.",
+   "ar": "ستة آلاف أكثر من شقتك الحالية.",
+   "start": 929.823,
+   "end": 933.5
+  },
+  {
+   "n": 183,
+   "speaker": "Sara",
+   "en": "Oui, mais il est plus grand et plus clair.",
+   "ar": "نعم، لكنها أكبر وأفتح.",
+   "start": 934.408,
+   "end": 938.28
+  },
+  {
+   "n": 184,
+   "speaker": "Sœur",
+   "en": "Et la caution ?",
+   "ar": "والتأمين؟",
+   "start": 939.185,
+   "end": 940.42
+  },
+  {
+   "n": 185,
+   "speaker": "Sara",
+   "en": "Deux mois. Je peux payer en deux fois.",
+   "ar": "شهران. أستطيع الدفع على قسطين.",
+   "start": 941.324,
+   "end": 944.24
+  },
+  {
+   "n": 186,
+   "speaker": "Sœur",
+   "en": "C'est correct. Tu signes quand ?",
+   "ar": "هذا معقول. متى توقّعين؟",
+   "start": 945.143,
+   "end": 947.5
+  },
+  {
+   "n": 187,
+   "speaker": "Sara",
+   "en": "Jeudi, si tu viens avec moi.",
+   "ar": "الخميس، إذا أتيت معي.",
+   "start": 948.404,
+   "end": 950.8
+  },
+  {
+   "n": 188,
+   "speaker": "Sara",
+   "en": "Cet appartement est plus grand que le mien.",
+   "ar": "هذه الشقة أكبر من شقتي.",
+   "start": 951.703,
+   "end": 954.816
+  },
+  {
+   "n": 189,
+   "speaker": "Sara",
+   "en": "Le loyer est moins cher que dans l'autre immeuble.",
+   "ar": "الإيجار أرخص من المبنى الآخر.",
+   "start": 955.725,
+   "end": 959.276
+  },
+  {
+   "n": 190,
+   "speaker": "Sara",
+   "en": "Les charges sont comprises.",
+   "ar": "المصاريف مشمولة.",
+   "start": 960.183,
+   "end": 962.652
+  },
+  {
+   "n": 191,
+   "speaker": "Sara",
+   "en": "J'habite ici depuis quatre ans.",
+   "ar": "أسكن هنا منذ أربع سنوات.",
+   "start": 963.564,
+   "end": 966.44
+  },
+  {
+   "n": 192,
+   "speaker": "Sara",
+   "en": "Il y a deux clés. J'en veux une troisième.",
+   "ar": "هناك مفتاحان. أريد مفتاحاً ثالثاً.",
+   "start": 967.345,
+   "end": 970.972
+  },
+  {
+   "n": 193,
+   "speaker": "Sara",
+   "en": "Mes enfants peuvent y aller à pied.",
+   "ar": "يستطيع أطفالي الذهاب سيراً.",
+   "start": 971.885,
+   "end": 974.88
+  },
+  {
+   "n": 194,
+   "speaker": "Sara",
+   "en": "Je dois en parler à ma sœur.",
+   "ar": "يجب أن أتحدّث مع أختي.",
+   "start": 975.783,
+   "end": 978.06
+  },
+  {
+   "n": 195,
+   "speaker": "Sara",
+   "en": "Le propriétaire accepte deux fois pour la caution.",
+   "ar": "صاحب البيت يقبل قسطين للتأمين.",
+   "start": 978.962,
+   "end": 982.955
+  },
+  {
+   "n": 196,
+   "speaker": "Sara",
+   "en": "Je vais l'emporter pour le lire tranquillement.",
+   "ar": "سآخذه لأقرأه بهدوء.",
+   "start": 983.861,
+   "end": 987.135
+  },
+  {
+   "n": 197,
+   "speaker": "Sara",
+   "en": "Samedi, on visite, et je signe après.",
+   "ar": "السبت نزور، وأوقّع بعدها.",
+   "start": 988.044,
+   "end": 991.6
+  },
+  {
+   "n": 198,
+   "speaker": "Sara",
+   "en": "Aujourd'hui, vous avez comparé deux appartements avec plus, moins et aussi.",
+   "ar": "اليوم قارنتم شقتين باستخدام «plus» و«moins» و«aussi».",
+   "start": 992.505,
+   "end": 999.7
+  },
+  {
+   "n": 199,
+   "speaker": "Sara",
+   "en": "Dans le prochain épisode, il y a une fuite d'eau dans le nouvel appartement de Sara.",
+   "ar": "في الحلقة القادمة، هناك تسرّب ماء في شقة سارة الجديدة.",
+   "start": 1000.603,
+   "end": 1005.871
+  },
+  {
+   "n": 200,
+   "speaker": "Sara",
+   "en": "Ce podcast fait partie de votre voyage en français avec vos vidéos quotidiennes.",
+   "ar": "هذا البودكاست جزء من رحلتكم في تعلّم الفرنسية مع فيديوهاتكم اليومية.",
+   "start": 1006.785,
+   "end": 1013.14
+  },
+  {
+   "n": 201,
+   "speaker": "Sara",
+   "en": "Regardez votre vidéo chaque jour, enregistrez vos phrases et écoutez le podcast.",
+   "ar": "شاهدوا فيديوكم كل يوم، واحفظوا جملكم، واستمعوا إلى البودكاست.",
+   "start": 1014.042,
+   "end": 1021.032
+  },
+  {
+   "n": 202,
+   "speaker": "Sara",
+   "en": "Petit à petit, jour après jour, vous allez parler français.",
+   "ar": "شيئاً فشيئاً، ويوماً بعد يوم، ستتحدثون الفرنسية.",
+   "start": 1021.944,
+   "end": 1027.02
+  },
+  {
+   "n": 203,
+   "speaker": "Sara",
+   "en": "Merci d'avoir écouté Français Facile, niveau A2.",
+   "ar": "شكراً لاستماعكم إلى «فرنسي فاسيل»، المستوى المبتدئ الثاني.",
+   "start": 1027.922,
+   "end": 1032.315
+  },
+  {
+   "n": 204,
+   "speaker": "Sara",
+   "en": "Continuez à pratiquer, continuez à sourire, et à très bientôt.",
+   "ar": "واصلوا التدريب، وواصلوا الابتسام، وإلى لقاء قريب.",
+   "start": 1033.223,
+   "end": 1038.852
+  },
+  {
+   "n": 205,
+   "speaker": "Sara",
+   "en": "Une dernière fois, notre devise : écouter, répéter, mémoriser.",
+   "ar": "مرة أخيرة، شعارنا: استمعوا، كرّروا، احفظوا.",
+   "start": 1039.764,
+   "end": 1045.955
+  },
+  {
+   "n": 206,
+   "speaker": "Sara",
+   "en": "Écouter. Répéter. Mémoriser.",
+   "ar": "استمعوا. كرّروا. احفظوا.",
+   "start": 1046.864,
+   "end": 1051.9
+  },
+  {
+   "n": 207,
+   "speaker": "Sara",
+   "en": "À la prochaine sur Français Facile.",
+   "ar": "إلى الحلقة القادمة على «فرنسي فاسيل».",
+   "start": 1052.808,
+   "end": 1055.72
+  }
+ ],
+ "lineAudio": {
+  "base": "https://raw.githubusercontent.com/ahmedelzeaky85/french-podcasts-a2/main/ep01/lines/",
+  "ext": "mp3",
+  "count": 207,
+  "ver": "f091badf",
+  "prefix": "fr-a2-ep01",
+  "bytes": 7099491
+ }
+}

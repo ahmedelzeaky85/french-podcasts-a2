@@ -1,0 +1,42 @@
+{
+ "id": "fr-a2-ep06",
+ "order": 6,
+ "level": "A2",
+ "language": "fr",
+ "titleFr": "Un mariage à la campagne",
+ "titleAr": "فرح في الريف",
+ "durationSeconds": 1036.78,
+ "renditions": {
+  "720p": {
+   "file": "720.mp4",
+   "bytes": 22941058,
+   "sha256": "fdc99adf0cd9fc0733f42b840a710cd4e976fb1dd737be4b070435a26374e554"
+  },
+  "480p": {
+   "file": "480.mp4",
+   "bytes": 18342964,
+   "sha256": "33a40ef1284bd648b255484ea171bd7bd7960fc20aed72f327b9aae791f5b3f6"
+  },
+  "240p": {
+   "file": "240.mp4",
+   "bytes": 14723404,
+   "sha256": "26436006458f00cfb80b4de314001d5ba0c75492124fcd5297a8e2d05b28179d"
+  }
+ },
+ "width": 720,
+ "height": 1280,
+ "fps": 15,
+ "lines": 198,
+ "lineAudio": {
+  "base": "https://raw.githubusercontent.com/ahmedelzeaky85/french-podcasts-a2/main/ep06/lines/",
+  "ext": "mp3",
+  "count": 198,
+  "ver": "58eb3b07",
+  "prefix": "fr-a2-ep06",
+  "bytes": 7006734
+ },
+ "arVtt": "ep06.ar.vtt",
+ "arVttBytes": 21000,
+ "arVttSha256": "1a8c3d30b5a637bcb5936b4a575f1682417dc4fdae18cefcd8c0e6604d4f1f0a",
+ "arabicLatinLines": []
+}

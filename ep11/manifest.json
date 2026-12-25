@@ -1,0 +1,42 @@
+{
+ "id": "fr-a2-ep11",
+ "order": 11,
+ "level": "A2",
+ "language": "fr",
+ "titleFr": "Le jour où j'ai déménagé",
+ "titleAr": "اليوم اللي اتنقلت فيه",
+ "durationSeconds": 1068.68,
+ "renditions": {
+  "720p": {
+   "file": "720.mp4",
+   "bytes": 24215362,
+   "sha256": "bba2953d6f37bfc47c999de4ce5033adedf5be80aea60da514fe3d81827a1fcd"
+  },
+  "480p": {
+   "file": "480.mp4",
+   "bytes": 18946300,
+   "sha256": "a33ac9ecdfad482bbb90b2188e00fa18ecfdc50504cc6e6b4b6237635c08dab3"
+  },
+  "240p": {
+   "file": "240.mp4",
+   "bytes": 15050104,
+   "sha256": "f926c24f3827a12c745cf4caa67fc062981adeeebbd3e89a8d491439000eb016"
+  }
+ },
+ "width": 720,
+ "height": 1280,
+ "fps": 15,
+ "lines": 201,
+ "lineAudio": {
+  "base": "https://raw.githubusercontent.com/ahmedelzeaky85/french-podcasts-a2/main/ep11/lines/",
+  "ext": "mp3",
+  "count": 201,
+  "ver": "7789036d",
+  "prefix": "fr-a2-ep11",
+  "bytes": 7246101
+ },
+ "arVtt": "ep11.ar.vtt",
+ "arVttBytes": 20961,
+ "arVttSha256": "3bb00a1d9ae381f1a37112635077016f079db6296a9b73a5f08224e1fa732802",
+ "arabicLatinLines": []
+}

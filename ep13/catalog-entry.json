@@ -1,0 +1,1577 @@
+{
+ "id": "fr-a2-ep13",
+ "kind": "podcast",
+ "level": "A2",
+ "order": 13,
+ "titleEn": "Mes projets pour l'année prochaine",
+ "titleAr": "خططي للسنة الجاية",
+ "productionStatus": "ready",
+ "voiceRevision": "fr-aoede-charon-1",
+ "producerReleaseHold": false,
+ "releaseStatus": "preview_ready",
+ "holdReasons": [],
+ "durationSeconds": 1019.1,
+ "renditions": [
+  {
+   "quality": "720p",
+   "url": "https://raw.githubusercontent.com/ahmedelzeaky85/french-podcasts-a2/main/ep13/720.mp4",
+   "bytes": 23219325,
+   "producerVerified": false,
+   "sha256": "a7262b8858e94d0b7f5b22cfc32a9b99596f7bbdfd5be3c6c3fe21203220f648"
+  },
+  {
+   "quality": "480p",
+   "url": "https://raw.githubusercontent.com/ahmedelzeaky85/french-podcasts-a2/main/ep13/480.mp4",
+   "bytes": 18089825,
+   "producerVerified": false,
+   "sha256": "f83d18bc3d9310c2c69f11a9893c6f76b05de5ae89b06d72a70f81e1a8261cac"
+  },
+  {
+   "quality": "240p",
+   "url": "https://raw.githubusercontent.com/ahmedelzeaky85/french-podcasts-a2/main/ep13/240.mp4",
+   "bytes": 14372601,
+   "producerVerified": false,
+   "sha256": "595ddb2e9098eff2b97ab8d8d33c47f84fd7bddd8a1d31e6db5255046ed2b4ea"
+  }
+ ],
+ "missing": [
+  "quizzes"
+ ],
+ "sentences": [],
+ "quiz": [],
+ "quizAvailable": false,
+ "arVtt": "ep13.ar.vtt",
+ "mediaNeedsReverify": false,
+ "contentMissing": false,
+ "format": "solo",
+ "transcript": [
+  {
+   "n": 1,
+   "speaker": "Sara",
+   "en": "Bonjour et bienvenue dans Français Facile, le podcast pour apprendre le français pas à pas.",
+   "ar": "أهلاً بكم في «فرنسي فاسيل»، البودكاست لتعلّم الفرنسية خطوة بخطوة.",
+   "start": 0.0,
+   "end": 6.72
+  },
+  {
+   "n": 2,
+   "speaker": "Sara",
+   "en": "C'est le niveau A2, épisode treize.",
+   "ar": "هذا المستوى المبتدئ الثاني، الحلقة الثالثة عشرة.",
+   "start": 7.62,
+   "end": 11.06
+  },
+  {
+   "n": 3,
+   "speaker": "Sara",
+   "en": "Aujourd'hui, je suis seule avec vous, et je vous parle de mes projets.",
+   "ar": "اليوم أنا وحدي معكم، وأحدّثكم عن مشاريعي.",
+   "start": 11.96,
+   "end": 16.32
+  },
+  {
+   "n": 4,
+   "speaker": "Sara",
+   "en": "Je vais vous raconter ce que je ferai l'année prochaine, et pourquoi.",
+   "ar": "سأحكي لكم ما سأفعله السنة القادمة، ولماذا.",
+   "start": 17.22,
+   "end": 21.54
+  },
+  {
+   "n": 5,
+   "speaker": "Sara",
+   "en": "Dans cet épisode, nous allons écouter le futur simple presque tout le temps.",
+   "ar": "في هذه الحلقة، سنستمع إلى المستقبل البسيط في معظم الوقت.",
+   "start": 22.44,
+   "end": 27.76
+  },
+  {
+   "n": 6,
+   "speaker": "Sara",
+   "en": "Nous allons aussi entendre si + présent : si j'économise, je partirai en septembre.",
+   "ar": "وسنستمع أيضاً إلى «si» مع المضارع: إذا وفّرت، سأسافر في سبتمبر.",
+   "start": 28.66,
+   "end": 36.1
+  },
+  {
+   "n": 7,
+   "speaker": "Sara",
+   "en": "Et nous allons utiliser espérer que, avec le futur après.",
+   "ar": "وسنستخدم «espérer que» مع المستقبل بعدها.",
+   "start": 37.0,
+   "end": 42.12
+  },
+  {
+   "n": 8,
+   "speaker": "Sara",
+   "en": "Écoutez, puis écoutez encore et répétez à voix haute.",
+   "ar": "استمعوا، ثم استمعوا مرة أخرى وكرّروا بصوت عالٍ.",
+   "start": 43.02,
+   "end": 48.38
+  },
+  {
+   "n": 9,
+   "speaker": "Sara",
+   "en": "L'histoire a quatre parties, et après chaque partie je répète les phrases importantes, puis à la fin nous révisons dix phrases clés.",
+   "ar": "تتكوّن القصة من أربعة أجزاء، وبعد كل جزء أكرّر الجمل المهمة، وفي النهاية نراجع عشر جمل أساسية.",
+   "start": 49.28,
+   "end": 59.72
+  },
+  {
+   "n": 10,
+   "speaker": "Sara",
+   "en": "Vous êtes prêts ? Commençons.",
+   "ar": "هل أنتم مستعدون؟ لنبدأ.",
+   "start": 60.62,
+   "end": 63.3
+  },
+  {
+   "n": 11,
+   "speaker": "Sara",
+   "en": "L'année prochaine, je changerai trois choses dans ma vie.",
+   "ar": "السنة القادمة، سأغيّر ثلاثة أشياء في حياتي.",
+   "start": 64.2,
+   "end": 68.28
+  },
+  {
+   "n": 12,
+   "speaker": "Sara",
+   "en": "D'abord, je finirai mes cours de français.",
+   "ar": "أولاً، سأُنهي دروس الفرنسية.",
+   "start": 69.18,
+   "end": 73.06
+  },
+  {
+   "n": 13,
+   "speaker": "Sara",
+   "en": "Et je passerai l'examen en juin.",
+   "ar": "وسأتقدّم للامتحان في يونيو.",
+   "start": 73.96,
+   "end": 76.96
+  },
+  {
+   "n": 14,
+   "speaker": "Sara",
+   "en": "Ensuite, j'économiserai de l'argent pour un voyage.",
+   "ar": "ثم سأوفّر مالاً لرحلة.",
+   "start": 77.86,
+   "end": 81.94
+  },
+  {
+   "n": 15,
+   "speaker": "Sara",
+   "en": "Enfin, je changerai peut-être de travail, mais ça, ce n'est pas sûr.",
+   "ar": "وأخيراً، سأغيّر عملي ربما، لكن ذلك غير مؤكد.",
+   "start": 82.84,
+   "end": 88.16
+  },
+  {
+   "n": 16,
+   "speaker": "Sara",
+   "en": "Je commencerai par l'examen, parce que tout dépend de lui.",
+   "ar": "سأبدأ بالامتحان، لأن كل شيء يعتمد عليه.",
+   "start": 89.06,
+   "end": 93.42
+  },
+  {
+   "n": 17,
+   "speaker": "Sara",
+   "en": "Si je réussis, je m'inscrirai au niveau B1 en septembre.",
+   "ar": "إذا نجحت، سأسجّل في المستوى B1 في سبتمبر.",
+   "start": 94.32,
+   "end": 99.52
+  },
+  {
+   "n": 18,
+   "speaker": "Sara",
+   "en": "Si je ne réussis pas, je repasserai l'examen en décembre.",
+   "ar": "وإذا لم أنجح، سأعيد الامتحان في ديسمبر.",
+   "start": 100.42,
+   "end": 104.9
+  },
+  {
+   "n": 19,
+   "speaker": "Sara",
+   "en": "Je ne veux pas arrêter le français, même si c'est difficile.",
+   "ar": "لا أريد أن أتوقّف عن الفرنسية، حتى لو كان الأمر صعباً.",
+   "start": 105.8,
+   "end": 109.84
+  },
+  {
+   "n": 20,
+   "speaker": "Sara",
+   "en": "J'étudierai vingt minutes chaque jour, et une heure le week-end.",
+   "ar": "سأدرس عشرين دقيقة كل يوم، وساعة في نهاية الأسبوع.",
+   "start": 110.74,
+   "end": 115.54
+  },
+  {
+   "n": 21,
+   "speaker": "Sara",
+   "en": "Vingt minutes, ce n'est pas beaucoup, mais c'est tous les jours.",
+   "ar": "عشرون دقيقة ليست كثيرة، لكنها كل يوم.",
+   "start": 116.44,
+   "end": 121.12
+  },
+  {
+   "n": 22,
+   "speaker": "Sara",
+   "en": "J'espère que je serai patiente, parce que je ne le suis pas toujours.",
+   "ar": "أتمنى أن أكون صبورة، لأنني لست كذلك دائماً.",
+   "start": 122.02,
+   "end": 126.7
+  },
+  {
+   "n": 23,
+   "speaker": "Sara",
+   "en": "Mon professeur dit que je parlerai bien dans un an.",
+   "ar": "يقول أستاذي إنني سأتحدّث جيداً بعد سنة.",
+   "start": 127.6,
+   "end": 132.08
+  },
+  {
+   "n": 24,
+   "speaker": "Sara",
+   "en": "Il dit aussi que je ferai des erreurs, et que c'est normal.",
+   "ar": "ويقول أيضاً إنني سأرتكب أخطاء، وإن ذلك طبيعي.",
+   "start": 132.98,
+   "end": 137.66
+  },
+  {
+   "n": 25,
+   "speaker": "Sara",
+   "en": "J'espère que je n'aurai pas peur de parler avec les gens.",
+   "ar": "أتمنى ألّا أخاف من التحدّث مع الناس.",
+   "start": 138.56,
+   "end": 142.76
+  },
+  {
+   "n": 26,
+   "speaker": "Sara",
+   "en": "Quand je voyage, je parle français avec les touristes, et ils sont gentils.",
+   "ar": "عندما أسافر، أتحدّث الفرنسية مع السياح، وهم لطفاء.",
+   "start": 143.66,
+   "end": 149.62
+  },
+  {
+   "n": 27,
+   "speaker": "Sara",
+   "en": "Un jour, j'aurai une conversation entière sans traduire dans ma tête.",
+   "ar": "يوماً ما، سأخوض محادثة كاملة دون أن أترجم في رأسي.",
+   "start": 150.52,
+   "end": 155.84
+  },
+  {
+   "n": 28,
+   "speaker": "Sara",
+   "en": "Ce jour-là, je serai très fière de moi.",
+   "ar": "في ذلك اليوم، سأكون فخورة بنفسي جداً.",
+   "start": 156.74,
+   "end": 160.22
+  },
+  {
+   "n": 29,
+   "speaker": "Sara",
+   "en": "Pour l'argent, j'ai un plan simple : je mettrai mille livres de côté chaque mois.",
+   "ar": "أما المال، فلديّ خطة بسيطة: سأضع ألف جنيه جانباً كل شهر.",
+   "start": 161.12,
+   "end": 166.32
+  },
+  {
+   "n": 30,
+   "speaker": "Sara",
+   "en": "Mille livres, c'est peu, mais dans un an, ce sera douze mille.",
+   "ar": "ألف جنيه قليل، لكن في سنة سيكون اثني عشر ألفاً.",
+   "start": 167.22,
+   "end": 172.22
+  },
+  {
+   "n": 31,
+   "speaker": "Sara",
+   "en": "J'ouvrirai un compte spécial, et je n'y toucherai pas.",
+   "ar": "سأفتح حساباً خاصاً، ولن أمسّه.",
+   "start": 173.12,
+   "end": 178.28
+  },
+  {
+   "n": 32,
+   "speaker": "Sara",
+   "en": "Le voyage, je le prépare depuis six mois.",
+   "ar": "الرحلة، أُحضّر لها منذ ستة أشهر.",
+   "start": 179.18,
+   "end": 182.7
+  },
+  {
+   "n": 33,
+   "speaker": "Sara",
+   "en": "Je partirai en septembre, si j'ai assez d'argent.",
+   "ar": "سأسافر في سبتمبر، إذا كان لديّ مال كافٍ.",
+   "start": 183.6,
+   "end": 187.44
+  },
+  {
+   "n": 34,
+   "speaker": "Sara",
+   "en": "Je prendrai l'avion pour la France, et je resterai deux semaines.",
+   "ar": "سأستقل الطائرة إلى فرنسا، وسأبقى أسبوعين.",
+   "start": 188.34,
+   "end": 192.9
+  },
+  {
+   "n": 35,
+   "speaker": "Sara",
+   "en": "Je visiterai Paris, mais je passerai aussi trois jours à la campagne.",
+   "ar": "سأزور باريس، لكنني سأقضي أيضاً ثلاثة أيام في الريف.",
+   "start": 193.8,
+   "end": 199.36
+  },
+  {
+   "n": 36,
+   "speaker": "Sara",
+   "en": "Je logerai chez une amie française que j'ai connue en ligne.",
+   "ar": "سأنزل عند صديقة فرنسية تعرّفت عليها عبر الإنترنت.",
+   "start": 200.26,
+   "end": 204.7
+  },
+  {
+   "n": 37,
+   "speaker": "Sara",
+   "en": "Elle habite à Lyon, et elle m'a invitée l'année dernière.",
+   "ar": "هي تسكن في ليون، وقد دعتني العام الماضي.",
+   "start": 205.6,
+   "end": 210.0
+  },
+  {
+   "n": 38,
+   "speaker": "Sara",
+   "en": "Elle dit que je parlerai beaucoup mieux après deux semaines en France.",
+   "ar": "تقول إنني سأتحدّث أفضل بكثير بعد أسبوعين في فرنسا.",
+   "start": 210.9,
+   "end": 216.22
+  },
+  {
+   "n": 39,
+   "speaker": "Sara",
+   "en": "J'espère qu'elle a raison, et je pense qu'elle a raison.",
+   "ar": "أتمنى أن تكون محقّة، وأظنّ أنها محقّة.",
+   "start": 217.12,
+   "end": 221.64
+  },
+  {
+   "n": 40,
+   "speaker": "Sara",
+   "en": "Si je pars en septembre, je reviendrai au début d'octobre.",
+   "ar": "إذا سافرت في سبتمبر، سأعود في بداية أكتوبر.",
+   "start": 222.54,
+   "end": 227.58
+  },
+  {
+   "n": 41,
+   "speaker": "Sara",
+   "en": "Je prendrai des photos, et j'écrirai un petit journal chaque soir.",
+   "ar": "سآخذ صوراً، وسأكتب مذكرات صغيرة كل مساء.",
+   "start": 228.48,
+   "end": 233.44
+  },
+  {
+   "n": 42,
+   "speaker": "Sara",
+   "en": "Quand je reviendrai, je raconterai tout à mes enfants.",
+   "ar": "عندما أعود، سأحكي كل شيء لأطفالي.",
+   "start": 234.34,
+   "end": 238.3
+  },
+  {
+   "n": 43,
+   "speaker": "Sara",
+   "en": "Ils voudront venir avec moi la prochaine fois, et je dirai oui.",
+   "ar": "سيريدون أن يأتوا معي في المرة القادمة، وسأقول نعم.",
+   "start": 239.2,
+   "end": 243.24
+  },
+  {
+   "n": 44,
+   "speaker": "Sara",
+   "en": "Le travail, c'est plus compliqué, et je n'ai pas encore décidé.",
+   "ar": "أما العمل، فهو أصعب، ولم أقرّر بعد.",
+   "start": 244.14,
+   "end": 248.82
+  },
+  {
+   "n": 45,
+   "speaker": "Sara",
+   "en": "Mon travail actuel me plaît, mais le salaire est bas.",
+   "ar": "يعجبني عملي الحالي، لكن الراتب منخفض.",
+   "start": 249.72,
+   "end": 253.84
+  },
+  {
+   "n": 46,
+   "speaker": "Sara",
+   "en": "Si je trouve un poste mieux payé, je changerai peut-être.",
+   "ar": "إذا وجدت وظيفة أفضل أجراً، فسأغيّر ربما.",
+   "start": 254.74,
+   "end": 259.02
+  },
+  {
+   "n": 47,
+   "speaker": "Sara",
+   "en": "Mais je ne partirai pas sans un autre travail sûr.",
+   "ar": "لكنني لن أترك عملي دون عمل آخر مضمون.",
+   "start": 259.92,
+   "end": 263.64
+  },
+  {
+   "n": 48,
+   "speaker": "Sara",
+   "en": "Mon père dit que je suis trop prudente, et ma mère dit que j'ai raison.",
+   "ar": "يقول أبي إنني حذرة أكثر من اللازم، وتقول أمي إنني محقّة.",
+   "start": 264.54,
+   "end": 269.54
+  },
+  {
+   "n": 49,
+   "speaker": "Sara",
+   "en": "Je pense que ma mère a raison, mais je n'aime pas le dire.",
+   "ar": "أظنّ أن أمي محقّة، لكنني لا أحبّ أن أقول ذلك.",
+   "start": 270.44,
+   "end": 275.24
+  },
+  {
+   "n": 50,
+   "speaker": "Sara",
+   "en": "Pour l'examen, je suivrai un cours le mardi et le jeudi.",
+   "ar": "أما الامتحان، فسأتابع درساً يوم الثلاثاء ويوم الخميس.",
+   "start": 276.14,
+   "end": 280.9
+  },
+  {
+   "n": 51,
+   "speaker": "Sara",
+   "en": "Le cours dure une heure et demie, et il y a douze personnes.",
+   "ar": "الدرس يستمرّ ساعة ونصفاً، وفيه اثنا عشر شخصاً.",
+   "start": 281.8,
+   "end": 286.84
+  },
+  {
+   "n": 52,
+   "speaker": "Sara",
+   "en": "Mon professeur s'appelle monsieur Yves, et il vient de Belgique.",
+   "ar": "أستاذي اسمه السيد إيف، وهو من بلجيكا.",
+   "start": 287.74,
+   "end": 292.9
+  },
+  {
+   "n": 53,
+   "speaker": "Sara",
+   "en": "Il parle lentement, et il corrige la prononciation de chacun.",
+   "ar": "يتحدّث ببطء، ويصحّح النطق عند كل واحد.",
+   "start": 293.8,
+   "end": 299.0
+  },
+  {
+   "n": 54,
+   "speaker": "Sara",
+   "en": "Il nous donnera des exercices à faire à la maison chaque semaine.",
+   "ar": "سيعطينا تمارين لنعملها في البيت كل أسبوع.",
+   "start": 299.9,
+   "end": 304.5
+  },
+  {
+   "n": 55,
+   "speaker": "Sara",
+   "en": "Je ferai les exercices le samedi matin, quand la maison est calme.",
+   "ar": "سأعمل التمارين صباح السبت، حين يكون البيت هادئاً.",
+   "start": 305.4,
+   "end": 311.16
+  },
+  {
+   "n": 56,
+   "speaker": "Sara",
+   "en": "Le samedi matin, mes enfants dorment tard, et j'ai deux heures pour moi.",
+   "ar": "صباح السبت، ينام أطفالي متأخرين، ويكون لديّ ساعتان لنفسي.",
+   "start": 312.06,
+   "end": 317.14
+  },
+  {
+   "n": 57,
+   "speaker": "Sara",
+   "en": "J'écouterai aussi la radio française en faisant la cuisine.",
+   "ar": "سأستمع أيضاً إلى الراديو الفرنسي وأنا أطبخ.",
+   "start": 318.04,
+   "end": 322.72
+  },
+  {
+   "n": 58,
+   "speaker": "Sara",
+   "en": "Je ne comprendrai pas tout, mais j'attraperai des mots.",
+   "ar": "لن أفهم كل شيء، لكنني سألتقط كلمات.",
+   "start": 323.62,
+   "end": 327.86
+  },
+  {
+   "n": 59,
+   "speaker": "Sara",
+   "en": "Mon professeur dit que c'est comme ça qu'on apprend.",
+   "ar": "يقول أستاذي إن هكذا نتعلّم.",
+   "start": 328.76,
+   "end": 332.44
+  },
+  {
+   "n": 60,
+   "speaker": "Sara",
+   "en": "Il dit qu'il faut écouter beaucoup avant de parler bien.",
+   "ar": "يقول إنه يجب الاستماع كثيراً قبل التحدّث جيداً.",
+   "start": 333.34,
+   "end": 338.58
+  },
+  {
+   "n": 61,
+   "speaker": "Sara",
+   "en": "J'espère que je comprendrai une conversation entière en décembre.",
+   "ar": "أتمنى أن أفهم محادثة كاملة في ديسمبر.",
+   "start": 339.48,
+   "end": 344.4
+  },
+  {
+   "n": 62,
+   "speaker": "Sara",
+   "en": "Si je comprends une conversation entière, je pleurerai de joie.",
+   "ar": "إذا فهمت محادثة كاملة، فسأبكي من الفرح.",
+   "start": 345.3,
+   "end": 350.74
+  },
+  {
+   "n": 63,
+   "speaker": "Sara",
+   "en": "Mon amie Nadia dit que j'exagère, et elle a peut-être raison.",
+   "ar": "صديقتي ندى تقول إنني أبالغ، وربما تكون محقّة.",
+   "start": 351.64,
+   "end": 356.88
+  },
+  {
+   "n": 64,
+   "speaker": "Sara",
+   "en": "Mais pour moi, ce sera un vrai changement.",
+   "ar": "لكن بالنسبة لي، سيكون ذلك تغييراً حقيقياً.",
+   "start": 357.78,
+   "end": 361.38
+  },
+  {
+   "n": 65,
+   "speaker": "Sara",
+   "en": "Il y a un an, je ne savais pas dire bonjour correctement.",
+   "ar": "قبل سنة، لم أكن أعرف أن أقول صباح الخير بشكل صحيح.",
+   "start": 362.28,
+   "end": 367.12
+  },
+  {
+   "n": 66,
+   "speaker": "Sara",
+   "en": "Maintenant, je peux parler au téléphone pendant dix minutes.",
+   "ar": "الآن، أستطيع التحدّث في الهاتف عشر دقائق.",
+   "start": 368.02,
+   "end": 372.14
+  },
+  {
+   "n": 67,
+   "speaker": "Sara",
+   "en": "Dans un an, je parlerai peut-être pendant une heure.",
+   "ar": "بعد سنة، سأتحدّث ربما ساعة.",
+   "start": 373.04,
+   "end": 377.04
+  },
+  {
+   "n": 68,
+   "speaker": "Sara",
+   "en": "Je ne serai jamais parfaite, et ce n'est pas le but.",
+   "ar": "لن أكون كاملة أبداً، وليس ذلك هو الهدف.",
+   "start": 377.94,
+   "end": 381.46
+  },
+  {
+   "n": 69,
+   "speaker": "Sara",
+   "en": "Le but, c'est de me faire comprendre.",
+   "ar": "الهدف هو أن يفهمني الناس.",
+   "start": 382.36,
+   "end": 385.44
+  },
+  {
+   "n": 70,
+   "speaker": "Sara",
+   "en": "Pour ça, il faut parler, même avec des erreurs.",
+   "ar": "لذلك يجب أن أتحدّث، حتى مع الأخطاء.",
+   "start": 386.34,
+   "end": 390.5
+  },
+  {
+   "n": 71,
+   "speaker": "Sara",
+   "en": "Je parlerai à mon voisin français chaque fois que je le verrai.",
+   "ar": "سأتحدّث إلى جاري الفرنسي كلما رأيته.",
+   "start": 391.4,
+   "end": 396.08
+  },
+  {
+   "n": 72,
+   "speaker": "Sara",
+   "en": "Il habite au premier étage, et il promène son chien le soir.",
+   "ar": "يسكن في الطابق الأول، ويمشي بكلبه في المساء.",
+   "start": 396.98,
+   "end": 402.14
+  },
+  {
+   "n": 73,
+   "speaker": "Sara",
+   "en": "Il est patient, et il répète quand je ne comprends pas.",
+   "ar": "هو صبور، ويكرّر عندما لا أفهم.",
+   "start": 403.04,
+   "end": 407.64
+  },
+  {
+   "n": 74,
+   "speaker": "Sara",
+   "en": "La semaine dernière, nous avons parlé pendant vingt minutes.",
+   "ar": "الأسبوع الماضي، تحدّثنا عشرين دقيقة.",
+   "start": 408.54,
+   "end": 413.34
+  },
+  {
+   "n": 75,
+   "speaker": "Sara",
+   "en": "C'était la première fois, et j'étais très contente.",
+   "ar": "كانت المرة الأولى، وكنت سعيدة جداً.",
+   "start": 414.24,
+   "end": 417.88
+  },
+  {
+   "n": 76,
+   "speaker": "Sara",
+   "en": "Cette année, j'ai appris quelque chose d'important.",
+   "ar": "هذه السنة، تعلّمت شيئاً مهماً.",
+   "start": 418.78,
+   "end": 422.62
+  },
+  {
+   "n": 77,
+   "speaker": "Sara",
+   "en": "J'ai appris que les grands projets se font avec de petites actions.",
+   "ar": "تعلّمت أن المشاريع الكبيرة تُبنى بأفعال صغيرة.",
+   "start": 423.52,
+   "end": 428.24
+  },
+  {
+   "n": 78,
+   "speaker": "Sara",
+   "en": "Vingt minutes par jour, c'est petit, mais c'est tous les jours.",
+   "ar": "عشرون دقيقة في اليوم صغيرة، لكنها كل يوم.",
+   "start": 429.14,
+   "end": 433.38
+  },
+  {
+   "n": 79,
+   "speaker": "Sara",
+   "en": "Mille livres par mois, c'est petit, mais c'est douze mille dans un an.",
+   "ar": "ألف جنيه في الشهر قليل، لكنه اثنا عشر ألفاً في سنة.",
+   "start": 434.28,
+   "end": 439.44
+  },
+  {
+   "n": 80,
+   "speaker": "Sara",
+   "en": "Je ne chercherai pas le résultat rapide, parce qu'il n'existe pas.",
+   "ar": "لن أبحث عن نتيجة سريعة، لأنها لا توجد.",
+   "start": 440.34,
+   "end": 445.78
+  },
+  {
+   "n": 81,
+   "speaker": "Sara",
+   "en": "Je chercherai la régularité, et le reste viendra.",
+   "ar": "سأبحث عن الانتظام، وسيأتي الباقي.",
+   "start": 446.68,
+   "end": 450.84
+  },
+  {
+   "n": 82,
+   "speaker": "Sara",
+   "en": "Si je suis régulière, je réussirai l'examen en juin.",
+   "ar": "إذا كنت منتظمة، فسأنجح في الامتحان في يونيو.",
+   "start": 451.74,
+   "end": 455.9
+  },
+  {
+   "n": 83,
+   "speaker": "Sara",
+   "en": "Si je réussis, je partirai en France en septembre.",
+   "ar": "وإذا نجحت، فسأسافر إلى فرنسا في سبتمبر.",
+   "start": 456.8,
+   "end": 461.2
+  },
+  {
+   "n": 84,
+   "speaker": "Sara",
+   "en": "Si je pars en France, je parlerai français tous les jours pendant deux semaines.",
+   "ar": "وإذا سافرت إلى فرنسا، فسأتحدّث الفرنسية كل يوم أسبوعين.",
+   "start": 462.1,
+   "end": 467.74
+  },
+  {
+   "n": 85,
+   "speaker": "Sara",
+   "en": "Et si je parle français tous les jours, je reviendrai changée.",
+   "ar": "وإذا تحدّثت الفرنسية كل يوم، فسأعود إنسانة أخرى.",
+   "start": 468.64,
+   "end": 473.84
+  },
+  {
+   "n": 86,
+   "speaker": "Sara",
+   "en": "Ce n'est pas un rêve. C'est un plan, avec des dates.",
+   "ar": "هذا ليس حلماً. هذه خطة، بتواريخ.",
+   "start": 474.74,
+   "end": 478.9
+  },
+  {
+   "n": 87,
+   "speaker": "Sara",
+   "en": "La première date, c'est le quinze janvier : je commence les exercices.",
+   "ar": "التاريخ الأول هو الخامس عشر من يناير: أبدأ التمارين.",
+   "start": 479.8,
+   "end": 484.96
+  },
+  {
+   "n": 88,
+   "speaker": "Sara",
+   "en": "La deuxième, c'est le vingt juin : l'examen.",
+   "ar": "والثاني هو العشرون من يونيو: الامتحان.",
+   "start": 485.86,
+   "end": 490.14
+  },
+  {
+   "n": 89,
+   "speaker": "Sara",
+   "en": "La troisième, c'est le premier septembre : l'avion.",
+   "ar": "والثالث هو الأول من سبتمبر: الطائرة.",
+   "start": 491.04,
+   "end": 495.76
+  },
+  {
+   "n": 90,
+   "speaker": "Sara",
+   "en": "Entre ces dates, il y aura des jours difficiles, et je le sais.",
+   "ar": "بين هذه التواريخ، ستكون هناك أيام صعبة، وأنا أعرف ذلك.",
+   "start": 496.66,
+   "end": 501.18
+  },
+  {
+   "n": 91,
+   "speaker": "Sara",
+   "en": "Il y aura des jours où je ne ferai rien, et ce ne sera pas grave.",
+   "ar": "ستكون هناك أيام لا أفعل فيها شيئاً، ولن يكون ذلك كارثة.",
+   "start": 502.08,
+   "end": 506.88
+  },
+  {
+   "n": 92,
+   "speaker": "Sara",
+   "en": "Le lendemain, je recommencerai, et c'est tout.",
+   "ar": "في اليوم التالي، سأبدأ من جديد، وهذا كل شيء.",
+   "start": 507.78,
+   "end": 511.3
+  },
+  {
+   "n": 93,
+   "speaker": "Sara",
+   "en": "J'espère que l'année prochaine, je serai fière de cette année.",
+   "ar": "أتمنى أن أكون السنة القادمة فخورة بهذه السنة.",
+   "start": 512.2,
+   "end": 515.96
+  },
+  {
+   "n": 94,
+   "speaker": "Sara",
+   "en": "Et j'espère que vous, vous aurez aussi un plan.",
+   "ar": "وأتمنى أن تكون لديكم أنتم أيضاً خطة.",
+   "start": 516.86,
+   "end": 520.3
+  },
+  {
+   "n": 95,
+   "speaker": "Sara",
+   "en": "Un petit plan, avec des dates, et une première action cette semaine.",
+   "ar": "خطة صغيرة، بتواريخ، وخطوة أولى هذا الأسبوع.",
+   "start": 521.2,
+   "end": 526.28
+  },
+  {
+   "n": 96,
+   "speaker": "Sara",
+   "en": "J'ai acheté un cahier neuf pour l'examen, et je l'ai rangé dans mon sac.",
+   "ar": "اشتريت دفتراً جديداً للامتحان، ووضعته في حقيبتي.",
+   "start": 527.18,
+   "end": 532.3
+  },
+  {
+   "n": 97,
+   "speaker": "Sara",
+   "en": "Sur la première page, j'ai écrit la date de l'examen en grand.",
+   "ar": "في الصفحة الأولى، كتبت تاريخ الامتحان بخط كبير.",
+   "start": 533.2,
+   "end": 538.16
+  },
+  {
+   "n": 98,
+   "speaker": "Sara",
+   "en": "Comme ça, je le verrai chaque fois que j'ouvrirai le cahier.",
+   "ar": "هكذا سأراه كل مرة أفتح فيها الدفتر.",
+   "start": 539.06,
+   "end": 543.18
+  },
+  {
+   "n": 99,
+   "speaker": "Sara",
+   "en": "J'ai aussi installé une application pour réviser les mots.",
+   "ar": "ثبّتت أيضاً تطبيقاً لمراجعة الكلمات.",
+   "start": 544.08,
+   "end": 547.84
+  },
+  {
+   "n": 100,
+   "speaker": "Sara",
+   "en": "Elle m'envoie cinq mots chaque matin, et je les répète dans le bus.",
+   "ar": "يرسل لي خمس كلمات كل صباح، وأكرّرها في الحافلة.",
+   "start": 548.74,
+   "end": 553.18
+  },
+  {
+   "n": 101,
+   "speaker": "Sara",
+   "en": "Cinq mots par jour, c'est mille huit cents mots dans l'année.",
+   "ar": "خمس كلمات في اليوم تعني ألف كلمة وثمانمئة في السنة.",
+   "start": 554.08,
+   "end": 558.12
+  },
+  {
+   "n": 102,
+   "speaker": "Sara",
+   "en": "Je ne les retiendrai pas tous, mais j'en retiendrai beaucoup.",
+   "ar": "لن أحفظها كلها، لكنني سأحفظ كثيراً منها.",
+   "start": 559.02,
+   "end": 563.7
+  },
+  {
+   "n": 103,
+   "speaker": "Sara",
+   "en": "Mon fils m'aide, et il rit quand je prononce mal.",
+   "ar": "يساعدني ابني، ويضحك عندما أنطق بشكل خاطئ.",
+   "start": 564.6,
+   "end": 568.6
+  },
+  {
+   "n": 104,
+   "speaker": "Sara",
+   "en": "Je ris aussi, parce que c'est vrai que je prononce mal.",
+   "ar": "أضحك أنا أيضاً، لأن نطقي خاطئ فعلاً.",
+   "start": 569.5,
+   "end": 573.58
+  },
+  {
+   "n": 105,
+   "speaker": "Sara",
+   "en": "Ma fille, elle, ne rit pas. Elle corrige, et elle est très sérieuse.",
+   "ar": "أما ابنتي، فلا تضحك. هي تصحّح، وهي جدية جداً.",
+   "start": 574.48,
+   "end": 579.36
+  },
+  {
+   "n": 106,
+   "speaker": "Sara",
+   "en": "Elle dit qu'elle sera mon professeur, et elle le pense vraiment.",
+   "ar": "تقول إنها ستكون أستاذتي، وهي تعني ذلك حقاً.",
+   "start": 580.26,
+   "end": 584.66
+  },
+  {
+   "n": 107,
+   "speaker": "Sara",
+   "en": "Le mardi soir, je sors du cours à neuf heures.",
+   "ar": "مساء الثلاثاء، أخرج من الدرس في التاسعة.",
+   "start": 585.56,
+   "end": 589.64
+  },
+  {
+   "n": 108,
+   "speaker": "Sara",
+   "en": "Mon mari vient me chercher en voiture, parce que la rue est sombre.",
+   "ar": "يأتي زوجي ليأخذني بالسيارة، لأن الشارع مظلم.",
+   "start": 590.54,
+   "end": 595.3
+  },
+  {
+   "n": 109,
+   "speaker": "Sara",
+   "en": "Il attend dans la voiture, et il écoute la radio.",
+   "ar": "ينتظر في السيارة، ويستمع إلى الراديو.",
+   "start": 596.2,
+   "end": 600.36
+  },
+  {
+   "n": 110,
+   "speaker": "Sara",
+   "en": "Il ne se plaint jamais, et je le remercie chaque fois.",
+   "ar": "لا يشتكي أبداً، وأنا أشكره في كل مرة.",
+   "start": 601.26,
+   "end": 605.82
+  },
+  {
+   "n": 111,
+   "speaker": "Sara",
+   "en": "Le jeudi, je rentre seule, parce qu'il travaille tard.",
+   "ar": "يوم الخميس، أعود وحدي، لأنه يعمل حتى وقت متأخر.",
+   "start": 606.72,
+   "end": 610.8
+  },
+  {
+   "n": 112,
+   "speaker": "Sara",
+   "en": "Je prends le bus, et je révise mes mots pendant le trajet.",
+   "ar": "أستقل الحافلة، وأراجع كلماتي أثناء الطريق.",
+   "start": 611.7,
+   "end": 616.5
+  },
+  {
+   "n": 113,
+   "speaker": "Sara",
+   "en": "Le trajet dure vingt minutes, et c'est vingt minutes utiles.",
+   "ar": "الطريق يستغرق عشرين دقيقة، وهي عشرون دقيقة مفيدة.",
+   "start": 617.4,
+   "end": 621.8
+  },
+  {
+   "n": 114,
+   "speaker": "Sara",
+   "en": "Pour l'argent, j'ai ouvert un compte à la banque la semaine dernière.",
+   "ar": "أما المال، فقد فتحت حساباً في البنك الأسبوع الماضي.",
+   "start": 622.7,
+   "end": 627.5
+  },
+  {
+   "n": 115,
+   "speaker": "Sara",
+   "en": "Je n'ai pas de carte pour ce compte, seulement une application.",
+   "ar": "ليس لهذا الحساب بطاقة، فقط تطبيق.",
+   "start": 628.4,
+   "end": 632.28
+  },
+  {
+   "n": 116,
+   "speaker": "Sara",
+   "en": "Comme ça, je ne peux pas retirer l'argent facilement.",
+   "ar": "هكذا لا أستطيع سحب المال بسهولة.",
+   "start": 633.18,
+   "end": 636.98
+  },
+  {
+   "n": 117,
+   "speaker": "Sara",
+   "en": "C'est exprès. Si c'était facile, je le dépenserais.",
+   "ar": "هذا مقصود. لو كان الأمر سهلاً، لأنفقته.",
+   "start": 637.88,
+   "end": 641.36
+  },
+  {
+   "n": 118,
+   "speaker": "Sara",
+   "en": "J'ai aussi arrêté deux abonnements que je n'utilisais pas.",
+   "ar": "أوقفت أيضاً اشتراكين لم أكن أستخدمهما.",
+   "start": 642.26,
+   "end": 646.38
+  },
+  {
+   "n": 119,
+   "speaker": "Sara",
+   "en": "Ça fait deux cents livres de plus chaque mois.",
+   "ar": "هذا يعني مئتي جنيه إضافية كل شهر.",
+   "start": 647.28,
+   "end": 650.56
+  },
+  {
+   "n": 120,
+   "speaker": "Sara",
+   "en": "Deux cents livres, c'est un dîner au restaurant, ou deux livres de voyage.",
+   "ar": "مئتا جنيه تعني عشاءً في مطعم، أو كتابين لرحلة.",
+   "start": 651.46,
+   "end": 656.46
+  },
+  {
+   "n": 121,
+   "speaker": "Sara",
+   "en": "Je choisis les livres de voyage, et je ne le regretterai pas.",
+   "ar": "أختار كتب الرحلة، ولن أندم على ذلك.",
+   "start": 657.36,
+   "end": 662.04
+  },
+  {
+   "n": 122,
+   "speaker": "Sara",
+   "en": "Pour le voyage, je lis un guide chaque semaine, et je prends des notes.",
+   "ar": "للرحلة، أقرأ دليلاً كل أسبوع، وأدوّن ملاحظات.",
+   "start": 662.94,
+   "end": 667.9
+  },
+  {
+   "n": 123,
+   "speaker": "Sara",
+   "en": "J'ai déjà une liste de dix endroits que je veux voir.",
+   "ar": "لديّ بالفعل قائمة بعشرة أماكن أريد أن أراها.",
+   "start": 668.8,
+   "end": 672.56
+  },
+  {
+   "n": 124,
+   "speaker": "Sara",
+   "en": "Le premier, c'est un marché près de Lyon, le samedi matin.",
+   "ar": "الأول هو سوق قريب من ليون، صباح السبت.",
+   "start": 673.46,
+   "end": 677.74
+  },
+  {
+   "n": 125,
+   "speaker": "Sara",
+   "en": "Mon amie dit qu'on y mangera le meilleur fromage de la région.",
+   "ar": "تقول صديقتي إننا سنأكل هناك أفضل جبن في المنطقة.",
+   "start": 678.64,
+   "end": 683.6
+  },
+  {
+   "n": 126,
+   "speaker": "Sara",
+   "en": "J'achèterai du fromage pour ma mère, même si c'est lourd.",
+   "ar": "سأشتري جبناً لأمي، حتى لو كان ثقيلاً.",
+   "start": 684.5,
+   "end": 688.74
+  },
+  {
+   "n": 127,
+   "speaker": "Sara",
+   "en": "Ma mère dit qu'elle n'aime pas le fromage français, mais elle le goûtera.",
+   "ar": "تقول أمي إنها لا تحبّ الجبن الفرنسي، لكنها ستتذوّقه.",
+   "start": 689.64,
+   "end": 694.84
+  },
+  {
+   "n": 128,
+   "speaker": "Sara",
+   "en": "Elle dit ça pour m'embêter, et je le sais.",
+   "ar": "تقول ذلك لتضايقني، وأنا أعرف ذلك.",
+   "start": 695.74,
+   "end": 698.66
+  },
+  {
+   "n": 129,
+   "speaker": "Sara",
+   "en": "J'espère que l'année prochaine, je rirai de mes peurs d'aujourd'hui.",
+   "ar": "أتمنى أن أضحك السنة القادمة على مخاوفي اليوم.",
+   "start": 699.56,
+   "end": 704.16
+  },
+  {
+   "n": 130,
+   "speaker": "Sara",
+   "en": "Aujourd'hui, j'ai peur de l'examen, et j'ai peur de l'avion.",
+   "ar": "اليوم، أخاف من الامتحان، وأخاف من الطائرة.",
+   "start": 705.06,
+   "end": 709.54
+  },
+  {
+   "n": 131,
+   "speaker": "Sara",
+   "en": "L'avion, c'est nouveau. Je n'ai jamais pris l'avion.",
+   "ar": "الطائرة أمر جديد. لم أستقل طائرة قطّ.",
+   "start": 710.44,
+   "end": 714.84
+  },
+  {
+   "n": 132,
+   "speaker": "Sara",
+   "en": "Mon amie m'a dit que ce n'était rien, et qu'on dort tout le trajet.",
+   "ar": "قالت لي صديقتي إن الأمر بسيط، وإن المرء ينام طوال الطريق.",
+   "start": 715.74,
+   "end": 720.94
+  },
+  {
+   "n": 133,
+   "speaker": "Sara",
+   "en": "Je ne crois pas que je dormirai, mais je regarderai par la fenêtre.",
+   "ar": "لا أظنّ أنني سأنام، لكنني سأنظر من النافذة.",
+   "start": 721.84,
+   "end": 726.36
+  },
+  {
+   "n": 134,
+   "speaker": "Sara",
+   "en": "Je prendrai une photo des nuages, pour mes enfants.",
+   "ar": "سآخذ صورة للسحاب، لأطفالي.",
+   "start": 727.26,
+   "end": 730.86
+  },
+  {
+   "n": 135,
+   "speaker": "Sara",
+   "en": "Ils n'ont jamais vu la mer de si haut, et ils seront étonnés.",
+   "ar": "لم يروا البحر من هذا العلوّ قطّ، وسيدهشون.",
+   "start": 731.76,
+   "end": 736.6
+  },
+  {
+   "n": 136,
+   "speaker": "Sara",
+   "en": "Quand je reviendrai, je leur montrerai les photos et les billets.",
+   "ar": "عندما أعود، سأريهم الصور والتذاكر.",
+   "start": 737.5,
+   "end": 741.58
+  },
+  {
+   "n": 137,
+   "speaker": "Sara",
+   "en": "Ils garderont les billets dans une boîte, comme moi.",
+   "ar": "سيحتفظون بالتذاكر في صندوق، مثلي.",
+   "start": 742.48,
+   "end": 746.88
+  },
+  {
+   "n": 138,
+   "speaker": "Sara",
+   "en": "Ma mère garde tous mes papiers d'école dans une boîte.",
+   "ar": "تحتفظ أمي بكل أوراقي المدرسية في صندوق.",
+   "start": 747.78,
+   "end": 751.34
+  },
+  {
+   "n": 139,
+   "speaker": "Sara",
+   "en": "Un jour, je regarderai cette boîte avec elle, et je lui lirai mes phrases.",
+   "ar": "يوماً ما، سأنظر في ذلك الصندوق معها، وسأقرأ لها جملي.",
+   "start": 752.24,
+   "end": 757.64
+  },
+  {
+   "n": 140,
+   "speaker": "Sara",
+   "en": "Elle ne comprendra pas tout, et elle sera fière quand même.",
+   "ar": "لن تفهم كل شيء، وستكون فخورة رغم ذلك.",
+   "start": 758.54,
+   "end": 762.54
+  },
+  {
+   "n": 141,
+   "speaker": "Sara",
+   "en": "Les mères sont fières même quand elles ne comprennent pas.",
+   "ar": "الأمهات يفخرن حتى عندما لا يفهمن.",
+   "start": 763.44,
+   "end": 767.56
+  },
+  {
+   "n": 142,
+   "speaker": "Sara",
+   "en": "Le plan, ce n'est pas seulement pour moi. C'est aussi pour eux.",
+   "ar": "الخطة ليست لي وحدي. هي لهم أيضاً.",
+   "start": 768.46,
+   "end": 772.66
+  },
+  {
+   "n": 143,
+   "speaker": "Sara",
+   "en": "Si je parle français, je pourrai les aider à l'école.",
+   "ar": "إذا تحدّثت الفرنسية، سأستطيع مساعدتهم في المدرسة.",
+   "start": 773.56,
+   "end": 777.28
+  },
+  {
+   "n": 144,
+   "speaker": "Sara",
+   "en": "Et si je voyage, je leur montrerai qu'on peut partir.",
+   "ar": "وإذا سافرت، سأريهم أن السفر ممكن.",
+   "start": 778.18,
+   "end": 782.1
+  },
+  {
+   "n": 145,
+   "speaker": "Sara",
+   "en": "C'est peut-être la leçon la plus importante de cette année.",
+   "ar": "ربما هذا أهم درس في هذه السنة.",
+   "start": 783.0,
+   "end": 786.92
+  },
+  {
+   "n": 146,
+   "speaker": "Sara",
+   "en": "La première action, c'est ce soir : vingt minutes d'exercices.",
+   "ar": "الخطوة الأولى هي هذه الليلة: عشرون دقيقة من التمارين.",
+   "start": 787.82,
+   "end": 792.98
+  },
+  {
+   "n": 147,
+   "speaker": "Sara",
+   "en": "Je les ferai après le dîner, avant de regarder la télévision.",
+   "ar": "سأعملها بعد العشاء، قبل مشاهدة التلفاز.",
+   "start": 793.88,
+   "end": 798.44
+  },
+  {
+   "n": 148,
+   "speaker": "Sara",
+   "en": "Vingt minutes, et après je pourrai me reposer.",
+   "ar": "عشرون دقيقة، وبعدها أستطيع أن أستريح.",
+   "start": 799.34,
+   "end": 802.82
+  },
+  {
+   "n": 149,
+   "speaker": "Sara",
+   "en": "J'ai mis une alarme sur mon téléphone, pour ne pas oublier.",
+   "ar": "وضعت منبّهاً على هاتفي، لكي لا أنسى.",
+   "start": 803.72,
+   "end": 807.64
+  },
+  {
+   "n": 150,
+   "speaker": "Sara",
+   "en": "L'alarme s'appelle « vingt minutes de français ».",
+   "ar": "اسم المنبّه «عشرون دقيقة من الفرنسية».",
+   "start": 808.54,
+   "end": 811.98
+  },
+  {
+   "n": 151,
+   "speaker": "Sara",
+   "en": "Ça fait sourire mon mari, mais ça marche.",
+   "ar": "يُضحك ذلك زوجي، لكنه يعمل.",
+   "start": 812.88,
+   "end": 815.96
+  },
+  {
+   "n": 152,
+   "speaker": "Sara",
+   "en": "Si ça marche pendant trois mois, je l'oublierai plus.",
+   "ar": "إذا عمل ثلاثة أشهر، فسأنساه بعد ذلك.",
+   "start": 816.86,
+   "end": 820.38
+  },
+  {
+   "n": 153,
+   "speaker": "Sara",
+   "en": "L'habitude sera plus forte que l'alarme.",
+   "ar": "ستكون العادة أقوى من المنبّه.",
+   "start": 821.28,
+   "end": 824.76
+  },
+  {
+   "n": 154,
+   "speaker": "Sara",
+   "en": "C'est ça, le vrai objectif de l'année : l'habitude.",
+   "ar": "هذا هو الهدف الحقيقي للسنة: العادة.",
+   "start": 825.66,
+   "end": 830.38
+  },
+  {
+   "n": 155,
+   "speaker": "Sara",
+   "en": "Le reste, l'examen et le voyage, ce sera la conséquence.",
+   "ar": "والباقي، الامتحان والرحلة، سيكون النتيجة.",
+   "start": 831.28,
+   "end": 836.72
+  },
+  {
+   "n": 156,
+   "speaker": "Sara",
+   "en": "Je répète une phrase dans ma tête : je le ferai, même lentement.",
+   "ar": "أكرّر جملة في رأسي: سأفعلها، ولو ببطء.",
+   "start": 837.62,
+   "end": 842.94
+  },
+  {
+   "n": 157,
+   "speaker": "Sara",
+   "en": "Même lentement, c'est toujours mieux que pas du tout.",
+   "ar": "ولو ببطء، فذلك أفضل دائماً من ألّا أفعل شيئاً.",
+   "start": 843.84,
+   "end": 847.4
+  },
+  {
+   "n": 158,
+   "speaker": "Sara",
+   "en": "Voilà mon plan pour l'année prochaine. Il tient sur une page.",
+   "ar": "هذه خطتي للسنة القادمة. تتّسع في صفحة واحدة.",
+   "start": 848.3,
+   "end": 853.26
+  },
+  {
+   "n": 159,
+   "speaker": "Sara",
+   "en": "Une page, trois dates, et vingt minutes par jour.",
+   "ar": "صفحة، وثلاثة تواريخ، وعشرون دقيقة في اليوم.",
+   "start": 854.16,
+   "end": 859.28
+  },
+  {
+   "n": 160,
+   "speaker": "Sara",
+   "en": "Si vous voulez, vous pouvez faire la même chose cette semaine.",
+   "ar": "إذا أردتم، تستطيعون أن تفعلوا الشيء نفسه هذا الأسبوع.",
+   "start": 860.18,
+   "end": 864.54
+  },
+  {
+   "n": 161,
+   "speaker": "Sara",
+   "en": "J'ai aussi une petite règle : je ne traduis pas quand je lis.",
+   "ar": "لديّ أيضاً قاعدة صغيرة: لا أترجم عندما أقرأ.",
+   "start": 865.44,
+   "end": 870.28
+  },
+  {
+   "n": 162,
+   "speaker": "Sara",
+   "en": "Je lis, et j'accepte de ne pas tout comprendre.",
+   "ar": "أقرأ، وأقبل ألّا أفهم كل شيء.",
+   "start": 871.18,
+   "end": 875.02
+  },
+  {
+   "n": 163,
+   "speaker": "Sara",
+   "en": "La première page est difficile, et la deuxième est plus facile.",
+   "ar": "الصفحة الأولى صعبة، والثانية أسهل.",
+   "start": 875.92,
+   "end": 881.12
+  },
+  {
+   "n": 164,
+   "speaker": "Sara",
+   "en": "C'est toujours comme ça, dans toutes les langues.",
+   "ar": "الأمر هكذا دائماً، في كل اللغات.",
+   "start": 882.02,
+   "end": 885.26
+  },
+  {
+   "n": 165,
+   "speaker": "Sara",
+   "en": "Mon professeur appelle ça « le moment chaud », et il dure cinq minutes.",
+   "ar": "يسمّي أستاذي ذلك «اللحظة الحارة»، وهي تستمرّ خمس دقائق.",
+   "start": 886.16,
+   "end": 891.84
+  },
+  {
+   "n": 166,
+   "speaker": "Sara",
+   "en": "Après cinq minutes, le cerveau s'habitue, et la lecture avance.",
+   "ar": "بعد خمس دقائق، يعتاد الدماغ، وتتقدّم القراءة.",
+   "start": 892.74,
+   "end": 898.54
+  },
+  {
+   "n": 167,
+   "speaker": "Sara",
+   "en": "Je le crois, parce que ça marche pour moi.",
+   "ar": "أصدّقه، لأن الأمر ينجح معي.",
+   "start": 899.44,
+   "end": 902.56
+  },
+  {
+   "n": 168,
+   "speaker": "Sara",
+   "en": "La semaine dernière, j'ai lu huit pages sans dictionnaire.",
+   "ar": "الأسبوع الماضي، قرأت ثماني صفحات دون قاموس.",
+   "start": 903.46,
+   "end": 907.58
+  },
+  {
+   "n": 169,
+   "speaker": "Sara",
+   "en": "Huit pages, ce n'est pas un livre, mais c'est un début.",
+   "ar": "ثماني صفحات ليست كتاباً، لكنها بداية.",
+   "start": 908.48,
+   "end": 912.44
+  },
+  {
+   "n": 170,
+   "speaker": "Sara",
+   "en": "Et les débuts, c'est ce qui compte cette année.",
+   "ar": "والبدايات هي ما يهمّ هذه السنة.",
+   "start": 913.34,
+   "end": 916.34
+  },
+  {
+   "n": 171,
+   "speaker": "Sara",
+   "en": "Je finirai mes cours de français en juin.",
+   "ar": "سأُنهي دروس الفرنسية في يونيو.",
+   "start": 917.24,
+   "end": 920.44
+  },
+  {
+   "n": 172,
+   "speaker": "Sara",
+   "en": "J'économiserai mille livres chaque mois.",
+   "ar": "سأوفّر ألف جنيه كل شهر.",
+   "start": 921.34,
+   "end": 925.02
+  },
+  {
+   "n": 173,
+   "speaker": "Sara",
+   "en": "Si je réussis, je m'inscrirai au niveau B1.",
+   "ar": "إذا نجحت، سأسجّل في المستوى B1.",
+   "start": 925.92,
+   "end": 930.2
+  },
+  {
+   "n": 174,
+   "speaker": "Sara",
+   "en": "Si j'économise, je partirai en septembre.",
+   "ar": "إذا وفّرت، سأسافر في سبتمبر.",
+   "start": 931.1,
+   "end": 934.94
+  },
+  {
+   "n": 175,
+   "speaker": "Sara",
+   "en": "J'espère que je serai patiente.",
+   "ar": "أتمنى أن أكون صبورة.",
+   "start": 935.84,
+   "end": 938.6
+  },
+  {
+   "n": 176,
+   "speaker": "Sara",
+   "en": "Il dit que je ferai des erreurs.",
+   "ar": "يقول إنني سأرتكب أخطاء.",
+   "start": 939.5,
+   "end": 942.3
+  },
+  {
+   "n": 177,
+   "speaker": "Sara",
+   "en": "Je prendrai l'avion pour la France.",
+   "ar": "سأستقل الطائرة إلى فرنسا.",
+   "start": 943.2,
+   "end": 946.0
+  },
+  {
+   "n": 178,
+   "speaker": "Sara",
+   "en": "Je resterai deux semaines chez une amie.",
+   "ar": "سأبقى أسبوعين عند صديقة.",
+   "start": 946.9,
+   "end": 950.02
+  },
+  {
+   "n": 179,
+   "speaker": "Sara",
+   "en": "Je ne partirai pas sans un autre travail sûr.",
+   "ar": "لن أسافر دون عمل آخر مضمون.",
+   "start": 950.92,
+   "end": 954.68
+  },
+  {
+   "n": 180,
+   "speaker": "Sara",
+   "en": "Le lendemain, je recommencerai.",
+   "ar": "في اليوم التالي، سأبدأ من جديد.",
+   "start": 955.58,
+   "end": 958.5
+  },
+  {
+   "n": 181,
+   "speaker": "Sara",
+   "en": "Aujourd'hui, je vous ai parlé de mes projets, presque tout au futur simple.",
+   "ar": "اليوم حدّثتكم عن مشاريعي، في المستقبل البسيط معظم الوقت.",
+   "start": 959.4,
+   "end": 965.0
+  },
+  {
+   "n": 182,
+   "speaker": "Sara",
+   "en": "Dans le prochain épisode, je vous explique comment j'apprends le français.",
+   "ar": "في الحلقة القادمة، أشرح لكم كيف أتعلّم الفرنسية.",
+   "start": 965.9,
+   "end": 970.86
+  },
+  {
+   "n": 183,
+   "speaker": "Sara",
+   "en": "Ce podcast fait partie de votre voyage en français avec vos vidéos quotidiennes.",
+   "ar": "هذا البودكاست جزء من رحلتكم في تعلّم الفرنسية مع فيديوهاتكم اليومية.",
+   "start": 971.76,
+   "end": 977.32
+  },
+  {
+   "n": 184,
+   "speaker": "Sara",
+   "en": "Regardez votre vidéo chaque jour, enregistrez vos phrases et écoutez le podcast.",
+   "ar": "شاهدوا فيديوكم كل يوم، واحفظوا جملكم، واستمعوا إلى البودكاست.",
+   "start": 978.22,
+   "end": 985.38
+  },
+  {
+   "n": 185,
+   "speaker": "Sara",
+   "en": "Petit à petit, jour après jour, vous allez parler français.",
+   "ar": "شيئاً فشيئاً، ويوماً بعد يوم، ستتحدثون الفرنسية.",
+   "start": 986.28,
+   "end": 991.76
+  },
+  {
+   "n": 186,
+   "speaker": "Sara",
+   "en": "Merci d'avoir écouté Français Facile, niveau A2.",
+   "ar": "شكراً لاستماعكم إلى «فرنسي فاسيل»، المستوى المبتدئ الثاني.",
+   "start": 992.66,
+   "end": 997.14
+  },
+  {
+   "n": 187,
+   "speaker": "Sara",
+   "en": "Continuez à pratiquer, continuez à sourire, et à très bientôt.",
+   "ar": "واصلوا التدريب، وواصلوا الابتسام، وإلى لقاء قريب.",
+   "start": 998.04,
+   "end": 1003.08
+  },
+  {
+   "n": 188,
+   "speaker": "Sara",
+   "en": "Une dernière fois, notre devise : écouter, répéter, mémoriser.",
+   "ar": "مرة أخيرة، شعارنا: استمعوا، كرّروا، احفظوا.",
+   "start": 1003.98,
+   "end": 1010.1
+  },
+  {
+   "n": 189,
+   "speaker": "Sara",
+   "en": "Écouter. Répéter. Mémoriser.",
+   "ar": "استمعوا. كرّروا. احفظوا.",
+   "start": 1011.0,
+   "end": 1015.2
+  },
+  {
+   "n": 190,
+   "speaker": "Sara",
+   "en": "À la prochaine sur Français Facile.",
+   "ar": "إلى الحلقة القادمة على «فرنسي فاسيل».",
+   "start": 1016.1,
+   "end": 1019.1
+  }
+ ],
+ "lineAudio": {
+  "base": "https://raw.githubusercontent.com/ahmedelzeaky85/french-podcasts-a2/main/ep13/lines/",
+  "ext": "mp3",
+  "count": 190,
+  "ver": "7d1a3716",
+  "prefix": "fr-a2-ep13",
+  "bytes": 6921126
+ }
+}

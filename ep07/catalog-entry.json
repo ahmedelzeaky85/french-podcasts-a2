@@ -1,0 +1,1593 @@
+{
+ "id": "fr-a2-ep07",
+ "kind": "podcast",
+ "level": "A2",
+ "order": 7,
+ "titleEn": "Un bagage perdu",
+ "titleAr": "شنطة ضايعة",
+ "productionStatus": "ready",
+ "voiceRevision": "fr-aoede-charon-1",
+ "producerReleaseHold": false,
+ "releaseStatus": "preview_ready",
+ "holdReasons": [],
+ "durationSeconds": 992.98,
+ "renditions": [
+  {
+   "quality": "720p",
+   "url": "https://raw.githubusercontent.com/ahmedelzeaky85/french-podcasts-a2/main/ep07/720.mp4",
+   "bytes": 21600132,
+   "producerVerified": false,
+   "sha256": "7ea3ab001536219bc2327d5250086c30777f5ed8c664c73b4796733886f71333"
+  },
+  {
+   "quality": "480p",
+   "url": "https://raw.githubusercontent.com/ahmedelzeaky85/french-podcasts-a2/main/ep07/480.mp4",
+   "bytes": 17464543,
+   "producerVerified": false,
+   "sha256": "0f078b9f7e731f7c31803dcd7218c7504294381d7b7b493e44e81e664c5fd553"
+  },
+  {
+   "quality": "240p",
+   "url": "https://raw.githubusercontent.com/ahmedelzeaky85/french-podcasts-a2/main/ep07/240.mp4",
+   "bytes": 14007378,
+   "producerVerified": false,
+   "sha256": "e2e0d12a1219798e94f0e637375fe95e1eb65b43ef7daedd758a91015ceb4e53"
+  }
+ ],
+ "missing": [
+  "quizzes"
+ ],
+ "sentences": [],
+ "quiz": [],
+ "quizAvailable": false,
+ "arVtt": "ep07.ar.vtt",
+ "mediaNeedsReverify": false,
+ "contentMissing": false,
+ "format": "dialogue",
+ "transcript": [
+  {
+   "n": 1,
+   "speaker": "Sara",
+   "en": "Bonjour et bienvenue dans Français Facile, le podcast pour apprendre le français pas à pas.",
+   "ar": "أهلاً بكم في «فرنسي فاسيل»، البودكاست لتعلّم الفرنسية خطوة بخطوة.",
+   "start": 0.0,
+   "end": 7.28
+  },
+  {
+   "n": 2,
+   "speaker": "Sara",
+   "en": "C'est le niveau A2, épisode sept.",
+   "ar": "هذا المستوى المبتدئ الثاني، الحلقة السابعة.",
+   "start": 8.185,
+   "end": 12.507
+  },
+  {
+   "n": 3,
+   "speaker": "Sara",
+   "en": "Aujourd'hui, Omar revient d'un voyage, et sa valise n'arrive pas.",
+   "ar": "اليوم، يعود عمر من رحلة، وحقيبته لا تصل.",
+   "start": 13.439,
+   "end": 18.6
+  },
+  {
+   "n": 4,
+   "speaker": "Sara",
+   "en": "Il attend devant le tapis, puis il va au bureau des bagages.",
+   "ar": "ينتظر أمام حزام الحقائب، ثم يذهب إلى مكتب الحقائب.",
+   "start": 19.505,
+   "end": 24.656
+  },
+  {
+   "n": 5,
+   "speaker": "Sara",
+   "en": "Nous allons entendre le passé composé avec depuis : j'attends depuis une heure.",
+   "ar": "سنستمع إلى الماضي المركّب مع «depuis»: أنتظر منذ ساعة.",
+   "start": 25.561,
+   "end": 32.12
+  },
+  {
+   "n": 6,
+   "speaker": "Sara",
+   "en": "Nous allons aussi rapporter ce que les gens disent, avec il a dit que.",
+   "ar": "وسننقل أيضاً ما يقوله الناس، بـ«il a dit que».",
+   "start": 33.022,
+   "end": 38.42
+  },
+  {
+   "n": 7,
+   "speaker": "Sara",
+   "en": "Et nous allons utiliser les pronoms objets : il me l'a dit, je le lui ai donné.",
+   "ar": "وسنستخدم ضمائر المفعول: «il me l'a dit» و«je le lui ai donné».",
+   "start": 39.325,
+   "end": 46.4
+  },
+  {
+   "n": 8,
+   "speaker": "Sara",
+   "en": "Écoutez la conversation, puis écoutez encore et répétez à voix haute.",
+   "ar": "استمعوا إلى المحادثة، ثم استمعوا مرة أخرى وكرّروا بصوت عالٍ.",
+   "start": 47.301,
+   "end": 53.38
+  },
+  {
+   "n": 9,
+   "speaker": "Sara",
+   "en": "L'histoire a quatre parties, et après chaque partie je répète les phrases importantes, puis à la fin nous révisons dix phrases clés.",
+   "ar": "تتكوّن القصة من أربعة أجزاء، وبعد كل جزء أكرّر الجمل المهمة، وفي النهاية نراجع عشر جمل أساسية.",
+   "start": 54.282,
+   "end": 64.6
+  },
+  {
+   "n": 10,
+   "speaker": "Sara",
+   "en": "Vous êtes prêts ? Commençons.",
+   "ar": "هل أنتم مستعدون؟ لنبدأ.",
+   "start": 65.503,
+   "end": 68.055
+  },
+  {
+   "n": 11,
+   "speaker": "Sara",
+   "en": "Je vous fais écouter la scène, exactement comme elle s'est passée.",
+   "ar": "سأجعلكم تستمعون إلى المشهد، كما حدث تماماً.",
+   "start": 68.963,
+   "end": 73.68
+  },
+  {
+   "n": 12,
+   "speaker": "Sara",
+   "en": "Il était deux heures du matin, et Omar attendait devant le tapis numéro trois.",
+   "ar": "كانت الساعة الثانية صباحاً، وكان عمر ينتظر أمام الحزام رقم ثلاثة.",
+   "start": 74.586,
+   "end": 80.056
+  },
+  {
+   "n": 13,
+   "speaker": "Sara",
+   "en": "Son vol était arrivé depuis vingt minutes, mais les valises ne sortaient plus.",
+   "ar": "كانت رحلته قد وصلت منذ عشرين دقيقة، لكن الحقائب لم تكن تخرج بعد.",
+   "start": 80.972,
+   "end": 86.912
+  },
+  {
+   "n": 14,
+   "speaker": "Omar",
+   "en": "Excusez-moi, madame. J'attends ma valise depuis une demi-heure.",
+   "ar": "عذراً يا سيدتي. أنتظر حقيبتي منذ نصف ساعة.",
+   "start": 87.825,
+   "end": 92.18
+  },
+  {
+   "n": 15,
+   "speaker": "Employée",
+   "en": "Bonjour monsieur. Vous venez de quel vol ?",
+   "ar": "صباح الخير يا سيدي. من أي رحلة أنت؟",
+   "start": 93.084,
+   "end": 96.033
+  },
+  {
+   "n": 16,
+   "speaker": "Omar",
+   "en": "Du vol MS quatre cent douze, d'Istanbul.",
+   "ar": "من الرحلة MS أربعمئة واثني عشر، من إسطنبول.",
+   "start": 96.944,
+   "end": 101.063
+  },
+  {
+   "n": 17,
+   "speaker": "Omar",
+   "en": "Il est arrivé à une heure quarante.",
+   "ar": "وصلت في الواحدة وأربعين.",
+   "start": 101.964,
+   "end": 104.96
+  },
+  {
+   "n": 18,
+   "speaker": "Employée",
+   "en": "Ce vol est bien arrivé, et les bagages sont sortis sur le tapis trois.",
+   "ar": "هذه الرحلة وصلت فعلاً، والحقائب خرجت على الحزام ثلاثة.",
+   "start": 105.862,
+   "end": 111.415
+  },
+  {
+   "n": 19,
+   "speaker": "Omar",
+   "en": "Ma valise n'est pas là.",
+   "ar": "حقيبتي ليست هنا.",
+   "start": 112.318,
+   "end": 114.52
+  },
+  {
+   "n": 20,
+   "speaker": "Omar",
+   "en": "J'ai attendu jusqu'à la fin, et elle n'est pas venue.",
+   "ar": "انتظرت حتى النهاية، ولم تأتِ.",
+   "start": 115.425,
+   "end": 119.66
+  },
+  {
+   "n": 21,
+   "speaker": "Employée",
+   "en": "Vous avez un numéro de bagage sur votre billet ?",
+   "ar": "هل عندك رقم حقيبة على تذكرتك؟",
+   "start": 120.566,
+   "end": 123.72
+  },
+  {
+   "n": 22,
+   "speaker": "Omar",
+   "en": "Oui, il est écrit ici, sur l'étiquette. Je vous le montre.",
+   "ar": "نعم، إنه مكتوب هنا، على الملصق. سأريك إياه.",
+   "start": 124.624,
+   "end": 129.66
+  },
+  {
+   "n": 23,
+   "speaker": "Employée",
+   "en": "Merci. Je vais chercher dans le système. Votre nom, c'est bien Omar ?",
+   "ar": "شكراً. سأبحث في النظام. اسمك عمر، أليس كذلك؟",
+   "start": 130.564,
+   "end": 136.12
+  },
+  {
+   "n": 24,
+   "speaker": "Omar",
+   "en": "Oui, c'est moi.",
+   "ar": "نعم، أنا هو.",
+   "start": 137.025,
+   "end": 138.7
+  },
+  {
+   "n": 25,
+   "speaker": "Omar",
+   "en": "J'ai fait une correspondance à Istanbul, et j'ai peut-être changé d'avion.",
+   "ar": "كان لديّ رحلة مواصلة في إسطنبول، وربما غيّرت الطائرة.",
+   "start": 139.603,
+   "end": 145.08
+  },
+  {
+   "n": 26,
+   "speaker": "Employée",
+   "en": "C'est possible. Le système dit que votre bagage est resté à Istanbul.",
+   "ar": "هذا ممكن. يقول النظام إن حقيبتك بقيت في إسطنبول.",
+   "start": 145.99,
+   "end": 150.881
+  },
+  {
+   "n": 27,
+   "speaker": "Omar",
+   "en": "Il est resté à Istanbul ? Mais j'ai pris mes médicaments dans cette valise.",
+   "ar": "بقيت في إسطنبول؟ لكن أدويتي في هذه الحقيبة.",
+   "start": 151.803,
+   "end": 156.7
+  },
+  {
+   "n": 28,
+   "speaker": "Employée",
+   "en": "Je comprends. Il faut faire une déclaration, et nous allons la chercher.",
+   "ar": "أفهم. يجب تقديم إقرار، وسنبحث عنها.",
+   "start": 157.625,
+   "end": 162.336
+  },
+  {
+   "n": 29,
+   "speaker": "Omar",
+   "en": "Une déclaration ? Ça prend combien de temps ?",
+   "ar": "إقرار؟ كم يستغرق ذلك؟",
+   "start": 163.243,
+   "end": 167.0
+  },
+  {
+   "n": 30,
+   "speaker": "Employée",
+   "en": "Dix minutes, et le bagage arrive souvent le lendemain matin.",
+   "ar": "عشر دقائق، والحقيبة تصل غالباً صباح الغد.",
+   "start": 167.901,
+   "end": 172.34
+  },
+  {
+   "n": 31,
+   "speaker": "Omar",
+   "en": "Le lendemain ? Je travaille demain, et mes affaires sont dedans.",
+   "ar": "غداً؟ أعمل غداً، وثيابي فيها.",
+   "start": 173.244,
+   "end": 178.04
+  },
+  {
+   "n": 32,
+   "speaker": "Employée",
+   "en": "Je peux vous donner un nécessaire pour la nuit, avec une brosse et du dentifrice.",
+   "ar": "أستطيع أن أعطيك مستلزمات لليلة، فيها فرشاة ومعجون.",
+   "start": 178.942,
+   "end": 183.695
+  },
+  {
+   "n": 33,
+   "speaker": "Omar",
+   "en": "Merci, c'est gentil. Et la déclaration, je la remplis en français ?",
+   "ar": "شكراً، هذا لطف. والإقرار، هل أملؤه بالفرنسية؟",
+   "start": 184.603,
+   "end": 190.04
+  },
+  {
+   "n": 34,
+   "speaker": "Employée",
+   "en": "En français ou en anglais, comme vous préférez.",
+   "ar": "بالفرنسية أو بالإنجليزية، كما تفضّل.",
+   "start": 190.944,
+   "end": 194.46
+  },
+  {
+   "n": 35,
+   "speaker": "Employée",
+   "en": "Écrivez votre adresse en Égypte.",
+   "ar": "اكتب عنوانك في مصر.",
+   "start": 195.364,
+   "end": 198.16
+  },
+  {
+   "n": 36,
+   "speaker": "Omar",
+   "en": "Je l'écris ici. Et le numéro de téléphone, c'est le mien.",
+   "ar": "سأكتبه هنا. ورقم الهاتف هو رقمي.",
+   "start": 199.065,
+   "end": 203.514
+  },
+  {
+   "n": 37,
+   "speaker": "Employée",
+   "en": "Parfait. Je vous donne ce papier, avec un numéro de réclamation.",
+   "ar": "ممتاز. سأعطيك هذه الورقة، مع رقم شكوى.",
+   "start": 204.403,
+   "end": 208.84
+  },
+  {
+   "n": 38,
+   "speaker": "Omar",
+   "en": "Vous me l'avez déjà expliqué, mais je veux être sûr : elle arrive quand ?",
+   "ar": "شرحتِ لي ذلك بالفعل، لكنني أريد التأكّد: متى تصل؟",
+   "start": 209.744,
+   "end": 214.922
+  },
+  {
+   "n": 39,
+   "speaker": "Employée",
+   "en": "Le système dit demain avant midi.",
+   "ar": "يقول النظام غداً قبل الظهر.",
+   "start": 215.845,
+   "end": 219.24
+  },
+  {
+   "n": 40,
+   "speaker": "Employée",
+   "en": "Si elle n'arrive pas, appelez ce numéro.",
+   "ar": "إذا لم تصل، اتّصل بهذا الرقم.",
+   "start": 220.144,
+   "end": 223.26
+  },
+  {
+   "n": 41,
+   "speaker": "Omar",
+   "en": "D'accord. Et je peux passer la douane avec ce papier ?",
+   "ar": "حسناً. وهل أستطيع المرور بالجمارك بهذه الورقة؟",
+   "start": 224.163,
+   "end": 228.116
+  },
+  {
+   "n": 42,
+   "speaker": "Employée",
+   "en": "Oui, allez voir l'agent à droite, il vous laissera passer.",
+   "ar": "نعم، اذهب إلى الموظف على اليمين، سيسمح لك بالمرور.",
+   "start": 229.022,
+   "end": 232.695
+  },
+  {
+   "n": 43,
+   "speaker": "Omar",
+   "en": "Merci beaucoup, madame. Vous m'avez beaucoup aidé.",
+   "ar": "شكراً جزيلاً يا سيدتي. ساعدتِني كثيراً.",
+   "start": 233.605,
+   "end": 237.42
+  },
+  {
+   "n": 44,
+   "speaker": "Employée",
+   "en": "Bon courage, monsieur. Et gardez le papier, il est important.",
+   "ar": "بالتوفيق يا سيدي. واحتفظ بالورقة، إنها مهمة.",
+   "start": 238.344,
+   "end": 242.62
+  },
+  {
+   "n": 45,
+   "speaker": "Omar",
+   "en": "Le tapis s'est arrêté, et il n'y avait plus personne autour de moi.",
+   "ar": "توقّف الحزام، ولم يكن حولي أحد.",
+   "start": 243.524,
+   "end": 249.2
+  },
+  {
+   "n": 46,
+   "speaker": "Employée",
+   "en": "Ne vous inquiétez pas, ça arrive souvent avec les correspondances courtes.",
+   "ar": "لا تقلق، هذا يحدث كثيراً مع رحلات المواصلة القصيرة.",
+   "start": 250.104,
+   "end": 254.496
+  },
+  {
+   "n": 47,
+   "speaker": "Omar",
+   "en": "Courtes ? J'avais trois heures à Istanbul.",
+   "ar": "قصيرة؟ كان عندي ثلاث ساعات في إسطنبول.",
+   "start": 255.403,
+   "end": 258.662
+  },
+  {
+   "n": 48,
+   "speaker": "Employée",
+   "en": "Trois heures, c'est assez, mais l'avion a peut-être changé de porte au dernier moment.",
+   "ar": "ثلاث ساعات كافية، لكن الطائرة ربما غيّرت البوابة في اللحظة الأخيرة.",
+   "start": 259.584,
+   "end": 264.855
+  },
+  {
+   "n": 49,
+   "speaker": "Omar",
+   "en": "Et l'étiquette dit quoi exactement ?",
+   "ar": "وماذا يقول الملصق بالضبط؟",
+   "start": 265.764,
+   "end": 268.828
+  },
+  {
+   "n": 50,
+   "speaker": "Employée",
+   "en": "Elle dit MS quatre cent douze, et le code de l'aéroport d'Istanbul.",
+   "ar": "يقول MS أربعمئة واثني عشر، ورمز مطار إسطنبول.",
+   "start": 269.704,
+   "end": 276.536
+  },
+  {
+   "n": 51,
+   "speaker": "Omar",
+   "en": "Donc le bagage est bien enregistré jusqu'au Caire.",
+   "ar": "إذن الحقيبة مسجّلة فعلاً حتى القاهرة.",
+   "start": 277.441,
+   "end": 281.178
+  },
+  {
+   "n": 52,
+   "speaker": "Employée",
+   "en": "Oui, il est enregistré, mais il n'est pas monté dans l'avion.",
+   "ar": "نعم، هي مسجّلة، لكنها لم تصعد إلى الطائرة.",
+   "start": 282.103,
+   "end": 286.136
+  },
+  {
+   "n": 53,
+   "speaker": "Omar",
+   "en": "Et qui va le chercher, exactement ?",
+   "ar": "ومن سيبحث عنها بالضبط؟",
+   "start": 287.043,
+   "end": 289.753
+  },
+  {
+   "n": 54,
+   "speaker": "Employée",
+   "en": "Le service des bagages d'Istanbul. Ils la mettront dans le prochain vol.",
+   "ar": "خدمة الحقائب في إسطنبول. سيضعونها في الرحلة القادمة.",
+   "start": 290.664,
+   "end": 295.773
+  },
+  {
+   "n": 55,
+   "speaker": "Omar",
+   "en": "Le prochain vol arrive à une heure du matin, non ?",
+   "ar": "الرحلة القادمة تصل في الواحدة صباحاً، أليس كذلك؟",
+   "start": 296.689,
+   "end": 300.0
+  },
+  {
+   "n": 56,
+   "speaker": "Employée",
+   "en": "À une heure quarante. Mais elle ne sortira pas avant sept heures.",
+   "ar": "في الواحدة وأربعين. لكنها لن تخرج قبل السابعة.",
+   "start": 300.904,
+   "end": 305.34
+  },
+  {
+   "n": 57,
+   "speaker": "Omar",
+   "en": "Alors je ne l'aurai pas cette nuit.",
+   "ar": "إذن لن أحصل عليها هذه الليلة.",
+   "start": 306.243,
+   "end": 309.175
+  },
+  {
+   "n": 58,
+   "speaker": "Employée",
+   "en": "Non. Je suis désolée. Remplissez la déclaration, et nous ferons le nécessaire.",
+   "ar": "لا. أنا آسفة. املأ الإقرار، وسنفعل ما يلزم.",
+   "start": 310.102,
+   "end": 315.9
+  },
+  {
+   "n": 59,
+   "speaker": "Omar",
+   "en": "Le nécessaire, ça veut dire quoi ? Un dédommagement ?",
+   "ar": "«ما يلزم»، ماذا يعني؟ تعويضاً؟",
+   "start": 316.803,
+   "end": 320.6
+  },
+  {
+   "n": 60,
+   "speaker": "Employée",
+   "en": "Si le bagage arrive en vingt-quatre heures, il n'y a pas de dédommagement.",
+   "ar": "إذا وصلت الحقيبة خلال أربع وعشرين ساعة، فلا تعويض.",
+   "start": 321.505,
+   "end": 326.74
+  },
+  {
+   "n": 61,
+   "speaker": "Omar",
+   "en": "Et si elle arrive abîmée ?",
+   "ar": "وإذا وصلت تالفة؟",
+   "start": 327.644,
+   "end": 329.6
+  },
+  {
+   "n": 62,
+   "speaker": "Employée",
+   "en": "Alors vous faites une réclamation avec des photos, et nous étudions le dossier.",
+   "ar": "إذن تقدّم شكوى مع صور، وندرس الملف.",
+   "start": 330.503,
+   "end": 335.909
+  },
+  {
+   "n": 63,
+   "speaker": "Omar",
+   "en": "Vous avez un stylo ? Le mien ne marche plus.",
+   "ar": "هل عندك قلم؟ قلمي لم يعد يعمل.",
+   "start": 336.802,
+   "end": 340.52
+  },
+  {
+   "n": 64,
+   "speaker": "Employée",
+   "en": "Voilà. Écrivez en lettres capitales, c'est plus lisible.",
+   "ar": "ها هو. اكتب بحروف كبيرة، إنها أوضح للقراءة.",
+   "start": 341.423,
+   "end": 345.86
+  },
+  {
+   "n": 65,
+   "speaker": "Omar",
+   "en": "D'accord. Et la case du numéro de vol, je la remplis aussi ?",
+   "ar": "حسناً. وخانة رقم الرحلة، هل أملؤها أيضاً؟",
+   "start": 346.763,
+   "end": 351.24
+  },
+  {
+   "n": 66,
+   "speaker": "Employée",
+   "en": "Oui, c'est important pour retrouver le bagage dans le système.",
+   "ar": "نعم، هذا مهم للعثور على الحقيبة في النظام.",
+   "start": 352.143,
+   "end": 356.281
+  },
+  {
+   "n": 67,
+   "speaker": "Douanier",
+   "en": "Bonjour monsieur. Vous avez quelque chose à déclarer ?",
+   "ar": "صباح الخير يا سيدي. هل عندك شيء تصرّح به؟",
+   "start": 357.207,
+   "end": 360.92
+  },
+  {
+   "n": 68,
+   "speaker": "Omar",
+   "en": "Non, rien. Ma valise est perdue, et j'ai seulement ce sac.",
+   "ar": "لا، لا شيء. حقيبتي مفقودة، ومعي هذه الحقيبة فقط.",
+   "start": 361.824,
+   "end": 366.86
+  },
+  {
+   "n": 69,
+   "speaker": "Douanier",
+   "en": "Vous avez un papier du bureau des bagages ?",
+   "ar": "هل عندك ورقة من مكتب الحقائب؟",
+   "start": 367.764,
+   "end": 370.724
+  },
+  {
+   "n": 70,
+   "speaker": "Omar",
+   "en": "Oui, le voilà. La compagnie me l'a donné il y a dix minutes.",
+   "ar": "نعم، ها هي. أعطتني إياها الشركة قبل عشر دقائق.",
+   "start": 371.624,
+   "end": 376.42
+  },
+  {
+   "n": 71,
+   "speaker": "Douanier",
+   "en": "C'est bon. Vous êtes resté longtemps à Istanbul ?",
+   "ar": "جيد. هل بقيت طويلاً في إسطنبول؟",
+   "start": 377.323,
+   "end": 380.88
+  },
+  {
+   "n": 72,
+   "speaker": "Omar",
+   "en": "Trois heures. J'ai attendu la correspondance dans le terminal.",
+   "ar": "ثلاث ساعات. انتظرت رحلة المواصلة في الصالة.",
+   "start": 381.785,
+   "end": 386.86
+  },
+  {
+   "n": 73,
+   "speaker": "Douanier",
+   "en": "Et vous avez acheté quelque chose là-bas ?",
+   "ar": "وهل اشتريت شيئاً هناك؟",
+   "start": 387.763,
+   "end": 390.28
+  },
+  {
+   "n": 74,
+   "speaker": "Omar",
+   "en": "Rien du tout. J'ai seulement bu un café et lu un livre.",
+   "ar": "لا شيء على الإطلاق. شربت قهوة فقط وقرأت كتاباً.",
+   "start": 391.183,
+   "end": 396.18
+  },
+  {
+   "n": 75,
+   "speaker": "Douanier",
+   "en": "Alors vous pouvez passer. Suivez la sortie à gauche.",
+   "ar": "إذن يمكنك المرور. اتبع المخرج على اليسار.",
+   "start": 397.084,
+   "end": 401.44
+  },
+  {
+   "n": 76,
+   "speaker": "Omar",
+   "en": "Merci. Et si ma valise arrive demain, je dois revenir ici ?",
+   "ar": "شكراً. وإذا وصلت حقيبتي غداً، هل يجب أن أعود إلى هنا؟",
+   "start": 402.345,
+   "end": 407.34
+  },
+  {
+   "n": 77,
+   "speaker": "Douanier",
+   "en": "Non. La compagnie vous l'envoie à votre adresse, elle me l'a dit.",
+   "ar": "لا. الشركة ترسلها إلى عنوانك، هكذا قالت لي.",
+   "start": 408.242,
+   "end": 413.08
+  },
+  {
+   "n": 78,
+   "speaker": "Omar",
+   "en": "Elle vous l'a dit ? C'est une bonne nouvelle.",
+   "ar": "قالت لك ذلك؟ هذا خبر جيد.",
+   "start": 413.985,
+   "end": 416.9
+  },
+  {
+   "n": 79,
+   "speaker": "Douanier",
+   "en": "Oui, ils m'ont expliqué le système la semaine dernière.",
+   "ar": "نعم، شرحوا لي النظام الأسبوع الماضي.",
+   "start": 417.81,
+   "end": 422.395
+  },
+  {
+   "n": 80,
+   "speaker": "Sara",
+   "en": "À trois heures du matin, Omar m'a téléphoné de l'aéroport.",
+   "ar": "في الثالثة صباحاً، هاتفني عمر من المطار.",
+   "start": 423.305,
+   "end": 428.26
+  },
+  {
+   "n": 81,
+   "speaker": "Omar",
+   "en": "Sara ? Je suis à l'aéroport, et ma valise est perdue.",
+   "ar": "سارة؟ أنا في المطار، وحقيبتي مفقودة.",
+   "start": 429.163,
+   "end": 433.513
+  },
+  {
+   "n": 82,
+   "speaker": "Sara",
+   "en": "Perdue ? Comment ça ? Tu as attendu sur le tapis ?",
+   "ar": "مفقودة؟ كيف؟ هل انتظرت على الحزام؟",
+   "start": 434.421,
+   "end": 439.1
+  },
+  {
+   "n": 83,
+   "speaker": "Omar",
+   "en": "J'ai attendu une demi-heure.",
+   "ar": "انتظرت نصف ساعة.",
+   "start": 440.002,
+   "end": 442.595
+  },
+  {
+   "n": 84,
+   "speaker": "Omar",
+   "en": "La compagnie a dit qu'elle est restée à Istanbul.",
+   "ar": "قالت الشركة إنها بقيت في إسطنبول.",
+   "start": 443.506,
+   "end": 447.021
+  },
+  {
+   "n": 85,
+   "speaker": "Sara",
+   "en": "Et tes médicaments ? Ils sont dans la valise ?",
+   "ar": "وأدويتك؟ هل هي في الحقيبة؟",
+   "start": 447.925,
+   "end": 450.84
+  },
+  {
+   "n": 86,
+   "speaker": "Omar",
+   "en": "Oui.",
+   "ar": "نعم.",
+   "start": 451.744,
+   "end": 452.496
+  },
+  {
+   "n": 87,
+   "speaker": "Omar",
+   "en": "Ils m'ont donné un nécessaire pour la nuit, mais pas les médicaments.",
+   "ar": "أعطوني مستلزمات لليلة، لكن ليس الأدوية.",
+   "start": 453.405,
+   "end": 458.12
+  },
+  {
+   "n": 88,
+   "speaker": "Sara",
+   "en": "Tu as besoin d'une ordonnance pour les racheter ?",
+   "ar": "هل تحتاج وصفة لتشتريها مرة أخرى؟",
+   "start": 459.024,
+   "end": 461.98
+  },
+  {
+   "n": 89,
+   "speaker": "Omar",
+   "en": "Je ne sais pas. La pharmacie de l'aéroport est fermée à cette heure.",
+   "ar": "لا أعرف. صيدلية المطار مغلقة في هذه الساعة.",
+   "start": 462.882,
+   "end": 466.955
+  },
+  {
+   "n": 90,
+   "speaker": "Sara",
+   "en": "Rentre à la maison, et demain matin on va à la pharmacie ensemble.",
+   "ar": "عد إلى البيت، وصباح غد نذهب إلى الصيدلية معاً.",
+   "start": 467.866,
+   "end": 472.413
+  },
+  {
+   "n": 91,
+   "speaker": "Omar",
+   "en": "D'accord. Je prends un taxi dans dix minutes.",
+   "ar": "حسناً. سآخذ تاكسي بعد عشر دقائق.",
+   "start": 473.323,
+   "end": 476.76
+  },
+  {
+   "n": 92,
+   "speaker": "Sara",
+   "en": "Tu as le papier de la compagnie ? Garde-le, ils te le demanderont.",
+   "ar": "هل معك ورقة الشركة؟ احتفظ بها، سيطلبونها منك.",
+   "start": 477.662,
+   "end": 482.54
+  },
+  {
+   "n": 93,
+   "speaker": "Omar",
+   "en": "Je l'ai dans ma poche. Elle m'a dit de le garder, et je l'ai fait.",
+   "ar": "إنها في جيبي. قالت لي أن أحتفظ بها، وقد فعلت.",
+   "start": 483.444,
+   "end": 487.72
+  },
+  {
+   "n": 94,
+   "speaker": "Sara",
+   "en": "Bien. Et le numéro de réclamation, tu l'as noté ?",
+   "ar": "جيد. ورقم الشكوى، هل سجّلته؟",
+   "start": 488.624,
+   "end": 492.452
+  },
+  {
+   "n": 95,
+   "speaker": "Omar",
+   "en": "Oui, il est écrit sur le papier. Je te le montrerai demain.",
+   "ar": "نعم، إنه مكتوب على الورقة. سأريك إياه غداً.",
+   "start": 493.364,
+   "end": 497.766
+  },
+  {
+   "n": 96,
+   "speaker": "Douanier",
+   "en": "Vous avez d'autres bagages en soute ?",
+   "ar": "هل عندك حقائب أخرى في الشحن؟",
+   "start": 498.664,
+   "end": 501.14
+  },
+  {
+   "n": 97,
+   "speaker": "Omar",
+   "en": "Non, une seule valise. C'est pour ça que je l'attendais.",
+   "ar": "لا، حقيبة واحدة. لهذا كنت أنتظرها.",
+   "start": 502.043,
+   "end": 506.2
+  },
+  {
+   "n": 98,
+   "speaker": "Douanier",
+   "en": "Et vous avez de l'argent liquide ?",
+   "ar": "وهل معك نقود؟",
+   "start": 507.102,
+   "end": 509.34
+  },
+  {
+   "n": 99,
+   "speaker": "Omar",
+   "en": "Un peu, pour le taxi. Je peux vous le montrer.",
+   "ar": "قليلاً، للتاكسي. أستطيع أن أريك إياها.",
+   "start": 510.241,
+   "end": 513.84
+  },
+  {
+   "n": 100,
+   "speaker": "Douanier",
+   "en": "Ce n'est pas nécessaire. Vous avez une adresse au Caire ?",
+   "ar": "لا ضرورة. هل عندك عنوان في القاهرة؟",
+   "start": 514.743,
+   "end": 518.3
+  },
+  {
+   "n": 101,
+   "speaker": "Omar",
+   "en": "Oui, elle est écrite sur la déclaration, avec mon numéro.",
+   "ar": "نعم، إنه مكتوب في الإقرار، مع رقمي.",
+   "start": 519.204,
+   "end": 523.24
+  },
+  {
+   "n": 102,
+   "speaker": "Douanier",
+   "en": "C'est bon, vous pouvez passer. Bonne nuit.",
+   "ar": "جيد، يمكنك المرور. ليلة سعيدة.",
+   "start": 524.145,
+   "end": 526.82
+  },
+  {
+   "n": 103,
+   "speaker": "Omar",
+   "en": "Merci. Et le bureau des bagages reste ouvert toute la nuit ?",
+   "ar": "شكراً. وهل مكتب الحقائب مفتوح طوال الليل؟",
+   "start": 527.724,
+   "end": 532.36
+  },
+  {
+   "n": 104,
+   "speaker": "Douanier",
+   "en": "Oui, jusqu'à six heures du matin. Après, il faut appeler.",
+   "ar": "نعم، حتى السادسة صباحاً. بعدها يجب أن تتّصل.",
+   "start": 533.264,
+   "end": 537.66
+  },
+  {
+   "n": 105,
+   "speaker": "Sara",
+   "en": "Le lendemain matin, nous sommes allés à la pharmacie à neuf heures.",
+   "ar": "في صباح اليوم التالي، ذهبنا إلى الصيدلية في التاسعة.",
+   "start": 538.563,
+   "end": 543.673
+  },
+  {
+   "n": 106,
+   "speaker": "Sara",
+   "en": "Omar avait son ordonnance en photo sur son téléphone.",
+   "ar": "كانت وصفة عمر صورةً على هاتفه.",
+   "start": 544.584,
+   "end": 549.3
+  },
+  {
+   "n": 107,
+   "speaker": "Omar",
+   "en": "Bonjour. J'ai besoin de ces médicaments, mais j'ai seulement la photo.",
+   "ar": "صباح الخير. أحتاج هذه الأدوية، لكن عندي الصورة فقط.",
+   "start": 550.202,
+   "end": 555.556
+  },
+  {
+   "n": 108,
+   "speaker": "Sara",
+   "en": "Il a perdu sa valise à l'aéroport, et les médicaments étaient dedans.",
+   "ar": "فقد حقيبته في المطار، وكانت الأدوية فيها.",
+   "start": 556.463,
+   "end": 561.215
+  },
+  {
+   "n": 109,
+   "speaker": "Omar",
+   "en": "La compagnie a dit qu'elle arriverait aujourd'hui avant midi.",
+   "ar": "قالت الشركة إنها ستصل اليوم قبل الظهر.",
+   "start": 562.125,
+   "end": 566.716
+  },
+  {
+   "n": 110,
+   "speaker": "Sara",
+   "en": "En attendant, il a besoin de cinq jours de traitement.",
+   "ar": "وفي أثناء ذلك، يحتاج خمسة أيام من العلاج.",
+   "start": 567.629,
+   "end": 571.295
+  },
+  {
+   "n": 111,
+   "speaker": "Omar",
+   "en": "Le pharmacien m'a donné les médicaments, et il m'a expliqué la dose.",
+   "ar": "أعطاني الصيدلي الأدوية، وشرح لي الجرعة.",
+   "start": 572.204,
+   "end": 577.61
+  },
+  {
+   "n": 112,
+   "speaker": "Sara",
+   "en": "À dix heures, Omar a appelé la compagnie, et il a parlé à une employée.",
+   "ar": "في العاشرة، اتّصل عمر بالشركة، وتحدّث مع موظفة.",
+   "start": 578.51,
+   "end": 583.74
+  },
+  {
+   "n": 113,
+   "speaker": "Omar",
+   "en": "Bonjour.",
+   "ar": "صباح الخير.",
+   "start": 584.639,
+   "end": 585.716
+  },
+  {
+   "n": 114,
+   "speaker": "Omar",
+   "en": "J'ai fait une réclamation hier soir, et je voudrais savoir où est ma valise.",
+   "ar": "قدّمت شكوى مساء أمس، وأريد أن أعرف أين حقيبتي.",
+   "start": 586.622,
+   "end": 591.896
+  },
+  {
+   "n": 115,
+   "speaker": "Employée",
+   "en": "Votre numéro de réclamation, s'il vous plaît.",
+   "ar": "رقم شكواك، من فضلك.",
+   "start": 592.802,
+   "end": 596.2
+  },
+  {
+   "n": 116,
+   "speaker": "Omar",
+   "en": "C'est le quatre-vingt-douze mille six cents. Je vous le lis lentement.",
+   "ar": "إنه اثنان وتسعون ألفاً وستمئة. سأقرأه لك ببطء.",
+   "start": 597.103,
+   "end": 602.62
+  },
+  {
+   "n": 117,
+   "speaker": "Employée",
+   "en": "Merci.",
+   "ar": "شكراً.",
+   "start": 603.527,
+   "end": 604.56
+  },
+  {
+   "n": 118,
+   "speaker": "Employée",
+   "en": "Le système dit que le bagage est arrivé au Caire ce matin à sept heures.",
+   "ar": "يقول النظام إن الحقيبة وصلت إلى القاهرة هذا الصباح في السابعة.",
+   "start": 605.47,
+   "end": 610.735
+  },
+  {
+   "n": 119,
+   "speaker": "Omar",
+   "en": "Elle est arrivée ? Quand est-ce que je peux l'avoir ?",
+   "ar": "وصلت؟ متى أستطيع الحصول عليها؟",
+   "start": 611.641,
+   "end": 615.2
+  },
+  {
+   "n": 120,
+   "speaker": "Employée",
+   "en": "Aujourd'hui entre deux et six heures. Le livreur vous appellera avant.",
+   "ar": "اليوم بين الثانية والسادسة. سيتّصل بك الموصّل قبل ذلك.",
+   "start": 616.103,
+   "end": 621.736
+  },
+  {
+   "n": 121,
+   "speaker": "Omar",
+   "en": "Et il me la donne à la maison, ou je dois venir à l'aéroport ?",
+   "ar": "وهل يعطيني إياها في البيت، أم يجب أن آتي إلى المطار؟",
+   "start": 622.644,
+   "end": 627.236
+  },
+  {
+   "n": 122,
+   "speaker": "Employée",
+   "en": "À la maison. C'est écrit dans la déclaration que vous avez remplie.",
+   "ar": "في البيت. هذا مكتوب في الإقرار الذي ملأته.",
+   "start": 628.149,
+   "end": 632.576
+  },
+  {
+   "n": 123,
+   "speaker": "Omar",
+   "en": "D'accord. Et si je ne suis pas là ?",
+   "ar": "حسناً. وإذا لم أكن موجوداً؟",
+   "start": 633.48,
+   "end": 636.36
+  },
+  {
+   "n": 124,
+   "speaker": "Employée",
+   "en": "Il laissera un papier, et vous pourrez appeler pour un autre rendez-vous.",
+   "ar": "سيترك ورقة، ويمكنك الاتّصال لموعد آخر.",
+   "start": 637.27,
+   "end": 642.06
+  },
+  {
+   "n": 125,
+   "speaker": "Omar",
+   "en": "Merci. Vous me l'avez bien expliqué, c'est clair maintenant.",
+   "ar": "شكراً. شرحتِ لي جيداً، الأمر واضح الآن.",
+   "start": 642.96,
+   "end": 647.518
+  },
+  {
+   "n": 126,
+   "speaker": "Sara",
+   "en": "À quatre heures, le téléphone d'Omar a sonné.",
+   "ar": "في الرابعة، رنّ هاتف عمر.",
+   "start": 648.424,
+   "end": 652.281
+  },
+  {
+   "n": 127,
+   "speaker": "Omar",
+   "en": "Allô ? Oui, c'est moi. Vous êtes devant l'immeuble ? Je descends tout de suite.",
+   "ar": "ألو؟ نعم، أنا. هل أنتم أمام المبنى؟ سأنزل الآن.",
+   "start": 653.203,
+   "end": 659.14
+  },
+  {
+   "n": 128,
+   "speaker": "Sara",
+   "en": "Il est descendu avec le papier de la compagnie, et il a signé.",
+   "ar": "نزل ومعه ورقة الشركة، ووقّع.",
+   "start": 660.065,
+   "end": 664.612
+  },
+  {
+   "n": 129,
+   "speaker": "Omar",
+   "en": "La valise est là. Elle est un peu abîmée, mais tout est dedans.",
+   "ar": "الحقيبة هنا. إنها تالفة قليلاً، لكن كل شيء فيها.",
+   "start": 665.524,
+   "end": 670.642
+  },
+  {
+   "n": 130,
+   "speaker": "Sara",
+   "en": "Vérifie les médicaments, et regarde si rien ne manque.",
+   "ar": "تحقّق من الأدوية، وانظر إن كان ينقص شيء.",
+   "start": 671.541,
+   "end": 675.98
+  },
+  {
+   "n": 131,
+   "speaker": "Omar",
+   "en": "Les médicaments sont là. Et mes affaires aussi, tout est là.",
+   "ar": "الأدوية هنا. وثيابي أيضاً، كل شيء هنا.",
+   "start": 676.884,
+   "end": 681.964
+  },
+  {
+   "n": 132,
+   "speaker": "Sara",
+   "en": "Alors c'est fini. Tu as récupéré ta valise en deux jours.",
+   "ar": "إذن انتهى الأمر. استعدت حقيبتك في يومين.",
+   "start": 682.864,
+   "end": 686.853
+  },
+  {
+   "n": 133,
+   "speaker": "Omar",
+   "en": "La compagnie m'a dit qu'ils la retrouveraient en vingt-quatre heures, et c'était vrai.",
+   "ar": "قالت لي الشركة إنهم سيجدونها خلال أربع وعشرين ساعة، وكان ذلك صحيحاً.",
+   "start": 687.763,
+   "end": 693.4
+  },
+  {
+   "n": 134,
+   "speaker": "Sara",
+   "en": "À la pharmacie, le pharmacien a regardé l'ordonnance sur l'écran.",
+   "ar": "في الصيدلية، نظر الصيدلي إلى الوصفة على الشاشة.",
+   "start": 694.311,
+   "end": 699.456
+  },
+  {
+   "n": 135,
+   "speaker": "Sara",
+   "en": "Il nous a dit qu'il pouvait donner trois jours, pas cinq.",
+   "ar": "قال لنا إنه يستطيع أن يعطي ثلاثة أيام، لا خمسة.",
+   "start": 700.363,
+   "end": 704.576
+  },
+  {
+   "n": 136,
+   "speaker": "Omar",
+   "en": "Trois jours, c'est assez pour attendre la valise ?",
+   "ar": "ثلاثة أيام تكفي لانتظار الحقيبة؟",
+   "start": 705.502,
+   "end": 709.3
+  },
+  {
+   "n": 137,
+   "speaker": "Sara",
+   "en": "Il a dit que oui, si la valise arrive avant midi.",
+   "ar": "قال نعم، إذا وصلت الحقيبة قبل الظهر.",
+   "start": 710.203,
+   "end": 714.48
+  },
+  {
+   "n": 138,
+   "speaker": "Omar",
+   "en": "Et il me l'a donné sans ordonnance papier ?",
+   "ar": "وأعطاني إياها دون وصفة ورقية؟",
+   "start": 715.385,
+   "end": 718.7
+  },
+  {
+   "n": 139,
+   "speaker": "Sara",
+   "en": "Il te l'a donné parce que la photo était claire, et il a noté le numéro.",
+   "ar": "أعطاك إياها لأن الصورة كانت واضحة، وسجّل الرقم.",
+   "start": 719.603,
+   "end": 724.12
+  },
+  {
+   "n": 140,
+   "speaker": "Omar",
+   "en": "C'est bon à savoir pour la prochaine fois.",
+   "ar": "هذا جيد أن نعرفه في المرة القادمة.",
+   "start": 725.025,
+   "end": 727.58
+  },
+  {
+   "n": 141,
+   "speaker": "Sara",
+   "en": "Le soir, Omar est passé chez moi avec la valise, pour me montrer.",
+   "ar": "في المساء، مرّ عمر عندي بالحقيبة ليريني إياها.",
+   "start": 728.483,
+   "end": 733.48
+  },
+  {
+   "n": 142,
+   "speaker": "Omar",
+   "en": "Regarde, elle est abîmée ici, sur le côté. Je vais faire une réclamation.",
+   "ar": "انظر، إنها تالفة هنا، على الجانب. سأقدّم شكوى.",
+   "start": 734.384,
+   "end": 740.38
+  },
+  {
+   "n": 143,
+   "speaker": "Sara",
+   "en": "Tu as pris des photos ? Il en faut toujours pour l'assurance.",
+   "ar": "هل أخذت صوراً؟ يجب دائماً للتأمين.",
+   "start": 741.283,
+   "end": 745.2
+  },
+  {
+   "n": 144,
+   "speaker": "Omar",
+   "en": "J'en ai pris quatre avec mon téléphone, et je les ai envoyées ce matin.",
+   "ar": "أخذت أربعاً بهاتفي، وأرسلتها هذا الصباح.",
+   "start": 746.103,
+   "end": 750.66
+  },
+  {
+   "n": 145,
+   "speaker": "Sara",
+   "en": "Et la compagnie, elle t'a répondu ?",
+   "ar": "والشركة، هل ردّت عليك؟",
+   "start": 751.569,
+   "end": 754.32
+  },
+  {
+   "n": 146,
+   "speaker": "Omar",
+   "en": "Elle m'a écrit un message, et elle m'a proposé cinquante euros.",
+   "ar": "كتبت لي رسالة، وعرضت خمسين يورو.",
+   "start": 755.227,
+   "end": 759.622
+  },
+  {
+   "n": 147,
+   "speaker": "Sara",
+   "en": "Cinquante euros pour une valise abîmée, ce n'est pas beaucoup.",
+   "ar": "خمسون يورو لحقيبة تالفة، هذا ليس كثيراً.",
+   "start": 760.523,
+   "end": 765.272
+  },
+  {
+   "n": 148,
+   "speaker": "Omar",
+   "en": "C'est ce que je pense aussi. Je vais demander plus, avec les photos.",
+   "ar": "هذا ما أظنّه أيضاً. سأطلب أكثر، مع الصور.",
+   "start": 766.184,
+   "end": 770.502
+  },
+  {
+   "n": 149,
+   "speaker": "Sara",
+   "en": "Fais-le par écrit, et garde une copie de tout.",
+   "ar": "افعل ذلك كتابةً، واحتفظ بنسخة من كل شيء.",
+   "start": 771.404,
+   "end": 774.775
+  },
+  {
+   "n": 150,
+   "speaker": "Omar",
+   "en": "Je vais tout mettre dans un dossier, comme tu m'as dit.",
+   "ar": "سأضع كل شيء في ملف، كما قلتِ لي.",
+   "start": 775.704,
+   "end": 779.1
+  },
+  {
+   "n": 151,
+   "speaker": "Sara",
+   "en": "Et la prochaine fois, mets les médicaments dans ton sac à main.",
+   "ar": "وفي المرة القادمة، ضع الأدوية في حقيبتك اليدوية.",
+   "start": 780.002,
+   "end": 783.68
+  },
+  {
+   "n": 152,
+   "speaker": "Omar",
+   "en": "C'est la leçon de ce voyage. Les médicaments voyagent avec moi.",
+   "ar": "هذا درس هذه الرحلة. الأدوية تسافر معي.",
+   "start": 784.583,
+   "end": 790.14
+  },
+  {
+   "n": 153,
+   "speaker": "Sara",
+   "en": "Tu as appelé ta mère pour lui raconter ?",
+   "ar": "هل اتّصلت بأمك لتحكي لها؟",
+   "start": 791.044,
+   "end": 793.595
+  },
+  {
+   "n": 154,
+   "speaker": "Omar",
+   "en": "Oui, et elle m'a dit que j'aurais dû prendre un vol direct.",
+   "ar": "نعم، وقالت لي إنه كان عليّ أن آخذ رحلة مباشرة.",
+   "start": 794.502,
+   "end": 799.02
+  },
+  {
+   "n": 155,
+   "speaker": "Sara",
+   "en": "Les mères disent toujours ça après.",
+   "ar": "الأمهات يقلن ذلك دائماً بعد ذلك.",
+   "start": 799.924,
+   "end": 802.8
+  },
+  {
+   "n": 156,
+   "speaker": "Omar",
+   "en": "Elle avait raison, mais le vol direct était deux fois plus cher.",
+   "ar": "كانت محقّة، لكن الرحلة المباشرة كانت أغلى مرتين.",
+   "start": 803.703,
+   "end": 808.495
+  },
+  {
+   "n": 157,
+   "speaker": "Sara",
+   "en": "Alors tu as choisi le prix, et la valise a choisi de rester à Istanbul.",
+   "ar": "إذن اخترت السعر، واختارت الحقيبة أن تبقى في إسطنبول.",
+   "start": 809.405,
+   "end": 816.235
+  },
+  {
+   "n": 158,
+   "speaker": "Omar",
+   "en": "Exactement. La prochaine fois, je vais comparer les deux avant d'acheter.",
+   "ar": "بالضبط. في المرة القادمة سأقارن الاثنين قبل الشراء.",
+   "start": 817.15,
+   "end": 821.98
+  },
+  {
+   "n": 159,
+   "speaker": "Sara",
+   "en": "Et tu as encore le nécessaire de la compagnie ?",
+   "ar": "وهل ما زال معك مستلزمات الشركة؟",
+   "start": 822.883,
+   "end": 825.915
+  },
+  {
+   "n": 160,
+   "speaker": "Omar",
+   "en": "Oui, je le garde dans la voiture, il est pratique pour les voyages courts.",
+   "ar": "نعم، أحفظها في السيارة، إنها عملية للرحلات القصيرة.",
+   "start": 826.824,
+   "end": 831.34
+  },
+  {
+   "n": 161,
+   "speaker": "Sara",
+   "en": "C'est une bonne fin, quand même. Une valise perdue, et une leçon apprise.",
+   "ar": "نهاية جيدة رغم ذلك. حقيبة مفقودة، ودرس تعلّمناه.",
+   "start": 832.242,
+   "end": 837.875
+  },
+  {
+   "n": 162,
+   "speaker": "Omar",
+   "en": "Et deux jours sans mes affaires. Je ne veux plus recommencer.",
+   "ar": "ويومان بلا ثيابي. لا أريد أن أكرّر ذلك.",
+   "start": 838.782,
+   "end": 842.98
+  },
+  {
+   "n": 163,
+   "speaker": "Sara",
+   "en": "Le livreur est arrivé à quatre heures et quart, avec la valise.",
+   "ar": "وصل الموصّل في الرابعة والربع، ومعه الحقيبة.",
+   "start": 843.885,
+   "end": 848.598
+  },
+  {
+   "n": 164,
+   "speaker": "Omar",
+   "en": "Il m'a demandé une signature, et il m'a donné un papier.",
+   "ar": "طلب مني توقيعاً، وأعطاني ورقة.",
+   "start": 849.505,
+   "end": 854.54
+  },
+  {
+   "n": 165,
+   "speaker": "Sara",
+   "en": "Tu as vérifié le contenu devant lui ?",
+   "ar": "هل تحقّقت من المحتوى أمامه؟",
+   "start": 855.444,
+   "end": 858.44
+  },
+  {
+   "n": 166,
+   "speaker": "Omar",
+   "en": "Oui, j'ai ouvert la valise devant lui, comme il faut faire.",
+   "ar": "نعم، فتحت الحقيبة أمامه، كما يجب أن نفعل.",
+   "start": 859.341,
+   "end": 863.826
+  },
+  {
+   "n": 167,
+   "speaker": "Sara",
+   "en": "Et il a noté que la valise était abîmée ?",
+   "ar": "وهل كتب أن الحقيبة تالفة؟",
+   "start": 864.723,
+   "end": 867.4
+  },
+  {
+   "n": 168,
+   "speaker": "Omar",
+   "en": "Il l'a écrit sur le papier, et il m'a dit de l'envoyer à la compagnie.",
+   "ar": "كتب ذلك على الورقة، وقال لي أن أرسلها إلى الشركة.",
+   "start": 868.303,
+   "end": 873.94
+  },
+  {
+   "n": 169,
+   "speaker": "Sara",
+   "en": "Alors tu as tout ce qu'il faut pour la réclamation.",
+   "ar": "إذن عندك كل ما تحتاجه للشكوى.",
+   "start": 874.843,
+   "end": 878.032
+  },
+  {
+   "n": 170,
+   "speaker": "Omar",
+   "en": "J'ai les photos, le papier du livreur, et le numéro de réclamation.",
+   "ar": "عندي الصور، وورقة الموصّل، ورقم الشكوى.",
+   "start": 878.943,
+   "end": 884.34
+  },
+  {
+   "n": 171,
+   "speaker": "Sara",
+   "en": "Envoie-leur tout aujourd'hui, et demande une réponse par écrit.",
+   "ar": "أرسل لهم كل شيء اليوم، واطلب رداً مكتوباً.",
+   "start": 885.244,
+   "end": 889.796
+  },
+  {
+   "n": 172,
+   "speaker": "Omar",
+   "en": "Je vais le faire ce soir, avant de dormir.",
+   "ar": "سأفعل ذلك هذه الليلة، قبل النوم.",
+   "start": 890.703,
+   "end": 894.26
+  },
+  {
+   "n": 173,
+   "speaker": "Sara",
+   "en": "J'attends ma valise depuis une demi-heure.",
+   "ar": "أنتظر حقيبتي منذ نصف ساعة.",
+   "start": 895.165,
+   "end": 898.0
+  },
+  {
+   "n": 174,
+   "speaker": "Sara",
+   "en": "Elle est restée à Istanbul.",
+   "ar": "بقيت في إسطنبول.",
+   "start": 898.902,
+   "end": 901.379
+  },
+  {
+   "n": 175,
+   "speaker": "Sara",
+   "en": "Le système dit qu'elle est arrivée ce matin.",
+   "ar": "يقول النظام إنها وصلت هذا الصباح.",
+   "start": 902.286,
+   "end": 905.36
+  },
+  {
+   "n": 176,
+   "speaker": "Sara",
+   "en": "La compagnie a dit qu'elle arriverait avant midi.",
+   "ar": "قالت الشركة إنها ستصل قبل الظهر.",
+   "start": 906.262,
+   "end": 909.612
+  },
+  {
+   "n": 177,
+   "speaker": "Sara",
+   "en": "Il m'a dit de garder le papier.",
+   "ar": "قال لي أن أحتفظ بالورقة.",
+   "start": 910.525,
+   "end": 913.44
+  },
+  {
+   "n": 178,
+   "speaker": "Sara",
+   "en": "Je vous le montre maintenant.",
+   "ar": "سأريك إياها الآن.",
+   "start": 914.351,
+   "end": 916.292
+  },
+  {
+   "n": 179,
+   "speaker": "Sara",
+   "en": "Ils me l'ont donné hier soir.",
+   "ar": "أعطوني إياها مساء أمس.",
+   "start": 917.204,
+   "end": 919.72
+  },
+  {
+   "n": 180,
+   "speaker": "Sara",
+   "en": "Je te le montrerai demain.",
+   "ar": "سأريك إياها غداً.",
+   "start": 920.623,
+   "end": 922.9
+  },
+  {
+   "n": 181,
+   "speaker": "Sara",
+   "en": "Elle me l'a expliqué clairement.",
+   "ar": "شرحت لي ذلك بوضوح.",
+   "start": 923.805,
+   "end": 926.64
+  },
+  {
+   "n": 182,
+   "speaker": "Sara",
+   "en": "J'ai récupéré ma valise en deux jours.",
+   "ar": "استعدت حقيبتي في يومين.",
+   "start": 927.544,
+   "end": 930.46
+  },
+  {
+   "n": 183,
+   "speaker": "Sara",
+   "en": "Aujourd'hui, vous avez dit depuis quand une chose dure, et rapporté ce que les gens disent.",
+   "ar": "اليوم قلتم منذ متى يستمرّ الشيء، ونقلتم ما يقوله الناس.",
+   "start": 931.364,
+   "end": 937.273
+  },
+  {
+   "n": 184,
+   "speaker": "Sara",
+   "en": "Dans le prochain épisode, il y a un désaccord au travail, et une date limite.",
+   "ar": "في الحلقة القادمة، هناك خلاف في العمل، وموعد نهائي.",
+   "start": 938.182,
+   "end": 944.255
+  },
+  {
+   "n": 185,
+   "speaker": "Sara",
+   "en": "Ce podcast fait partie de votre voyage en français avec vos vidéos quotidiennes.",
+   "ar": "هذا البودكاست جزء من رحلتكم في تعلّم الفرنسية مع فيديوهاتكم اليومية.",
+   "start": 945.168,
+   "end": 950.717
+  },
+  {
+   "n": 186,
+   "speaker": "Sara",
+   "en": "Regardez votre vidéo chaque jour, enregistrez vos phrases et écoutez le podcast.",
+   "ar": "شاهدوا فيديوكم كل يوم، واحفظوا جملكم، واستمعوا إلى البودكاست.",
+   "start": 951.622,
+   "end": 959.06
+  },
+  {
+   "n": 187,
+   "speaker": "Sara",
+   "en": "Petit à petit, jour après jour, vous allez parler français.",
+   "ar": "شيئاً فشيئاً، ويوماً بعد يوم، ستتحدثون الفرنسية.",
+   "start": 959.965,
+   "end": 965.04
+  },
+  {
+   "n": 188,
+   "speaker": "Sara",
+   "en": "Merci d'avoir écouté Français Facile, niveau A2.",
+   "ar": "شكراً لاستماعكم إلى «فرنسي فاسيل»، المستوى المبتدئ الثاني.",
+   "start": 965.944,
+   "end": 970.46
+  },
+  {
+   "n": 189,
+   "speaker": "Sara",
+   "en": "Continuez à pratiquer, continuez à sourire, et à très bientôt.",
+   "ar": "واصلوا التدريب، وواصلوا الابتسام، وإلى لقاء قريب.",
+   "start": 971.365,
+   "end": 976.84
+  },
+  {
+   "n": 190,
+   "speaker": "Sara",
+   "en": "Une dernière fois, notre devise : écouter, répéter, mémoriser.",
+   "ar": "مرة أخيرة، شعارنا: استمعوا، كرّروا، احفظوا.",
+   "start": 977.746,
+   "end": 983.975
+  },
+  {
+   "n": 191,
+   "speaker": "Sara",
+   "en": "Écouter. Répéter. Mémoriser.",
+   "ar": "استمعوا. كرّروا. احفظوا.",
+   "start": 984.883,
+   "end": 989.52
+  },
+  {
+   "n": 192,
+   "speaker": "Sara",
+   "en": "À la prochaine sur Français Facile.",
+   "ar": "إلى الحلقة القادمة على «فرنسي فاسيل».",
+   "start": 990.424,
+   "end": 992.98
+  }
+ ],
+ "lineAudio": {
+  "base": "https://raw.githubusercontent.com/ahmedelzeaky85/french-podcasts-a2/main/ep07/lines/",
+  "ext": "mp3",
+  "count": 192,
+  "ver": "44c394e7",
+  "prefix": "fr-a2-ep07",
+  "bytes": 6696192
+ }
+}

@@ -1,0 +1,1691 @@
+{
+ "id": "fr-a2-ep16",
+ "kind": "podcast",
+ "level": "A2",
+ "order": 16,
+ "titleEn": "Le métier que je veux vraiment",
+ "titleAr": "الشغل اللي أنا عايزه بجد",
+ "productionStatus": "ready",
+ "voiceRevision": "fr-aoede-charon-1",
+ "producerReleaseHold": false,
+ "releaseStatus": "preview_ready",
+ "holdReasons": [],
+ "durationSeconds": 1117.12,
+ "renditions": [],
+ "missing": [
+  "quizzes"
+ ],
+ "sentences": [],
+ "quiz": [],
+ "quizAvailable": false,
+ "arVtt": null,
+ "mediaNeedsReverify": false,
+ "contentMissing": false,
+ "format": "solo",
+ "transcript": [
+  {
+   "n": 1,
+   "speaker": "Omar",
+   "en": "Bonjour et bienvenue dans Français Facile, le podcast pour apprendre le français pas à pas.",
+   "ar": "أهلاً بكم في «فرنسي فاسيل»، البودكاست لتعلّم الفرنسية خطوة بخطوة.",
+   "start": 0.0,
+   "end": 7.48
+  },
+  {
+   "n": 2,
+   "speaker": "Omar",
+   "en": "C'est le niveau A2, épisode seize.",
+   "ar": "هذا المستوى المبتدئ الثاني، الحلقة السادسة عشرة.",
+   "start": 8.38,
+   "end": 12.02
+  },
+  {
+   "n": 3,
+   "speaker": "Omar",
+   "en": "Aujourd'hui, je suis seul avec vous, et je vais parler de mon travail.",
+   "ar": "اليوم أنا وحدي معكم، وسأتحدّث عن عملي.",
+   "start": 12.92,
+   "end": 18.04
+  },
+  {
+   "n": 4,
+   "speaker": "Omar",
+   "en": "Plus exactement, je vais parler du métier que je veux vraiment faire.",
+   "ar": "وبدقة أكثر، سأتحدّث عن المهنة التي أريدها حقاً.",
+   "start": 18.94,
+   "end": 24.06
+  },
+  {
+   "n": 5,
+   "speaker": "Omar",
+   "en": "Dans cet épisode, nous allons beaucoup utiliser le conditionnel.",
+   "ar": "في هذه الحلقة، سنستخدم صيغة الشرط كثيراً.",
+   "start": 24.96,
+   "end": 29.52
+  },
+  {
+   "n": 6,
+   "speaker": "Omar",
+   "en": "Le conditionnel, c'est pour être poli, et pour parler d'une possibilité.",
+   "ar": "صيغة الشرط تُستخدم للتأدّب، وللتحدّث عن احتمال.",
+   "start": 30.42,
+   "end": 36.02
+  },
+  {
+   "n": 7,
+   "speaker": "Omar",
+   "en": "Nous allons entendre : je voudrais, ce serait, je pourrais, il faudrait.",
+   "ar": "سنستمع إلى: «je voudrais» و«ce serait» و«je pourrais» و«il faudrait».",
+   "start": 36.92,
+   "end": 44.24
+  },
+  {
+   "n": 8,
+   "speaker": "Omar",
+   "en": "Nous allons aussi utiliser il faut que avec le subjonctif.",
+   "ar": "وسنستخدم أيضاً «il faut que» مع صيغة النصب.",
+   "start": 45.14,
+   "end": 50.86
+  },
+  {
+   "n": 9,
+   "speaker": "Omar",
+   "en": "Par exemple : il faut que je fasse une formation.",
+   "ar": "مثلاً: يجب أن أخضع لتدريب.",
+   "start": 51.76,
+   "end": 55.4
+  },
+  {
+   "n": 10,
+   "speaker": "Omar",
+   "en": "Je vais être honnête avec vous, et je vais parler des risques aussi.",
+   "ar": "سأكون صريحاً معكم، وسأتحدّث عن المخاطر أيضاً.",
+   "start": 56.3,
+   "end": 60.9
+  },
+  {
+   "n": 11,
+   "speaker": "Omar",
+   "en": "Un rêve sans plan, ce n'est pas un projet, c'est une image.",
+   "ar": "حلم بلا خطة ليس مشروعاً، بل صورة.",
+   "start": 61.8,
+   "end": 66.64
+  },
+  {
+   "n": 12,
+   "speaker": "Omar",
+   "en": "Alors commençons par mon travail d'aujourd'hui, pour comprendre.",
+   "ar": "فلنبدأ بعملي اليوم، لنفهم.",
+   "start": 67.54,
+   "end": 71.34
+  },
+  {
+   "n": 13,
+   "speaker": "Omar",
+   "en": "Je travaille dans une société de transport, depuis cinq ans maintenant.",
+   "ar": "أعمل في شركة نقل، منذ خمس سنوات الآن.",
+   "start": 72.24,
+   "end": 77.16
+  },
+  {
+   "n": 14,
+   "speaker": "Omar",
+   "en": "Je m'occupe des livraisons, des clients et des problèmes de dernière minute.",
+   "ar": "أتولّى التسليمات، والعملاء، ومشاكل اللحظة الأخيرة.",
+   "start": 78.06,
+   "end": 83.46
+  },
+  {
+   "n": 15,
+   "speaker": "Omar",
+   "en": "Le matin, je vérifie les camions, et je parle avec les chauffeurs.",
+   "ar": "في الصباح، أتفقّد الشاحنات، وأتحدّث مع السائقين.",
+   "start": 84.36,
+   "end": 90.08
+  },
+  {
+   "n": 16,
+   "speaker": "Omar",
+   "en": "L'après-midi, je réponds aux clients, et je règle les retards.",
+   "ar": "بعد الظهر، أردّ على العملاء، وأحلّ التأخيرات.",
+   "start": 90.98,
+   "end": 95.86
+  },
+  {
+   "n": 17,
+   "speaker": "Omar",
+   "en": "Ce n'est pas un mauvais travail, et je ne veux pas être injuste.",
+   "ar": "ليس عملاً سيئاً، ولا أريد أن أكون غير منصف.",
+   "start": 96.76,
+   "end": 100.76
+  },
+  {
+   "n": 18,
+   "speaker": "Omar",
+   "en": "Le salaire est correct, et les collègues sont gentils avec moi.",
+   "ar": "الراتب معقول، والزملاء لطفاء معي.",
+   "start": 101.66,
+   "end": 106.74
+  },
+  {
+   "n": 19,
+   "speaker": "Omar",
+   "en": "Mais depuis un an, je me pose une question, tous les matins.",
+   "ar": "لكن منذ سنة، أطرح على نفسي سؤالاً كل صباح.",
+   "start": 107.64,
+   "end": 112.76
+  },
+  {
+   "n": 20,
+   "speaker": "Omar",
+   "en": "Est-ce que je veux faire ça pendant vingt ans encore ?",
+   "ar": "هل أريد أن أفعل هذا عشرين سنة أخرى؟",
+   "start": 113.66,
+   "end": 116.66
+  },
+  {
+   "n": 21,
+   "speaker": "Omar",
+   "en": "La réponse honnête, c'est non, et ça me surprend encore.",
+   "ar": "الجواب الصادق هو لا، وهذا ما زال يفاجئني.",
+   "start": 117.56,
+   "end": 122.36
+  },
+  {
+   "n": 22,
+   "speaker": "Omar",
+   "en": "J'aime les camions, j'aime les gens, mais je n'aime pas la pression.",
+   "ar": "أحبّ الشاحنات، وأحبّ الناس، لكنني لا أحبّ الضغط.",
+   "start": 123.26,
+   "end": 128.62
+  },
+  {
+   "n": 23,
+   "speaker": "Omar",
+   "en": "Quand un camion est en retard, je perds mon calme.",
+   "ar": "عندما تتأخّر شاحنة، أفقد هدوئي.",
+   "start": 129.52,
+   "end": 133.76
+  },
+  {
+   "n": 24,
+   "speaker": "Omar",
+   "en": "Et je n'aime pas ça.",
+   "ar": "ولا أحبّ ذلك.",
+   "start": 134.66,
+   "end": 136.18
+  },
+  {
+   "n": 25,
+   "speaker": "Omar",
+   "en": "Je voudrais un travail où je peux aider quelqu'un à apprendre.",
+   "ar": "أريد عملاً أستطيع فيه مساعدة أحد على التعلّم.",
+   "start": 137.08,
+   "end": 142.24
+  },
+  {
+   "n": 26,
+   "speaker": "Omar",
+   "en": "Ce serait plus calme, et ce serait plus utile, je crois.",
+   "ar": "سيكون أهدأ، وسيكون أنفع، كما أظنّ.",
+   "start": 143.14,
+   "end": 147.3
+  },
+  {
+   "n": 27,
+   "speaker": "Omar",
+   "en": "Je pourrais former les nouveaux employés, par exemple.",
+   "ar": "أستطيع أن أدرّب الموظفين الجدد، مثلاً.",
+   "start": 148.2,
+   "end": 151.72
+  },
+  {
+   "n": 28,
+   "speaker": "Omar",
+   "en": "Chez nous, il n'y a pas de formation officielle, seulement l'habitude.",
+   "ar": "عندنا لا يوجد تدريب رسمي، فقط العادة.",
+   "start": 152.62,
+   "end": 157.42
+  },
+  {
+   "n": 29,
+   "speaker": "Omar",
+   "en": "Ils arrivent, ils regardent, et ils apprennent tout seuls.",
+   "ar": "يأتون، ينظرون، ويتعلّمون وحدهم.",
+   "start": 158.32,
+   "end": 163.6
+  },
+  {
+   "n": 30,
+   "speaker": "Omar",
+   "en": "Moi, j'ai appris comme ça, et j'ai perdu beaucoup de temps.",
+   "ar": "أنا تعلّمت هكذا، وقد أضعت وقتاً كثيراً.",
+   "start": 164.5,
+   "end": 168.9
+  },
+  {
+   "n": 31,
+   "speaker": "Omar",
+   "en": "Personne ne m'a expliqué les clients difficiles, ni les papiers.",
+   "ar": "لم يشرح لي أحد العملاء الصعبين، ولا الأوراق.",
+   "start": 169.8,
+   "end": 174.84
+  },
+  {
+   "n": 32,
+   "speaker": "Omar",
+   "en": "Alors je voudrais être celui qui explique, calmement, dès le premier jour.",
+   "ar": "لذلك أريد أن أكون من يشرح، بهدوء، من اليوم الأول.",
+   "start": 175.74,
+   "end": 181.66
+  },
+  {
+   "n": 33,
+   "speaker": "Omar",
+   "en": "Ce serait un vrai métier, avec un nom : formateur.",
+   "ar": "ستكون مهنة حقيقية، باسم: مدرّب.",
+   "start": 182.56,
+   "end": 187.72
+  },
+  {
+   "n": 34,
+   "speaker": "Omar",
+   "en": "Un formateur prépare les cours, il explique, et il écoute les questions.",
+   "ar": "المدرّب يُعدّ الدروس، ويشرح، ويستمع إلى الأسئلة.",
+   "start": 188.62,
+   "end": 195.3
+  },
+  {
+   "n": 35,
+   "speaker": "Omar",
+   "en": "Il faut que le formateur soit patient.",
+   "ar": "يجب أن يكون المدرّب صبوراً.",
+   "start": 196.2,
+   "end": 199.4
+  },
+  {
+   "n": 36,
+   "speaker": "Omar",
+   "en": "Tout le monde apprend lentement, c'est vrai.",
+   "ar": "الجميع يتعلّمون ببطء، وهذا صحيح.",
+   "start": 200.3,
+   "end": 203.66
+  },
+  {
+   "n": 37,
+   "speaker": "Omar",
+   "en": "Il faut aussi qu'il connaisse bien le travail, sinon personne ne le croit.",
+   "ar": "ويجب أيضاً أن يعرف العمل جيداً، وإلا فلن يصدّقه أحد.",
+   "start": 204.56,
+   "end": 209.88
+  },
+  {
+   "n": 38,
+   "speaker": "Omar",
+   "en": "C'est pour ça que je veux ce métier, et pas un autre.",
+   "ar": "لهذا أريد هذه المهنة، لا غيرها.",
+   "start": 210.78,
+   "end": 214.66
+  },
+  {
+   "n": 39,
+   "speaker": "Omar",
+   "en": "Je connais déjà le travail, et je connais déjà les problèmes.",
+   "ar": "أعرف العمل بالفعل، وأعرف المشاكل بالفعل.",
+   "start": 215.56,
+   "end": 219.88
+  },
+  {
+   "n": 40,
+   "speaker": "Omar",
+   "en": "Ce qui me manque, c'est un certificat, et une méthode claire.",
+   "ar": "ما ينقصني هو شهادة، وطريقة واضحة.",
+   "start": 220.78,
+   "end": 226.02
+  },
+  {
+   "n": 41,
+   "speaker": "Omar",
+   "en": "Et les mots, ça s'apprend, comme le français.",
+   "ar": "أما الكلمات، فتُتعلَّم، مثل الفرنسية.",
+   "start": 226.92,
+   "end": 230.44
+  },
+  {
+   "n": 42,
+   "speaker": "Omar",
+   "en": "Si je veux devenir formateur, il faut que je suive une formation.",
+   "ar": "إذا أردت أن أصبح مدرّباً، فعليّ أن أخضع لتدريب.",
+   "start": 231.34,
+   "end": 236.06
+  },
+  {
+   "n": 43,
+   "speaker": "Omar",
+   "en": "Il faut que je fasse une formation de formateur, avec un certificat.",
+   "ar": "يجب أن أخضع لتدريب مدرّبين، مع شهادة.",
+   "start": 236.96,
+   "end": 241.88
+  },
+  {
+   "n": 44,
+   "speaker": "Omar",
+   "en": "Ce serait six mois, deux soirs par semaine, et un samedi par mois.",
+   "ar": "سيكون ستة أشهر، مساءان في الأسبوع، وسبت واحد في الشهر.",
+   "start": 242.78,
+   "end": 248.46
+  },
+  {
+   "n": 45,
+   "speaker": "Omar",
+   "en": "La formation coûte de l'argent, et c'est le premier problème.",
+   "ar": "التدريب يكلّف مالاً، وهذه هي المشكلة الأولى.",
+   "start": 249.36,
+   "end": 254.0
+  },
+  {
+   "n": 46,
+   "speaker": "Omar",
+   "en": "Je vais vous décrire une journée de formateur, pour que ce soit clair.",
+   "ar": "سأصف لكم يوم مدرّب، ليكون الأمر واضحاً.",
+   "start": 254.9,
+   "end": 259.58
+  },
+  {
+   "n": 47,
+   "speaker": "Omar",
+   "en": "Le matin, il prépare la salle, les papiers, et le premier exercice.",
+   "ar": "في الصباح، يُعدّ القاعة، والأوراق، والتمرين الأول.",
+   "start": 260.48,
+   "end": 267.28
+  },
+  {
+   "n": 48,
+   "speaker": "Omar",
+   "en": "Il accueille les nouveaux.",
+   "ar": "يستقبل الجدد.",
+   "start": 268.18,
+   "end": 270.34
+  },
+  {
+   "n": 49,
+   "speaker": "Omar",
+   "en": "Et il apprend leurs prénoms tout de suite.",
+   "ar": "ويتعلّم أسماءهم فوراً.",
+   "start": 271.24,
+   "end": 274.12
+  },
+  {
+   "n": 50,
+   "speaker": "Omar",
+   "en": "Un prénom, c'est la première chose qu'un adulte veut entendre.",
+   "ar": "الاسم هو أول شيء يريد بالغ أن يسمعه.",
+   "start": 275.02,
+   "end": 279.66
+  },
+  {
+   "n": 51,
+   "speaker": "Omar",
+   "en": "Ensuite, il explique une seule chose, et il la répète deux fois.",
+   "ar": "ثم يشرح شيئاً واحداً، ويكرّره مرتين.",
+   "start": 280.56,
+   "end": 285.96
+  },
+  {
+   "n": 52,
+   "speaker": "Omar",
+   "en": "Il fait faire, il ne fait pas devant eux, et c'est la différence.",
+   "ar": "يجعلهم يفعلون، ولا يفعل أمامهم، وهذا هو الفرق.",
+   "start": 286.86,
+   "end": 291.74
+  },
+  {
+   "n": 53,
+   "speaker": "Omar",
+   "en": "Quand quelqu'un se trompe, il ne dit pas « c'est faux », il demande « pourquoi ? ».",
+   "ar": "عندما يخطئ أحد، لا يقول «هذا خطأ»، بل يسأل «لماذا؟».",
+   "start": 292.64,
+   "end": 298.44
+  },
+  {
+   "n": 54,
+   "speaker": "Omar",
+   "en": "Il faut que le formateur écoute plus qu'il ne parle.",
+   "ar": "يجب أن يستمع المدرّب أكثر مما يتحدّث.",
+   "start": 299.34,
+   "end": 304.34
+  },
+  {
+   "n": 55,
+   "speaker": "Omar",
+   "en": "Et il faut qu'il écrive tout.",
+   "ar": "ويجب أن يكتب كل شيء.",
+   "start": 305.24,
+   "end": 307.88
+  },
+  {
+   "n": 56,
+   "speaker": "Omar",
+   "en": "La mémoire des autres est courte.",
+   "ar": "ذاكرة الآخرين قصيرة.",
+   "start": 308.78,
+   "end": 311.26
+  },
+  {
+   "n": 57,
+   "speaker": "Omar",
+   "en": "L'après-midi, il corrige les exercices.",
+   "ar": "بعد الظهر، يصحّح التمارين.",
+   "start": 312.16,
+   "end": 315.92
+  },
+  {
+   "n": 58,
+   "speaker": "Omar",
+   "en": "Et il note les erreurs communes.",
+   "ar": "ويدوّن الأخطاء الشائعة.",
+   "start": 316.82,
+   "end": 320.06
+  },
+  {
+   "n": 59,
+   "speaker": "Omar",
+   "en": "Le soir, il prépare le lendemain, tranquillement, en trente minutes.",
+   "ar": "في المساء، يُعدّ يوم غد، بهدوء، في ثلاثين دقيقة.",
+   "start": 320.96,
+   "end": 326.6
+  },
+  {
+   "n": 60,
+   "speaker": "Omar",
+   "en": "Ce travail me plaît, même sur le papier, et c'est bon signe.",
+   "ar": "تعجبني هذه المهنة، حتى على الورق، وهذه علامة جيدة.",
+   "start": 327.5,
+   "end": 332.22
+  },
+  {
+   "n": 61,
+   "speaker": "Omar",
+   "en": "Je vois déjà les gestes, les questions, et même les visages fatigués.",
+   "ar": "أرى بالفعل الحركات، والأسئلة، وحتى الوجوه المتعبة.",
+   "start": 333.12,
+   "end": 338.76
+  },
+  {
+   "n": 62,
+   "speaker": "Omar",
+   "en": "Un bon formateur se souvient de sa propre fatigue.",
+   "ar": "المدرّب الجيد يتذكّر تعبه هو نفسه.",
+   "start": 339.66,
+   "end": 344.38
+  },
+  {
+   "n": 63,
+   "speaker": "Omar",
+   "en": "Et il en tient compte.",
+   "ar": "ويأخذ ذلك في الحسبان.",
+   "start": 345.28,
+   "end": 347.32
+  },
+  {
+   "n": 64,
+   "speaker": "Omar",
+   "en": "Je voudrais vous parler franchement du prix, parce que c'est important.",
+   "ar": "أريد أن أحدّثكم بصراحة عن السعر، لأن ذلك مهم.",
+   "start": 348.22,
+   "end": 352.66
+  },
+  {
+   "n": 65,
+   "speaker": "Omar",
+   "en": "La formation coûte quinze mille livres, en trois paiements.",
+   "ar": "التدريب يكلّف خمسة عشر ألف جنيه، على ثلاثة أقساط.",
+   "start": 353.56,
+   "end": 357.56
+  },
+  {
+   "n": 66,
+   "speaker": "Omar",
+   "en": "Ce n'est pas une petite somme pour moi, et je ne suis pas riche.",
+   "ar": "هذا ليس مبلغاً صغيراً بالنسبة لي، وأنا لست غنياً.",
+   "start": 358.46,
+   "end": 362.98
+  },
+  {
+   "n": 67,
+   "speaker": "Omar",
+   "en": "Il faudrait que j'économise cinq mille livres chaque mois.",
+   "ar": "سيكون عليّ أن أوفّر خمسة آلاف جنيه كل شهر.",
+   "start": 363.88,
+   "end": 368.16
+  },
+  {
+   "n": 68,
+   "speaker": "Omar",
+   "en": "Ça veut dire moins de sorties, moins de cadeaux, et moins de café.",
+   "ar": "هذا يعني خروجات أقل، وهدايا أقل، وقهوة أقل.",
+   "start": 369.06,
+   "end": 374.34
+  },
+  {
+   "n": 69,
+   "speaker": "Omar",
+   "en": "Ce serait difficile pendant six mois, mais ce serait possible.",
+   "ar": "سيكون صعباً ستة أشهر، لكنه سيكون ممكناً.",
+   "start": 375.24,
+   "end": 379.48
+  },
+  {
+   "n": 70,
+   "speaker": "Omar",
+   "en": "Le deuxième problème, c'est le temps, et il est plus sérieux.",
+   "ar": "المشكلة الثانية هي الوقت، وهي أخطر.",
+   "start": 380.38,
+   "end": 385.1
+  },
+  {
+   "n": 71,
+   "speaker": "Omar",
+   "en": "Il faut que je travaille le soir, et il faut que j'étudie aussi.",
+   "ar": "يجب أن أعمل مساءً، ويجب أن أدرس أيضاً.",
+   "start": 386.0,
+   "end": 391.28
+  },
+  {
+   "n": 72,
+   "speaker": "Omar",
+   "en": "Le samedi, il faut que je sois à la formation toute la journée.",
+   "ar": "يوم السبت، يجب أن أكون في التدريب طوال اليوم.",
+   "start": 392.18,
+   "end": 397.46
+  },
+  {
+   "n": 73,
+   "speaker": "Omar",
+   "en": "Ma femme devrait s'occuper des enfants seule.",
+   "ar": "سيكون على زوجتي أن تتولّى الأطفال وحدها.",
+   "start": 398.36,
+   "end": 401.76
+  },
+  {
+   "n": 74,
+   "speaker": "Omar",
+   "en": "Et ce n'est pas juste.",
+   "ar": "وهذا ليس عدلاً.",
+   "start": 402.66,
+   "end": 404.94
+  },
+  {
+   "n": 75,
+   "speaker": "Omar",
+   "en": "Alors il faut que je lui parle avant, vraiment avant.",
+   "ar": "لذلك يجب أن أتحدّث معها أولاً، قبل أي شيء.",
+   "start": 405.84,
+   "end": 410.08
+  },
+  {
+   "n": 76,
+   "speaker": "Omar",
+   "en": "Le troisième problème, c'est l'argent après la formation.",
+   "ar": "المشكلة الثالثة هي المال بعد التدريب.",
+   "start": 410.98,
+   "end": 415.34
+  },
+  {
+   "n": 77,
+   "speaker": "Omar",
+   "en": "Un formateur débutant gagne presque comme moi aujourd'hui.",
+   "ar": "المدرّب المبتدئ يكسب تقريباً مثل راتبي اليوم.",
+   "start": 416.24,
+   "end": 420.92
+  },
+  {
+   "n": 78,
+   "speaker": "Omar",
+   "en": "Ce serait un peu plus, mais pas beaucoup plus, honnêtement.",
+   "ar": "سيكون أكثر قليلاً، لكن ليس أكثر بكثير، بصراحة.",
+   "start": 421.82,
+   "end": 426.22
+  },
+  {
+   "n": 79,
+   "speaker": "Omar",
+   "en": "Donc je ne changerais pas de travail pour l'argent.",
+   "ar": "إذن لن أغيّر عملي من أجل المال.",
+   "start": 427.12,
+   "end": 431.12
+  },
+  {
+   "n": 80,
+   "speaker": "Omar",
+   "en": "Je changerais pour le calme, pour l'utilité, et pour l'avenir.",
+   "ar": "سأغيّر من أجل الهدوء، ومن أجل النفع، ومن أجل المستقبل.",
+   "start": 432.02,
+   "end": 437.74
+  },
+  {
+   "n": 81,
+   "speaker": "Omar",
+   "en": "Le quatrième problème, c'est le risque, et je ne le cache pas.",
+   "ar": "المشكلة الرابعة هي المخاطرة، وأنا لا أخفيها.",
+   "start": 438.64,
+   "end": 442.88
+  },
+  {
+   "n": 82,
+   "speaker": "Omar",
+   "en": "Si la société ferme, un formateur peut travailler ailleurs.",
+   "ar": "إذا أغلقت الشركة، يستطيع المدرّب أن يعمل في مكان آخر.",
+   "start": 443.78,
+   "end": 448.18
+  },
+  {
+   "n": 83,
+   "speaker": "Omar",
+   "en": "Les compétences restent, même quand la société disparaît.",
+   "ar": "المهارات تبقى، حتى عندما تختفي الشركة.",
+   "start": 449.08,
+   "end": 453.32
+  },
+  {
+   "n": 84,
+   "speaker": "Omar",
+   "en": "C'est exactement le contraire de mon travail actuel, et c'est important.",
+   "ar": "هذا بالضبط عكس عملي الحالي، وهذا مهم.",
+   "start": 454.22,
+   "end": 459.54
+  },
+  {
+   "n": 85,
+   "speaker": "Omar",
+   "en": "Aujourd'hui, si je perds mon travail, je perds presque tout.",
+   "ar": "اليوم، إذا فقدت عملي، أفقد تقريباً كل شيء.",
+   "start": 460.44,
+   "end": 465.44
+  },
+  {
+   "n": 86,
+   "speaker": "Omar",
+   "en": "Mon expérience est utile ici.",
+   "ar": "خبرتي مفيدة هنا.",
+   "start": 466.34,
+   "end": 469.5
+  },
+  {
+   "n": 87,
+   "speaker": "Omar",
+   "en": "Et elle est difficile à vendre ailleurs.",
+   "ar": "ويصعب بيعها في مكان آخر.",
+   "start": 470.4,
+   "end": 473.2
+  },
+  {
+   "n": 88,
+   "speaker": "Omar",
+   "en": "Un certificat de formateur, lui, se vend partout.",
+   "ar": "أما شهادة المدرّب، فتُباع في كل مكان.",
+   "start": 474.1,
+   "end": 478.82
+  },
+  {
+   "n": 89,
+   "speaker": "Omar",
+   "en": "Alors le risque n'est pas si grand, quand on regarde bien.",
+   "ar": "إذن المخاطرة ليست كبيرة، عندما ننظر جيداً.",
+   "start": 479.72,
+   "end": 484.0
+  },
+  {
+   "n": 90,
+   "speaker": "Omar",
+   "en": "Il faut que je sois réaliste.",
+   "ar": "يجب أن أكون واقعياً.",
+   "start": 484.9,
+   "end": 487.18
+  },
+  {
+   "n": 91,
+   "speaker": "Omar",
+   "en": "Et il faut que je sois courageux en même temps.",
+   "ar": "ويجب أن أكون شجاعاً في الوقت نفسه.",
+   "start": 488.08,
+   "end": 491.2
+  },
+  {
+   "n": 92,
+   "speaker": "Omar",
+   "en": "J'ai parlé de ce projet à ma femme la semaine dernière, un soir.",
+   "ar": "تحدّثت عن هذا المشروع مع زوجتي الأسبوع الماضي، في مساء.",
+   "start": 492.1,
+   "end": 497.22
+  },
+  {
+   "n": 93,
+   "speaker": "Omar",
+   "en": "Elle m'a écouté jusqu'au bout, sans m'interrompre, et c'était bien.",
+   "ar": "استمعت إليّ حتى النهاية، دون أن تقاطعني، وكان ذلك جيداً.",
+   "start": 498.12,
+   "end": 503.04
+  },
+  {
+   "n": 94,
+   "speaker": "Omar",
+   "en": "Puis elle a posé une question très simple, et très juste.",
+   "ar": "ثم طرحت سؤالاً بسيطاً جداً، وعادلاً جداً.",
+   "start": 503.94,
+   "end": 507.78
+  },
+  {
+   "n": 95,
+   "speaker": "Omar",
+   "en": "Elle a demandé : « et si tu échoues à la formation ? ».",
+   "ar": "سألت: «وإذا فشلت في التدريب؟».",
+   "start": 508.68,
+   "end": 512.32
+  },
+  {
+   "n": 96,
+   "speaker": "Omar",
+   "en": "Je n'avais pas de réponse préparée, et j'ai dit la vérité.",
+   "ar": "لم يكن لديّ جواب معدّ، فقلت الحقيقة.",
+   "start": 513.22,
+   "end": 517.74
+  },
+  {
+   "n": 97,
+   "speaker": "Omar",
+   "en": "J'ai dit : je pourrais recommencer, mais ce serait dur.",
+   "ar": "قلت: أستطيع أن أبدأ من جديد، لكن سيكون ذلك صعباً.",
+   "start": 518.64,
+   "end": 523.44
+  },
+  {
+   "n": 98,
+   "speaker": "Omar",
+   "en": "Elle a répondu : « alors il faut que tu sois sûr de toi ».",
+   "ar": "فأجابت: «إذن يجب أن تكون واثقاً من نفسك».",
+   "start": 524.34,
+   "end": 528.38
+  },
+  {
+   "n": 99,
+   "speaker": "Omar",
+   "en": "Elle n'a pas dit non, et elle n'a pas dit oui, et c'est normal.",
+   "ar": "لم تقل لا، ولم تقل نعم، وهذا طبيعي.",
+   "start": 529.28,
+   "end": 534.44
+  },
+  {
+   "n": 100,
+   "speaker": "Omar",
+   "en": "Une décision de famille ne se prend pas en une soirée.",
+   "ar": "قرار عائلي لا يُتّخذ في مساء واحد.",
+   "start": 535.34,
+   "end": 539.5
+  },
+  {
+   "n": 101,
+   "speaker": "Omar",
+   "en": "Ma mère, elle, a réagi autrement, comme toujours.",
+   "ar": "أما أمي، فقد تفاعلت بشكل آخر، كما دائماً.",
+   "start": 540.4,
+   "end": 544.68
+  },
+  {
+   "n": 102,
+   "speaker": "Omar",
+   "en": "Elle a dit qu'un travail stable valait mieux qu'un rêve.",
+   "ar": "قالت إن عملاً مستقراً أفضل من حلم.",
+   "start": 545.58,
+   "end": 549.5
+  },
+  {
+   "n": 103,
+   "speaker": "Omar",
+   "en": "Puis elle a demandé combien ça coûtait.",
+   "ar": "ثم سألت كم يكلّف.",
+   "start": 550.4,
+   "end": 553.56
+  },
+  {
+   "n": 104,
+   "speaker": "Omar",
+   "en": "Et elle a regardé le plafond.",
+   "ar": "ونظرت إلى السقف.",
+   "start": 554.46,
+   "end": 556.74
+  },
+  {
+   "n": 105,
+   "speaker": "Omar",
+   "en": "Mon collègue Samir a ri.",
+   "ar": "ضحك زميلي سمير.",
+   "start": 557.64,
+   "end": 560.0
+  },
+  {
+   "n": 106,
+   "speaker": "Omar",
+   "en": "Et il a dit que j'étais trop vieux pour étudier.",
+   "ar": "وقال إنني كبير جداً على الدراسة.",
+   "start": 560.9,
+   "end": 564.7
+  },
+  {
+   "n": 107,
+   "speaker": "Omar",
+   "en": "Je ne crois pas qu'il ait raison, mais il faut que j'y pense.",
+   "ar": "لا أظنّ أنه محقّ، لكن عليّ أن أفكّر في ذلك.",
+   "start": 565.6,
+   "end": 569.6
+  },
+  {
+   "n": 108,
+   "speaker": "Omar",
+   "en": "Trente-huit ans, ce n'est pas vieux pour apprendre, et je le sais.",
+   "ar": "ثمانية وثلاثون عاماً ليست سنّاً كبيرة للتعلّم، وأنا أعرف ذلك.",
+   "start": 570.5,
+   "end": 574.78
+  },
+  {
+   "n": 109,
+   "speaker": "Omar",
+   "en": "Maintenant, je vais vous dire ce qu'il faut que je fasse, très concrètement.",
+   "ar": "الآن سأقول لكم ما يجب أن أفعله، بشكل ملموس جداً.",
+   "start": 575.68,
+   "end": 580.04
+  },
+  {
+   "n": 110,
+   "speaker": "Omar",
+   "en": "Premièrement, il faut que j'appelle le centre de formation cette semaine.",
+   "ar": "أولاً، يجب أن أتّصل بمركز التدريب هذا الأسبوع.",
+   "start": 580.94,
+   "end": 586.5
+  },
+  {
+   "n": 111,
+   "speaker": "Omar",
+   "en": "Je voudrais demander les dates, les prix, et les conditions d'entrée.",
+   "ar": "أريد أن أسأل عن المواعيد، والأسعار، وشروط القبول.",
+   "start": 587.4,
+   "end": 592.92
+  },
+  {
+   "n": 112,
+   "speaker": "Omar",
+   "en": "Je dirais : « Bonjour, je voudrais des informations sur la formation, s'il vous plaît ».",
+   "ar": "سأقول: «صباح الخير، أريد معلومات عن التدريب، من فضلك».",
+   "start": 593.82,
+   "end": 599.78
+  },
+  {
+   "n": 113,
+   "speaker": "Omar",
+   "en": "C'est une phrase polie, et elle marche au téléphone.",
+   "ar": "هذه جملة مؤدّبة، وهي تعمل في الهاتف.",
+   "start": 600.68,
+   "end": 604.12
+  },
+  {
+   "n": 114,
+   "speaker": "Omar",
+   "en": "Deuxièmement, il faut que je parle à ma femme, sans mentir.",
+   "ar": "ثانياً، يجب أن أتحدّث مع زوجتي، دون كذب.",
+   "start": 605.02,
+   "end": 610.06
+  },
+  {
+   "n": 115,
+   "speaker": "Omar",
+   "en": "Je vais lui montrer les chiffres, et je vais écouter ses peurs.",
+   "ar": "سأريها الأرقام، وسأستمع إلى مخاوفها.",
+   "start": 610.96,
+   "end": 615.56
+  },
+  {
+   "n": 116,
+   "speaker": "Omar",
+   "en": "Si elle refuse, je ne ferai pas la formation cette année.",
+   "ar": "إذا رفضت، فلن أخضع للتدريب هذه السنة.",
+   "start": 616.46,
+   "end": 620.58
+  },
+  {
+   "n": 117,
+   "speaker": "Omar",
+   "en": "Ce n'est pas de la faiblesse, c'est du respect, et c'est normal.",
+   "ar": "هذا ليس ضعفاً، بل احترام، وهذا طبيعي.",
+   "start": 621.48,
+   "end": 625.84
+  },
+  {
+   "n": 118,
+   "speaker": "Omar",
+   "en": "Troisièmement, il faut que j'économise dès ce mois-ci.",
+   "ar": "ثالثاً، يجب أن أوفّر من هذا الشهر.",
+   "start": 626.74,
+   "end": 631.26
+  },
+  {
+   "n": 119,
+   "speaker": "Omar",
+   "en": "Même mille livres, c'est un début, et il faut que je commence.",
+   "ar": "ولو ألف جنيه، فهي بداية، ويجب أن أبدأ.",
+   "start": 632.16,
+   "end": 637.28
+  },
+  {
+   "n": 120,
+   "speaker": "Omar",
+   "en": "Quatrièmement, il faut que je m'entraîne à expliquer.",
+   "ar": "رابعاً، يجب أن أتدرّب على الشرح.",
+   "start": 638.18,
+   "end": 641.98
+  },
+  {
+   "n": 121,
+   "speaker": "Omar",
+   "en": "Je pourrais expliquer une petite chose à un collègue chaque semaine.",
+   "ar": "أستطيع أن أشرح شيئاً صغيراً لزميل كل أسبوع.",
+   "start": 642.88,
+   "end": 647.64
+  },
+  {
+   "n": 122,
+   "speaker": "Omar",
+   "en": "Ce serait un exercice gratuit, et ce serait très utile.",
+   "ar": "سيكون تمريناً مجانياً، وسيكون مفيداً جداً.",
+   "start": 648.54,
+   "end": 653.22
+  },
+  {
+   "n": 123,
+   "speaker": "Omar",
+   "en": "En expliquant, j'apprends deux fois : pour moi, et pour l'autre.",
+   "ar": "بالشرح، أتعلّم مرتين: لنفسي، وللآخر.",
+   "start": 654.12,
+   "end": 659.2
+  },
+  {
+   "n": 124,
+   "speaker": "Omar",
+   "en": "Cinquièmement, il faut que je sois patient avec moi-même.",
+   "ar": "خامساً، يجب أن أكون صبوراً مع نفسي.",
+   "start": 660.1,
+   "end": 664.54
+  },
+  {
+   "n": 125,
+   "speaker": "Omar",
+   "en": "Six mois, c'est long, et je vais vouloir arrêter au deuxième mois.",
+   "ar": "ستة أشهر وقت طويل، وسأريد التوقّف في الشهر الثاني.",
+   "start": 665.44,
+   "end": 670.04
+  },
+  {
+   "n": 126,
+   "speaker": "Omar",
+   "en": "C'est toujours comme ça, pour tout le monde, et ce n'est pas grave.",
+   "ar": "الأمر هكذا دائماً، عند الجميع، ولا بأس.",
+   "start": 670.94,
+   "end": 675.18
+  },
+  {
+   "n": 127,
+   "speaker": "Omar",
+   "en": "Il faut que je continue même quand je suis fatigué, voilà tout.",
+   "ar": "يجب أن أكمل حتى عندما أكون متعباً، هذا كل شيء.",
+   "start": 676.08,
+   "end": 680.72
+  },
+  {
+   "n": 128,
+   "speaker": "Omar",
+   "en": "Il faut aussi que je prévienne mon patron, mais pas trop tôt.",
+   "ar": "يجب أيضاً أن أخبر مديري، لكن ليس مبكراً جداً.",
+   "start": 681.62,
+   "end": 685.86
+  },
+  {
+   "n": 129,
+   "speaker": "Omar",
+   "en": "Si je lui dis maintenant, il pourrait me remplacer avant la formation.",
+   "ar": "إذا أخبرته الآن، فقد يستبدلني قبل التدريب.",
+   "start": 686.76,
+   "end": 691.32
+  },
+  {
+   "n": 130,
+   "speaker": "Omar",
+   "en": "Ce serait une erreur, et je voudrais éviter cette erreur.",
+   "ar": "سيكون ذلك خطأً، وأريد أن أتجنّب هذا الخطأ.",
+   "start": 692.22,
+   "end": 695.86
+  },
+  {
+   "n": 131,
+   "speaker": "Omar",
+   "en": "Je lui dirai après le certificat, avec une lettre polie.",
+   "ar": "سأخبره بعد الشهادة، برسالة مؤدّبة.",
+   "start": 696.76,
+   "end": 701.72
+  },
+  {
+   "n": 132,
+   "speaker": "Omar",
+   "en": "Je dirais : « Je voudrais vous remercier pour ces cinq années ».",
+   "ar": "سأقول: «أريد أن أشكرك على هذه السنوات الخمس».",
+   "start": 702.62,
+   "end": 707.14
+  },
+  {
+   "n": 133,
+   "speaker": "Omar",
+   "en": "C'est vrai, et c'est important de le dire, même en partant.",
+   "ar": "هذا صحيح، ومن المهم قوله، حتى عند الرحيل.",
+   "start": 708.04,
+   "end": 712.6
+  },
+  {
+   "n": 134,
+   "speaker": "Omar",
+   "en": "Pour l'argent, j'ai une idée concrète, et elle est simple.",
+   "ar": "أما المال، فلديّ فكرة ملموسة، وهي بسيطة.",
+   "start": 713.5,
+   "end": 717.58
+  },
+  {
+   "n": 135,
+   "speaker": "Omar",
+   "en": "Je pourrais vendre ma vieille moto, qui ne roule presque plus.",
+   "ar": "أستطيع أن أبيع دراجتي النارية القديمة، التي لم تعد تسير تقريباً.",
+   "start": 718.48,
+   "end": 722.08
+  },
+  {
+   "n": 136,
+   "speaker": "Omar",
+   "en": "Elle vaut peut-être six mille livres, et elle ne sert à rien.",
+   "ar": "قيمتها ربما ستة آلاف جنيه، وهي لا تُستخدم في شيء.",
+   "start": 722.98,
+   "end": 728.02
+  },
+  {
+   "n": 137,
+   "speaker": "Omar",
+   "en": "Ce serait un bon début, et ça ne coûterait rien à personne.",
+   "ar": "ستكون بداية جيدة، ولن تكلّف أحداً شيئاً.",
+   "start": 728.92,
+   "end": 733.24
+  },
+  {
+   "n": 138,
+   "speaker": "Omar",
+   "en": "Je pourrais aussi faire deux livraisons le samedi matin, avant la formation.",
+   "ar": "أستطيع أيضاً أن أقوم بتسليمين صباح السبت، قبل التدريب.",
+   "start": 734.14,
+   "end": 738.46
+  },
+  {
+   "n": 139,
+   "speaker": "Omar",
+   "en": "Ce serait fatiguant, mais ce serait seulement six mois.",
+   "ar": "سيكون ذلك متعباً، لكنه سيكون ستة أشهر فقط.",
+   "start": 739.36,
+   "end": 743.96
+  },
+  {
+   "n": 140,
+   "speaker": "Omar",
+   "en": "Six mois, ce n'est pas une vie, et je peux le faire.",
+   "ar": "ستة أشهر ليست حياة، وأنا أستطيع فعلها.",
+   "start": 744.86,
+   "end": 748.98
+  },
+  {
+   "n": 141,
+   "speaker": "Omar",
+   "en": "Le calendrier est clair : janvier pour l'argent, février pour l'inscription.",
+   "ar": "الجدول واضح: يناير للمال، وفبراير للتسجيل.",
+   "start": 749.88,
+   "end": 756.48
+  },
+  {
+   "n": 142,
+   "speaker": "Omar",
+   "en": "La formation commence en mars, et elle finit en septembre.",
+   "ar": "يبدأ التدريب في مارس، وينتهي في سبتمبر.",
+   "start": 757.38,
+   "end": 761.78
+  },
+  {
+   "n": 143,
+   "speaker": "Omar",
+   "en": "En octobre, je pourrais commencer à chercher un poste de formateur.",
+   "ar": "في أكتوبر، أستطيع أن أبدأ البحث عن وظيفة مدرّب.",
+   "start": 762.68,
+   "end": 767.76
+  },
+  {
+   "n": 144,
+   "speaker": "Omar",
+   "en": "Ce serait un an, en tout, et ce n'est pas si long.",
+   "ar": "سيكون ذلك سنة في المجموع، وليست طويلة إلى هذا الحد.",
+   "start": 768.66,
+   "end": 772.78
+  },
+  {
+   "n": 145,
+   "speaker": "Omar",
+   "en": "Il faut que je mette ces dates sur un papier.",
+   "ar": "يجب أن أضع هذه التواريخ على ورقة.",
+   "start": 773.68,
+   "end": 776.52
+  },
+  {
+   "n": 146,
+   "speaker": "Omar",
+   "en": "Et je vais les regarder chaque semaine.",
+   "ar": "وسأنظر إليها كل أسبوع.",
+   "start": 777.42,
+   "end": 780.5
+  },
+  {
+   "n": 147,
+   "speaker": "Omar",
+   "en": "Un projet sans date reste une idée, et les idées ne paient pas.",
+   "ar": "مشروع بلا تاريخ يظلّ فكرة، والأفكار لا تدفع.",
+   "start": 781.4,
+   "end": 785.76
+  },
+  {
+   "n": 148,
+   "speaker": "Omar",
+   "en": "Demain matin, il faut que j'appelle le centre, et c'est tout pour cette semaine.",
+   "ar": "صباح غد، يجب أن أتّصل بالمركز، وهذا كل شيء لهذا الأسبوع.",
+   "start": 786.66,
+   "end": 791.82
+  },
+  {
+   "n": 149,
+   "speaker": "Omar",
+   "en": "Vous voyez que ce n'est pas un rêve, c'est une décision avec des étapes.",
+   "ar": "ترون أنه ليس حلماً، بل قرار بمراحل.",
+   "start": 792.72,
+   "end": 797.96
+  },
+  {
+   "n": 150,
+   "speaker": "Omar",
+   "en": "Mon projet a des dates, et je le prépare.",
+   "ar": "لمشروعي تواريخ، وأنا أُعدّه.",
+   "start": 798.86,
+   "end": 802.9
+  },
+  {
+   "n": 151,
+   "speaker": "Omar",
+   "en": "Et maintenant, je vais vous donner les phrases utiles de cet épisode.",
+   "ar": "والآن، سأعطيكم الجمل المفيدة في هذه الحلقة.",
+   "start": 803.8,
+   "end": 807.64
+  },
+  {
+   "n": 152,
+   "speaker": "Omar",
+   "en": "Pour être poli, on utilise le conditionnel : je voudrais, pourriez-vous.",
+   "ar": "للتأدّب، نستخدم صيغة الشرط: «je voudrais» و«pourriez-vous».",
+   "start": 808.54,
+   "end": 815.02
+  },
+  {
+   "n": 153,
+   "speaker": "Omar",
+   "en": "« Je veux » est correct, mais « je voudrais » est plus doux.",
+   "ar": "«je veux» صحيحة، لكن «je voudrais» ألطف.",
+   "start": 815.92,
+   "end": 820.76
+  },
+  {
+   "n": 154,
+   "speaker": "Omar",
+   "en": "Au téléphone, en entretien, ou avec un patron, utilisez le conditionnel.",
+   "ar": "في الهاتف، وفي المقابلة، أو مع مدير، استخدموا صيغة الشرط.",
+   "start": 821.66,
+   "end": 827.9
+  },
+  {
+   "n": 155,
+   "speaker": "Omar",
+   "en": "Pour parler d'une possibilité, le conditionnel est parfait aussi.",
+   "ar": "وللتحدّث عن احتمال، صيغة الشرط مناسبة أيضاً.",
+   "start": 828.8,
+   "end": 833.92
+  },
+  {
+   "n": 156,
+   "speaker": "Omar",
+   "en": "Ce serait possible, je pourrais commencer en janvier, il faudrait économiser.",
+   "ar": "«ce serait possible» و«je pourrais commencer en janvier» و«il faudrait économiser».",
+   "start": 834.82,
+   "end": 839.94
+  },
+  {
+   "n": 157,
+   "speaker": "Omar",
+   "en": "Attention : après il faut que, le verbe change de forme.",
+   "ar": "انتبهوا: بعد «il faut que» يتغيّر شكل الفعل.",
+   "start": 840.84,
+   "end": 846.44
+  },
+  {
+   "n": 158,
+   "speaker": "Omar",
+   "en": "Il faut que je fasse, que je sois, que j'aille, que j'apprenne.",
+   "ar": "«il faut que je fasse» و«que je sois» و«que j'aille» و«que j'apprenne».",
+   "start": 847.34,
+   "end": 853.82
+  },
+  {
+   "n": 159,
+   "speaker": "Omar",
+   "en": "C'est le subjonctif.",
+   "ar": "هذه هي صيغة النصب.",
+   "start": 854.72,
+   "end": 857.08
+  },
+  {
+   "n": 160,
+   "speaker": "Omar",
+   "en": "Et vous n'avez pas besoin de tout savoir aujourd'hui.",
+   "ar": "ولستم بحاجة إلى معرفة كل شيء اليوم.",
+   "start": 857.98,
+   "end": 862.14
+  },
+  {
+   "n": 161,
+   "speaker": "Omar",
+   "en": "Retenez trois formes : que je fasse, que je sois, que j'apprenne.",
+   "ar": "احفظوا ثلاثة أشكال: «que je fasse» و«que je sois» و«que j'apprenne».",
+   "start": 863.04,
+   "end": 869.32
+  },
+  {
+   "n": 162,
+   "speaker": "Omar",
+   "en": "Elles servent dans presque toutes les conversations sur les projets.",
+   "ar": "تُستخدم في معظم المحادثات عن المشاريع.",
+   "start": 870.22,
+   "end": 874.42
+  },
+  {
+   "n": 163,
+   "speaker": "Omar",
+   "en": "Et maintenant, à vous : quel métier voudriez-vous vraiment faire ?",
+   "ar": "والآن دوركم: أي مهنة تريدونها حقاً؟",
+   "start": 875.32,
+   "end": 880.8
+  },
+  {
+   "n": 164,
+   "speaker": "Omar",
+   "en": "Prenez trente secondes.",
+   "ar": "خذوا ثلاثين ثانية.",
+   "start": 881.7,
+   "end": 884.1
+  },
+  {
+   "n": 165,
+   "speaker": "Omar",
+   "en": "Et dites trois phrases avec le conditionnel.",
+   "ar": "وقولوا ثلاث جمل بصيغة الشرط.",
+   "start": 885.0,
+   "end": 888.76
+  },
+  {
+   "n": 166,
+   "speaker": "Omar",
+   "en": "La première : je voudrais travailler comme…",
+   "ar": "الأولى: أريد أن أعمل كـ…",
+   "start": 889.66,
+   "end": 893.62
+  },
+  {
+   "n": 167,
+   "speaker": "Omar",
+   "en": "La deuxième : ce serait… et je pourrais…",
+   "ar": "الثانية: سيكون… وأستطيع أن…",
+   "start": 894.52,
+   "end": 898.96
+  },
+  {
+   "n": 168,
+   "speaker": "Omar",
+   "en": "La troisième : il faut que je… pour y arriver.",
+   "ar": "الثالثة: يجب أن… للوصول إلى ذلك.",
+   "start": 899.86,
+   "end": 904.58
+  },
+  {
+   "n": 169,
+   "speaker": "Omar",
+   "en": "Faites-le à voix haute, même seul, même mal, même vite.",
+   "ar": "افعلوا ذلك بصوت عالٍ، ولو وحدكم، ولو بشكل سيئ، ولو بسرعة.",
+   "start": 905.48,
+   "end": 911.24
+  },
+  {
+   "n": 170,
+   "speaker": "Omar",
+   "en": "Je l'ai fait dans ma voiture pendant un an.",
+   "ar": "فعلت ذلك في سيارتي سنة كاملة.",
+   "start": 912.14,
+   "end": 915.42
+  },
+  {
+   "n": 171,
+   "speaker": "Omar",
+   "en": "Et personne ne m'a entendu.",
+   "ar": "ولم يسمعني أحد.",
+   "start": 916.32,
+   "end": 918.92
+  },
+  {
+   "n": 172,
+   "speaker": "Omar",
+   "en": "Un projet se construit avec des phrases, avant de se construire avec de l'argent.",
+   "ar": "المشروع يُبنى بالجمل، قبل أن يُبنى بالمال.",
+   "start": 919.82,
+   "end": 925.62
+  },
+  {
+   "n": 173,
+   "speaker": "Omar",
+   "en": "Alors dites vos phrases aujourd'hui, et les étapes viendront après.",
+   "ar": "فقولوا جملكم اليوم، وستأتي المراحل بعدها.",
+   "start": 926.52,
+   "end": 931.36
+  },
+  {
+   "n": 174,
+   "speaker": "Omar",
+   "en": "Un dernier point de grammaire, parce qu'il est utile tout de suite.",
+   "ar": "نقطة قواعد أخيرة، لأنها مفيدة فوراً.",
+   "start": 932.26,
+   "end": 937.06
+  },
+  {
+   "n": 175,
+   "speaker": "Omar",
+   "en": "Avec le conditionnel, on adoucit une demande.",
+   "ar": "بصيغة الشرط، نلطّف الطلب.",
+   "start": 937.96,
+   "end": 941.76
+  },
+  {
+   "n": 176,
+   "speaker": "Omar",
+   "en": "Et on évite un conflit.",
+   "ar": "ونتجنّب خلافاً.",
+   "start": 942.66,
+   "end": 944.7
+  },
+  {
+   "n": 177,
+   "speaker": "Omar",
+   "en": "« Je veux parler à votre directeur » est direct, presque agressif.",
+   "ar": "«je veux parler à votre directeur» مباشرة، وتكاد تكون عدوانية.",
+   "start": 945.6,
+   "end": 951.08
+  },
+  {
+   "n": 178,
+   "speaker": "Omar",
+   "en": "« Je voudrais parler à votre directeur, s'il vous plaît » est parfait.",
+   "ar": "«je voudrais parler à votre directeur, s'il vous plaît» مثالية.",
+   "start": 951.98,
+   "end": 956.06
+  },
+  {
+   "n": 179,
+   "speaker": "Omar",
+   "en": "Il faut que vous entendiez la différence.",
+   "ar": "يجب أن تسمعوا الفرق.",
+   "start": 956.96,
+   "end": 960.08
+  },
+  {
+   "n": 180,
+   "speaker": "Omar",
+   "en": "Et vous l'entendrez dans cette histoire.",
+   "ar": "وستسمعونه في هذه القصة.",
+   "start": 960.98,
+   "end": 963.58
+  },
+  {
+   "n": 181,
+   "speaker": "Omar",
+   "en": "Une erreur très commune : mettre l'imparfait après « si » pour un projet.",
+   "ar": "خطأ شائع جداً: وضع الماضي الناقص بعد «si» في مشروع.",
+   "start": 964.48,
+   "end": 970.32
+  },
+  {
+   "n": 182,
+   "speaker": "Omar",
+   "en": "On ne dit pas « si j'avais de l'argent, je ferais » pour un projet réel.",
+   "ar": "لا نقول «si j'avais de l'argent, je ferais» لمشروع حقيقي.",
+   "start": 971.22,
+   "end": 977.14
+  },
+  {
+   "n": 183,
+   "speaker": "Omar",
+   "en": "Pour un projet réel, on dit : si j'ai de l'argent, je ferai la formation.",
+   "ar": "لمشروع حقيقي نقول: «si j'ai de l'argent, je ferai la formation».",
+   "start": 978.04,
+   "end": 983.52
+  },
+  {
+   "n": 184,
+   "speaker": "Omar",
+   "en": "Le conditionnel, c'est pour l'imaginaire, ou pour la politesse.",
+   "ar": "صيغة الشرط للخيال، أو للتأدّب.",
+   "start": 984.42,
+   "end": 989.34
+  },
+  {
+   "n": 185,
+   "speaker": "Omar",
+   "en": "Le futur, c'est pour le vrai plan, celui qui a des dates.",
+   "ar": "أما المستقبل، فللخطة الحقيقية، التي لها تواريخ.",
+   "start": 990.24,
+   "end": 994.68
+  },
+  {
+   "n": 186,
+   "speaker": "Omar",
+   "en": "Et maintenant, une dernière fois, vos trois phrases, à voix haute.",
+   "ar": "والآن، مرة أخيرة، جملكم الثلاث، بصوت عالٍ.",
+   "start": 995.58,
+   "end": 1000.22
+  },
+  {
+   "n": 187,
+   "speaker": "Omar",
+   "en": "Je voudrais… ce serait… il faut que je… Voilà, c'est tout.",
+   "ar": "«je voudrais»… «ce serait»… «il faut que je»… هذا كل شيء.",
+   "start": 1001.12,
+   "end": 1007.4
+  },
+  {
+   "n": 188,
+   "speaker": "Omar",
+   "en": "Je voudrais devenir formateur, parce que j'aime expliquer.",
+   "ar": "أريد أن أصبح مدرّباً، لأنني أحبّ الشرح.",
+   "start": 1008.3,
+   "end": 1012.18
+  },
+  {
+   "n": 189,
+   "speaker": "Omar",
+   "en": "Ce serait plus calme que mon travail actuel.",
+   "ar": "سيكون أهدأ من عملي الحالي.",
+   "start": 1013.08,
+   "end": 1016.24
+  },
+  {
+   "n": 190,
+   "speaker": "Omar",
+   "en": "Je pourrais former les nouveaux employés.",
+   "ar": "أستطيع أن أدرّب الموظفين الجدد.",
+   "start": 1017.14,
+   "end": 1020.14
+  },
+  {
+   "n": 191,
+   "speaker": "Omar",
+   "en": "Il faut que je fasse une formation de six mois.",
+   "ar": "يجب أن أخضع لتدريب مدّته ستة أشهر.",
+   "start": 1021.04,
+   "end": 1025.08
+  },
+  {
+   "n": 192,
+   "speaker": "Omar",
+   "en": "Il faut que je sois patient avec moi-même.",
+   "ar": "يجب أن أكون صبوراً مع نفسي.",
+   "start": 1025.98,
+   "end": 1029.58
+  },
+  {
+   "n": 193,
+   "speaker": "Omar",
+   "en": "Il faudrait que j'économise cinq mille livres par mois.",
+   "ar": "سيكون عليّ أن أوفّر خمسة آلاف جنيه كل شهر.",
+   "start": 1030.48,
+   "end": 1034.48
+  },
+  {
+   "n": 194,
+   "speaker": "Omar",
+   "en": "Pourriez-vous m'envoyer les informations, s'il vous plaît ?",
+   "ar": "هل يمكنكم أن ترسلوا لي المعلومات، من فضلكم؟",
+   "start": 1035.38,
+   "end": 1038.3
+  },
+  {
+   "n": 195,
+   "speaker": "Omar",
+   "en": "Si je perds ce travail, je perdrai presque tout.",
+   "ar": "إذا فقدت هذا العمل، فسأفقد تقريباً كل شيء.",
+   "start": 1039.2,
+   "end": 1042.8
+  },
+  {
+   "n": 196,
+   "speaker": "Omar",
+   "en": "Un certificat se vend partout, et c'est le vrai avantage.",
+   "ar": "الشهادة تُباع في كل مكان، وهذه هي الميزة الحقيقية.",
+   "start": 1043.7,
+   "end": 1048.34
+  },
+  {
+   "n": 197,
+   "speaker": "Omar",
+   "en": "Il faut que je prépare mon projet, avec des dates.",
+   "ar": "يجب أن أُعدّ مشروعي، بتواريخ.",
+   "start": 1049.24,
+   "end": 1053.36
+  },
+  {
+   "n": 198,
+   "speaker": "Omar",
+   "en": "Aujourd'hui, je vous ai parlé du métier que je veux vraiment, avec le conditionnel et il faut que.",
+   "ar": "اليوم حدّثتكم عن المهنة التي أريدها حقاً، بصيغة الشرط و«il faut que».",
+   "start": 1054.26,
+   "end": 1062.42
+  },
+  {
+   "n": 199,
+   "speaker": "Omar",
+   "en": "Dans le prochain épisode, Sara vous demande : voyager seul ou en famille ?",
+   "ar": "في الحلقة القادمة، تسألكم سارة: السفر وحدك أم مع العائلة؟",
+   "start": 1063.32,
+   "end": 1069.04
+  },
+  {
+   "n": 200,
+   "speaker": "Omar",
+   "en": "Ce podcast fait partie de votre voyage en français avec vos vidéos quotidiennes.",
+   "ar": "هذا البودكاست جزء من رحلتكم في تعلّم الفرنسية مع فيديوهاتكم اليومية.",
+   "start": 1069.94,
+   "end": 1075.98
+  },
+  {
+   "n": 201,
+   "speaker": "Omar",
+   "en": "Regardez votre vidéo chaque jour, enregistrez vos phrases et écoutez le podcast.",
+   "ar": "شاهدوا فيديوكم كل يوم، واحفظوا جملكم، واستمعوا إلى البودكاست.",
+   "start": 1076.88,
+   "end": 1083.56
+  },
+  {
+   "n": 202,
+   "speaker": "Omar",
+   "en": "Petit à petit, jour après jour, vous allez parler français.",
+   "ar": "شيئاً فشيئاً، ويوماً بعد يوم، ستتحدثون الفرنسية.",
+   "start": 1084.46,
+   "end": 1089.3
+  },
+  {
+   "n": 203,
+   "speaker": "Omar",
+   "en": "Merci d'avoir écouté Français Facile, niveau A2.",
+   "ar": "شكراً لاستماعكم إلى «فرنسي فاسيل»، المستوى المبتدئ الثاني.",
+   "start": 1090.2,
+   "end": 1094.8
+  },
+  {
+   "n": 204,
+   "speaker": "Omar",
+   "en": "Continuez à pratiquer, continuez à sourire, et à très bientôt.",
+   "ar": "واصلوا التدريب، وواصلوا الابتسام، وإلى لقاء قريب.",
+   "start": 1095.7,
+   "end": 1100.98
+  },
+  {
+   "n": 205,
+   "speaker": "Omar",
+   "en": "Une dernière fois, notre devise : écouter, répéter, mémoriser.",
+   "ar": "مرة أخيرة، شعارنا: استمعوا، كرّروا، احفظوا.",
+   "start": 1101.88,
+   "end": 1108.04
+  },
+  {
+   "n": 206,
+   "speaker": "Omar",
+   "en": "Écouter. Répéter. Mémoriser.",
+   "ar": "استمعوا. كرّروا. احفظوا.",
+   "start": 1108.94,
+   "end": 1113.5
+  },
+  {
+   "n": 207,
+   "speaker": "Omar",
+   "en": "À la prochaine sur Français Facile.",
+   "ar": "إلى الحلقة القادمة على «فرنسي فاسيل».",
+   "start": 1114.4,
+   "end": 1117.12
+  }
+ ],
+ "lineAudio": {
+  "base": "https://raw.githubusercontent.com/ahmedelzeaky85/french-podcasts-a2/main/ep16/lines/",
+  "ext": "mp3",
+  "count": 207,
+  "ver": "b97c5c33",
+  "prefix": "fr-a2-ep16",
+  "bytes": 7595427
+ }
+}

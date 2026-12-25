@@ -1,0 +1,1595 @@
+{
+ "id": "fr-a2-ep05",
+ "kind": "podcast",
+ "level": "A2",
+ "order": 5,
+ "titleEn": "Le train pour Assouan",
+ "titleAr": "القطر لأسوان",
+ "productionStatus": "ready",
+ "voiceRevision": "fr-aoede-charon-1",
+ "producerReleaseHold": false,
+ "releaseStatus": "preview_ready",
+ "holdReasons": [],
+ "durationSeconds": 1001.16,
+ "renditions": [],
+ "missing": [
+  "quizzes"
+ ],
+ "sentences": [],
+ "quiz": [],
+ "quizAvailable": false,
+ "arVtt": null,
+ "mediaNeedsReverify": false,
+ "contentMissing": false,
+ "format": "dialogue",
+ "transcript": [
+  {
+   "n": 1,
+   "speaker": "Sara",
+   "en": "Bonjour et bienvenue dans Français Facile, le podcast pour apprendre le français pas à pas.",
+   "ar": "أهلاً بكم في «فرنسي فاسيل»، البودكاست لتعلّم الفرنسية خطوة بخطوة.",
+   "start": 0.0,
+   "end": 7.64
+  },
+  {
+   "n": 2,
+   "speaker": "Sara",
+   "en": "C'est le niveau A2, épisode cinq.",
+   "ar": "هذا المستوى المبتدئ الثاني، الحلقة الخامسة.",
+   "start": 8.544,
+   "end": 12.5
+  },
+  {
+   "n": 3,
+   "speaker": "Sara",
+   "en": "Aujourd'hui, Sara et Omar vont prendre le train de nuit pour Assouan.",
+   "ar": "اليوم، ستأخذ سارة وعمر قطار الليل إلى أسوان.",
+   "start": 13.403,
+   "end": 19.12
+  },
+  {
+   "n": 4,
+   "speaker": "Sara",
+   "en": "Ils vont d'abord acheter les billets, puis ils vont attendre sur le quai.",
+   "ar": "سيشتريان التذاكر أولاً، ثم ينتظران على الرصيف.",
+   "start": 20.024,
+   "end": 25.296
+  },
+  {
+   "n": 5,
+   "speaker": "Sara",
+   "en": "Nous allons réviser y et en, pour ne pas répéter les noms.",
+   "ar": "سنراجع «y» و«en»، لكي لا نكرّر الأسماء.",
+   "start": 26.207,
+   "end": 31.56
+  },
+  {
+   "n": 6,
+   "speaker": "Sara",
+   "en": "Et nous allons comparer deux futurs : je vais partir, et je partirai.",
+   "ar": "وسنقارن بين مستقبلين: «je vais partir» و«je partirai».",
+   "start": 32.464,
+   "end": 38.215
+  },
+  {
+   "n": 7,
+   "speaker": "Sara",
+   "en": "Nous allons aussi comparer les prix et les horaires de deux trains.",
+   "ar": "وسنقارن أيضاً الأسعار والمواعيد في قطارين.",
+   "start": 39.125,
+   "end": 44.12
+  },
+  {
+   "n": 8,
+   "speaker": "Sara",
+   "en": "Écoutez la conversation, puis écoutez encore et répétez à voix haute.",
+   "ar": "استمعوا إلى المحادثة، ثم استمعوا مرة أخرى وكرّروا بصوت عالٍ.",
+   "start": 45.022,
+   "end": 51.26
+  },
+  {
+   "n": 9,
+   "speaker": "Sara",
+   "en": "L'histoire a quatre parties, et après chaque partie je répète les phrases importantes, puis à la fin nous révisons dix phrases clés.",
+   "ar": "تتكوّن القصة من أربعة أجزاء، وبعد كل جزء أكرّر الجمل المهمة، وفي النهاية نراجع عشر جمل أساسية.",
+   "start": 52.165,
+   "end": 62.802
+  },
+  {
+   "n": 10,
+   "speaker": "Sara",
+   "en": "Vous êtes prêts ? Commençons.",
+   "ar": "هل أنتم مستعدون؟ لنبدأ.",
+   "start": 63.704,
+   "end": 66.336
+  },
+  {
+   "n": 11,
+   "speaker": "Sara",
+   "en": "Je vous fais écouter la scène, exactement comme elle s'est passée.",
+   "ar": "سأجعلكم تستمعون إلى المشهد، كما حدث تماماً.",
+   "start": 67.246,
+   "end": 71.683
+  },
+  {
+   "n": 12,
+   "speaker": "Sara",
+   "en": "Il était dix heures du matin, et nous étions à la gare centrale.",
+   "ar": "كانت الساعة العاشرة صباحاً، وكنّا في محطة القطار المركزية.",
+   "start": 72.591,
+   "end": 77.26
+  },
+  {
+   "n": 13,
+   "speaker": "Sara",
+   "en": "Omar voulait un train de nuit, et moi je voulais arriver avant midi.",
+   "ar": "كان عمر يريد قطار ليل، وأنا كنت أريد الوصول قبل الظهر.",
+   "start": 78.17,
+   "end": 84.153
+  },
+  {
+   "n": 14,
+   "speaker": "Omar",
+   "en": "Bonjour monsieur.",
+   "ar": "صباح الخير يا سيدي.",
+   "start": 85.063,
+   "end": 86.62
+  },
+  {
+   "n": 15,
+   "speaker": "Omar",
+   "en": "On voudrait deux billets pour Assouan, s'il vous plaît.",
+   "ar": "نريد تذكرتين إلى أسوان، من فضلك.",
+   "start": 87.526,
+   "end": 91.12
+  },
+  {
+   "n": 16,
+   "speaker": "Guichetier",
+   "en": "Bonjour. Pour quelle date, et à quelle heure ?",
+   "ar": "صباح الخير. لأي تاريخ، وفي أي ساعة؟",
+   "start": 92.023,
+   "end": 95.58
+  },
+  {
+   "n": 17,
+   "speaker": "Sara",
+   "en": "Pour vendredi soir. On va partir après le travail.",
+   "ar": "لمساء الجمعة. سنسافر بعد العمل.",
+   "start": 96.482,
+   "end": 100.261
+  },
+  {
+   "n": 18,
+   "speaker": "Guichetier",
+   "en": "Il y a un train à huit heures du soir, et un autre à dix heures et demie.",
+   "ar": "هناك قطار في الثامنة مساءً، وآخر في العاشرة والنصف.",
+   "start": 101.185,
+   "end": 105.99
+  },
+  {
+   "n": 19,
+   "speaker": "Omar",
+   "en": "Lequel arrive le plus tôt à Assouan ?",
+   "ar": "أيّهما يصل أبكر إلى أسوان؟",
+   "start": 106.919,
+   "end": 110.48
+  },
+  {
+   "n": 20,
+   "speaker": "Guichetier",
+   "en": "Celui de huit heures arrive à six heures du matin.",
+   "ar": "قطار الثامنة يصل في السادسة صباحاً.",
+   "start": 111.385,
+   "end": 115.776
+  },
+  {
+   "n": 21,
+   "speaker": "Guichetier",
+   "en": "L'autre à huit heures et demie.",
+   "ar": "والآخر في الثامنة والنصف.",
+   "start": 116.685,
+   "end": 119.035
+  },
+  {
+   "n": 22,
+   "speaker": "Sara",
+   "en": "On va prendre celui de huit heures, alors. Il y a des couchettes ?",
+   "ar": "إذن سنأخذ قطار الثامنة. هل هناك أسرّة؟",
+   "start": 119.946,
+   "end": 124.356
+  },
+  {
+   "n": 23,
+   "speaker": "Guichetier",
+   "en": "Oui, il y en a deux : une voiture avec couchettes, et une voiture-lit.",
+   "ar": "نعم، هناك نوعان: عربة بأسرّة، وعربة بغرف نوم.",
+   "start": 125.281,
+   "end": 130.64
+  },
+  {
+   "n": 24,
+   "speaker": "Omar",
+   "en": "Et la différence de prix, c'est combien ?",
+   "ar": "والفرق في السعر، كم هو؟",
+   "start": 131.543,
+   "end": 135.1
+  },
+  {
+   "n": 25,
+   "speaker": "Guichetier",
+   "en": "La couchette coûte deux cents livres, et la voiture-lit trois cent cinquante.",
+   "ar": "السرير يكلّف مئتي جنيه، وعربة النوم ثلاثمئة وخمسين.",
+   "start": 136.005,
+   "end": 141.595
+  },
+  {
+   "n": 26,
+   "speaker": "Sara",
+   "en": "Trois cent cinquante, c'est presque le double.",
+   "ar": "ثلاثمئة وخمسون، هذا تقريباً الضعف.",
+   "start": 142.503,
+   "end": 145.94
+  },
+  {
+   "n": 27,
+   "speaker": "Guichetier",
+   "en": "Oui, mais il y a un lit et une douche dans la voiture-lit.",
+   "ar": "نعم، لكن في عربة النوم سرير ودشّ.",
+   "start": 146.844,
+   "end": 151.84
+  },
+  {
+   "n": 28,
+   "speaker": "Omar",
+   "en": "On n'a pas besoin de douche pour une nuit.",
+   "ar": "لا نحتاج إلى دشّ لليلة واحدة.",
+   "start": 152.744,
+   "end": 155.639
+  },
+  {
+   "n": 29,
+   "speaker": "Omar",
+   "en": "On va prendre les couchettes.",
+   "ar": "سنأخذ الأسرّة.",
+   "start": 156.529,
+   "end": 158.518
+  },
+  {
+   "n": 30,
+   "speaker": "Sara",
+   "en": "Tu es sûr ? On va dormir six heures seulement.",
+   "ar": "أنت متأكد؟ سننام ست ساعات فقط.",
+   "start": 159.425,
+   "end": 162.695
+  },
+  {
+   "n": 31,
+   "speaker": "Omar",
+   "en": "Six heures dans une couchette, ça va. On en parlera au retour.",
+   "ar": "ست ساعات في سرير، هذا جيد. سنتحدّث عن ذلك عند العودة.",
+   "start": 163.602,
+   "end": 168.08
+  },
+  {
+   "n": 32,
+   "speaker": "Guichetier",
+   "en": "Deux couchettes, alors. Aller simple ou aller-retour ?",
+   "ar": "إذن سريران. ذهاب فقط أم ذهاب وعودة؟",
+   "start": 168.983,
+   "end": 173.576
+  },
+  {
+   "n": 33,
+   "speaker": "Sara",
+   "en": "Aller-retour. On va revenir dimanche soir.",
+   "ar": "ذهاب وعودة. سنعود مساء الأحد.",
+   "start": 174.484,
+   "end": 177.836
+  },
+  {
+   "n": 34,
+   "speaker": "Guichetier",
+   "en": "L'aller-retour coûte trois cent soixante livres par personne.",
+   "ar": "ذهاب وعودة يكلّف ثلاثمئة وستين جنيهاً للشخص.",
+   "start": 178.745,
+   "end": 182.976
+  },
+  {
+   "n": 35,
+   "speaker": "Omar",
+   "en": "Et si on prend l'aller-retour, on économise combien ?",
+   "ar": "وإذا أخذنا ذهاباً وعودة، كم نوفّر؟",
+   "start": 183.885,
+   "end": 187.515
+  },
+  {
+   "n": 36,
+   "speaker": "Guichetier",
+   "en": "Quarante livres par personne.",
+   "ar": "أربعين جنيهاً للشخص.",
+   "start": 188.422,
+   "end": 190.895
+  },
+  {
+   "n": 37,
+   "speaker": "Guichetier",
+   "en": "C'est moins cher que deux allers simples.",
+   "ar": "أرخص من تذكرتين ذهاب فقط.",
+   "start": 191.805,
+   "end": 194.559
+  },
+  {
+   "n": 38,
+   "speaker": "Sara",
+   "en": "Alors deux aller-retour, s'il vous plaît. On peut payer par carte ?",
+   "ar": "إذن تذكرتان ذهاباً وعودة، من فضلك. هل يمكننا الدفع بالبطاقة؟",
+   "start": 195.463,
+   "end": 200.081
+  },
+  {
+   "n": 39,
+   "speaker": "Guichetier",
+   "en": "Oui, bien sûr. Vous voulez des places côté fenêtre ?",
+   "ar": "نعم، بالطبع. تريدان مقعدين بجانب النافذة؟",
+   "start": 201.004,
+   "end": 204.8
+  },
+  {
+   "n": 40,
+   "speaker": "Omar",
+   "en": "Oui, on en veut deux, s'il y en a encore.",
+   "ar": "نعم، نريد اثنين، إن بقي منها.",
+   "start": 205.703,
+   "end": 209.06
+  },
+  {
+   "n": 41,
+   "speaker": "Guichetier",
+   "en": "Il y en a. Voilà vos billets. Le train part du quai quatre.",
+   "ar": "بقي منها. هذه تذاكركما. القطار ينطلق من الرصيف الرابع.",
+   "start": 209.965,
+   "end": 214.68
+  },
+  {
+   "n": 42,
+   "speaker": "Sara",
+   "en": "À quelle heure faut-il être sur le quai ?",
+   "ar": "في أي ساعة يجب أن نكون على الرصيف؟",
+   "start": 215.584,
+   "end": 218.46
+  },
+  {
+   "n": 43,
+   "speaker": "Guichetier",
+   "en": "Vingt minutes avant, parce qu'il y a beaucoup de monde le vendredi.",
+   "ar": "قبل عشرين دقيقة، لأن الزحام كثير يوم الجمعة.",
+   "start": 219.365,
+   "end": 223.815
+  },
+  {
+   "n": 44,
+   "speaker": "Omar",
+   "en": "Donc on va être là à sept heures quarante.",
+   "ar": "إذن سنكون هناك في السابعة وأربعين.",
+   "start": 224.745,
+   "end": 228.096
+  },
+  {
+   "n": 45,
+   "speaker": "Guichetier",
+   "en": "C'est parfait.",
+   "ar": "ممتاز.",
+   "start": 229.003,
+   "end": 230.367
+  },
+  {
+   "n": 46,
+   "speaker": "Guichetier",
+   "en": "Et gardez vos billets, le contrôleur va les regarder.",
+   "ar": "واحتفظا بتذكرتيكما، سينظر إليهما المراقب.",
+   "start": 231.263,
+   "end": 235.015
+  },
+  {
+   "n": 47,
+   "speaker": "Sara",
+   "en": "On va les garder dans mon sac. Merci beaucoup, monsieur.",
+   "ar": "سنحتفظ بهما في حقيبتي. شكراً جزيلاً يا سيدي.",
+   "start": 235.921,
+   "end": 240.396
+  },
+  {
+   "n": 48,
+   "speaker": "Omar",
+   "en": "Attends, je vais demander autre chose.",
+   "ar": "انتظر، سأسأل عن شيء آخر.",
+   "start": 241.304,
+   "end": 243.936
+  },
+  {
+   "n": 49,
+   "speaker": "Omar",
+   "en": "Il y a un wagon-restaurant ?",
+   "ar": "هل هناك عربة مطعم؟",
+   "start": 244.844,
+   "end": 247.0
+  },
+  {
+   "n": 50,
+   "speaker": "Guichetier",
+   "en": "Oui, il y en a un, mais il ferme à minuit.",
+   "ar": "نعم، هناك واحدة، لكنها تغلق في منتصف الليل.",
+   "start": 247.904,
+   "end": 251.561
+  },
+  {
+   "n": 51,
+   "speaker": "Omar",
+   "en": "Alors on va manger avant de monter. Tu es d'accord ?",
+   "ar": "إذن سنأكل قبل الصعود. هل توافق؟",
+   "start": 252.48,
+   "end": 255.88
+  },
+  {
+   "n": 52,
+   "speaker": "Sara",
+   "en": "D'accord. On va manger à la gare, et on en prendra un café après.",
+   "ar": "موافقة. سنأكل في المحطة، ونأخذ قهوة بعدها.",
+   "start": 256.783,
+   "end": 262.26
+  },
+  {
+   "n": 53,
+   "speaker": "Guichetier",
+   "en": "Il y a un bon restaurant à côté du quai deux.",
+   "ar": "هناك مطعم جيد بجانب الرصيف الثاني.",
+   "start": 263.162,
+   "end": 267.68
+  },
+  {
+   "n": 54,
+   "speaker": "Guichetier",
+   "en": "Il est ouvert le soir.",
+   "ar": "وهو مفتوح في المساء.",
+   "start": 268.584,
+   "end": 270.546
+  },
+  {
+   "n": 55,
+   "speaker": "Sara",
+   "en": "Merci. On va essayer. Bonne journée, monsieur.",
+   "ar": "شكراً. سنجرّبه. نهاراً سعيداً يا سيدي.",
+   "start": 271.445,
+   "end": 274.92
+  },
+  {
+   "n": 56,
+   "speaker": "Sara",
+   "en": "Le vendredi soir, nous sommes arrivés à la gare à sept heures et demie.",
+   "ar": "مساء الجمعة، وصلنا إلى المحطة في السابعة والنصف.",
+   "start": 275.824,
+   "end": 281.26
+  },
+  {
+   "n": 57,
+   "speaker": "Sara",
+   "en": "Nadia est venue avec nous pour nous dire au revoir.",
+   "ar": "جاءت ندى معنا لتودّعنا.",
+   "start": 282.162,
+   "end": 285.915
+  },
+  {
+   "n": 58,
+   "speaker": "Nadia",
+   "en": "Vous avez les billets ? Et vos cartes d'identité ?",
+   "ar": "هل معكما التذاكر؟ وبطاقتا الهوية؟",
+   "start": 286.822,
+   "end": 290.401
+  },
+  {
+   "n": 59,
+   "speaker": "Omar",
+   "en": "Oui, j'en ai deux, et Sara a les nôtres dans son sac.",
+   "ar": "نعم، معي اثنتان، وسارة تحمل تذاكرنا في حقيبتها.",
+   "start": 291.326,
+   "end": 296.32
+  },
+  {
+   "n": 60,
+   "speaker": "Sara",
+   "en": "Ils sont là. On va les garder jusqu'au contrôleur.",
+   "ar": "إنها هنا. سنحتفظ بها حتى يأتي المراقب.",
+   "start": 297.224,
+   "end": 300.9
+  },
+  {
+   "n": 61,
+   "speaker": "Nadia",
+   "en": "Et vos bagages ? Vous en avez combien ?",
+   "ar": "وحقائبكما؟ كم حقيبة معكما؟",
+   "start": 301.805,
+   "end": 304.516
+  },
+  {
+   "n": 62,
+   "speaker": "Omar",
+   "en": "Deux sacs à dos, et une petite valise. On va les mettre au-dessus.",
+   "ar": "حقيبتا ظهر، وحقيبة سفر صغيرة. سنضعها في الأعلى.",
+   "start": 305.421,
+   "end": 309.9
+  },
+  {
+   "n": 63,
+   "speaker": "Sara",
+   "en": "Le train a du retard, tu as vu ? Il est déjà huit heures dix.",
+   "ar": "القطار متأخر، هل رأيت؟ إنها الثامنة وعشر دقائق بالفعل.",
+   "start": 310.807,
+   "end": 315.32
+  },
+  {
+   "n": 64,
+   "speaker": "Nadia",
+   "en": "Un quart d'heure de retard, ce n'est pas grave pour un train de nuit.",
+   "ar": "ربع ساعة تأخير ليس خطيراً في قطار ليل.",
+   "start": 316.224,
+   "end": 320.5
+  },
+  {
+   "n": 65,
+   "speaker": "Omar",
+   "en": "Je vais demander à l'employé, là-bas, sur le quai.",
+   "ar": "سأسأل الموظف هناك، على الرصيف.",
+   "start": 321.405,
+   "end": 324.92
+  },
+  {
+   "n": 66,
+   "speaker": "Guichetier",
+   "en": "Le train pour Assouan a vingt minutes de retard.",
+   "ar": "قطار أسوان متأخر عشرين دقيقة.",
+   "start": 325.822,
+   "end": 330.095
+  },
+  {
+   "n": 67,
+   "speaker": "Guichetier",
+   "en": "Il va partir à huit heures vingt.",
+   "ar": "سينطلق في الثامنة وعشرين.",
+   "start": 331.005,
+   "end": 333.76
+  },
+  {
+   "n": 68,
+   "speaker": "Sara",
+   "en": "Vingt minutes ? On va attendre ici, alors.",
+   "ar": "عشرون دقيقة؟ إذن سننتظر هنا.",
+   "start": 334.67,
+   "end": 337.82
+  },
+  {
+   "n": 69,
+   "speaker": "Omar",
+   "en": "On va s'asseoir près de la porte, comme ça on montera vite.",
+   "ar": "سنجلس قرب الباب، وهكذا نصعد بسرعة.",
+   "start": 338.724,
+   "end": 343.272
+  },
+  {
+   "n": 70,
+   "speaker": "Nadia",
+   "en": "Vous avez mangé quelque chose ? Le wagon-restaurant ferme à minuit.",
+   "ar": "هل أكلتما شيئاً؟ عربة المطعم تغلق في منتصف الليل.",
+   "start": 344.191,
+   "end": 349.02
+  },
+  {
+   "n": 71,
+   "speaker": "Sara",
+   "en": "On a mangé un sandwich à la gare, et on en prendra un café dans le train.",
+   "ar": "أكلنا شطيرة في المحطة، وسنأخذ قهوة في القطار.",
+   "start": 349.924,
+   "end": 355.56
+  },
+  {
+   "n": 72,
+   "speaker": "Nadia",
+   "en": "Prenez-en deux, un café, ça aide à rester réveillé jusqu'à Assouan.",
+   "ar": "خذا قهوتين، القهوة تساعد على البقاء مستيقظين حتى أسوان.",
+   "start": 356.464,
+   "end": 361.98
+  },
+  {
+   "n": 73,
+   "speaker": "Omar",
+   "en": "On va dormir, pas rester réveillés. On arrive à six heures.",
+   "ar": "سننام، لا نبقى مستيقظين. نصل في السادسة.",
+   "start": 362.882,
+   "end": 367.345
+  },
+  {
+   "n": 74,
+   "speaker": "Sara",
+   "en": "À huit heures vingt, le train est arrivé, et il était presque vide.",
+   "ar": "في الثامنة وعشرين، وصل القطار، وكان شبه فارغ.",
+   "start": 368.227,
+   "end": 373.8
+  },
+  {
+   "n": 75,
+   "speaker": "Contrôleur",
+   "en": "Bonsoir. Vos billets, s'il vous plaît. Voiture six, places vingt et une et vingt-deux.",
+   "ar": "مساء الخير. تذكرتاكما، من فضلكما. العربة السادسة، المقعدان واحد وعشرون واثنان وعشرون.",
+   "start": 374.725,
+   "end": 382.631
+  },
+  {
+   "n": 76,
+   "speaker": "Omar",
+   "en": "C'est par ici ? On va monter par le bout du quai ?",
+   "ar": "من هنا؟ هل نصعد من نهاية الرصيف؟",
+   "start": 383.541,
+   "end": 387.1
+  },
+  {
+   "n": 77,
+   "speaker": "Contrôleur",
+   "en": "Oui, la voiture six est au bout, après la voiture-restaurant.",
+   "ar": "نعم، العربة السادسة في النهاية، بعد عربة المطعم.",
+   "start": 388.007,
+   "end": 392.44
+  },
+  {
+   "n": 78,
+   "speaker": "Sara",
+   "en": "Merci. On y va tout de suite, le train va partir.",
+   "ar": "شكراً. سنذهب الآن، القطار سينطلق.",
+   "start": 393.342,
+   "end": 397.572
+  },
+  {
+   "n": 79,
+   "speaker": "Nadia",
+   "en": "Bon voyage ! Envoyez-moi un message quand vous arrivez.",
+   "ar": "رحلة سعيدة! أرسلا لي رسالة عند الوصول.",
+   "start": 398.491,
+   "end": 402.2
+  },
+  {
+   "n": 80,
+   "speaker": "Sara",
+   "en": "On va t'envoyer un message à six heures, promis.",
+   "ar": "سنرسل لك رسالة في السادسة، أعدك.",
+   "start": 403.103,
+   "end": 406.562
+  },
+  {
+   "n": 81,
+   "speaker": "Omar",
+   "en": "Monte devant, je vais porter les sacs.",
+   "ar": "اصعد أنت أولاً، سأحمل الحقائب.",
+   "start": 407.484,
+   "end": 410.4
+  },
+  {
+   "n": 82,
+   "speaker": "Sara",
+   "en": "Fais attention, la valise est lourde. Prends-la à deux mains.",
+   "ar": "انتبه، حقيبة السفر ثقيلة. احملها بيديك الاثنتين.",
+   "start": 411.305,
+   "end": 415.362
+  },
+  {
+   "n": 83,
+   "speaker": "Omar",
+   "en": "Ça va, je peux la porter. Monte, le contrôleur attend.",
+   "ar": "لا بأس، أستطيع حملها. اصعدي، المراقب ينتظر.",
+   "start": 416.282,
+   "end": 420.472
+  },
+  {
+   "n": 84,
+   "speaker": "Contrôleur",
+   "en": "Installez-vous. Le train part dans deux minutes.",
+   "ar": "استقرّا. القطار ينطلق بعد دقيقتين.",
+   "start": 421.384,
+   "end": 425.26
+  },
+  {
+   "n": 85,
+   "speaker": "Sara",
+   "en": "On va mettre les sacs ici, et les manteaux au-dessus.",
+   "ar": "سنضع الحقائب هنا، والمعاطف في الأعلى.",
+   "start": 426.165,
+   "end": 430.252
+  },
+  {
+   "n": 86,
+   "speaker": "Omar",
+   "en": "Tu veux la place côté fenêtre ? On va voir les villages le matin.",
+   "ar": "أتريدين مقعد النافذة؟ سنرى القرى في الصباح.",
+   "start": 431.182,
+   "end": 435.455
+  },
+  {
+   "n": 87,
+   "speaker": "Sara",
+   "en": "Oui, j'en veux une. Je vais regarder le Nil au réveil.",
+   "ar": "نعم، أريد واحداً. سأنظر إلى النيل عند الاستيقاظ.",
+   "start": 436.363,
+   "end": 440.8
+  },
+  {
+   "n": 88,
+   "speaker": "Omar",
+   "en": "Alors je prends celle du couloir, et je vais dormir tout de suite.",
+   "ar": "إذن آخذ مقعد الممر، وسأنام فوراً.",
+   "start": 441.704,
+   "end": 446.18
+  },
+  {
+   "n": 89,
+   "speaker": "Sara",
+   "en": "Le guichet était ouvert, mais il y avait une longue queue devant nous.",
+   "ar": "كان الشبّاك مفتوحاً، لكن كان أمامنا صفّ طويل.",
+   "start": 447.082,
+   "end": 452.08
+  },
+  {
+   "n": 90,
+   "speaker": "Omar",
+   "en": "On va attendre dix minutes, et après ce sera notre tour.",
+   "ar": "سننتظر عشر دقائق، وبعدها يأتي دورنا.",
+   "start": 452.982,
+   "end": 457.26
+  },
+  {
+   "n": 91,
+   "speaker": "Sara",
+   "en": "Tu as pris l'argent liquide ? Ils n'acceptent pas toujours la carte.",
+   "ar": "هل أخذت نقوداً؟ لا يقبلون البطاقة دائماً.",
+   "start": 458.163,
+   "end": 462.555
+  },
+  {
+   "n": 92,
+   "speaker": "Omar",
+   "en": "J'en ai pris deux mille livres, et la carte est dans mon portefeuille.",
+   "ar": "أخذت ألفي جنيه، والبطاقة في محفظتي.",
+   "start": 463.464,
+   "end": 468.655
+  },
+  {
+   "n": 93,
+   "speaker": "Sara",
+   "en": "Deux mille, c'est assez pour les billets et le dîner.",
+   "ar": "ألفان يكفيان للتذاكر والعشاء.",
+   "start": 469.571,
+   "end": 473.313
+  },
+  {
+   "n": 94,
+   "speaker": "Guichetier",
+   "en": "Monsieur, c'est à vous. Vous voulez quelle date ?",
+   "ar": "يا سيدي، دورك. أي تاريخ تريد؟",
+   "start": 474.225,
+   "end": 477.676
+  },
+  {
+   "n": 95,
+   "speaker": "Omar",
+   "en": "Vendredi soir, et on va revenir dimanche soir.",
+   "ar": "مساء الجمعة، وسنعود مساء الأحد.",
+   "start": 478.604,
+   "end": 482.363
+  },
+  {
+   "n": 96,
+   "speaker": "Guichetier",
+   "en": "Le train de dimanche part à dix heures du soir et arrive à six.",
+   "ar": "قطار الأحد ينطلق في العاشرة مساءً ويصل في السادسة.",
+   "start": 483.265,
+   "end": 489.616
+  },
+  {
+   "n": 97,
+   "speaker": "Sara",
+   "en": "On va prendre celui-là, il est plus pratique pour le travail lundi.",
+   "ar": "سنأخذ هذا، فهو أنسب للعمل يوم الاثنين.",
+   "start": 490.524,
+   "end": 494.713
+  },
+  {
+   "n": 98,
+   "speaker": "Guichetier",
+   "en": "Il reste des places, mais pas côté fenêtre pour le retour.",
+   "ar": "بقيت مقاعد، لكن ليس بجانب النافذة للعودة.",
+   "start": 495.624,
+   "end": 499.66
+  },
+  {
+   "n": 99,
+   "speaker": "Omar",
+   "en": "Ce n'est pas grave, on va dormir quand même.",
+   "ar": "لا مشكلة، سننام رغم ذلك.",
+   "start": 500.565,
+   "end": 503.44
+  },
+  {
+   "n": 100,
+   "speaker": "Sara",
+   "en": "À neuf heures, le contrôleur est passé dans la voiture.",
+   "ar": "في التاسعة، مرّ المراقب في العربة.",
+   "start": 504.343,
+   "end": 509.016
+  },
+  {
+   "n": 101,
+   "speaker": "Contrôleur",
+   "en": "Bonsoir. Vos billets, s'il vous plaît. Vous allez jusqu'à Assouan ?",
+   "ar": "مساء الخير. تذكرتاكما، من فضلكما. أنتما ذاهبان إلى أسوان؟",
+   "start": 509.927,
+   "end": 515.2
+  },
+  {
+   "n": 102,
+   "speaker": "Omar",
+   "en": "Oui, jusqu'à Assouan. On va arriver à six heures du matin.",
+   "ar": "نعم، إلى أسوان. سنصل في السادسة صباحاً.",
+   "start": 516.107,
+   "end": 520.856
+  },
+  {
+   "n": 103,
+   "speaker": "Contrôleur",
+   "en": "Le train va s'arrêter à Louxor à trois heures, mais ne descendez pas.",
+   "ar": "سيتوقّف القطار في الأقصر في الثالثة، لكن لا تنزلا.",
+   "start": 521.762,
+   "end": 527.676
+  },
+  {
+   "n": 104,
+   "speaker": "Sara",
+   "en": "On ne va pas descendre. On va rester dans le train.",
+   "ar": "لن ننزل. سنبقى في القطار.",
+   "start": 528.591,
+   "end": 532.016
+  },
+  {
+   "n": 105,
+   "speaker": "Contrôleur",
+   "en": "Vous voulez un thé ou un café ? Il y en a encore dans la voiture-restaurant.",
+   "ar": "تريدان شاياً أم قهوة؟ ما زال هناك في عربة المطعم.",
+   "start": 532.924,
+   "end": 538.236
+  },
+  {
+   "n": 106,
+   "speaker": "Omar",
+   "en": "On en veut deux thés, s'il vous plaît. Et deux bouteilles d'eau.",
+   "ar": "نريد شايين، من فضلك. وزجاجتي ماء.",
+   "start": 539.143,
+   "end": 543.737
+  },
+  {
+   "n": 107,
+   "speaker": "Contrôleur",
+   "en": "Je vais vous les apporter dans dix minutes.",
+   "ar": "سأحضرهما لكما بعد عشر دقائق.",
+   "start": 544.643,
+   "end": 547.676
+  },
+  {
+   "n": 108,
+   "speaker": "Sara",
+   "en": "Merci. On va essayer de dormir après.",
+   "ar": "شكراً. سنحاول النوم بعد ذلك.",
+   "start": 548.583,
+   "end": 551.94
+  },
+  {
+   "n": 109,
+   "speaker": "Contrôleur",
+   "en": "Bonne nuit.",
+   "ar": "ليلة سعيدة.",
+   "start": 552.847,
+   "end": 554.116
+  },
+  {
+   "n": 110,
+   "speaker": "Contrôleur",
+   "en": "Si vous avez besoin de quelque chose, je suis au bout du couloir.",
+   "ar": "إذا احتجتما شيئاً، أنا في نهاية الممر.",
+   "start": 555.031,
+   "end": 559.576
+  },
+  {
+   "n": 111,
+   "speaker": "Sara",
+   "en": "Le thé est arrivé, et Omar s'est endormi tout de suite.",
+   "ar": "وصل الشاي، ونام عمر فوراً.",
+   "start": 560.484,
+   "end": 565.195
+  },
+  {
+   "n": 112,
+   "speaker": "Sara",
+   "en": "Moi, je n'arrivais pas à dormir, alors j'ai regardé par la fenêtre.",
+   "ar": "أما أنا، فلم أستطع النوم، فنظرت من النافذة.",
+   "start": 566.104,
+   "end": 571.9
+  },
+  {
+   "n": 113,
+   "speaker": "Sara",
+   "en": "On voyait des villages sans lumière, et le Nil à côté de la voie.",
+   "ar": "كنّا نرى قرى بلا أنوار، والنيل بجانب السكة.",
+   "start": 572.803,
+   "end": 577.8
+  },
+  {
+   "n": 114,
+   "speaker": "Omar",
+   "en": "Tu es réveillée ? Il est trois heures du matin.",
+   "ar": "هل أنت مستيقظة؟ إنها الثالثة صباحاً.",
+   "start": 578.703,
+   "end": 582.22
+  },
+  {
+   "n": 115,
+   "speaker": "Sara",
+   "en": "Je n'ai pas dormi. Je regardais les villages par la fenêtre.",
+   "ar": "لم أنم. كنت أنظر إلى القرى من النافذة.",
+   "start": 583.125,
+   "end": 587.482
+  },
+  {
+   "n": 116,
+   "speaker": "Omar",
+   "en": "Il faut que tu dormes, sinon demain tu vas être fatiguée.",
+   "ar": "يجب أن تنامي، وإلا فستكونين متعبة غداً.",
+   "start": 588.383,
+   "end": 592.74
+  },
+  {
+   "n": 117,
+   "speaker": "Sara",
+   "en": "Je vais essayer. Tu as bien dormi, toi ?",
+   "ar": "سأحاول. وأنت، هل نمت جيداً؟",
+   "start": 593.642,
+   "end": 596.96
+  },
+  {
+   "n": 118,
+   "speaker": "Omar",
+   "en": "J'ai dormi quatre heures. On va arriver dans trois heures.",
+   "ar": "نمت أربع ساعات. سنصل بعد ثلاث ساعات.",
+   "start": 597.863,
+   "end": 603.34
+  },
+  {
+   "n": 119,
+   "speaker": "Sara",
+   "en": "Alors je vais dormir un peu. Réveille-moi à cinq heures et demie.",
+   "ar": "إذن سأنام قليلاً. أيقظني في الخامسة والنصف.",
+   "start": 604.248,
+   "end": 608.64
+  },
+  {
+   "n": 120,
+   "speaker": "Omar",
+   "en": "D'accord.",
+   "ar": "حسناً.",
+   "start": 609.55,
+   "end": 610.572
+  },
+  {
+   "n": 121,
+   "speaker": "Omar",
+   "en": "Je vais mettre le réveil sur mon téléphone, et je te réveillerai.",
+   "ar": "سأضع منبّهاً على هاتفي، وسأوقظك.",
+   "start": 611.485,
+   "end": 615.755
+  },
+  {
+   "n": 122,
+   "speaker": "Sara",
+   "en": "Merci. Et prends-en un thé si tu as sommeil.",
+   "ar": "شكراً. وخذ شاياً إن كنت تنعس.",
+   "start": 616.661,
+   "end": 620.54
+  },
+  {
+   "n": 123,
+   "speaker": "Sara",
+   "en": "À cinq heures et demie, il m'a réveillée, et le train était déjà au sud de Louxor.",
+   "ar": "في الخامسة والنصف أيقظني، وكان القطار قد تجاوز الأقصر جنوباً.",
+   "start": 621.445,
+   "end": 627.8
+  },
+  {
+   "n": 124,
+   "speaker": "Omar",
+   "en": "Regarde, le soleil va se lever dans vingt minutes.",
+   "ar": "انظري، ستشرق الشمس بعد عشرين دقيقة.",
+   "start": 628.703,
+   "end": 632.813
+  },
+  {
+   "n": 125,
+   "speaker": "Sara",
+   "en": "C'est magnifique. Je n'ai jamais vu le Nil d'aussi près.",
+   "ar": "هذا رائع. لم أرَ النيل من قريب إلى هذا الحد أبداً.",
+   "start": 633.721,
+   "end": 638.12
+  },
+  {
+   "n": 126,
+   "speaker": "Omar",
+   "en": "On va arriver à six heures. Il faut qu'on prenne nos sacs avant.",
+   "ar": "سنصل في السادسة. يجب أن نأخذ حقائبنا قبل ذلك.",
+   "start": 639.023,
+   "end": 643.54
+  },
+  {
+   "n": 127,
+   "speaker": "Sara",
+   "en": "On en a deux, et la valise est au-dessus. Je vais la descendre.",
+   "ar": "معنا حقيبتان، وحقيبة السفر في الأعلى. سأنزلها.",
+   "start": 644.443,
+   "end": 648.76
+  },
+  {
+   "n": 128,
+   "speaker": "Omar",
+   "en": "Laisse-la, je vais la prendre. Toi, tu prends les sacs à dos.",
+   "ar": "اتركيها، سآخذها أنا. أنتِ خذي حقيبتي الظهر.",
+   "start": 649.663,
+   "end": 654.376
+  },
+  {
+   "n": 129,
+   "speaker": "Contrôleur",
+   "en": "Assouan dans dix minutes. N'oubliez rien dans la voiture.",
+   "ar": "أسوان بعد عشر دقائق. لا تنسيا شيئاً في العربة.",
+   "start": 655.283,
+   "end": 659.16
+  },
+  {
+   "n": 130,
+   "speaker": "Sara",
+   "en": "Merci. On va tout vérifier avant de descendre.",
+   "ar": "شكراً. سنتحقّق من كل شيء قبل النزول.",
+   "start": 660.063,
+   "end": 664.015
+  },
+  {
+   "n": 131,
+   "speaker": "Omar",
+   "en": "Les billets, les clés, les téléphones. Tout est là.",
+   "ar": "التذاكر، والمفاتيح، والهواتف. كل شيء هنا.",
+   "start": 664.921,
+   "end": 670.116
+  },
+  {
+   "n": 132,
+   "speaker": "Sara",
+   "en": "Sur le quai, il y avait beaucoup de familles avec des enfants.",
+   "ar": "على الرصيف، كان هناك كثير من العائلات مع أطفال.",
+   "start": 671.023,
+   "end": 675.38
+  },
+  {
+   "n": 133,
+   "speaker": "Omar",
+   "en": "Les gens voyageaient la nuit pour éviter la chaleur du jour.",
+   "ar": "كان الناس يسافرون ليلاً تجنّباً لحرارة النهار.",
+   "start": 676.283,
+   "end": 681.2
+  },
+  {
+   "n": 134,
+   "speaker": "Sara",
+   "en": "Une dame âgée nous a demandé si le train allait à Assouan.",
+   "ar": "سألتنا سيدة مسنّة إن كان القطار ذاهباً إلى أسوان.",
+   "start": 682.102,
+   "end": 687.9
+  },
+  {
+   "n": 135,
+   "speaker": "Omar",
+   "en": "Je lui ai dit oui, et elle a voulu savoir s'il était en retard.",
+   "ar": "قلت لها نعم، وأرادت أن تعرف إن كان متأخراً.",
+   "start": 688.804,
+   "end": 693.7
+  },
+  {
+   "n": 136,
+   "speaker": "Sara",
+   "en": "Je lui ai répondu que oui, vingt minutes, et elle a souri.",
+   "ar": "أجبتها بنعم، عشرين دقيقة، فابتسمت.",
+   "start": 694.624,
+   "end": 699.3
+  },
+  {
+   "n": 137,
+   "speaker": "Omar",
+   "en": "Les Égyptiens ne s'inquiètent pas trop pour vingt minutes.",
+   "ar": "المصريون لا يقلقون كثيراً على عشرين دقيقة.",
+   "start": 700.209,
+   "end": 704.392
+  },
+  {
+   "n": 138,
+   "speaker": "Sara",
+   "en": "Dans le train, un enfant a demandé à sa mère si on allait voir des crocodiles.",
+   "ar": "في القطار، سأل طفل أمه إن كنّا سنرى تماسيح.",
+   "start": 705.304,
+   "end": 711.933
+  },
+  {
+   "n": 139,
+   "speaker": "Omar",
+   "en": "Sa mère a répondu qu'il n'y en avait plus depuis longtemps.",
+   "ar": "أجابت أمه أنه لم تبقَ تماسيح منذ زمن طويل.",
+   "start": 712.844,
+   "end": 717.36
+  },
+  {
+   "n": 140,
+   "speaker": "Sara",
+   "en": "Il a été déçu, et il a regardé par la fenêtre en silence.",
+   "ar": "فخاب أمله، ونظر من النافذة في صمت.",
+   "start": 718.269,
+   "end": 723.14
+  },
+  {
+   "n": 141,
+   "speaker": "Omar",
+   "en": "Tu as froid ? La climatisation est forte dans cette voiture.",
+   "ar": "هل تشعرين بالبرد؟ التكييف قوي في هذه العربة.",
+   "start": 724.045,
+   "end": 728.56
+  },
+  {
+   "n": 142,
+   "speaker": "Sara",
+   "en": "Un peu. Je vais mettre mon manteau sur mes jambes.",
+   "ar": "قليلاً. سأضع معطفي على ساقيّ.",
+   "start": 729.462,
+   "end": 733.056
+  },
+  {
+   "n": 143,
+   "speaker": "Omar",
+   "en": "Prends-en un, il y en a un autre dans le sac.",
+   "ar": "خذي واحداً، هناك آخر في الحقيبة.",
+   "start": 733.962,
+   "end": 736.921
+  },
+  {
+   "n": 144,
+   "speaker": "Sara",
+   "en": "Merci. Et toi, tu n'as pas froid ?",
+   "ar": "شكراً. وأنت، ألا تشعر بالبرد؟",
+   "start": 737.823,
+   "end": 741.175
+  },
+  {
+   "n": 145,
+   "speaker": "Omar",
+   "en": "Non, je vais bien. Essaie de dormir une heure ou deux.",
+   "ar": "لا، أنا بخير. حاولي أن تنامي ساعة أو ساعتين.",
+   "start": 742.085,
+   "end": 745.894
+  },
+  {
+   "n": 146,
+   "speaker": "Sara",
+   "en": "Je vais fermer les yeux, mais je n'ai pas vraiment sommeil.",
+   "ar": "سأغمض عينيّ، لكن ليس عندي نعاس حقيقي.",
+   "start": 746.782,
+   "end": 750.895
+  },
+  {
+   "n": 147,
+   "speaker": "Contrôleur",
+   "en": "Madame, il y a une couverture si vous voulez.",
+   "ar": "يا سيدتي، هناك بطانية إن أردتِ.",
+   "start": 751.801,
+   "end": 754.841
+  },
+  {
+   "n": 148,
+   "speaker": "Sara",
+   "en": "Oui, j'en veux une, s'il vous plaît. Merci beaucoup.",
+   "ar": "نعم، أريد واحدة، من فضلك. شكراً جزيلاً.",
+   "start": 755.745,
+   "end": 759.42
+  },
+  {
+   "n": 149,
+   "speaker": "Contrôleur",
+   "en": "Je vais vous l'apporter. Il y en a dans le placard du couloir.",
+   "ar": "سأحضرها لك. هناك بطانيات في خزانة الممر.",
+   "start": 760.32,
+   "end": 764.276
+  },
+  {
+   "n": 150,
+   "speaker": "Omar",
+   "en": "Avec la couverture, tu vas dormir mieux.",
+   "ar": "مع البطانية، ستنامين أفضل.",
+   "start": 765.184,
+   "end": 768.5
+  },
+  {
+   "n": 151,
+   "speaker": "Sara",
+   "en": "J'espère. Réveille-moi si quelque chose se passe.",
+   "ar": "أتمنى. أيقظني إن حدث شيء.",
+   "start": 769.404,
+   "end": 772.916
+  },
+  {
+   "n": 152,
+   "speaker": "Omar",
+   "en": "D'accord. Dors, je reste réveillé encore un peu.",
+   "ar": "حسناً. نامي، سأبقى مستيقظاً قليلاً.",
+   "start": 773.823,
+   "end": 777.955
+  },
+  {
+   "n": 153,
+   "speaker": "Sara",
+   "en": "À six heures, le train s'est arrêté, et il faisait déjà jour.",
+   "ar": "في السادسة، توقّف القطار، وكان النهار قد أشرق.",
+   "start": 778.844,
+   "end": 783.901
+  },
+  {
+   "n": 154,
+   "speaker": "Omar",
+   "en": "On est arrivés.",
+   "ar": "وصلنا.",
+   "start": 784.821,
+   "end": 786.46
+  },
+  {
+   "n": 155,
+   "speaker": "Omar",
+   "en": "Regarde, la gare d'Assouan est petite, mais très propre.",
+   "ar": "انظري، محطة أسوان صغيرة، لكنها نظيفة جداً.",
+   "start": 787.365,
+   "end": 791.64
+  },
+  {
+   "n": 156,
+   "speaker": "Sara",
+   "en": "Je vais envoyer un message à Nadia tout de suite, comme promis.",
+   "ar": "سأرسل رسالة إلى ندى الآن، كما وعدت.",
+   "start": 792.544,
+   "end": 796.732
+  },
+  {
+   "n": 157,
+   "speaker": "Nadia",
+   "en": "Je viens de le recevoir. Vous êtes bien arrivés ?",
+   "ar": "وصلتني الآن. هل وصلتم بخير؟",
+   "start": 797.641,
+   "end": 800.756
+  },
+  {
+   "n": 158,
+   "speaker": "Sara",
+   "en": "Oui, à six heures, et le train avait seulement vingt minutes de retard.",
+   "ar": "نعم، في السادسة، وكان القطار متأخراً عشرين دقيقة فقط.",
+   "start": 801.665,
+   "end": 807.18
+  },
+  {
+   "n": 159,
+   "speaker": "Nadia",
+   "en": "Et la couchette ? Vous avez dormi ?",
+   "ar": "والسرير؟ هل نمتما؟",
+   "start": 808.081,
+   "end": 810.72
+  },
+  {
+   "n": 160,
+   "speaker": "Omar",
+   "en": "J'ai dormi quatre heures, et Sara a regardé les villages toute la nuit.",
+   "ar": "نمت أربع ساعات، وسارة نظرت إلى القرى طوال الليل.",
+   "start": 811.624,
+   "end": 817.46
+  },
+  {
+   "n": 161,
+   "speaker": "Nadia",
+   "en": "Vous allez faire quoi maintenant ?",
+   "ar": "ماذا ستفعلان الآن؟",
+   "start": 818.363,
+   "end": 820.355
+  },
+  {
+   "n": 162,
+   "speaker": "Sara",
+   "en": "On va laisser les sacs à l'hôtel, et après on va marcher au bord du Nil.",
+   "ar": "سنترك الحقائب في الفندق، ثم نمشي على ضفة النيل.",
+   "start": 821.262,
+   "end": 826.54
+  },
+  {
+   "n": 163,
+   "speaker": "Omar",
+   "en": "Le propriétaire de l'hôtel va venir nous prendre à sept heures.",
+   "ar": "صاحب الفندق سيأتي ليأخذنا في السابعة.",
+   "start": 827.444,
+   "end": 832.92
+  },
+  {
+   "n": 164,
+   "speaker": "Nadia",
+   "en": "Et le retour ? Vous avez les billets ?",
+   "ar": "والعودة؟ هل معكما التذاكر؟",
+   "start": 833.823,
+   "end": 836.521
+  },
+  {
+   "n": 165,
+   "speaker": "Sara",
+   "en": "Oui, on en a deux pour dimanche soir. On va rentrer lundi matin.",
+   "ar": "نعم، معنا تذكرتان لمساء الأحد. سنعود صباح الاثنين.",
+   "start": 837.442,
+   "end": 842.76
+  },
+  {
+   "n": 166,
+   "speaker": "Nadia",
+   "en": "Parfait.",
+   "ar": "ممتاز.",
+   "start": 843.664,
+   "end": 845.02
+  },
+  {
+   "n": 167,
+   "speaker": "Nadia",
+   "en": "Reposez-vous un peu avant de marcher, vous allez être fatigués.",
+   "ar": "استريحا قليلاً قبل المشي، ستكونان متعبين.",
+   "start": 845.923,
+   "end": 849.8
+  },
+  {
+   "n": 168,
+   "speaker": "Omar",
+   "en": "On va se reposer une heure, et après on va prendre le petit-déjeuner.",
+   "ar": "سنستريح ساعة، ثم نتناول الفطور.",
+   "start": 850.702,
+   "end": 856.06
+  },
+  {
+   "n": 169,
+   "speaker": "Sara",
+   "en": "Un petit-déjeuner au bord du Nil, j'en ai envie depuis une semaine.",
+   "ar": "فطور على ضفة النيل، أرغب فيه منذ أسبوع.",
+   "start": 856.965,
+   "end": 861.875
+  },
+  {
+   "n": 170,
+   "speaker": "Omar",
+   "en": "Il y a un café juste en face de la gare. On y va à pied.",
+   "ar": "هناك مقهى أمام المحطة مباشرة. نذهب سيراً.",
+   "start": 862.783,
+   "end": 867.802
+  },
+  {
+   "n": 171,
+   "speaker": "Sara",
+   "en": "On va y aller, mais je veux d'abord m'asseoir cinq minutes.",
+   "ar": "سنذهب، لكنني أريد أن أجلس خمس دقائق أولاً.",
+   "start": 868.724,
+   "end": 873.44
+  },
+  {
+   "n": 172,
+   "speaker": "Omar",
+   "en": "Assieds-toi. On a le temps, le train du retour est dimanche.",
+   "ar": "اجلسي. عندنا وقت، قطار العودة يوم الأحد.",
+   "start": 874.341,
+   "end": 879.14
+  },
+  {
+   "n": 173,
+   "speaker": "Sara",
+   "en": "Tu as raison. On va prendre cette journée tranquillement.",
+   "ar": "أنت محقّة. سنأخذ هذا اليوم بهدوء.",
+   "start": 880.045,
+   "end": 884.065
+  },
+  {
+   "n": 174,
+   "speaker": "Nadia",
+   "en": "Envoyez-moi une photo du Nil, et surtout reposez-vous.",
+   "ar": "أرسلا لي صورة للنيل، واستريحا خصوصاً.",
+   "start": 884.984,
+   "end": 889.38
+  },
+  {
+   "n": 175,
+   "speaker": "Sara",
+   "en": "On va t'en envoyer une ce soir, promis.",
+   "ar": "سنرسل لك واحدة هذه الليلة، أعدك.",
+   "start": 890.281,
+   "end": 893.235
+  },
+  {
+   "n": 176,
+   "speaker": "Sara",
+   "en": "On voudrait deux billets pour Assouan.",
+   "ar": "نريد تذكرتين إلى أسوان.",
+   "start": 894.144,
+   "end": 896.94
+  },
+  {
+   "n": 177,
+   "speaker": "Sara",
+   "en": "Il y a des couchettes ? Il y en a deux.",
+   "ar": "هل هناك أسرّة؟ هناك نوعان.",
+   "start": 897.844,
+   "end": 901.195
+  },
+  {
+   "n": 178,
+   "speaker": "Sara",
+   "en": "On en veut deux, s'il y en a encore.",
+   "ar": "نريد اثنين، إن بقي منها.",
+   "start": 902.105,
+   "end": 904.816
+  },
+  {
+   "n": 179,
+   "speaker": "Sara",
+   "en": "On va prendre celui de huit heures.",
+   "ar": "سنأخذ قطار الثامنة.",
+   "start": 905.725,
+   "end": 908.038
+  },
+  {
+   "n": 180,
+   "speaker": "Sara",
+   "en": "L'aller-retour est moins cher que deux allers simples.",
+   "ar": "ذهاب وعودة أرخص من تذكرتين ذهاب فقط.",
+   "start": 908.945,
+   "end": 913.375
+  },
+  {
+   "n": 181,
+   "speaker": "Sara",
+   "en": "Le train a vingt minutes de retard.",
+   "ar": "القطار متأخر عشرين دقيقة.",
+   "start": 914.284,
+   "end": 917.715
+  },
+  {
+   "n": 182,
+   "speaker": "Sara",
+   "en": "On va s'asseoir près de la porte, on montera vite.",
+   "ar": "سنجلس قرب الباب، وسنصعد بسرعة.",
+   "start": 918.622,
+   "end": 922.095
+  },
+  {
+   "n": 183,
+   "speaker": "Sara",
+   "en": "On va y aller à pied, c'est juste en face.",
+   "ar": "سنذهب سيراً، إنه أمامنا مباشرة.",
+   "start": 923.003,
+   "end": 926.352
+  },
+  {
+   "n": 184,
+   "speaker": "Sara",
+   "en": "Je vais t'envoyer un message à six heures.",
+   "ar": "سأرسل لك رسالة في السادسة.",
+   "start": 927.262,
+   "end": 930.452
+  },
+  {
+   "n": 185,
+   "speaker": "Sara",
+   "en": "Il faut que tu dormes, sinon demain tu seras fatiguée.",
+   "ar": "يجب أن تنامي، وإلا فستكونين متعبة غداً.",
+   "start": 931.366,
+   "end": 936.153
+  },
+  {
+   "n": 186,
+   "speaker": "Sara",
+   "en": "Aujourd'hui, vous avez révisé y et en, et comparé je vais partir avec je partirai.",
+   "ar": "اليوم راجعتم «y» و«en»، وقارنتم «je vais partir» بـ«je partirai».",
+   "start": 937.063,
+   "end": 946.34
+  },
+  {
+   "n": 187,
+   "speaker": "Sara",
+   "en": "Dans le prochain épisode, Sara et Omar vont à un mariage à la campagne.",
+   "ar": "في الحلقة القادمة، تذهب سارة وعمر إلى حفل زفاف في الريف.",
+   "start": 947.243,
+   "end": 952.853
+  },
+  {
+   "n": 188,
+   "speaker": "Sara",
+   "en": "Ce podcast fait partie de votre voyage en français avec vos vidéos quotidiennes.",
+   "ar": "هذا البودكاست جزء من رحلتكم في تعلّم الفرنسية مع فيديوهاتكم اليومية.",
+   "start": 953.781,
+   "end": 959.02
+  },
+  {
+   "n": 189,
+   "speaker": "Sara",
+   "en": "Regardez votre vidéo chaque jour, enregistrez vos phrases et écoutez le podcast.",
+   "ar": "شاهدوا فيديوكم كل يوم، واحفظوا جملكم، واستمعوا إلى البودكاست.",
+   "start": 959.931,
+   "end": 967.196
+  },
+  {
+   "n": 190,
+   "speaker": "Sara",
+   "en": "Petit à petit, jour après jour, vous allez parler français.",
+   "ar": "شيئاً فشيئاً، ويوماً بعد يوم، ستتحدثون الفرنسية.",
+   "start": 968.104,
+   "end": 973.695
+  },
+  {
+   "n": 191,
+   "speaker": "Sara",
+   "en": "Merci d'avoir écouté Français Facile, niveau A2.",
+   "ar": "شكراً لاستماعكم إلى «فرنسي فاسيل»، المستوى المبتدئ الثاني.",
+   "start": 974.603,
+   "end": 978.981
+  },
+  {
+   "n": 192,
+   "speaker": "Sara",
+   "en": "Continuez à pratiquer, continuez à sourire, et à très bientôt.",
+   "ar": "واصلوا التدريب، وواصلوا الابتسام، وإلى لقاء قريب.",
+   "start": 979.903,
+   "end": 985.06
+  },
+  {
+   "n": 193,
+   "speaker": "Sara",
+   "en": "Une dernière fois, notre devise : écouter, répéter, mémoriser.",
+   "ar": "مرة أخيرة، شعارنا: استمعوا، كرّروا، احفظوا.",
+   "start": 985.962,
+   "end": 992.28
+  },
+  {
+   "n": 194,
+   "speaker": "Sara",
+   "en": "Écouter. Répéter. Mémoriser.",
+   "ar": "استمعوا. كرّروا. احفظوا.",
+   "start": 993.185,
+   "end": 997.66
+  },
+  {
+   "n": 195,
+   "speaker": "Sara",
+   "en": "À la prochaine sur Français Facile.",
+   "ar": "إلى الحلقة القادمة على «فرنسي فاسيل».",
+   "start": 998.562,
+   "end": 1001.16
+  }
+ ],
+ "lineAudio": {
+  "base": "https://raw.githubusercontent.com/ahmedelzeaky85/french-podcasts-a2/main/ep05/lines/",
+  "ext": "mp3",
+  "count": 195,
+  "ver": "a41c2d18",
+  "prefix": "fr-a2-ep05",
+  "bytes": 6740295
+ }
+}

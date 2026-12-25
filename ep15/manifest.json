@@ -1,0 +1,42 @@
+{
+ "id": "fr-a2-ep15",
+ "order": 15,
+ "level": "A2",
+ "language": "fr",
+ "titleFr": "Un repas que je n'oublierai jamais",
+ "titleAr": "أكلة مش هنساها",
+ "durationSeconds": 1121.9,
+ "renditions": {
+  "720p": {
+   "file": "720.mp4",
+   "bytes": 25369742,
+   "sha256": "babb480ccb46b8e732eab1de4f75ab42a212467aa412f0468c6a288f6c88c373"
+  },
+  "480p": {
+   "file": "480.mp4",
+   "bytes": 19796673,
+   "sha256": "354e60e912318e5d1f446f717d9377c799d45e89eccadd8d1f1ebaaa507c94a9"
+  },
+  "240p": {
+   "file": "240.mp4",
+   "bytes": 15726319,
+   "sha256": "fa158b6b4b51ea08773aac7d2e1df07532596547579b845aa8fef49d99c714cc"
+  }
+ },
+ "width": 720,
+ "height": 1280,
+ "fps": 15,
+ "lines": 210,
+ "lineAudio": {
+  "base": "https://raw.githubusercontent.com/ahmedelzeaky85/french-podcasts-a2/main/ep15/lines/",
+  "ext": "mp3",
+  "count": 210,
+  "ver": "3d1e9bee",
+  "prefix": "fr-a2-ep15",
+  "bytes": 7613226
+ },
+ "arVtt": "ep15.ar.vtt",
+ "arVttBytes": 22331,
+ "arVttSha256": "ec0a85dff9f7248a6a550458ff70b72ac9ca973e48df3d6175c6b370a08ca798",
+ "arabicLatinLines": []
+}

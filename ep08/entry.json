@@ -1,0 +1,1587 @@
+{
+ "id": "fr-a2-ep08",
+ "kind": "podcast",
+ "level": "A2",
+ "order": 8,
+ "titleEn": "Un désaccord au travail",
+ "titleAr": "خلاف في الشغل",
+ "productionStatus": "ready",
+ "voiceRevision": "fr-aoede-charon-1",
+ "producerReleaseHold": false,
+ "releaseStatus": "preview_ready",
+ "holdReasons": [],
+ "durationSeconds": 1010.62,
+ "renditions": [],
+ "missing": [
+  "quizzes"
+ ],
+ "sentences": [],
+ "quiz": [],
+ "quizAvailable": false,
+ "arVtt": null,
+ "mediaNeedsReverify": false,
+ "contentMissing": false,
+ "format": "dialogue",
+ "transcript": [
+  {
+   "n": 1,
+   "speaker": "Sara",
+   "en": "Bonjour et bienvenue dans Français Facile, le podcast pour apprendre le français pas à pas.",
+   "ar": "أهلاً بكم في «فرنسي فاسيل»، البودكاست لتعلّم الفرنسية خطوة بخطوة.",
+   "start": 0.0,
+   "end": 6.48
+  },
+  {
+   "n": 2,
+   "speaker": "Sara",
+   "en": "C'est le niveau A2, épisode huit.",
+   "ar": "هذا المستوى المبتدئ الثاني، الحلقة الثامنة.",
+   "start": 7.38,
+   "end": 11.18
+  },
+  {
+   "n": 3,
+   "speaker": "Sara",
+   "en": "Aujourd'hui, Omar et Nadia ne sont pas d'accord sur un projet, et la date est proche.",
+   "ar": "اليوم لا يتّفق عمر وندى على مشروع، والموعد يقترب.",
+   "start": 12.08,
+   "end": 18.24
+  },
+  {
+   "n": 4,
+   "speaker": "Sara",
+   "en": "Ils travaillent ensemble, et ils doivent décider avant vendredi.",
+   "ar": "يعملان معاً، وعليهما أن يقرّرا قبل يوم الجمعة.",
+   "start": 19.14,
+   "end": 24.3
+  },
+  {
+   "n": 5,
+   "speaker": "Sara",
+   "en": "Nous allons entendre si + présent, et la suite au futur : si nous attendons, nous serons en retard.",
+   "ar": "سنستمع إلى «si» مع المضارع، ثم النتيجة في المستقبل: إذا انتظرنا، سنتأخّر.",
+   "start": 25.2,
+   "end": 33.8
+  },
+  {
+   "n": 6,
+   "speaker": "Sara",
+   "en": "Nous allons aussi entendre le conditionnel : je pourrais, il faudrait.",
+   "ar": "وسنستمع أيضاً إلى صيغة الشرط: «je pourrais» و«il faudrait».",
+   "start": 34.7,
+   "end": 40.74
+  },
+  {
+   "n": 7,
+   "speaker": "Sara",
+   "en": "Et « il faut que » revient, cette fois dans une dispute, pas dans un conseil.",
+   "ar": "و«il faut que» تعود، هذه المرة في خلاف، لا في نصيحة.",
+   "start": 41.64,
+   "end": 47.24
+  },
+  {
+   "n": 8,
+   "speaker": "Sara",
+   "en": "Écoutez la conversation, puis écoutez encore et répétez à voix haute.",
+   "ar": "استمعوا إلى المحادثة، ثم استمعوا مرة أخرى وكرّروا بصوت عالٍ.",
+   "start": 48.14,
+   "end": 54.66
+  },
+  {
+   "n": 9,
+   "speaker": "Sara",
+   "en": "L'histoire a quatre parties, et après chaque partie je répète les phrases importantes, puis à la fin nous révisons dix phrases clés.",
+   "ar": "تتكوّن القصة من أربعة أجزاء، وبعد كل جزء أكرّر الجمل المهمة، وفي النهاية نراجع عشر جمل أساسية.",
+   "start": 55.56,
+   "end": 66.04
+  },
+  {
+   "n": 10,
+   "speaker": "Sara",
+   "en": "Vous êtes prêts ? Commençons.",
+   "ar": "هل أنتم مستعدون؟ لنبدأ.",
+   "start": 66.94,
+   "end": 69.26
+  },
+  {
+   "n": 11,
+   "speaker": "Sara",
+   "en": "Je vous fais écouter la scène, exactement comme elle s'est passée.",
+   "ar": "سأجعلكم تستمعون إلى المشهد، كما حدث تماماً.",
+   "start": 70.16,
+   "end": 74.44
+  },
+  {
+   "n": 12,
+   "speaker": "Sara",
+   "en": "Il était neuf heures du matin, et Omar est arrivé à la réunion très énervé.",
+   "ar": "كانت الساعة التاسعة صباحاً، ووصل عمر إلى الاجتماع غاضباً جداً.",
+   "start": 75.34,
+   "end": 81.06
+  },
+  {
+   "n": 13,
+   "speaker": "Sara",
+   "en": "Nadia avait envoyé un message la veille, et il n'était pas d'accord du tout.",
+   "ar": "ندى كانت قد أرسلت رسالة في اليوم السابق، وهو لم يكن موافقاً على الإطلاق.",
+   "start": 81.96,
+   "end": 87.32
+  },
+  {
+   "n": 14,
+   "speaker": "Omar",
+   "en": "Nadia, j'ai lu ton message hier soir, et je ne suis pas d'accord.",
+   "ar": "ندى، قرأت رسالتك مساء أمس، وأنا لا أوافق.",
+   "start": 88.22,
+   "end": 93.34
+  },
+  {
+   "n": 15,
+   "speaker": "Nadia",
+   "en": "Pourquoi ? Si nous livrons lundi, le client sera content.",
+   "ar": "لماذا؟ إذا سلّمنا يوم الاثنين، سيكون العميل راضياً.",
+   "start": 94.24,
+   "end": 99.32
+  },
+  {
+   "n": 16,
+   "speaker": "Omar",
+   "en": "Si nous livrons lundi, nous livrerons un projet avec trois erreurs.",
+   "ar": "إذا سلّمنا يوم الاثنين، فسنسلّم مشروعاً فيه ثلاثة أخطاء.",
+   "start": 100.22,
+   "end": 106.14
+  },
+  {
+   "n": 17,
+   "speaker": "Nadia",
+   "en": "Et si nous attendons mercredi, le client cherchera une autre entreprise.",
+   "ar": "وإذا انتظرنا إلى يوم الأربعاء، سيبحث العميل عن شركة أخرى.",
+   "start": 107.04,
+   "end": 112.08
+  },
+  {
+   "n": 18,
+   "speaker": "Karim",
+   "en": "Attendez. On va reprendre depuis le début, calmement.",
+   "ar": "انتظروا. سنبدأ من البداية، بهدوء.",
+   "start": 112.98,
+   "end": 117.26
+  },
+  {
+   "n": 19,
+   "speaker": "Omar",
+   "en": "Je pourrais finir les corrections en deux jours, mais pas en un.",
+   "ar": "أستطيع أن أنهي التصحيحات في يومين، لكن ليس في يوم واحد.",
+   "start": 118.16,
+   "end": 122.88
+  },
+  {
+   "n": 20,
+   "speaker": "Nadia",
+   "en": "Deux jours, c'est mercredi.",
+   "ar": "يومان، أي يوم الأربعاء.",
+   "start": 123.78,
+   "end": 126.62
+  },
+  {
+   "n": 21,
+   "speaker": "Nadia",
+   "en": "Et mercredi, c'est trop tard pour le client.",
+   "ar": "ويوم الأربعاء متأخّر جداً بالنسبة إلى العميل.",
+   "start": 127.52,
+   "end": 130.48
+  },
+  {
+   "n": 22,
+   "speaker": "Karim",
+   "en": "Il faudrait savoir ce que le client veut vraiment, avant de décider.",
+   "ar": "يجب أن نعرف ما يريده العميل فعلاً، قبل أن نقرّر.",
+   "start": 131.38,
+   "end": 136.58
+  },
+  {
+   "n": 23,
+   "speaker": "Omar",
+   "en": "Il a dit qu'il voulait un projet correct, pas un projet rapide.",
+   "ar": "قال إنه يريد مشروعاً صحيحاً، لا مشروعاً سريعاً.",
+   "start": 137.48,
+   "end": 142.0
+  },
+  {
+   "n": 24,
+   "speaker": "Nadia",
+   "en": "Il a dit ça au début.",
+   "ar": "قال ذلك في البداية.",
+   "start": 142.9,
+   "end": 145.02
+  },
+  {
+   "n": 25,
+   "speaker": "Nadia",
+   "en": "Maintenant, il parle de la date tous les jours.",
+   "ar": "الآن يتحدّث عن الموعد كل يوم.",
+   "start": 145.92,
+   "end": 149.68
+  },
+  {
+   "n": 26,
+   "speaker": "Omar",
+   "en": "Alors il faut que nous lui parlions aujourd'hui, avant qu'il s'énerve.",
+   "ar": "إذن يجب أن نتحدّث إليه اليوم، قبل أن يغضب.",
+   "start": 150.58,
+   "end": 155.74
+  },
+  {
+   "n": 27,
+   "speaker": "Nadia",
+   "en": "Il faut que ce soit clair : si nous livrons lundi, il y aura des erreurs.",
+   "ar": "يجب أن يكون الأمر واضحاً: إذا سلّمنا يوم الاثنين، ستكون هناك أخطاء.",
+   "start": 156.64,
+   "end": 161.92
+  },
+  {
+   "n": 28,
+   "speaker": "Karim",
+   "en": "Je suis d'accord avec vous deux, et c'est le problème.",
+   "ar": "أنا أوافقكما، وهذه هي المشكلة.",
+   "start": 162.82,
+   "end": 166.62
+  },
+  {
+   "n": 29,
+   "speaker": "Omar",
+   "en": "Explique-toi, parce que je ne comprends pas.",
+   "ar": "اشرح، لأنني لا أفهم.",
+   "start": 167.52,
+   "end": 170.16
+  },
+  {
+   "n": 30,
+   "speaker": "Karim",
+   "en": "Omar a raison sur la qualité, et Nadia a raison sur la date.",
+   "ar": "عمر محقّ في الجودة، وندى محقّة في الموعد.",
+   "start": 171.06,
+   "end": 177.02
+  },
+  {
+   "n": 31,
+   "speaker": "Nadia",
+   "en": "Donc on fait quoi ? On ne peut pas avoir les deux.",
+   "ar": "إذن ماذا نفعل؟ لا يمكن أن نحصل على الاثنين معاً.",
+   "start": 177.92,
+   "end": 181.2
+  },
+  {
+   "n": 32,
+   "speaker": "Karim",
+   "en": "On peut avoir les deux si on change la façon de travailler cette semaine.",
+   "ar": "يمكن أن نحصل على الاثنين إذا غيّرنا طريقة العمل هذا الأسبوع.",
+   "start": 182.1,
+   "end": 186.26
+  },
+  {
+   "n": 33,
+   "speaker": "Omar",
+   "en": "Comment ? Il faudrait que deux personnes travaillent sur les corrections.",
+   "ar": "كيف؟ يجب أن يعمل شخصان على التصحيحات.",
+   "start": 187.16,
+   "end": 192.6
+  },
+  {
+   "n": 34,
+   "speaker": "Nadia",
+   "en": "Je peux aider, si tu m'expliques ce qu'il faut corriger.",
+   "ar": "أستطيع المساعدة، إذا شرحت لي ما يجب تصحيحه.",
+   "start": 193.5,
+   "end": 196.98
+  },
+  {
+   "n": 35,
+   "speaker": "Omar",
+   "en": "Tu pourrais prendre les deux premiers fichiers, et je ferais les autres.",
+   "ar": "يمكنك أن تأخذي الملفين الأولين، وأنا أفعل الباقي.",
+   "start": 197.88,
+   "end": 202.16
+  },
+  {
+   "n": 36,
+   "speaker": "Nadia",
+   "en": "D'accord.",
+   "ar": "موافق.",
+   "start": 203.06,
+   "end": 204.34
+  },
+  {
+   "n": 37,
+   "speaker": "Nadia",
+   "en": "Mais il faut que nous arrêtions les réunions inutiles cette semaine.",
+   "ar": "لكن يجب أن نوقف الاجتماعات غير الضرورية هذا الأسبوع.",
+   "start": 205.24,
+   "end": 210.44
+  },
+  {
+   "n": 38,
+   "speaker": "Karim",
+   "en": "Ça, c'est une bonne idée.",
+   "ar": "هذه فكرة جيدة.",
+   "start": 211.34,
+   "end": 213.62
+  },
+  {
+   "n": 39,
+   "speaker": "Karim",
+   "en": "Si nous arrêtons les réunions, nous gagnerons six heures.",
+   "ar": "إذا أوقفنا الاجتماعات، سنكسب ست ساعات.",
+   "start": 214.52,
+   "end": 218.64
+  },
+  {
+   "n": 40,
+   "speaker": "Omar",
+   "en": "Six heures, c'est presque une journée de travail.",
+   "ar": "ست ساعات، أي يوم عمل تقريباً.",
+   "start": 219.54,
+   "end": 223.14
+  },
+  {
+   "n": 41,
+   "speaker": "Nadia",
+   "en": "Alors on peut livrer mardi soir, et le client sera content.",
+   "ar": "إذن يمكننا التسليم مساء الثلاثاء، وسيكون العميل راضياً.",
+   "start": 224.04,
+   "end": 228.52
+  },
+  {
+   "n": 42,
+   "speaker": "Karim",
+   "en": "Mardi soir, c'est mieux que lundi avec des erreurs.",
+   "ar": "مساء الثلاثاء أفضل من يوم الاثنين مع أخطاء.",
+   "start": 229.42,
+   "end": 233.42
+  },
+  {
+   "n": 43,
+   "speaker": "Nadia",
+   "en": "Hier soir, j'ai relu le rapport, et j'ai vu deux erreurs dans les chiffres.",
+   "ar": "مساء أمس، أعدت قراءة التقرير، ورأيت خطأين في الأرقام.",
+   "start": 234.32,
+   "end": 239.64
+  },
+  {
+   "n": 44,
+   "speaker": "Omar",
+   "en": "Deux erreurs ? Lesquelles ?",
+   "ar": "خطأان؟ أيّهما؟",
+   "start": 240.54,
+   "end": 243.38
+  },
+  {
+   "n": 45,
+   "speaker": "Nadia",
+   "en": "La page quatre et la page sept. Les totaux ne sont pas les mêmes.",
+   "ar": "الصفحة الرابعة والصفحة السابعة. المجموعان غير متطابقين.",
+   "start": 244.28,
+   "end": 248.6
+  },
+  {
+   "n": 46,
+   "speaker": "Omar",
+   "en": "Je vais regarder. Si les totaux sont faux, tout le rapport est faux.",
+   "ar": "سأنظر. إذا كانت المجاميع خاطئة، فالتقرير كله خاطئ.",
+   "start": 249.5,
+   "end": 254.74
+  },
+  {
+   "n": 47,
+   "speaker": "Nadia",
+   "en": "Ce n'est pas tout le rapport, mais c'est grave pour le client.",
+   "ar": "ليس التقرير كله، لكنه أمر خطير بالنسبة إلى العميل.",
+   "start": 255.64,
+   "end": 259.36
+  },
+  {
+   "n": 48,
+   "speaker": "Karim",
+   "en": "Comment est-ce que deux erreurs sont arrivées là ?",
+   "ar": "كيف وصل هذان الخطأان إلى هناك؟",
+   "start": 260.26,
+   "end": 263.82
+  },
+  {
+   "n": 49,
+   "speaker": "Omar",
+   "en": "Deux personnes ont rempli les tableaux, et personne n'a vérifié après.",
+   "ar": "شخصان ملأا الجداول، ولم يتحقّق أحد بعد ذلك.",
+   "start": 264.72,
+   "end": 269.92
+  },
+  {
+   "n": 50,
+   "speaker": "Nadia",
+   "en": "C'est mon erreur aussi. J'ai envoyé le fichier sans le relire.",
+   "ar": "هذا خطئي أيضاً. أرسلت الملف دون أن أعيد قراءته.",
+   "start": 270.82,
+   "end": 275.74
+  },
+  {
+   "n": 51,
+   "speaker": "Karim",
+   "en": "On ne cherche pas qui a tort. On cherche comment finir à temps.",
+   "ar": "لا نبحث عن المخطئ. نبحث عن كيف ننتهي في الوقت المحدّد.",
+   "start": 276.64,
+   "end": 281.36
+  },
+  {
+   "n": 52,
+   "speaker": "Omar",
+   "en": "Si nous vérifions ensemble ce soir, nous finirons avant minuit.",
+   "ar": "إذا تحقّقنا معاً هذه الليلة، سننتهي قبل منتصف الليل.",
+   "start": 282.26,
+   "end": 287.14
+  },
+  {
+   "n": 53,
+   "speaker": "Nadia",
+   "en": "D'accord. Je reste, et on vérifie page par page.",
+   "ar": "موافق. سأبقى، وسنتحقّق صفحة بصفحة.",
+   "start": 288.04,
+   "end": 292.24
+  },
+  {
+   "n": 54,
+   "speaker": "Karim",
+   "en": "Je reste aussi, mais je partirai à neuf heures, j'ai un enfant à la maison.",
+   "ar": "سأبقى أيضاً، لكنني سأغادر في التاسعة، لديّ طفل في البيت.",
+   "start": 293.14,
+   "end": 298.18
+  },
+  {
+   "n": 55,
+   "speaker": "Omar",
+   "en": "C'est normal. On continuera à deux après neuf heures.",
+   "ar": "هذا طبيعي. سنكمل نحن الاثنان بعد التاسعة.",
+   "start": 299.08,
+   "end": 303.44
+  },
+  {
+   "n": 56,
+   "speaker": "Karim",
+   "en": "On va faire un planning pour deux jours, avec les noms et les heures.",
+   "ar": "سنضع خطة ليومين، بالأسماء والساعات.",
+   "start": 304.34,
+   "end": 309.5
+  },
+  {
+   "n": 57,
+   "speaker": "Omar",
+   "en": "Je prends les pages un à dix, et Nadia prend les pages onze à vingt.",
+   "ar": "سآخذ الصفحات من واحدة إلى عشر، وتأخذ ندى الصفحات من إحدى عشرة إلى عشرين.",
+   "start": 310.4,
+   "end": 316.4
+  },
+  {
+   "n": 58,
+   "speaker": "Nadia",
+   "en": "Et toi, Karim, tu relis tout avant l'envoi ?",
+   "ar": "وأنت يا كريم، هل تعيد قراءة كل شيء قبل الإرسال؟",
+   "start": 317.3,
+   "end": 321.06
+  },
+  {
+   "n": 59,
+   "speaker": "Karim",
+   "en": "Oui. Si je relis avant l'envoi, le client ne verra pas nos erreurs.",
+   "ar": "نعم. إذا أعدت القراءة قبل الإرسال، فلن يرى العميل أخطاءنا.",
+   "start": 321.96,
+   "end": 326.8
+  },
+  {
+   "n": 60,
+   "speaker": "Omar",
+   "en": "C'est la partie la plus importante, et personne ne la faisait avant.",
+   "ar": "هذا هو الجزء الأهم، ولم يكن أحد يفعله من قبل.",
+   "start": 327.7,
+   "end": 332.62
+  },
+  {
+   "n": 61,
+   "speaker": "Nadia",
+   "en": "Alors c'est décidé. On commence tout de suite.",
+   "ar": "إذن الأمر محسوم. لنبدأ الآن.",
+   "start": 333.52,
+   "end": 337.28
+  },
+  {
+   "n": 62,
+   "speaker": "Omar",
+   "en": "Le dossier du client est sur le serveur, dans le dossier bleu.",
+   "ar": "ملف العميل على الخادم، في المجلد الأزرق.",
+   "start": 338.18,
+   "end": 343.14
+  },
+  {
+   "n": 63,
+   "speaker": "Nadia",
+   "en": "Je l'ai ouvert ce matin.",
+   "ar": "فتحته هذا الصباح.",
+   "start": 344.04,
+   "end": 345.96
+  },
+  {
+   "n": 64,
+   "speaker": "Nadia",
+   "en": "Il y a deux versions, et je ne sais pas laquelle est la bonne.",
+   "ar": "هناك نسختان، ولا أعرف أيّهما الصحيحة.",
+   "start": 346.86,
+   "end": 350.7
+  },
+  {
+   "n": 65,
+   "speaker": "Karim",
+   "en": "Prenez la plus récente, et écrivez la date dans le nom du fichier.",
+   "ar": "خذوا الأحدث، واكتبوا التاريخ في اسم الملف.",
+   "start": 351.6,
+   "end": 356.64
+  },
+  {
+   "n": 66,
+   "speaker": "Sara",
+   "en": "À dix heures, ils ont appelé le client ensemble, et Karim a parlé le premier.",
+   "ar": "في العاشرة، اتّصلوا بالعميل معاً، وتحدّث كريم أولاً.",
+   "start": 357.54,
+   "end": 363.34
+  },
+  {
+   "n": 67,
+   "speaker": "Karim",
+   "en": "Bonjour monsieur. Nous vous appelons pour la livraison de lundi.",
+   "ar": "صباح الخير يا سيدي. نتّصل بكم بخصوص تسليم يوم الاثنين.",
+   "start": 364.24,
+   "end": 368.92
+  },
+  {
+   "n": 68,
+   "speaker": "Omar",
+   "en": "Nous pouvons livrer lundi, mais il y aura trois erreurs dans le rapport.",
+   "ar": "يمكننا التسليم يوم الاثنين، لكن سيكون في التقرير ثلاثة أخطاء.",
+   "start": 369.82,
+   "end": 374.18
+  },
+  {
+   "n": 69,
+   "speaker": "Nadia",
+   "en": "Si vous préférez attendre mardi, nous livrerons un projet correct.",
+   "ar": "إذا فضّلتم الانتظار إلى الثلاثاء، فسنسلّم مشروعاً صحيحاً.",
+   "start": 375.08,
+   "end": 380.12
+  },
+  {
+   "n": 70,
+   "speaker": "Karim",
+   "en": "Nous voudrions savoir ce que vous préférez : la date, ou la qualité.",
+   "ar": "نريد أن نعرف ما تفضّلونه: الموعد أم الجودة.",
+   "start": 381.02,
+   "end": 386.94
+  },
+  {
+   "n": 71,
+   "speaker": "Omar",
+   "en": "Le client a réfléchi trente secondes, et il a choisi mardi.",
+   "ar": "فكّر العميل ثلاثين ثانية، ثم اختار الثلاثاء.",
+   "start": 387.84,
+   "end": 393.8
+  },
+  {
+   "n": 72,
+   "speaker": "Nadia",
+   "en": "Il a dit qu'il préférait attendre un jour, si le projet était correct.",
+   "ar": "قال إنه يفضّل الانتظار يوماً واحداً، إذا كان المشروع صحيحاً.",
+   "start": 394.7,
+   "end": 399.62
+  },
+  {
+   "n": 73,
+   "speaker": "Karim",
+   "en": "C'est exactement ce qu'il fallait faire.",
+   "ar": "هذا بالضبط ما كان يجب فعله.",
+   "start": 400.52,
+   "end": 403.52
+  },
+  {
+   "n": 74,
+   "speaker": "Karim",
+   "en": "Il faut que nous parlions au client plus tôt.",
+   "ar": "يجب أن نتحدّث إلى العميل أبكر.",
+   "start": 404.42,
+   "end": 407.54
+  },
+  {
+   "n": 75,
+   "speaker": "Omar",
+   "en": "Tu as raison.",
+   "ar": "أنت محقّ.",
+   "start": 408.44,
+   "end": 409.64
+  },
+  {
+   "n": 76,
+   "speaker": "Omar",
+   "en": "Si nous parlons au client plus tôt, nous ne perdrons pas deux jours.",
+   "ar": "إذا تحدّثنا إلى العميل أبكر، فلن نخسر يومين.",
+   "start": 410.54,
+   "end": 415.66
+  },
+  {
+   "n": 77,
+   "speaker": "Nadia",
+   "en": "Alors la prochaine fois, on appelle le client dès le premier problème.",
+   "ar": "إذن في المرة القادمة، نتّصل بالعميل من أول مشكلة.",
+   "start": 416.56,
+   "end": 422.24
+  },
+  {
+   "n": 78,
+   "speaker": "Karim",
+   "en": "Je vais écrire ça dans nos règles de travail.",
+   "ar": "سأكتب هذا في قواعد عملنا.",
+   "start": 423.14,
+   "end": 426.3
+  },
+  {
+   "n": 79,
+   "speaker": "Sara",
+   "en": "Le soir, Omar est passé chez moi, et il m'a raconté la réunion.",
+   "ar": "في المساء، مرّ عمر عندي، وحكى لي عن الاجتماع.",
+   "start": 427.2,
+   "end": 432.08
+  },
+  {
+   "n": 80,
+   "speaker": "Omar",
+   "en": "Je n'étais pas content de Nadia ce matin, et maintenant je pense qu'elle avait raison.",
+   "ar": "لم أكن راضياً عن ندى هذا الصباح، والآن أظنّ أنها كانت محقّة.",
+   "start": 432.98,
+   "end": 438.94
+  },
+  {
+   "n": 81,
+   "speaker": "Sara",
+   "en": "Qu'est-ce qui a changé ?",
+   "ar": "ما الذي تغيّر؟",
+   "start": 439.84,
+   "end": 441.48
+  },
+  {
+   "n": 82,
+   "speaker": "Omar",
+   "en": "Elle voulait livrer vite, mais elle a accepté de travailler plus pour la qualité.",
+   "ar": "كانت تريد التسليم بسرعة، لكنها قبلت أن تعمل أكثر من أجل الجودة.",
+   "start": 442.38,
+   "end": 448.06
+  },
+  {
+   "n": 83,
+   "speaker": "Sara",
+   "en": "Et toi, tu as accepté d'aider, même si ce n'était pas ton travail.",
+   "ar": "وأنت قبلت أن تساعد، مع أنه لم يكن عملك.",
+   "start": 448.96,
+   "end": 454.12
+  },
+  {
+   "n": 84,
+   "speaker": "Omar",
+   "en": "Il fallait que quelqu'un aide, et j'étais là.",
+   "ar": "كان يجب أن يساعد أحد، وكنت موجوداً.",
+   "start": 455.02,
+   "end": 458.42
+  },
+  {
+   "n": 85,
+   "speaker": "Sara",
+   "en": "Si vous travaillez comme ça, vous livrerez mardi sans problème.",
+   "ar": "إذا عملتم هكذا، فستسلّمون يوم الثلاثاء دون مشكلة.",
+   "start": 459.32,
+   "end": 463.84
+  },
+  {
+   "n": 86,
+   "speaker": "Omar",
+   "en": "J'espère.",
+   "ar": "أتمنى ذلك.",
+   "start": 464.74,
+   "end": 466.14
+  },
+  {
+   "n": 87,
+   "speaker": "Omar",
+   "en": "Demain, je vais arriver à huit heures, et je commencerai par les corrections.",
+   "ar": "غداً سأصل في الثامنة، وسأبدأ بالتصحيحات.",
+   "start": 467.04,
+   "end": 472.88
+  },
+  {
+   "n": 88,
+   "speaker": "Sara",
+   "en": "Et Nadia ? Elle arrive à quelle heure ?",
+   "ar": "وندى؟ في أي ساعة تصل؟",
+   "start": 473.78,
+   "end": 476.42
+  },
+  {
+   "n": 89,
+   "speaker": "Omar",
+   "en": "Elle a dit qu'elle arriverait à sept heures et demie, avant tout le monde.",
+   "ar": "قالت إنها ستصل في السابعة والنصف، قبل الجميع.",
+   "start": 477.32,
+   "end": 482.2
+  },
+  {
+   "n": 90,
+   "speaker": "Sara",
+   "en": "Alors vous allez finir. Et après, vous fêterez ça.",
+   "ar": "إذن ستنتهون. وبعدها ستحتفلون.",
+   "start": 483.1,
+   "end": 487.78
+  },
+  {
+   "n": 91,
+   "speaker": "Omar",
+   "en": "Peut-être un café, pas plus. On a encore du travail après.",
+   "ar": "ربما فنجان قهوة، لا أكثر. ما زال أمامنا عمل بعد ذلك.",
+   "start": 488.68,
+   "end": 493.12
+  },
+  {
+   "n": 92,
+   "speaker": "Sara",
+   "en": "Le lendemain, ils ont commencé à huit heures, et ils ont travaillé sans arrêt.",
+   "ar": "في اليوم التالي، بدآ في الثامنة، وعملا بلا توقّف.",
+   "start": 494.02,
+   "end": 500.02
+  },
+  {
+   "n": 93,
+   "speaker": "Omar",
+   "en": "Nadia, tu prends les deux premiers fichiers, et moi je corrige les tableaux.",
+   "ar": "ندى، تأخذين الملفين الأولين، وأنا أصحّح الجداول.",
+   "start": 500.92,
+   "end": 506.08
+  },
+  {
+   "n": 94,
+   "speaker": "Nadia",
+   "en": "D'accord.",
+   "ar": "موافق.",
+   "start": 506.98,
+   "end": 508.02
+  },
+  {
+   "n": 95,
+   "speaker": "Nadia",
+   "en": "Si je trouve une erreur que je ne comprends pas, je te l'envoie.",
+   "ar": "إذا وجدت خطأً لا أفهمه، فسأرسله إليك.",
+   "start": 508.92,
+   "end": 512.76
+  },
+  {
+   "n": 96,
+   "speaker": "Omar",
+   "en": "Fais-le. Il vaut mieux demander que corriger deux fois.",
+   "ar": "افعلي ذلك. الأفضل أن تسألي من أن تصحّحي مرتين.",
+   "start": 513.66,
+   "end": 518.54
+  },
+  {
+   "n": 97,
+   "speaker": "Nadia",
+   "en": "À midi, nous avions fini la moitié, et Karim est venu voir.",
+   "ar": "في الظهر، كنّا قد أنهينا النصف، وجاء كريم ليطّلع.",
+   "start": 519.44,
+   "end": 524.68
+  },
+  {
+   "n": 98,
+   "speaker": "Karim",
+   "en": "Vous avancez bien. Si vous continuez comme ça, vous finirez ce soir.",
+   "ar": "أنتما تتقدّمان جيداً. إذا واصلتما هكذا، فستنتهيان هذه الليلة.",
+   "start": 525.58,
+   "end": 530.74
+  },
+  {
+   "n": 99,
+   "speaker": "Omar",
+   "en": "Il nous reste les tableaux et la conclusion.",
+   "ar": "بقيت لنا الجداول والخاتمة.",
+   "start": 531.64,
+   "end": 535.24
+  },
+  {
+   "n": 100,
+   "speaker": "Nadia",
+   "en": "Je peux écrire la conclusion, si tu me donnes les chiffres.",
+   "ar": "أستطيع كتابة الخاتمة، إذا أعطيتني الأرقام.",
+   "start": 536.14,
+   "end": 539.7
+  },
+  {
+   "n": 101,
+   "speaker": "Omar",
+   "en": "Je te les donne après le déjeuner.",
+   "ar": "سأعطيك إياها بعد الغداء.",
+   "start": 540.6,
+   "end": 543.28
+  },
+  {
+   "n": 102,
+   "speaker": "Omar",
+   "en": "Prends-les en photo, c'est plus simple.",
+   "ar": "التقطيها بالهاتف، هذا أسهل.",
+   "start": 544.18,
+   "end": 546.7
+  },
+  {
+   "n": 103,
+   "speaker": "Karim",
+   "en": "Il faut que je vous dise une chose : le client a appelé ce matin.",
+   "ar": "يجب أن أخبركما بشيء: العميل اتّصل هذا الصباح.",
+   "start": 547.6,
+   "end": 551.84
+  },
+  {
+   "n": 104,
+   "speaker": "Omar",
+   "en": "Il a appelé ? Qu'est-ce qu'il a dit ?",
+   "ar": "اتّصل؟ وماذا قال؟",
+   "start": 552.74,
+   "end": 555.58
+  },
+  {
+   "n": 105,
+   "speaker": "Karim",
+   "en": "Il a dit qu'il comprenait le retard, et qu'il préférait un bon projet.",
+   "ar": "قال إنه يتفهّم التأخير، وإنه يفضّل مشروعاً جيداً.",
+   "start": 556.48,
+   "end": 561.8
+  },
+  {
+   "n": 106,
+   "speaker": "Nadia",
+   "en": "C'est une bonne nouvelle. Alors on ne se dépêche pas trop.",
+   "ar": "هذا خبر جيد. إذن لن نستعجل كثيراً.",
+   "start": 562.7,
+   "end": 566.7
+  },
+  {
+   "n": 107,
+   "speaker": "Omar",
+   "en": "On garde le même rythme, et on livre mardi à six heures.",
+   "ar": "نحافظ على الوتيرة نفسها، ونسلّم يوم الثلاثاء في السادسة.",
+   "start": 567.6,
+   "end": 571.84
+  },
+  {
+   "n": 108,
+   "speaker": "Sara",
+   "en": "Le mardi soir, ils ont envoyé le projet, et ils ont attendu la réponse.",
+   "ar": "مساء الثلاثاء، أرسلوا المشروع، ثم انتظروا الجواب.",
+   "start": 572.74,
+   "end": 578.66
+  },
+  {
+   "n": 109,
+   "speaker": "Karim",
+   "en": "Le client a répondu en vingt minutes. Il est content.",
+   "ar": "ردّ العميل في عشرين دقيقة. وهو راضٍ.",
+   "start": 579.56,
+   "end": 584.2
+  },
+  {
+   "n": 110,
+   "speaker": "Omar",
+   "en": "Il a dit qu'il n'y avait plus d'erreurs ?",
+   "ar": "هل قال إنه لم تبقَ أخطاء؟",
+   "start": 585.1,
+   "end": 587.94
+  },
+  {
+   "n": 111,
+   "speaker": "Karim",
+   "en": "Il a dit que le rapport était clair, et qu'il nous remerciait.",
+   "ar": "قال إن التقرير واضح، وإنه يشكرنا.",
+   "start": 588.84,
+   "end": 593.0
+  },
+  {
+   "n": 112,
+   "speaker": "Nadia",
+   "en": "Alors la qualité a gagné un jour, et personne ne s'est plaint.",
+   "ar": "إذن كسبت الجودة يوماً، ولم يشتكِ أحد.",
+   "start": 593.9,
+   "end": 599.26
+  },
+  {
+   "n": 113,
+   "speaker": "Karim",
+   "en": "Il faut que nous fêtions ça, mais pas aujourd'hui.",
+   "ar": "يجب أن نحتفل بهذا، لكن ليس اليوم.",
+   "start": 600.16,
+   "end": 603.64
+  },
+  {
+   "n": 114,
+   "speaker": "Karim",
+   "en": "Demain, un café tous les trois.",
+   "ar": "غداً، فنجان قهوة لنا نحن الثلاثة.",
+   "start": 604.54,
+   "end": 607.3
+  },
+  {
+   "n": 115,
+   "speaker": "Omar",
+   "en": "D'accord. Et la prochaine fois, on appelle le client dès le début.",
+   "ar": "موافق. وفي المرة القادمة، نتّصل بالعميل من البداية.",
+   "start": 608.2,
+   "end": 612.92
+  },
+  {
+   "n": 116,
+   "speaker": "Sara",
+   "en": "Omar est rentré content, et il m'a raconté la fin.",
+   "ar": "عاد عمر راضياً، وحكى لي النهاية.",
+   "start": 613.82,
+   "end": 618.26
+  },
+  {
+   "n": 117,
+   "speaker": "Omar",
+   "en": "C'était dur, mais on a trouvé une solution ensemble.",
+   "ar": "كان الأمر صعباً، لكننا وجدنا حلاً معاً.",
+   "start": 619.16,
+   "end": 623.08
+  },
+  {
+   "n": 118,
+   "speaker": "Sara",
+   "en": "Tu as changé d'avis sur Nadia ?",
+   "ar": "هل غيّرت رأيك في ندى؟",
+   "start": 623.98,
+   "end": 626.18
+  },
+  {
+   "n": 119,
+   "speaker": "Omar",
+   "en": "Oui. Ce matin, je pensais qu'elle ne comprenait pas le travail.",
+   "ar": "نعم. في الصباح، كنت أظنّ أنها لا تفهم العمل.",
+   "start": 627.08,
+   "end": 632.32
+  },
+  {
+   "n": 120,
+   "speaker": "Sara",
+   "en": "Et maintenant ?",
+   "ar": "والآن؟",
+   "start": 633.22,
+   "end": 634.38
+  },
+  {
+   "n": 121,
+   "speaker": "Omar",
+   "en": "Maintenant je pense qu'elle comprend le client mieux que moi.",
+   "ar": "الآن أظنّ أنها تفهم العميل أفضل مني.",
+   "start": 635.28,
+   "end": 638.96
+  },
+  {
+   "n": 122,
+   "speaker": "Sara",
+   "en": "Si vous travaillez encore ensemble, vous ferez de bonnes choses.",
+   "ar": "إذا عملتما معاً مرة أخرى، فستفعلان أشياء جيدة.",
+   "start": 639.86,
+   "end": 644.66
+  },
+  {
+   "n": 123,
+   "speaker": "Omar",
+   "en": "Je crois.",
+   "ar": "أعتقد ذلك.",
+   "start": 645.56,
+   "end": 646.8
+  },
+  {
+   "n": 124,
+   "speaker": "Omar",
+   "en": "Et si un jour j'ai mon propre projet, je la prendrai dans l'équipe.",
+   "ar": "وإذا كان لي مشروعي الخاص يوماً، فسآخذها في الفريق.",
+   "start": 647.7,
+   "end": 652.06
+  },
+  {
+   "n": 125,
+   "speaker": "Sara",
+   "en": "À sept heures du soir, ils étaient encore au bureau, et Nadia a commandé à manger.",
+   "ar": "في السابعة مساءً، كانا ما زالا في المكتب، وطلبت ندى طعاماً.",
+   "start": 652.96,
+   "end": 659.36
+  },
+  {
+   "n": 126,
+   "speaker": "Nadia",
+   "en": "J'ai commandé deux sandwichs.",
+   "ar": "طلبت شطيرتين.",
+   "start": 660.26,
+   "end": 663.14
+  },
+  {
+   "n": 127,
+   "speaker": "Nadia",
+   "en": "Si tu veux autre chose, dis-le maintenant.",
+   "ar": "إذا أردت شيئاً آخر، فقل ذلك الآن.",
+   "start": 664.04,
+   "end": 667.68
+  },
+  {
+   "n": 128,
+   "speaker": "Omar",
+   "en": "C'est bien. Et un café, si tu peux.",
+   "ar": "هذا جيد. وقهوة، إذا أمكن.",
+   "start": 668.58,
+   "end": 671.74
+  },
+  {
+   "n": 129,
+   "speaker": "Nadia",
+   "en": "Un café à sept heures ? Tu ne vas pas dormir cette nuit.",
+   "ar": "قهوة في السابعة؟ لن تنام هذه الليلة.",
+   "start": 672.64,
+   "end": 676.88
+  },
+  {
+   "n": 130,
+   "speaker": "Omar",
+   "en": "Je dormirai après la livraison, pas avant.",
+   "ar": "سأنام بعد التسليم، لا قبله.",
+   "start": 677.78,
+   "end": 681.58
+  },
+  {
+   "n": 131,
+   "speaker": "Nadia",
+   "en": "Tu as raison. Moi aussi, je dormirai mal jusqu'à mardi.",
+   "ar": "أنت محقّ. أنا أيضاً لن أنام جيداً حتى الثلاثاء.",
+   "start": 682.48,
+   "end": 687.52
+  },
+  {
+   "n": 132,
+   "speaker": "Omar",
+   "en": "Si nous finissons ce soir, demain sera plus calme.",
+   "ar": "إذا انتهينا هذه الليلة، فسيكون غداً أهدأ.",
+   "start": 688.42,
+   "end": 692.42
+  },
+  {
+   "n": 133,
+   "speaker": "Nadia",
+   "en": "On va finir. Regarde, il reste dix pages, et nous sommes rapides.",
+   "ar": "سننتهي. انظر، بقيت عشر صفحات، ونحن نعمل بسرعة.",
+   "start": 693.32,
+   "end": 698.4
+  },
+  {
+   "n": 134,
+   "speaker": "Nadia",
+   "en": "Page onze, il y a un tableau qui ne correspond pas au texte.",
+   "ar": "الصفحة الحادية عشرة، هناك جدول لا يطابق النص.",
+   "start": 699.3,
+   "end": 704.5
+  },
+  {
+   "n": 135,
+   "speaker": "Omar",
+   "en": "Envoie-le-moi, je vais comparer avec la version d'hier.",
+   "ar": "أرسله لي، سأقارنه بنسخة أمس.",
+   "start": 705.4,
+   "end": 709.6
+  },
+  {
+   "n": 136,
+   "speaker": "Nadia",
+   "en": "Je te l'envoie maintenant. Regarde la colonne des dates.",
+   "ar": "سأرسله الآن. انظر إلى عمود التواريخ.",
+   "start": 710.5,
+   "end": 714.66
+  },
+  {
+   "n": 137,
+   "speaker": "Omar",
+   "en": "Je vois. Une date est en anglais, et les autres en français.",
+   "ar": "أرى. تاريخ واحد بالإنجليزية، والباقي بالفرنسية.",
+   "start": 715.56,
+   "end": 720.24
+  },
+  {
+   "n": 138,
+   "speaker": "Nadia",
+   "en": "C'est une erreur de format, pas de calcul. C'est moins grave.",
+   "ar": "هذا خطأ في التنسيق، لا في الحساب. الأمر أقل خطورة.",
+   "start": 721.14,
+   "end": 724.94
+  },
+  {
+   "n": 139,
+   "speaker": "Omar",
+   "en": "Moins grave, mais le client va le voir tout de suite.",
+   "ar": "أقل خطورة، لكن العميل سيراه فوراً.",
+   "start": 725.84,
+   "end": 729.48
+  },
+  {
+   "n": 140,
+   "speaker": "Nadia",
+   "en": "Alors je corrige les vingt dates, et toi tu vérifies après moi.",
+   "ar": "إذن سأصحّح التواريخ العشرين، وأنت تتحقّق بعدي.",
+   "start": 730.38,
+   "end": 735.26
+  },
+  {
+   "n": 141,
+   "speaker": "Sara",
+   "en": "À neuf heures, Karim est parti, et ils sont restés tous les deux.",
+   "ar": "في التاسعة، غادر كريم، وبقيا هما الاثنان.",
+   "start": 736.16,
+   "end": 740.8
+  },
+  {
+   "n": 142,
+   "speaker": "Omar",
+   "en": "Il reste combien de pages ?",
+   "ar": "كم صفحة بقيت؟",
+   "start": 741.7,
+   "end": 743.86
+  },
+  {
+   "n": 143,
+   "speaker": "Nadia",
+   "en": "Six. Si nous continuons, nous finirons à onze heures.",
+   "ar": "ست. إذا واصلنا، فسننتهي في الحادية عشرة.",
+   "start": 744.76,
+   "end": 749.84
+  },
+  {
+   "n": 144,
+   "speaker": "Omar",
+   "en": "On continue. Je fais les chiffres, tu fais les phrases.",
+   "ar": "لنواصل. أنا أتولّى الأرقام، وأنت تتولّين الجمل.",
+   "start": 750.74,
+   "end": 754.62
+  },
+  {
+   "n": 145,
+   "speaker": "Nadia",
+   "en": "D'accord. Et si je trouve quelque chose de bizarre, je te le dis.",
+   "ar": "موافق. وإذا وجدت شيئاً غريباً، فسأخبرك.",
+   "start": 755.52,
+   "end": 759.96
+  },
+  {
+   "n": 146,
+   "speaker": "Omar",
+   "en": "Tu me le dis toujours.",
+   "ar": "أنت تخبرينني دائماً.",
+   "start": 760.86,
+   "end": 762.98
+  },
+  {
+   "n": 147,
+   "speaker": "Omar",
+   "en": "C'est comme ça qu'on a trouvé les deux erreurs.",
+   "ar": "هكذا وجدنا الخطأين.",
+   "start": 763.88,
+   "end": 767.32
+  },
+  {
+   "n": 148,
+   "speaker": "Sara",
+   "en": "Le mercredi, ils ont bu un café tous les trois, comme Karim avait dit.",
+   "ar": "يوم الأربعاء، شربوا القهوة هم الثلاثة، كما قال كريم.",
+   "start": 768.22,
+   "end": 773.86
+  },
+  {
+   "n": 149,
+   "speaker": "Karim",
+   "en": "Je voudrais vous dire merci.",
+   "ar": "أريد أن أشكركما.",
+   "start": 774.76,
+   "end": 776.96
+  },
+  {
+   "n": 150,
+   "speaker": "Karim",
+   "en": "Ce projet était difficile, et vous avez tenu.",
+   "ar": "كان هذا المشروع صعباً، وأنتما صمدتما.",
+   "start": 777.86,
+   "end": 781.78
+  },
+  {
+   "n": 151,
+   "speaker": "Nadia",
+   "en": "C'était difficile parce que nous ne parlions pas assez.",
+   "ar": "كان صعباً لأننا لم نتحدّث بما يكفي.",
+   "start": 782.68,
+   "end": 786.96
+  },
+  {
+   "n": 152,
+   "speaker": "Nadia",
+   "en": "Maintenant, on parle.",
+   "ar": "الآن نتحدّث.",
+   "start": 787.86,
+   "end": 790.14
+  },
+  {
+   "n": 153,
+   "speaker": "Omar",
+   "en": "Et parce que j'ai défendu mon idée trop fort, sans écouter.",
+   "ar": "ولأنني دافعت عن فكرتي بقوة أكثر من اللازم، دون أن أستمع.",
+   "start": 791.04,
+   "end": 795.32
+  },
+  {
+   "n": 154,
+   "speaker": "Karim",
+   "en": "Moi aussi, j'ai attendu trop longtemps avant de décider.",
+   "ar": "وأنا أيضاً انتظرت وقتاً طويلاً قبل أن أقرّر.",
+   "start": 796.22,
+   "end": 800.54
+  },
+  {
+   "n": 155,
+   "speaker": "Karim",
+   "en": "C'était mon erreur.",
+   "ar": "كان ذلك خطئي.",
+   "start": 801.44,
+   "end": 803.4
+  },
+  {
+   "n": 156,
+   "speaker": "Nadia",
+   "en": "Si nous parlons au client plus tôt, ce genre de problème n'arrivera plus.",
+   "ar": "إذا تحدّثنا إلى العميل أبكر، فلن يحدث هذا النوع من المشاكل مرة أخرى.",
+   "start": 804.3,
+   "end": 808.86
+  },
+  {
+   "n": 157,
+   "speaker": "Omar",
+   "en": "Il faut que nous écrivions une règle simple : on appelle le client le jour même.",
+   "ar": "يجب أن نكتب قاعدة بسيطة: نتّصل بالعميل في اليوم نفسه.",
+   "start": 809.76,
+   "end": 816.48
+  },
+  {
+   "n": 158,
+   "speaker": "Karim",
+   "en": "Je l'écris aujourd'hui, et je vous l'envoie à tous les deux.",
+   "ar": "سأكتبها اليوم، وأرسلها إليكما.",
+   "start": 817.38,
+   "end": 821.42
+  },
+  {
+   "n": 159,
+   "speaker": "Sara",
+   "en": "Le soir, Omar m'a envoyé un message avec une photo de la réunion.",
+   "ar": "في المساء، أرسل لي عمر رسالة مع صورة للاجتماع.",
+   "start": 822.32,
+   "end": 827.6
+  },
+  {
+   "n": 160,
+   "speaker": "Omar",
+   "en": "Regarde, c'est la règle que Karim a écrite.",
+   "ar": "انظر، هذه هي القاعدة التي كتبها كريم.",
+   "start": 828.5,
+   "end": 832.46
+  },
+  {
+   "n": 161,
+   "speaker": "Omar",
+   "en": "Elle est affichée dans le bureau.",
+   "ar": "إنها معلّقة في المكتب.",
+   "start": 833.36,
+   "end": 835.64
+  },
+  {
+   "n": 162,
+   "speaker": "Sara",
+   "en": "Trois lignes, et tout le monde peut les lire.",
+   "ar": "ثلاثة أسطر، ويستطيع الجميع قراءتها.",
+   "start": 836.54,
+   "end": 839.9
+  },
+  {
+   "n": 163,
+   "speaker": "Omar",
+   "en": "C'est ce qu'il fallait. Une dispute, et une règle de plus.",
+   "ar": "هذا ما كان مطلوباً. خلاف، وقاعدة أخرى.",
+   "start": 840.8,
+   "end": 845.2
+  },
+  {
+   "n": 164,
+   "speaker": "Sara",
+   "en": "Tu as appris quelque chose cette semaine ?",
+   "ar": "هل تعلّمت شيئاً هذا الأسبوع؟",
+   "start": 846.1,
+   "end": 848.62
+  },
+  {
+   "n": 165,
+   "speaker": "Omar",
+   "en": "Oui. Si je veux convaincre quelqu'un, je dois écouter d'abord.",
+   "ar": "نعم. إذا أردت أن أقنع أحداً، فعليّ أن أستمع أولاً.",
+   "start": 849.52,
+   "end": 854.92
+  },
+  {
+   "n": 166,
+   "speaker": "Sara",
+   "en": "C'est une bonne leçon, et elle vaut pour moi aussi.",
+   "ar": "هذا درس جيد، وهو ينطبق عليّ أيضاً.",
+   "start": 855.82,
+   "end": 859.42
+  },
+  {
+   "n": 167,
+   "speaker": "Omar",
+   "en": "Et pour Nadia, qui a changé d'avis sans perdre son idée.",
+   "ar": "وعلى ندى، التي غيّرت رأيها دون أن تفقد فكرتها.",
+   "start": 860.32,
+   "end": 865.04
+  },
+  {
+   "n": 168,
+   "speaker": "Sara",
+   "en": "Alors c'était une bonne semaine de travail, malgré la dispute.",
+   "ar": "إذن كان أسبوع عمل جيداً، رغم الخلاف.",
+   "start": 865.94,
+   "end": 870.42
+  },
+  {
+   "n": 169,
+   "speaker": "Sara",
+   "en": "À onze heures et demie, ils ont envoyé le projet, et ils sont rentrés à pied.",
+   "ar": "في الحادية عشرة والنصف، أرسلوا المشروع، وعادوا سيراً على الأقدام.",
+   "start": 871.32,
+   "end": 876.68
+  },
+  {
+   "n": 170,
+   "speaker": "Omar",
+   "en": "Le client a répondu ce matin, et il a écrit deux lignes seulement.",
+   "ar": "ردّ العميل هذا الصباح، وكتب سطرين فقط.",
+   "start": 877.58,
+   "end": 882.86
+  },
+  {
+   "n": 171,
+   "speaker": "Sara",
+   "en": "Qu'est-ce qu'il a écrit ?",
+   "ar": "ماذا كتب؟",
+   "start": 883.76,
+   "end": 885.4
+  },
+  {
+   "n": 172,
+   "speaker": "Omar",
+   "en": "Il a écrit que le rapport était clair, et qu'il nous remerciait pour la qualité.",
+   "ar": "كتب أن التقرير واضح، وأنه يشكرنا على الجودة.",
+   "start": 886.3,
+   "end": 891.54
+  },
+  {
+   "n": 173,
+   "speaker": "Sara",
+   "en": "Deux lignes, et vous avez oublié les deux jours difficiles.",
+   "ar": "سطران، وقد نسيتم اليومين الصعبين.",
+   "start": 892.44,
+   "end": 897.4
+  },
+  {
+   "n": 174,
+   "speaker": "Omar",
+   "en": "Presque. Mais je me souviens de la leçon.",
+   "ar": "تقريباً. لكنني أتذكّر الدرس.",
+   "start": 898.3,
+   "end": 901.38
+  },
+  {
+   "n": 175,
+   "speaker": "Sara",
+   "en": "Si nous livrons lundi, il y aura des erreurs.",
+   "ar": "إذا سلّمنا يوم الاثنين، فستكون هناك أخطاء.",
+   "start": 902.28,
+   "end": 905.88
+  },
+  {
+   "n": 176,
+   "speaker": "Sara",
+   "en": "Si nous attendons mercredi, le client cherchera une autre entreprise.",
+   "ar": "وإذا انتظرنا إلى يوم الأربعاء، فسيبحث العميل عن شركة أخرى.",
+   "start": 906.78,
+   "end": 911.5
+  },
+  {
+   "n": 177,
+   "speaker": "Sara",
+   "en": "Je pourrais finir les corrections en deux jours.",
+   "ar": "أستطيع أن أنهي التصحيحات في يومين.",
+   "start": 912.4,
+   "end": 915.68
+  },
+  {
+   "n": 178,
+   "speaker": "Sara",
+   "en": "Il faudrait savoir ce que le client veut.",
+   "ar": "يجب أن نعرف ما يريده العميل.",
+   "start": 916.58,
+   "end": 919.38
+  },
+  {
+   "n": 179,
+   "speaker": "Sara",
+   "en": "Il faut que nous lui parlions aujourd'hui.",
+   "ar": "يجب أن نتحدّث إليه اليوم.",
+   "start": 920.28,
+   "end": 923.36
+  },
+  {
+   "n": 180,
+   "speaker": "Sara",
+   "en": "Il faut que ce soit clair pour tout le monde.",
+   "ar": "يجب أن يكون الأمر واضحاً للجميع.",
+   "start": 924.26,
+   "end": 927.54
+  },
+  {
+   "n": 181,
+   "speaker": "Sara",
+   "en": "Si je relis avant l'envoi, le client ne verra pas nos erreurs.",
+   "ar": "إذا أعدت القراءة قبل الإرسال، فلن يرى العميل أخطاءنا.",
+   "start": 928.44,
+   "end": 932.92
+  },
+  {
+   "n": 182,
+   "speaker": "Sara",
+   "en": "Tu pourrais prendre les deux premiers fichiers.",
+   "ar": "يمكنك أن تأخذي الملفين الأولين.",
+   "start": 933.82,
+   "end": 936.74
+  },
+  {
+   "n": 183,
+   "speaker": "Sara",
+   "en": "Il faut que nous arrêtions les réunions inutiles.",
+   "ar": "يجب أن نوقف الاجتماعات غير الضرورية.",
+   "start": 937.64,
+   "end": 941.6
+  },
+  {
+   "n": 184,
+   "speaker": "Sara",
+   "en": "Si nous parlons au client plus tôt, nous ne perdrons pas deux jours.",
+   "ar": "إذا تحدّثنا إلى العميل أبكر، فلن نخسر يومين.",
+   "start": 942.5,
+   "end": 946.74
+  },
+  {
+   "n": 185,
+   "speaker": "Sara",
+   "en": "Aujourd'hui, vous avez dit si + présent avec le futur, et vous avez utilisé le conditionnel.",
+   "ar": "اليوم قلتم «si» مع المضارع والمستقبل، واستخدمتم صيغة الشرط.",
+   "start": 947.64,
+   "end": 955.48
+  },
+  {
+   "n": 186,
+   "speaker": "Sara",
+   "en": "Dans le prochain épisode, Sara va chez le coiffeur, et elle veut changer quelque chose.",
+   "ar": "في الحلقة القادمة، تذهب سارة إلى صالون التجميل، وتريد تغيير شيء ما.",
+   "start": 956.38,
+   "end": 962.3
+  },
+  {
+   "n": 187,
+   "speaker": "Sara",
+   "en": "Ce podcast fait partie de votre voyage en français avec vos vidéos quotidiennes.",
+   "ar": "هذا البودكاست جزء من رحلتكم في تعلّم الفرنسية مع فيديوهاتكم اليومية.",
+   "start": 963.2,
+   "end": 969.0
+  },
+  {
+   "n": 188,
+   "speaker": "Sara",
+   "en": "Regardez votre vidéo chaque jour, enregistrez vos phrases et écoutez le podcast.",
+   "ar": "شاهدوا فيديوكم كل يوم، واحفظوا جملكم، واستمعوا إلى البودكاست.",
+   "start": 969.9,
+   "end": 976.62
+  },
+  {
+   "n": 189,
+   "speaker": "Sara",
+   "en": "Petit à petit, jour après jour, vous allez parler français.",
+   "ar": "شيئاً فشيئاً، ويوماً بعد يوم، ستتحدثون الفرنسية.",
+   "start": 977.52,
+   "end": 982.92
+  },
+  {
+   "n": 190,
+   "speaker": "Sara",
+   "en": "Merci d'avoir écouté Français Facile, niveau A2.",
+   "ar": "شكراً لاستماعكم إلى «فرنسي فاسيل»، المستوى المبتدئ الثاني.",
+   "start": 983.82,
+   "end": 988.42
+  },
+  {
+   "n": 191,
+   "speaker": "Sara",
+   "en": "Continuez à pratiquer, continuez à sourire, et à très bientôt.",
+   "ar": "واصلوا التدريب، وواصلوا الابتسام، وإلى لقاء قريب.",
+   "start": 989.32,
+   "end": 994.28
+  },
+  {
+   "n": 192,
+   "speaker": "Sara",
+   "en": "Une dernière fois, notre devise : écouter, répéter, mémoriser.",
+   "ar": "مرة أخيرة، شعارنا: استمعوا، كرّروا، احفظوا.",
+   "start": 995.18,
+   "end": 1001.3
+  },
+  {
+   "n": 193,
+   "speaker": "Sara",
+   "en": "Écouter. Répéter. Mémoriser.",
+   "ar": "استمعوا. كرّروا. احفظوا.",
+   "start": 1002.2,
+   "end": 1006.96
+  },
+  {
+   "n": 194,
+   "speaker": "Sara",
+   "en": "À la prochaine sur Français Facile.",
+   "ar": "إلى الحلقة القادمة على «فرنسي فاسيل».",
+   "start": 1007.86,
+   "end": 1010.62
+  }
+ ],
+ "lineAudio": {
+  "base": "https://raw.githubusercontent.com/ahmedelzeaky85/french-podcasts-a2/main/ep08/lines/",
+  "ext": "mp3",
+  "count": 194,
+  "ver": "2ab63867",
+  "prefix": "fr-a2-ep08",
+  "bytes": 6827994
+ }
+}

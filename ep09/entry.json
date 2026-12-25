@@ -1,0 +1,1667 @@
+{
+ "id": "fr-a2-ep09",
+ "kind": "podcast",
+ "level": "A2",
+ "order": 9,
+ "titleEn": "Chez le coiffeur",
+ "titleAr": "عند الكوافير",
+ "productionStatus": "ready",
+ "voiceRevision": "fr-aoede-charon-1",
+ "producerReleaseHold": false,
+ "releaseStatus": "preview_ready",
+ "holdReasons": [],
+ "durationSeconds": 1014.26,
+ "renditions": [],
+ "missing": [
+  "quizzes"
+ ],
+ "sentences": [],
+ "quiz": [],
+ "quizAvailable": false,
+ "arVtt": null,
+ "mediaNeedsReverify": false,
+ "contentMissing": false,
+ "format": "dialogue",
+ "transcript": [
+  {
+   "n": 1,
+   "speaker": "Sara",
+   "en": "Bonjour et bienvenue dans Français Facile, le podcast pour apprendre le français pas à pas.",
+   "ar": "أهلاً بكم في «فرنسي فاسيل»، البودكاست لتعلّم الفرنسية خطوة بخطوة.",
+   "start": 0.0,
+   "end": 6.56
+  },
+  {
+   "n": 2,
+   "speaker": "Sara",
+   "en": "C'est le niveau A2, épisode neuf.",
+   "ar": "هذا المستوى المبتدئ الثاني، الحلقة التاسعة.",
+   "start": 7.46,
+   "end": 11.54
+  },
+  {
+   "n": 3,
+   "speaker": "Sara",
+   "en": "Aujourd'hui, je vais chez le coiffeur, et ensuite je veux échanger un vêtement.",
+   "ar": "اليوم أذهب إلى صالون التجميل، ثم أريد أن أستبدل ثوباً.",
+   "start": 12.44,
+   "end": 18.6
+  },
+  {
+   "n": 4,
+   "speaker": "Sara",
+   "en": "Chez le coiffeur, on va comparer : plus court, moins long, la plus courte.",
+   "ar": "عند مصفّفة الشعر، سنقارن: أقصر، أقلّ طولاً، الأقصر.",
+   "start": 19.5,
+   "end": 26.26
+  },
+  {
+   "n": 5,
+   "speaker": "Sara",
+   "en": "Dans le magasin, on va utiliser en : j'en veux deux, je n'en ai pas besoin.",
+   "ar": "في المتجر، سنستخدم «en»: أريد اثنين منها، لا أحتاج إليها.",
+   "start": 27.16,
+   "end": 34.12
+  },
+  {
+   "n": 6,
+   "speaker": "Sara",
+   "en": "Et nous allons entendre trop et assez : c'est trop long, ce n'est pas assez court.",
+   "ar": "وسنستمع إلى «trop» و«assez»: هذا طويل جداً، وهذا ليس قصيراً بما يكفي.",
+   "start": 35.02,
+   "end": 42.34
+  },
+  {
+   "n": 7,
+   "speaker": "Sara",
+   "en": "À la fin, Nadia arrive, et elle me dit ce qu'elle pense, franchement.",
+   "ar": "في النهاية، تصل ندى، وتقول لي ما تفكّر فيه بصراحة.",
+   "start": 43.24,
+   "end": 48.64
+  },
+  {
+   "n": 8,
+   "speaker": "Sara",
+   "en": "Écoutez la conversation, puis écoutez encore et répétez à voix haute.",
+   "ar": "استمعوا إلى المحادثة، ثم استمعوا مرة أخرى وكرّروا بصوت عالٍ.",
+   "start": 49.54,
+   "end": 55.54
+  },
+  {
+   "n": 9,
+   "speaker": "Sara",
+   "en": "L'histoire a quatre parties, et après chaque partie je répète les phrases importantes, puis à la fin nous révisons dix phrases clés.",
+   "ar": "تتكوّن القصة من أربعة أجزاء، وبعد كل جزء أكرّر الجمل المهمة، وفي النهاية نراجع عشر جمل أساسية.",
+   "start": 56.44,
+   "end": 66.68
+  },
+  {
+   "n": 10,
+   "speaker": "Sara",
+   "en": "Vous êtes prêts ? Commençons.",
+   "ar": "هل أنتم مستعدون؟ لنبدأ.",
+   "start": 67.58,
+   "end": 70.14
+  },
+  {
+   "n": 11,
+   "speaker": "Sara",
+   "en": "Je vous fais écouter la matinée, exactement comme elle s'est passée.",
+   "ar": "سأجعلكم تستمعون إلى الصباح، كما مرّ تماماً.",
+   "start": 71.04,
+   "end": 76.0
+  },
+  {
+   "n": 12,
+   "speaker": "Sara",
+   "en": "Il était dix heures, et j'avais rendez-vous chez le coiffeur du quartier.",
+   "ar": "كانت الساعة العاشرة، وكان لي موعد عند مصفّفة الشعر في الحي.",
+   "start": 76.9,
+   "end": 81.78
+  },
+  {
+   "n": 13,
+   "speaker": "Coiffeuse",
+   "en": "Bonjour madame. Asseyez-vous. Qu'est-ce qu'on fait aujourd'hui ?",
+   "ar": "صباح الخير يا سيدتي. تفضّلي بالجلوس. ماذا نفعل اليوم؟",
+   "start": 82.68,
+   "end": 86.32
+  },
+  {
+   "n": 14,
+   "speaker": "Sara",
+   "en": "Je voudrais une coupe plus courte que la dernière fois.",
+   "ar": "أريد قصّة أقصر من المرة الماضية.",
+   "start": 87.22,
+   "end": 90.46
+  },
+  {
+   "n": 15,
+   "speaker": "Coiffeuse",
+   "en": "Plus courte, d'accord. De combien ? Deux centimètres, ou plus ?",
+   "ar": "أقصر، حسناً. بكم؟ سنتيمترين، أو أكثر؟",
+   "start": 91.36,
+   "end": 96.36
+  },
+  {
+   "n": 16,
+   "speaker": "Sara",
+   "en": "Trois centimètres, je pense. Mais pas trop court devant.",
+   "ar": "ثلاثة سنتيمترات، أظنّ. لكن ليس قصيراً جداً من الأمام.",
+   "start": 97.26,
+   "end": 101.14
+  },
+  {
+   "n": 17,
+   "speaker": "Coiffeuse",
+   "en": "Vos cheveux sont plus épais que l'année dernière, vous savez.",
+   "ar": "شعرك أكثف من العام الماضي، كما تعلمين.",
+   "start": 102.04,
+   "end": 105.56
+  },
+  {
+   "n": 18,
+   "speaker": "Sara",
+   "en": "C'est vrai ? Je n'avais pas remarqué.",
+   "ar": "حقاً؟ لم ألاحظ ذلك.",
+   "start": 106.46,
+   "end": 109.26
+  },
+  {
+   "n": 19,
+   "speaker": "Coiffeuse",
+   "en": "Oui. Une coupe courte vous ira mieux, avec ce volume.",
+   "ar": "نعم. القصّة القصيرة تناسبك أكثر، مع هذا الحجم.",
+   "start": 110.16,
+   "end": 114.24
+  },
+  {
+   "n": 20,
+   "speaker": "Sara",
+   "en": "Mais la coupe la plus courte, ce n'est pas pour moi.",
+   "ar": "لكن القصّة الأقصر ليست لي.",
+   "start": 115.14,
+   "end": 118.26
+  },
+  {
+   "n": 21,
+   "speaker": "Coiffeuse",
+   "en": "Je comprends. On va faire une coupe moyenne, plus courte derrière.",
+   "ar": "أفهم. سنقوم بقصّة متوسطة، أقصر من الخلف.",
+   "start": 119.16,
+   "end": 123.88
+  },
+  {
+   "n": 22,
+   "speaker": "Sara",
+   "en": "C'est bien. Et la couleur, c'est plus cher que la coupe ?",
+   "ar": "هذا جيد. والصباغة، هل هي أغلى من القصّة؟",
+   "start": 124.78,
+   "end": 128.94
+  },
+  {
+   "n": 23,
+   "speaker": "Coiffeuse",
+   "en": "Oui, la couleur coûte plus cher, parce qu'il faut plus de temps.",
+   "ar": "نعم، الصباغة أغلى، لأنها تحتاج وقتاً أطول.",
+   "start": 129.84,
+   "end": 135.04
+  },
+  {
+   "n": 24,
+   "speaker": "Sara",
+   "en": "Combien de temps, exactement ?",
+   "ar": "كم من الوقت، بالتحديد؟",
+   "start": 135.94,
+   "end": 138.18
+  },
+  {
+   "n": 25,
+   "speaker": "Coiffeuse",
+   "en": "Une heure et demie pour la couleur, et trente minutes pour la coupe.",
+   "ar": "ساعة ونصف للصباغة، وثلاثون دقيقة للقصّة.",
+   "start": 139.08,
+   "end": 143.84
+  },
+  {
+   "n": 26,
+   "speaker": "Sara",
+   "en": "Une heure et demie, c'est trop long pour moi aujourd'hui.",
+   "ar": "ساعة ونصف كثيرة جداً عليّ اليوم.",
+   "start": 144.74,
+   "end": 148.14
+  },
+  {
+   "n": 27,
+   "speaker": "Coiffeuse",
+   "en": "Alors on fait seulement la coupe, et la couleur une autre fois.",
+   "ar": "إذن نقوم بالقصّة فقط، والصباغة مرة أخرى.",
+   "start": 149.04,
+   "end": 153.48
+  },
+  {
+   "n": 28,
+   "speaker": "Sara",
+   "en": "D'accord. Mais je voudrais quelque chose de plus clair, juste un peu.",
+   "ar": "موافقة. لكنني أريد شيئاً أفتح قليلاً، قليلاً فقط.",
+   "start": 154.38,
+   "end": 159.22
+  },
+  {
+   "n": 29,
+   "speaker": "Coiffeuse",
+   "en": "Un balayage léger, alors. C'est moins cher qu'une couleur complète.",
+   "ar": "إذن خصلات خفيفة. وهي أرخص من صباغة كاملة.",
+   "start": 160.12,
+   "end": 164.32
+  },
+  {
+   "n": 30,
+   "speaker": "Sara",
+   "en": "Moins cher de combien ?",
+   "ar": "أرخص بكم؟",
+   "start": 165.22,
+   "end": 167.46
+  },
+  {
+   "n": 31,
+   "speaker": "Coiffeuse",
+   "en": "Cent livres de moins, et ça prend quarante minutes.",
+   "ar": "مئة جنيه أقل، وتستغرق أربعين دقيقة.",
+   "start": 168.36,
+   "end": 171.92
+  },
+  {
+   "n": 32,
+   "speaker": "Sara",
+   "en": "C'est mieux. On fait la coupe et le balayage.",
+   "ar": "هذا أفضل. نقوم بالقصّة والخصل.",
+   "start": 172.82,
+   "end": 176.18
+  },
+  {
+   "n": 33,
+   "speaker": "Coiffeuse",
+   "en": "Parfait. On commence par la coupe, et après on lave.",
+   "ar": "ممتاز. نبدأ بالقصّة، ثم نغسل الشعر.",
+   "start": 177.08,
+   "end": 180.92
+  },
+  {
+   "n": 34,
+   "speaker": "Sara",
+   "en": "Vous coupez beaucoup devant, ou seulement un peu ?",
+   "ar": "هل تقصّين كثيراً من الأمام، أم قليلاً فقط؟",
+   "start": 181.82,
+   "end": 185.54
+  },
+  {
+   "n": 35,
+   "speaker": "Coiffeuse",
+   "en": "Un peu. Si je coupe trop devant, vous ne pourrez pas les attacher.",
+   "ar": "قليلاً. إذا قصصت كثيراً من الأمام، فلن تستطيعي ربطه.",
+   "start": 186.44,
+   "end": 190.88
+  },
+  {
+   "n": 36,
+   "speaker": "Sara",
+   "en": "C'est exactement ce que je veux. Merci de demander.",
+   "ar": "هذا بالضبط ما أريد. شكراً لأنك سألتِ.",
+   "start": 191.78,
+   "end": 195.78
+  },
+  {
+   "n": 37,
+   "speaker": "Coiffeuse",
+   "en": "Vous voulez une frange, ou vous préférez sans frange ?",
+   "ar": "أتريدين غرّة، أم تفضّلين بلا غرّة؟",
+   "start": 196.68,
+   "end": 200.44
+  },
+  {
+   "n": 38,
+   "speaker": "Sara",
+   "en": "Sans frange. La frange me va moins bien que les cheveux sur le côté.",
+   "ar": "بلا غرّة. الغرّة تناسبني أقلّ من الشعر على الجانب.",
+   "start": 201.34,
+   "end": 205.94
+  },
+  {
+   "n": 39,
+   "speaker": "Coiffeuse",
+   "en": "D'accord. Et pour le volume, on va couper en couches, plus légères.",
+   "ar": "حسناً. وأما الحجم، فسنقصّ طبقات، أخفّ.",
+   "start": 206.84,
+   "end": 211.96
+  },
+  {
+   "n": 40,
+   "speaker": "Sara",
+   "en": "Des couches, c'est plus difficile à coiffer le matin ?",
+   "ar": "الطبقات أصعب في التسريح صباحاً؟",
+   "start": 212.86,
+   "end": 215.98
+  },
+  {
+   "n": 41,
+   "speaker": "Coiffeuse",
+   "en": "Un peu, mais avec un séchoir, ça prend cinq minutes.",
+   "ar": "قليلاً، لكن مع مجفّف الشعر تستغرق خمس دقائق.",
+   "start": 216.88,
+   "end": 221.2
+  },
+  {
+   "n": 42,
+   "speaker": "Sara",
+   "en": "Cinq minutes, c'est assez pour moi.",
+   "ar": "خمس دقائق تكفي بالنسبة لي.",
+   "start": 222.1,
+   "end": 224.78
+  },
+  {
+   "n": 43,
+   "speaker": "Coiffeuse",
+   "en": "Il y a une autre cliente qui attend. Elle sera la prochaine.",
+   "ar": "هناك زبونة أخرى تنتظر. ستكون التالية.",
+   "start": 225.68,
+   "end": 229.64
+  },
+  {
+   "n": 44,
+   "speaker": "Sara",
+   "en": "Pas de problème. Je ne suis pas pressée ce matin.",
+   "ar": "لا مشكلة. لست مستعجلة هذا الصباح.",
+   "start": 230.54,
+   "end": 233.86
+  },
+  {
+   "n": 45,
+   "speaker": "Coiffeuse",
+   "en": "Votre sœur a les cheveux fins, vous avez dit ?",
+   "ar": "أختك شعرها ناعم، كما قلتِ؟",
+   "start": 234.76,
+   "end": 237.96
+  },
+  {
+   "n": 46,
+   "speaker": "Sara",
+   "en": "Oui, plus fins que les miens, et plus clairs.",
+   "ar": "نعم، أنعم من شعري، وأفتح.",
+   "start": 238.86,
+   "end": 242.46
+  },
+  {
+   "n": 47,
+   "speaker": "Coiffeuse",
+   "en": "Avec des cheveux fins, il faut une coupe simple, sans trop de couches.",
+   "ar": "مع الشعر الناعم، يجب قصّة بسيطة، بلا طبقات كثيرة.",
+   "start": 243.36,
+   "end": 248.16
+  },
+  {
+   "n": 48,
+   "speaker": "Sara",
+   "en": "Je vais lui dire. Elle écoute toujours mes conseils.",
+   "ar": "سأخبرها. هي تسمع نصائحي دائماً.",
+   "start": 249.06,
+   "end": 252.98
+  },
+  {
+   "n": 49,
+   "speaker": "Coiffeuse",
+   "en": "Vous êtes la plus âgée, alors elle écoute.",
+   "ar": "أنت الأكبر، لذلك تسمع.",
+   "start": 253.88,
+   "end": 257.32
+  },
+  {
+   "n": 50,
+   "speaker": "Sara",
+   "en": "Je suis l'aînée, mais elle décide toujours toute seule.",
+   "ar": "أنا الكبرى، لكنها تقرّر دائماً بنفسها.",
+   "start": 258.22,
+   "end": 262.54
+  },
+  {
+   "n": 51,
+   "speaker": "Coiffeuse",
+   "en": "Vos cheveux sont plus raides que la moyenne, et la coupe tiendra bien.",
+   "ar": "شعرك أكثر استقامة من المعتاد، والقصّة ستبقى جيدة.",
+   "start": 263.44,
+   "end": 268.04
+  },
+  {
+   "n": 52,
+   "speaker": "Sara",
+   "en": "C'est vrai ? Je pensais qu'ils étaient difficiles.",
+   "ar": "حقاً؟ كنت أظنّه صعباً.",
+   "start": 268.94,
+   "end": 272.18
+  },
+  {
+   "n": 53,
+   "speaker": "Coiffeuse",
+   "en": "Un peu difficiles, mais pas impossibles. Il faut juste un bon séchoir.",
+   "ar": "صعباً قليلاً، لكن ليس مستحيلاً. يحتاج فقط مجفّفاً جيداً.",
+   "start": 273.08,
+   "end": 278.12
+  },
+  {
+   "n": 54,
+   "speaker": "Sara",
+   "en": "J'en ai un, mais je ne sais pas bien l'utiliser.",
+   "ar": "لديّ واحد، لكنني لا أعرف استخدامه جيداً.",
+   "start": 279.02,
+   "end": 282.62
+  },
+  {
+   "n": 55,
+   "speaker": "Coiffeuse",
+   "en": "Je vais vous montrer. Prenez la brosse ronde, et suivez mes mains.",
+   "ar": "سأريك. خذي الفرشاة المستديرة، واتبعي يديّ.",
+   "start": 283.52,
+   "end": 288.12
+  },
+  {
+   "n": 56,
+   "speaker": "Sara",
+   "en": "Comme ça ? Ça tire un peu.",
+   "ar": "هكذا؟ إنه يشدّ قليلاً.",
+   "start": 289.02,
+   "end": 291.74
+  },
+  {
+   "n": 57,
+   "speaker": "Coiffeuse",
+   "en": "Moins fort. Il faut que le cheveu glisse, pas qu'il casse.",
+   "ar": "أقلّ قوة. يجب أن تنزلق الخصلة، لا أن تنكسر.",
+   "start": 292.64,
+   "end": 297.52
+  },
+  {
+   "n": 58,
+   "speaker": "Sara",
+   "en": "D'accord. Je vais m'entraîner ce week-end.",
+   "ar": "حسناً. سأتدرّب في نهاية الأسبوع.",
+   "start": 298.42,
+   "end": 301.78
+  },
+  {
+   "n": 59,
+   "speaker": "Coiffeuse",
+   "en": "Deux fois, et vous saurez le faire seule, sans regarder dans le miroir.",
+   "ar": "مرتين، وستعرفين فعل ذلك وحدك، دون النظر في المرآة.",
+   "start": 302.68,
+   "end": 308.0
+  },
+  {
+   "n": 60,
+   "speaker": "Sara",
+   "en": "Vous êtes la deuxième personne qui me dit ça cette semaine.",
+   "ar": "أنتِ ثاني شخص يقول لي ذلك هذا الأسبوع.",
+   "start": 308.9,
+   "end": 312.54
+  },
+  {
+   "n": 61,
+   "speaker": "Coiffeuse",
+   "en": "La deuxième ? Qui est la première ?",
+   "ar": "الثاني؟ من الأول؟",
+   "start": 313.44,
+   "end": 316.64
+  },
+  {
+   "n": 62,
+   "speaker": "Sara",
+   "en": "Ma sœur. Elle dit toujours que je n'essaie pas assez.",
+   "ar": "أختي. تقول دائماً إنني لا أحاول بما يكفي.",
+   "start": 317.54,
+   "end": 322.02
+  },
+  {
+   "n": 63,
+   "speaker": "Coiffeuse",
+   "en": "Les sœurs ont souvent raison, même quand on ne veut pas l'entendre.",
+   "ar": "الأخوات غالباً على حقّ، حتى عندما لا نريد سماع ذلك.",
+   "start": 322.92,
+   "end": 327.84
+  },
+  {
+   "n": 64,
+   "speaker": "Sara",
+   "en": "Malheureusement, oui.",
+   "ar": "للأسف، نعم.",
+   "start": 328.74,
+   "end": 330.7
+  },
+  {
+   "n": 65,
+   "speaker": "Coiffeuse",
+   "en": "Voilà, c'est sec. Regardez la différence avec la droite.",
+   "ar": "ها هو، جفّ. انظري الفرق مع الجهة اليمنى.",
+   "start": 331.6,
+   "end": 336.2
+  },
+  {
+   "n": 66,
+   "speaker": "Sara",
+   "en": "C'est plus lisse à gauche. Beaucoup plus lisse qu'avant, et ça se voit tout de suite.",
+   "ar": "إنه أنعم على اليسار. أنعم بكثير من قبل، ويظهر ذلك فوراً.",
+   "start": 337.1,
+   "end": 342.42
+  },
+  {
+   "n": 67,
+   "speaker": "Coiffeuse",
+   "en": "C'est la brosse, pas la magie, et la brosse coûte cent livres.",
+   "ar": "هذه الفرشاة، لا السحر، والفرشاة بمئة جنيه.",
+   "start": 343.32,
+   "end": 348.2
+  },
+  {
+   "n": 68,
+   "speaker": "Coiffeuse",
+   "en": "Voilà, la coupe est finie. Vous regardez dans le miroir ?",
+   "ar": "ها هي القصّة انتهت. هل تنظرين في المرآة؟",
+   "start": 349.1,
+   "end": 353.34
+  },
+  {
+   "n": 69,
+   "speaker": "Sara",
+   "en": "C'est plus court que je pensais, mais j'aime beaucoup.",
+   "ar": "إنها أقصر مما توقّعت، لكنني أحبّها كثيراً.",
+   "start": 354.24,
+   "end": 357.32
+  },
+  {
+   "n": 70,
+   "speaker": "Coiffeuse",
+   "en": "C'est la longueur la plus pratique pour l'été.",
+   "ar": "هذا هو الطول الأكثر عملية للصيف.",
+   "start": 358.22,
+   "end": 361.38
+  },
+  {
+   "n": 71,
+   "speaker": "Sara",
+   "en": "Vous avez raison. Et le balayage, on le fait maintenant ?",
+   "ar": "أنت محقّة. والخصل، هل نقوم بها الآن؟",
+   "start": 362.28,
+   "end": 366.16
+  },
+  {
+   "n": 72,
+   "speaker": "Coiffeuse",
+   "en": "Oui, quarante minutes, et après on sèche.",
+   "ar": "نعم، أربعون دقيقة، ثم نجفّف.",
+   "start": 367.06,
+   "end": 370.58
+  },
+  {
+   "n": 73,
+   "speaker": "Coiffeuse",
+   "en": "Je vais laver vos cheveux maintenant, avec un shampooing doux.",
+   "ar": "سأغسل شعرك الآن، بشامبو لطيف.",
+   "start": 371.48,
+   "end": 375.32
+  },
+  {
+   "n": 74,
+   "speaker": "Sara",
+   "en": "Il est bon pour les cheveux colorés ?",
+   "ar": "هل هو جيد للشعر المصبوغ؟",
+   "start": 376.22,
+   "end": 378.58
+  },
+  {
+   "n": 75,
+   "speaker": "Coiffeuse",
+   "en": "Oui, c'est le meilleur pour ça, et il sent très bon.",
+   "ar": "نعم، هو الأفضل لذلك، ورائحته جميلة جداً.",
+   "start": 379.48,
+   "end": 383.4
+  },
+  {
+   "n": 76,
+   "speaker": "Sara",
+   "en": "Parfait. Et l'eau, elle est trop chaude ?",
+   "ar": "ممتاز. والماء، هل هو ساخن جداً؟",
+   "start": 384.3,
+   "end": 387.42
+  },
+  {
+   "n": 77,
+   "speaker": "Coiffeuse",
+   "en": "Non, je la mets à la bonne température. Dites-moi si c'est trop chaud.",
+   "ar": "لا، أضبطه على الحرارة المناسبة. أخبريني إذا كان ساخناً جداً.",
+   "start": 388.32,
+   "end": 393.16
+  },
+  {
+   "n": 78,
+   "speaker": "Sara",
+   "en": "Pendant que vous travaillez, je peux vous poser une question ?",
+   "ar": "أثناء عملك، هل يمكنني أن أسألك سؤالاً؟",
+   "start": 394.06,
+   "end": 397.86
+  },
+  {
+   "n": 79,
+   "speaker": "Coiffeuse",
+   "en": "Bien sûr. Qu'est-ce que vous voulez savoir ?",
+   "ar": "بالتأكيد. ماذا تريدين أن تعرفي؟",
+   "start": 398.76,
+   "end": 401.4
+  },
+  {
+   "n": 80,
+   "speaker": "Sara",
+   "en": "Ma sœur veut la même coupe. Elle a les cheveux plus fins que moi.",
+   "ar": "أختي تريد القصّة نفسها. شعرها أنعم من شعري.",
+   "start": 402.3,
+   "end": 406.14
+  },
+  {
+   "n": 81,
+   "speaker": "Coiffeuse",
+   "en": "Avec des cheveux fins, la coupe sera moins volumineuse, mais ça ira.",
+   "ar": "مع الشعر الناعم، ستكون القصّة أقلّ حجماً، لكنها ستناسب.",
+   "start": 407.04,
+   "end": 412.6
+  },
+  {
+   "n": 82,
+   "speaker": "Sara",
+   "en": "Elle peut venir sans rendez-vous ?",
+   "ar": "هل يمكنها الحضور دون موعد؟",
+   "start": 413.5,
+   "end": 415.82
+  },
+  {
+   "n": 83,
+   "speaker": "Coiffeuse",
+   "en": "Le samedi, c'est le jour le plus chargé. Un rendez-vous est mieux.",
+   "ar": "يوم السبت هو اليوم الأكثر ازدحاماً. الموعد أفضل.",
+   "start": 416.72,
+   "end": 421.28
+  },
+  {
+   "n": 84,
+   "speaker": "Sara",
+   "en": "Alors je vais lui donner votre numéro.",
+   "ar": "إذن سأعطيها رقمك.",
+   "start": 422.18,
+   "end": 424.82
+  },
+  {
+   "n": 85,
+   "speaker": "Sara",
+   "en": "Pendant que vous finissez, je peux vous demander un conseil ?",
+   "ar": "أثناء إنهائك، هل يمكنني أن أطلب نصيحة؟",
+   "start": 425.72,
+   "end": 429.44
+  },
+  {
+   "n": 86,
+   "speaker": "Coiffeuse",
+   "en": "Bien sûr.",
+   "ar": "بالتأكيد.",
+   "start": 430.34,
+   "end": 431.5
+  },
+  {
+   "n": 87,
+   "speaker": "Sara",
+   "en": "J'ai acheté un chemisier la semaine dernière, et il est trop petit.",
+   "ar": "اشتريت قميصاً الأسبوع الماضي، وهو صغير جداً.",
+   "start": 432.4,
+   "end": 436.84
+  },
+  {
+   "n": 88,
+   "speaker": "Coiffeuse",
+   "en": "Vous avez le ticket ?",
+   "ar": "هل معك الفاتورة؟",
+   "start": 437.74,
+   "end": 439.22
+  },
+  {
+   "n": 89,
+   "speaker": "Sara",
+   "en": "Oui, et je veux l'échanger aujourd'hui, si possible.",
+   "ar": "نعم، وأريد استبداله اليوم، إن أمكن.",
+   "start": 440.12,
+   "end": 444.12
+  },
+  {
+   "n": 90,
+   "speaker": "Coiffeuse",
+   "en": "Alors allez-y avant midi. L'après-midi, il y a trop de monde.",
+   "ar": "إذن اذهبي قبل الظهر. بعد الظهر هناك زحام كثير.",
+   "start": 445.02,
+   "end": 450.58
+  },
+  {
+   "n": 91,
+   "speaker": "Sara",
+   "en": "Avant midi, c'est noté. Merci du conseil.",
+   "ar": "قبل الظهر، سجّلت ذلك. شكراً على النصيحة.",
+   "start": 451.48,
+   "end": 455.16
+  },
+  {
+   "n": 92,
+   "speaker": "Coiffeuse",
+   "en": "Voilà, c'est fini. Vous êtes contente ?",
+   "ar": "ها هو، انتهينا. هل أنت راضية؟",
+   "start": 456.06,
+   "end": 459.38
+  },
+  {
+   "n": 93,
+   "speaker": "Sara",
+   "en": "Très contente. C'est la meilleure coupe que j'ai eue depuis longtemps.",
+   "ar": "راضية جداً. هذه أفضل قصّة حصلت عليها منذ وقت طويل.",
+   "start": 460.28,
+   "end": 464.32
+  },
+  {
+   "n": 94,
+   "speaker": "Coiffeuse",
+   "en": "Merci. Ça fait deux cent cinquante livres, avec le balayage.",
+   "ar": "شكراً. الحساب مئتان وخمسون جنيهاً، مع الخصل.",
+   "start": 465.22,
+   "end": 469.54
+  },
+  {
+   "n": 95,
+   "speaker": "Coiffeuse",
+   "en": "Pour la prochaine fois, prenez un rendez-vous le matin, parce que l'après-midi est toujours plus chargé ici.",
+   "ar": "في المرة القادمة، خذي موعداً في الصباح، لأن بعد الظهر أكثر ازدحاماً هنا دائماً.",
+   "start": 470.44,
+   "end": 476.6
+  },
+  {
+   "n": 96,
+   "speaker": "Sara",
+   "en": "Je vais faire ça. Et je vais dire à ma sœur de prendre le même jour, pour venir ensemble.",
+   "ar": "سأفعل ذلك. وسأخبر أختي أن تأخذ الموعد نفسه، لنأتي معاً.",
+   "start": 477.5,
+   "end": 482.74
+  },
+  {
+   "n": 97,
+   "speaker": "Sara",
+   "en": "Je paie par carte. Et je vous laisse un pourboire.",
+   "ar": "سأدفع بالبطاقة. وسأترك لك بقشيشاً.",
+   "start": 483.64,
+   "end": 487.2
+  },
+  {
+   "n": 98,
+   "speaker": "Coiffeuse",
+   "en": "Merci madame. À bientôt, et bonne journée.",
+   "ar": "شكراً يا سيدتي. إلى لقاء قريب، ونهاراً سعيداً.",
+   "start": 488.1,
+   "end": 491.9
+  },
+  {
+   "n": 99,
+   "speaker": "Sara",
+   "en": "Ensuite, je suis allée au magasin, parce que je voulais échanger un chemisier.",
+   "ar": "بعد ذلك ذهبت إلى المتجر، لأنني أردت استبدال قميص.",
+   "start": 492.8,
+   "end": 498.84
+  },
+  {
+   "n": 100,
+   "speaker": "Vendeur",
+   "en": "Bonjour madame. Je peux vous aider ?",
+   "ar": "صباح الخير يا سيدتي. هل أساعدك؟",
+   "start": 499.74,
+   "end": 502.46
+  },
+  {
+   "n": 101,
+   "speaker": "Sara",
+   "en": "Oui, j'ai acheté ce chemisier la semaine dernière, et il est trop petit.",
+   "ar": "نعم، اشتريت هذا القميص الأسبوع الماضي، وهو صغير جداً.",
+   "start": 503.36,
+   "end": 507.68
+  },
+  {
+   "n": 102,
+   "speaker": "Vendeur",
+   "en": "Vous avez le ticket de caisse ?",
+   "ar": "هل معك الفاتورة؟",
+   "start": 508.58,
+   "end": 510.62
+  },
+  {
+   "n": 103,
+   "speaker": "Sara",
+   "en": "Oui, il est dans mon sac. Je vous le montre.",
+   "ar": "نعم، إنها في حقيبتي. سأريك إياها.",
+   "start": 511.52,
+   "end": 514.6
+  },
+  {
+   "n": 104,
+   "speaker": "Vendeur",
+   "en": "Merci. Vous voulez l'échanger contre une autre taille, ou contre autre chose ?",
+   "ar": "شكراً. أتريدين استبداله بمقاس آخر، أم بشيء آخر؟",
+   "start": 515.5,
+   "end": 521.18
+  },
+  {
+   "n": 105,
+   "speaker": "Sara",
+   "en": "Contre une taille plus grande, s'il en reste.",
+   "ar": "بمقاس أكبر، إن بقي منه.",
+   "start": 522.08,
+   "end": 524.84
+  },
+  {
+   "n": 106,
+   "speaker": "Vendeur",
+   "en": "Il reste des tailles plus grandes, mais seulement en bleu.",
+   "ar": "بقيت مقاسات أكبر، لكن بالأزرق فقط.",
+   "start": 525.74,
+   "end": 529.82
+  },
+  {
+   "n": 107,
+   "speaker": "Sara",
+   "en": "Le bleu me va bien. Vous en avez combien ?",
+   "ar": "الأزرق يناسبني. كم لديكم منه؟",
+   "start": 530.72,
+   "end": 534.36
+  },
+  {
+   "n": 108,
+   "speaker": "Vendeur",
+   "en": "Nous en avons trois : du moyen, du grand et du très grand.",
+   "ar": "لدينا ثلاثة: وسط، وكبير، وكبير جداً.",
+   "start": 535.26,
+   "end": 540.94
+  },
+  {
+   "n": 109,
+   "speaker": "Sara",
+   "en": "Le grand, c'est le plus proche de ma taille. Je peux l'essayer ?",
+   "ar": "المقاس الكبير هو الأقرب إلى مقاسي. هل يمكنني تجربته؟",
+   "start": 541.84,
+   "end": 545.8
+  },
+  {
+   "n": 110,
+   "speaker": "Vendeur",
+   "en": "Bien sûr. La cabine est au fond, à droite.",
+   "ar": "بالتأكيد. غرفة القياس في الخلف، على اليمين.",
+   "start": 546.7,
+   "end": 550.1
+  },
+  {
+   "n": 111,
+   "speaker": "Sara",
+   "en": "Celui-là est encore un peu juste. Vous en avez un plus grand ?",
+   "ar": "هذا ما زال ضيّقاً قليلاً. هل لديكم أكبر منه؟",
+   "start": 551.0,
+   "end": 555.32
+  },
+  {
+   "n": 112,
+   "speaker": "Vendeur",
+   "en": "Oui, le très grand. Je vous le donne, et vous essayez.",
+   "ar": "نعم، الكبير جداً. سأعطيك إياه، وتجرّبينه.",
+   "start": 556.22,
+   "end": 560.98
+  },
+  {
+   "n": 113,
+   "speaker": "Sara",
+   "en": "Celui-ci est bien. Il est assez large, et pas trop long.",
+   "ar": "هذا جيد. إنه واسع بما يكفي، وليس طويلاً جداً.",
+   "start": 561.88,
+   "end": 566.04
+  },
+  {
+   "n": 114,
+   "speaker": "Sara",
+   "en": "Oui, je le prends. Et j'en veux un deuxième, en blanc, si possible.",
+   "ar": "نعم، سآخذه. وأريد ثانياً، أبيض، إن أمكن.",
+   "start": 566.94,
+   "end": 572.46
+  },
+  {
+   "n": 115,
+   "speaker": "Vendeur",
+   "en": "En blanc, nous n'en avons plus. Seulement en bleu et en noir.",
+   "ar": "بالأبيض لم يبقَ لدينا شيء. فقط بالأزرق والأسود.",
+   "start": 573.36,
+   "end": 579.16
+  },
+  {
+   "n": 116,
+   "speaker": "Sara",
+   "en": "Alors j'en prends un bleu, et le noir aussi. Trois chemisiers en tout.",
+   "ar": "إذن آخذ أزرق، والأسود أيضاً. ثلاثة قمصان في المجموع.",
+   "start": 580.06,
+   "end": 585.9
+  },
+  {
+   "n": 117,
+   "speaker": "Sara",
+   "en": "Oui. Un pour moi, et deux pour mes sœurs. Elles aiment ce modèle.",
+   "ar": "نعم. واحد لي، واثنان لأختيّ. هما تحبّان هذا الموديل.",
+   "start": 586.8,
+   "end": 591.92
+  },
+  {
+   "n": 118,
+   "speaker": "Vendeur",
+   "en": "Alors je vous fais un prix. Trois chemisiers, c'est moins cher à l'unité.",
+   "ar": "إذن أعطيك سعراً. ثلاثة قمصان أرخص للقطعة.",
+   "start": 592.82,
+   "end": 597.86
+  },
+  {
+   "n": 119,
+   "speaker": "Vendeur",
+   "en": "Dix pour cent, et vous payez deux cent dix livres au lieu de deux cent trente.",
+   "ar": "عشرة بالمئة، فتدفعين مئتين وعشرة جنيهات بدل مئتين وثلاثين.",
+   "start": 598.76,
+   "end": 603.92
+  },
+  {
+   "n": 120,
+   "speaker": "Sara",
+   "en": "C'est correct. Je paie par carte, s'il vous plaît.",
+   "ar": "هذا مقبول. سأدفع بالبطاقة، من فضلك.",
+   "start": 604.82,
+   "end": 607.78
+  },
+  {
+   "n": 121,
+   "speaker": "Vendeur",
+   "en": "Voilà. Et gardez le ticket, si vous voulez échanger encore.",
+   "ar": "تفضّلي. واحتفظي بالفاتورة، إن أردت الاستبدال مرة أخرى.",
+   "start": 608.68,
+   "end": 612.92
+  },
+  {
+   "n": 122,
+   "speaker": "Sara",
+   "en": "Et si je veux échanger encore, j'ai combien de temps ?",
+   "ar": "وإذا أردت الاستبدال مرة أخرى، كم لديّ من الوقت؟",
+   "start": 613.82,
+   "end": 617.74
+  },
+  {
+   "n": 123,
+   "speaker": "Vendeur",
+   "en": "Quinze jours, avec le ticket. C'est écrit derrière.",
+   "ar": "خمسة عشر يوماً، مع الفاتورة. مكتوب ذلك في الخلف.",
+   "start": 618.64,
+   "end": 622.44
+  },
+  {
+   "n": 124,
+   "speaker": "Sara",
+   "en": "Quinze jours, c'est assez. Merci beaucoup.",
+   "ar": "خمسة عشر يوماً كافية. شكراً جزيلاً.",
+   "start": 623.34,
+   "end": 626.58
+  },
+  {
+   "n": 125,
+   "speaker": "Sara",
+   "en": "Le soir, Nadia m'a téléphoné, et elle a commencé par mes cheveux.",
+   "ar": "في المساء، هاتفتني ندى، وبدأت بشعري.",
+   "start": 627.48,
+   "end": 632.88
+  },
+  {
+   "n": 126,
+   "speaker": "Nadia",
+   "en": "Alors, cette coupe ? Tu es sortie du salon il y a six heures.",
+   "ar": "إذن، هذه القصّة؟ لقد خرجت من الصالون منذ ست ساعات.",
+   "start": 633.78,
+   "end": 637.66
+  },
+  {
+   "n": 127,
+   "speaker": "Sara",
+   "en": "Je suis contente. C'est plus court, et j'ai fait un balayage clair.",
+   "ar": "أنا راضية. إنها أقصر، وقد عملت خصلاً فاتحة.",
+   "start": 638.56,
+   "end": 643.68
+  },
+  {
+   "n": 128,
+   "speaker": "Nadia",
+   "en": "Un balayage ? Tu ne m'avais rien dit !",
+   "ar": "خصلات؟ لم تخبريني بشيء!",
+   "start": 644.58,
+   "end": 647.94
+  },
+  {
+   "n": 129,
+   "speaker": "Sara",
+   "en": "Je ne savais pas encore. Je l'ai décidé ce matin, chez le coiffeur.",
+   "ar": "لم أكن أعرف بعد. قرّرت ذلك هذا الصباح، عند المصفّفة.",
+   "start": 648.84,
+   "end": 654.12
+  },
+  {
+   "n": 130,
+   "speaker": "Nadia",
+   "en": "Et le prix ? Ça t'a coûté combien ?",
+   "ar": "والسعر؟ كم كلّفك؟",
+   "start": 655.02,
+   "end": 657.54
+  },
+  {
+   "n": 131,
+   "speaker": "Sara",
+   "en": "Deux cent cinquante livres, avec la coupe et le balayage.",
+   "ar": "مئتان وخمسون جنيهاً، مع القصّة والخصل.",
+   "start": 658.44,
+   "end": 662.48
+  },
+  {
+   "n": 132,
+   "speaker": "Nadia",
+   "en": "Deux cent cinquante, ce n'est pas cher. Chez moi, c'est quatre cents.",
+   "ar": "مئتان وخمسون ليس غالياً. عندي، أربعمئة.",
+   "start": 663.38,
+   "end": 668.18
+  },
+  {
+   "n": 133,
+   "speaker": "Sara",
+   "en": "Quatre cents ? Pourquoi tu paies autant ?",
+   "ar": "أربعمئة؟ لماذا تدفعين كل ذلك؟",
+   "start": 669.08,
+   "end": 672.2
+  },
+  {
+   "n": 134,
+   "speaker": "Nadia",
+   "en": "Parce que mon coiffeur est le meilleur du quartier, et il le sait.",
+   "ar": "لأن مصفّفتي هي الأفضل في الحي، وهي تعرف ذلك.",
+   "start": 673.1,
+   "end": 677.46
+  },
+  {
+   "n": 135,
+   "speaker": "Sara",
+   "en": "Le meilleur, ou le plus cher ?",
+   "ar": "الأفضل، أم الأغلى؟",
+   "start": 678.36,
+   "end": 680.84
+  },
+  {
+   "n": 136,
+   "speaker": "Nadia",
+   "en": "Les deux, malheureusement.",
+   "ar": "الاثنان، للأسف.",
+   "start": 681.74,
+   "end": 683.94
+  },
+  {
+   "n": 137,
+   "speaker": "Nadia",
+   "en": "Tu as coupé tes cheveux ! C'est beaucoup plus court qu'avant.",
+   "ar": "لقد قصصت شعرك! إنه أقصر بكثير من قبل.",
+   "start": 684.84,
+   "end": 688.8
+  },
+  {
+   "n": 138,
+   "speaker": "Sara",
+   "en": "Trois centimètres. Et j'ai fait un balayage clair. Tu aimes ?",
+   "ar": "ثلاثة سنتيمترات. وعملت خصلاً فاتحة. هل أعجبك؟",
+   "start": 689.7,
+   "end": 694.46
+  },
+  {
+   "n": 139,
+   "speaker": "Nadia",
+   "en": "J'aime beaucoup. C'est la coupe la plus réussie que tu as eue.",
+   "ar": "يعجبني كثيراً. إنها أنجح قصّة حصلت عليها.",
+   "start": 695.36,
+   "end": 699.48
+  },
+  {
+   "n": 140,
+   "speaker": "Sara",
+   "en": "Vraiment ? Tu n'es pas polie, là ?",
+   "ar": "حقاً؟ ألست مجاملة الآن؟",
+   "start": 700.38,
+   "end": 702.98
+  },
+  {
+   "n": 141,
+   "speaker": "Nadia",
+   "en": "Non, je te le dis franchement. C'est mieux que l'année dernière.",
+   "ar": "لا، أقولها لك بصراحة. إنها أفضل من العام الماضي.",
+   "start": 703.88,
+   "end": 708.04
+  },
+  {
+   "n": 142,
+   "speaker": "Sara",
+   "en": "L'année dernière, c'était trop long, et je ne pouvais rien faire avec.",
+   "ar": "العام الماضي كان طويلاً جداً، ولم أستطع فعل شيء به.",
+   "start": 708.94,
+   "end": 713.58
+  },
+  {
+   "n": 143,
+   "speaker": "Nadia",
+   "en": "C'est vrai. Cette fois, c'est assez court pour être pratique.",
+   "ar": "صحيح. هذه المرة قصيرة بما يكفي لتكون عملية.",
+   "start": 714.48,
+   "end": 718.92
+  },
+  {
+   "n": 144,
+   "speaker": "Sara",
+   "en": "Et toi, tu vas chez le coiffeur quand ?",
+   "ar": "وأنت، متى تذهبين إلى المصفّفة؟",
+   "start": 719.82,
+   "end": 722.3
+  },
+  {
+   "n": 145,
+   "speaker": "Nadia",
+   "en": "Le mois prochain. J'ai besoin d'une coupe, mais je n'ai pas le temps.",
+   "ar": "الشهر القادم. أحتاج قصّة، لكن ليس لديّ وقت.",
+   "start": 723.2,
+   "end": 728.76
+  },
+  {
+   "n": 146,
+   "speaker": "Sara",
+   "en": "Je te donne le numéro de la mienne. Elle est très bien, et pas trop chère.",
+   "ar": "سأعطيك رقم مصفّفتي. إنها جيدة جداً، وليست غالية كثيراً.",
+   "start": 729.66,
+   "end": 734.5
+  },
+  {
+   "n": 147,
+   "speaker": "Nadia",
+   "en": "Moins chère que la mienne ?",
+   "ar": "أرخص من مصفّفتي؟",
+   "start": 735.4,
+   "end": 737.56
+  },
+  {
+   "n": 148,
+   "speaker": "Sara",
+   "en": "Beaucoup moins chère. La coupe est à cent cinquante livres.",
+   "ar": "أرخص بكثير. القصّة بمئة وخمسين جنيهاً.",
+   "start": 738.46,
+   "end": 742.62
+  },
+  {
+   "n": 149,
+   "speaker": "Nadia",
+   "en": "C'est la moitié du prix que je paie. Je vais essayer.",
+   "ar": "هذا نصف ما أدفعه. سأجرّب.",
+   "start": 743.52,
+   "end": 747.28
+  },
+  {
+   "n": 150,
+   "speaker": "Sara",
+   "en": "Et le magasin où j'ai échangé le chemisier est juste à côté.",
+   "ar": "والمتجر الذي استبدلت فيه القميص قريب جداً.",
+   "start": 748.18,
+   "end": 752.34
+  },
+  {
+   "n": 151,
+   "speaker": "Nadia",
+   "en": "Tu as échangé le chemisier ? Il ne te plaisait pas ?",
+   "ar": "استبدلت القميص؟ ألم يعجبك؟",
+   "start": 753.24,
+   "end": 757.12
+  },
+  {
+   "n": 152,
+   "speaker": "Sara",
+   "en": "Il était trop petit, et je l'ai échangé contre trois autres.",
+   "ar": "كان صغيراً جداً، واستبدلته بثلاثة غيره.",
+   "start": 758.02,
+   "end": 762.86
+  },
+  {
+   "n": 153,
+   "speaker": "Nadia",
+   "en": "Trois ? Tu en as acheté trois ?",
+   "ar": "ثلاثة؟ اشتريت ثلاثة؟",
+   "start": 763.76,
+   "end": 766.8
+  },
+  {
+   "n": 154,
+   "speaker": "Sara",
+   "en": "Un pour moi, et deux pour mes sœurs. Elles me l'ont demandé.",
+   "ar": "واحد لي، واثنان لأختيّ. هما طلبتا ذلك.",
+   "start": 767.7,
+   "end": 772.3
+  },
+  {
+   "n": 155,
+   "speaker": "Nadia",
+   "en": "Tu es la plus généreuse de la famille, je crois.",
+   "ar": "أنتِ أكرم فرد في العائلة، كما أظنّ.",
+   "start": 773.2,
+   "end": 776.44
+  },
+  {
+   "n": 156,
+   "speaker": "Sara",
+   "en": "Pas la plus généreuse. Celle qui a le plus de temps, c'est tout.",
+   "ar": "لست الأكرم. أنا التي لديها وقت أكثر، هذا كل شيء.",
+   "start": 777.34,
+   "end": 781.98
+  },
+  {
+   "n": 157,
+   "speaker": "Nadia",
+   "en": "Tu me donnes le numéro maintenant ?",
+   "ar": "هل تعطيني الرقم الآن؟",
+   "start": 782.88,
+   "end": 785.12
+  },
+  {
+   "n": 158,
+   "speaker": "Sara",
+   "en": "Je te l'envoie par message ce soir, avec l'adresse du magasin.",
+   "ar": "سأرسله لك برسالة هذه الليلة، مع عنوان المتجر.",
+   "start": 786.02,
+   "end": 790.5
+  },
+  {
+   "n": 159,
+   "speaker": "Nadia",
+   "en": "Merci. Et si la coupe me plaît, je te le dirai tout de suite.",
+   "ar": "شكراً. وإذا أعجبتني القصّة، سأخبرك فوراً.",
+   "start": 791.4,
+   "end": 795.76
+  },
+  {
+   "n": 160,
+   "speaker": "Sara",
+   "en": "J'espère. Et si elle ne te plaît pas, dis-le aussi.",
+   "ar": "أتمنى ذلك. وإذا لم تعجبك، قوليها أيضاً.",
+   "start": 796.66,
+   "end": 800.46
+  },
+  {
+   "n": 161,
+   "speaker": "Nadia",
+   "en": "Tu sais que j'ai horreur de changer de coiffeur ?",
+   "ar": "تعرفين أنني أكره تغيير المصفّفة؟",
+   "start": 801.36,
+   "end": 804.28
+  },
+  {
+   "n": 162,
+   "speaker": "Sara",
+   "en": "Pourquoi ? Tu as peur du résultat ?",
+   "ar": "لماذا؟ أتخافين من النتيجة؟",
+   "start": 805.18,
+   "end": 808.18
+  },
+  {
+   "n": 163,
+   "speaker": "Nadia",
+   "en": "Oui. La dernière fois, la coupe était trop courte, et j'ai pleuré.",
+   "ar": "نعم. في المرة الماضية كانت القصّة قصيرة جداً، وبكيت.",
+   "start": 809.08,
+   "end": 813.72
+  },
+  {
+   "n": 164,
+   "speaker": "Sara",
+   "en": "Vraiment ? Et tu as dit quelque chose ?",
+   "ar": "حقاً؟ وهل قلت شيئاً؟",
+   "start": 814.62,
+   "end": 817.58
+  },
+  {
+   "n": 165,
+   "speaker": "Nadia",
+   "en": "Non. Je n'ai rien dit, et j'ai payé, et je suis partie.",
+   "ar": "لا. لم أقل شيئاً، ودفعت، ومشيت.",
+   "start": 818.48,
+   "end": 823.44
+  },
+  {
+   "n": 166,
+   "speaker": "Sara",
+   "en": "La prochaine fois, dis-le. Si c'est trop court, il faut le dire avant.",
+   "ar": "في المرة القادمة، قوليها. إذا كانت قصيرة جداً، يجب أن تقوليها قبل.",
+   "start": 824.34,
+   "end": 829.74
+  },
+  {
+   "n": 167,
+   "speaker": "Nadia",
+   "en": "Tu as raison. Cette fois, je vais le dire tout de suite.",
+   "ar": "أنت محقّة. هذه المرة سأقولها فوراً.",
+   "start": 830.64,
+   "end": 834.28
+  },
+  {
+   "n": 168,
+   "speaker": "Sara",
+   "en": "Et si tu n'aimes pas, ne paie pas la totalité. C'est ton droit.",
+   "ar": "وإذا لم يعجبك، لا تدفعي المبلغ كله. هذا حقّك.",
+   "start": 835.18,
+   "end": 840.22
+  },
+  {
+   "n": 169,
+   "speaker": "Nadia",
+   "en": "C'est vrai ? On peut faire ça ?",
+   "ar": "حقاً؟ يمكن أن نفعل ذلك؟",
+   "start": 841.12,
+   "end": 843.24
+  },
+  {
+   "n": 170,
+   "speaker": "Sara",
+   "en": "On peut demander à parler au responsable. La plus part des salons acceptent.",
+   "ar": "يمكن أن نطلب التحدّث إلى المسؤول. معظم الصالونات تقبل.",
+   "start": 844.14,
+   "end": 848.82
+  },
+  {
+   "n": 171,
+   "speaker": "Nadia",
+   "en": "Je ne savais pas. Je vais essayer, la prochaine fois.",
+   "ar": "لم أكن أعرف. سأجرّب في المرة القادمة.",
+   "start": 849.72,
+   "end": 853.0
+  },
+  {
+   "n": 172,
+   "speaker": "Nadia",
+   "en": "Tu as mis combien de temps au magasin ?",
+   "ar": "كم أخذتِ من الوقت في المتجر؟",
+   "start": 853.9,
+   "end": 856.74
+  },
+  {
+   "n": 173,
+   "speaker": "Sara",
+   "en": "Quarante minutes, avec la queue et l'essayage.",
+   "ar": "أربعين دقيقة، مع الصفّ والقياس.",
+   "start": 857.64,
+   "end": 861.36
+  },
+  {
+   "n": 174,
+   "speaker": "Nadia",
+   "en": "Quarante minutes, c'est moins que moi. Je mets toujours une heure.",
+   "ar": "أربعون دقيقة أقلّ مني. أنا آخذ ساعة دائماً.",
+   "start": 862.26,
+   "end": 866.66
+  },
+  {
+   "n": 175,
+   "speaker": "Sara",
+   "en": "Parce que tu essaies tout, trois fois.",
+   "ar": "لأنك تجرّبين كل شيء، ثلاث مرات.",
+   "start": 867.56,
+   "end": 870.6
+  },
+  {
+   "n": 176,
+   "speaker": "Nadia",
+   "en": "C'est vrai. Mais je ne me trompe jamais de taille.",
+   "ar": "صحيح. لكنني لا أخطئ في المقاس أبداً.",
+   "start": 871.5,
+   "end": 874.54
+  },
+  {
+   "n": 177,
+   "speaker": "Sara",
+   "en": "Moi non plus, depuis que je regarde l'étiquette avant d'entrer.",
+   "ar": "وأنا أيضاً، منذ أن صرت أنظر إلى البطاقة قبل الدخول.",
+   "start": 875.44,
+   "end": 879.72
+  },
+  {
+   "n": 178,
+   "speaker": "Nadia",
+   "en": "Bonne idée. Je vais faire ça la prochaine fois.",
+   "ar": "فكرة جيدة. سأفعل ذلك في المرة القادمة.",
+   "start": 880.62,
+   "end": 883.46
+  },
+  {
+   "n": 179,
+   "speaker": "Sara",
+   "en": "Et le coiffeur, tu prends le rendez-vous pour quand ?",
+   "ar": "والمصفّفة، متى تأخذين موعداً؟",
+   "start": 884.36,
+   "end": 887.68
+  },
+  {
+   "n": 180,
+   "speaker": "Nadia",
+   "en": "La semaine prochaine, si elle a de la place le jeudi.",
+   "ar": "الأسبوع القادم، إذا كان عندها مكان يوم الخميس.",
+   "start": 888.58,
+   "end": 892.46
+  },
+  {
+   "n": 181,
+   "speaker": "Sara",
+   "en": "Le jeudi, c'est le jour le plus calme chez elle.",
+   "ar": "الخميس هو أهدأ يوم عندها.",
+   "start": 893.36,
+   "end": 897.84
+  },
+  {
+   "n": 182,
+   "speaker": "Nadia",
+   "en": "Alors jeudi. Et je te dirai ce qu'elle a fait.",
+   "ar": "إذن الخميس. وسأخبرك بما فعلت.",
+   "start": 898.74,
+   "end": 902.66
+  },
+  {
+   "n": 183,
+   "speaker": "Sara",
+   "en": "Et si tu n'aimes pas, tu me le dis, et on y retourne ensemble.",
+   "ar": "وإذا لم يعجبك، أخبريني، ونعود معاً.",
+   "start": 903.56,
+   "end": 907.76
+  },
+  {
+   "n": 184,
+   "speaker": "Nadia",
+   "en": "Promis. Merci Sara, vraiment.",
+   "ar": "وعد. شكراً يا سارة، حقاً.",
+   "start": 908.66,
+   "end": 911.94
+  },
+  {
+   "n": 185,
+   "speaker": "Sara",
+   "en": "Je voudrais une coupe plus courte que la dernière fois.",
+   "ar": "أريد قصّة أقصر من المرة الماضية.",
+   "start": 912.84,
+   "end": 916.16
+  },
+  {
+   "n": 186,
+   "speaker": "Sara",
+   "en": "La coupe la plus courte, ce n'est pas pour moi.",
+   "ar": "القصّة الأقصر ليست لي.",
+   "start": 917.06,
+   "end": 920.38
+  },
+  {
+   "n": 187,
+   "speaker": "Sara",
+   "en": "La couleur coûte plus cher que la coupe.",
+   "ar": "الصباغة أغلى من القصّة.",
+   "start": 921.28,
+   "end": 924.36
+  },
+  {
+   "n": 188,
+   "speaker": "Sara",
+   "en": "C'est la longueur la plus pratique pour l'été.",
+   "ar": "هذا هو الطول الأكثر عملية للصيف.",
+   "start": 925.26,
+   "end": 928.18
+  },
+  {
+   "n": 189,
+   "speaker": "Sara",
+   "en": "Il est trop petit, et pas assez large.",
+   "ar": "إنه صغير جداً، وغير واسع بما يكفي.",
+   "start": 929.08,
+   "end": 932.4
+  },
+  {
+   "n": 190,
+   "speaker": "Sara",
+   "en": "J'en veux deux, s'il en reste.",
+   "ar": "أريد اثنين منها، إن بقي منها.",
+   "start": 933.3,
+   "end": 935.94
+  },
+  {
+   "n": 191,
+   "speaker": "Sara",
+   "en": "Nous n'en avons plus en blanc.",
+   "ar": "لم يبقَ لدينا بالأبيض.",
+   "start": 936.84,
+   "end": 938.96
+  },
+  {
+   "n": 192,
+   "speaker": "Sara",
+   "en": "Je vous le montre maintenant.",
+   "ar": "سأريك إياه الآن.",
+   "start": 939.86,
+   "end": 942.1
+  },
+  {
+   "n": 193,
+   "speaker": "Sara",
+   "en": "Elle me l'a expliqué clairement.",
+   "ar": "شرحت لي ذلك بوضوح.",
+   "start": 943.0,
+   "end": 945.4
+  },
+  {
+   "n": 194,
+   "speaker": "Sara",
+   "en": "C'est la coupe la plus réussie que tu as eue.",
+   "ar": "إنها أنجح قصّة حصلت عليها.",
+   "start": 946.3,
+   "end": 949.22
+  },
+  {
+   "n": 195,
+   "speaker": "Sara",
+   "en": "Aujourd'hui, vous avez comparé avec plus, moins et le plus, et vous avez utilisé en.",
+   "ar": "اليوم قارنتم بـ«plus» و«moins» و«le plus»، واستخدمتم «en».",
+   "start": 950.12,
+   "end": 958.68
+  },
+  {
+   "n": 196,
+   "speaker": "Sara",
+   "en": "Dans le prochain épisode, quatre amis organisent une soirée, et ils partagent le travail.",
+   "ar": "في الحلقة القادمة، ينظّم أربعة أصدقاء حفلة، ويتقاسمون العمل.",
+   "start": 959.58,
+   "end": 966.02
+  },
+  {
+   "n": 197,
+   "speaker": "Sara",
+   "en": "Ce podcast fait partie de votre voyage en français avec vos vidéos quotidiennes.",
+   "ar": "هذا البودكاست جزء من رحلتكم في تعلّم الفرنسية مع فيديوهاتكم اليومية.",
+   "start": 966.92,
+   "end": 972.96
+  },
+  {
+   "n": 198,
+   "speaker": "Sara",
+   "en": "Regardez votre vidéo chaque jour, enregistrez vos phrases et écoutez le podcast.",
+   "ar": "شاهدوا فيديوكم كل يوم، واحفظوا جملكم، واستمعوا إلى البودكاست.",
+   "start": 973.86,
+   "end": 980.66
+  },
+  {
+   "n": 199,
+   "speaker": "Sara",
+   "en": "Petit à petit, jour après jour, vous allez parler français.",
+   "ar": "شيئاً فشيئاً، ويوماً بعد يوم، ستتحدثون الفرنسية.",
+   "start": 981.56,
+   "end": 987.28
+  },
+  {
+   "n": 200,
+   "speaker": "Sara",
+   "en": "Merci d'avoir écouté Français Facile, niveau A2.",
+   "ar": "شكراً لاستماعكم إلى «فرنسي فاسيل»، المستوى المبتدئ الثاني.",
+   "start": 988.18,
+   "end": 992.3
+  },
+  {
+   "n": 201,
+   "speaker": "Sara",
+   "en": "Continuez à pratiquer, continuez à sourire, et à très bientôt.",
+   "ar": "واصلوا التدريب، وواصلوا الابتسام، وإلى لقاء قريب.",
+   "start": 993.2,
+   "end": 998.36
+  },
+  {
+   "n": 202,
+   "speaker": "Sara",
+   "en": "Une dernière fois, notre devise : écouter, répéter, mémoriser.",
+   "ar": "مرة أخيرة، شعارنا: استمعوا، كرّروا، احفظوا.",
+   "start": 999.26,
+   "end": 1005.3
+  },
+  {
+   "n": 203,
+   "speaker": "Sara",
+   "en": "Écouter. Répéter. Mémoriser.",
+   "ar": "استمعوا. كرّروا. احفظوا.",
+   "start": 1006.2,
+   "end": 1010.6
+  },
+  {
+   "n": 204,
+   "speaker": "Sara",
+   "en": "À la prochaine sur Français Facile.",
+   "ar": "إلى الحلقة القادمة على «فرنسي فاسيل».",
+   "start": 1011.5,
+   "end": 1014.26
+  }
+ ],
+ "lineAudio": {
+  "base": "https://raw.githubusercontent.com/ahmedelzeaky85/french-podcasts-a2/main/ep09/lines/",
+  "ext": "mp3",
+  "count": 204,
+  "ver": "5fd453a1",
+  "prefix": "fr-a2-ep09",
+  "bytes": 6792540
+ }
+}

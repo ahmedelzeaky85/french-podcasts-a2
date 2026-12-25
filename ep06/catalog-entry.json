@@ -1,0 +1,1641 @@
+{
+ "id": "fr-a2-ep06",
+ "kind": "podcast",
+ "level": "A2",
+ "order": 6,
+ "titleEn": "Un mariage à la campagne",
+ "titleAr": "فرح في الريف",
+ "productionStatus": "ready",
+ "voiceRevision": "fr-aoede-charon-1",
+ "producerReleaseHold": false,
+ "releaseStatus": "preview_ready",
+ "holdReasons": [],
+ "durationSeconds": 1036.78,
+ "renditions": [
+  {
+   "quality": "720p",
+   "url": "https://raw.githubusercontent.com/ahmedelzeaky85/french-podcasts-a2/main/ep06/720.mp4",
+   "bytes": 22941058,
+   "producerVerified": false,
+   "sha256": "fdc99adf0cd9fc0733f42b840a710cd4e976fb1dd737be4b070435a26374e554"
+  },
+  {
+   "quality": "480p",
+   "url": "https://raw.githubusercontent.com/ahmedelzeaky85/french-podcasts-a2/main/ep06/480.mp4",
+   "bytes": 18342964,
+   "producerVerified": false,
+   "sha256": "33a40ef1284bd648b255484ea171bd7bd7960fc20aed72f327b9aae791f5b3f6"
+  },
+  {
+   "quality": "240p",
+   "url": "https://raw.githubusercontent.com/ahmedelzeaky85/french-podcasts-a2/main/ep06/240.mp4",
+   "bytes": 14723404,
+   "producerVerified": false,
+   "sha256": "26436006458f00cfb80b4de314001d5ba0c75492124fcd5297a8e2d05b28179d"
+  }
+ ],
+ "missing": [
+  "quizzes"
+ ],
+ "sentences": [],
+ "quiz": [],
+ "quizAvailable": false,
+ "arVtt": "ep06.ar.vtt",
+ "mediaNeedsReverify": false,
+ "contentMissing": false,
+ "format": "dialogue",
+ "transcript": [
+  {
+   "n": 1,
+   "speaker": "Sara",
+   "en": "Bonjour et bienvenue dans Français Facile, le podcast pour apprendre le français pas à pas.",
+   "ar": "أهلاً بكم في «فرنسي فاسيل»، البودكاست لتعلّم الفرنسية خطوة بخطوة.",
+   "start": 0.0,
+   "end": 6.718
+  },
+  {
+   "n": 2,
+   "speaker": "Sara",
+   "en": "C'est le niveau A2, épisode six.",
+   "ar": "هذا المستوى المبتدئ الثاني، الحلقة السادسة.",
+   "start": 7.63,
+   "end": 11.495
+  },
+  {
+   "n": 3,
+   "speaker": "Sara",
+   "en": "Aujourd'hui, nous allons à un mariage dans un village, à une heure du Caire.",
+   "ar": "اليوم نذهب إلى حفل زفاف في قرية، على بُعد ساعة من القاهرة.",
+   "start": 12.405,
+   "end": 18.56
+  },
+  {
+   "n": 4,
+   "speaker": "Sara",
+   "en": "Amina, la cousine de Sara, se marie, et toute la famille est invitée.",
+   "ar": "أمينة، بنت عمّة سارة، تتزوّج، والعائلة كلها مدعوّة.",
+   "start": 19.462,
+   "end": 25.58
+  },
+  {
+   "n": 5,
+   "speaker": "Sara",
+   "en": "Nous allons entendre qui, que et où pour relier les phrases.",
+   "ar": "سنستمع إلى «qui» و«que» و«où» لربط الجمل.",
+   "start": 26.487,
+   "end": 32.515
+  },
+  {
+   "n": 6,
+   "speaker": "Sara",
+   "en": "Et nous allons raconter au passé, avec le passé composé et l'imparfait ensemble.",
+   "ar": "وسنحكي في الماضي، بالماضي المركّب والماضي الناقص معاً.",
+   "start": 33.423,
+   "end": 40.893
+  },
+  {
+   "n": 7,
+   "speaker": "Sara",
+   "en": "Nous allons aussi réviser les possessifs : mon, ton, son, notre, votre, leur.",
+   "ar": "وسنراجع أيضاً ضمائر الملكية: «mon» و«ton» و«son» و«notre» و«votre» و«leur».",
+   "start": 41.805,
+   "end": 52.08
+  },
+  {
+   "n": 8,
+   "speaker": "Sara",
+   "en": "Écoutez la conversation, puis écoutez encore et répétez à voix haute.",
+   "ar": "استمعوا إلى المحادثة، ثم استمعوا مرة أخرى وكرّروا بصوت عالٍ.",
+   "start": 52.982,
+   "end": 58.855
+  },
+  {
+   "n": 9,
+   "speaker": "Sara",
+   "en": "L'histoire a quatre parties, et après chaque partie je répète les phrases importantes, puis à la fin nous révisons dix phrases clés.",
+   "ar": "تتكوّن القصة من أربعة أجزاء، وبعد كل جزء أكرّر الجمل المهمة، وفي النهاية نراجع عشر جمل أساسية.",
+   "start": 59.762,
+   "end": 69.32
+  },
+  {
+   "n": 10,
+   "speaker": "Sara",
+   "en": "Vous êtes prêts ? Commençons.",
+   "ar": "هل أنتم مستعدون؟ لنبدأ.",
+   "start": 70.223,
+   "end": 72.5
+  },
+  {
+   "n": 11,
+   "speaker": "Sara",
+   "en": "Je vous fais écouter la journée, exactement comme elle s'est passée.",
+   "ar": "سأجعلكم تستمعون إلى اليوم، كما حدث تماماً.",
+   "start": 73.41,
+   "end": 78.32
+  },
+  {
+   "n": 12,
+   "speaker": "Sara",
+   "en": "Il était huit heures du matin, et nous étions tous les quatre devant chez moi.",
+   "ar": "كانت الساعة الثامنة صباحاً، وكنّا نحن الأربعة أمام بيتي.",
+   "start": 79.231,
+   "end": 84.46
+  },
+  {
+   "n": 13,
+   "speaker": "Sara",
+   "en": "Omar conduisait la voiture de son frère, et Amina était déjà très nerveuse.",
+   "ar": "كان عمر يقود سيارة أخيه، وكانت أمينة متوترة جداً بالفعل.",
+   "start": 85.362,
+   "end": 90.76
+  },
+  {
+   "n": 14,
+   "speaker": "Amina",
+   "en": "On est en retard ? Le mariage commence à onze heures, et la route est longue.",
+   "ar": "هل نحن متأخّرون؟ الزفاف يبدأ في الحادية عشرة، والطريق طويل.",
+   "start": 91.664,
+   "end": 96.06
+  },
+  {
+   "n": 15,
+   "speaker": "Omar",
+   "en": "On va arriver à dix heures et demie. Il n'y a pas de problème.",
+   "ar": "سنصل في العاشرة والنصف. لا مشكلة.",
+   "start": 96.962,
+   "end": 100.92
+  },
+  {
+   "n": 16,
+   "speaker": "Karim",
+   "en": "Le village où habite la famille d'Amina est après le canal, non ?",
+   "ar": "القرية التي تسكن فيها عائلة أمينة بعد القناة، أليس كذلك؟",
+   "start": 101.822,
+   "end": 107.4
+  },
+  {
+   "n": 17,
+   "speaker": "Amina",
+   "en": "Oui, c'est le village où j'ai grandi. Ma grand-mère y habite encore.",
+   "ar": "نعم، إنها القرية التي كبرت فيها. جدّتي ما زالت تسكن فيها.",
+   "start": 108.324,
+   "end": 113.28
+  },
+  {
+   "n": 18,
+   "speaker": "Sara",
+   "en": "C'est la maison que je préfère dans tout le village, avec son grand jardin.",
+   "ar": "إنه البيت الذي أفضّله في القرية كلها، بحديقته الكبيرة.",
+   "start": 114.183,
+   "end": 119.34
+  },
+  {
+   "n": 19,
+   "speaker": "Omar",
+   "en": "Le cadeau que nous avons acheté est dans le coffre, avec la carte.",
+   "ar": "الهدية التي اشتريناها في صندوق السيارة، مع البطاقة.",
+   "start": 120.242,
+   "end": 125.04
+  },
+  {
+   "n": 20,
+   "speaker": "Amina",
+   "en": "Vous avez pris quoi, finalement ? Je veux savoir avant d'arriver.",
+   "ar": "ماذا أخذتم في النهاية؟ أريد أن أعرف قبل الوصول.",
+   "start": 125.944,
+   "end": 130.46
+  },
+  {
+   "n": 21,
+   "speaker": "Sara",
+   "en": "Une grande plaque pour la cuisine, avec leur nom écrit dessus.",
+   "ar": "لوحة كبيرة للمطبخ، مكتوب عليها اسمهما.",
+   "start": 131.364,
+   "end": 136.36
+  },
+  {
+   "n": 22,
+   "speaker": "Amina",
+   "en": "C'est une bonne idée.",
+   "ar": "فكرة جيدة.",
+   "start": 137.263,
+   "end": 138.776
+  },
+  {
+   "n": 23,
+   "speaker": "Amina",
+   "en": "C'est quelque chose qui reste longtemps dans une maison.",
+   "ar": "إنه شيء يظلّ طويلاً في البيت.",
+   "start": 139.682,
+   "end": 142.955
+  },
+  {
+   "n": 24,
+   "speaker": "Karim",
+   "en": "Et la robe de la mariée ? Elle est de quelle couleur ?",
+   "ar": "وفستان العروس؟ ما لونه؟",
+   "start": 143.864,
+   "end": 147.3
+  },
+  {
+   "n": 25,
+   "speaker": "Amina",
+   "en": "Elle est blanche, comme toujours, mais sa mère a brodé les manches.",
+   "ar": "أبيض، كما دائماً، لكن أمها طرّزت الأكمام.",
+   "start": 148.201,
+   "end": 153.28
+  },
+  {
+   "n": 26,
+   "speaker": "Sara",
+   "en": "Sa mère est la femme qui coud si bien, celle qui a fait ma robe l'année dernière ?",
+   "ar": "أمها هي المرأة التي تخيط جيداً، التي خاطت فستاني العام الماضي؟",
+   "start": 154.184,
+   "end": 159.9
+  },
+  {
+   "n": 27,
+   "speaker": "Amina",
+   "en": "Exactement. C'est elle qui a tout préparé pendant trois semaines.",
+   "ar": "بالضبط. هي التي حضّرت كل شيء ثلاثة أسابيع.",
+   "start": 160.801,
+   "end": 166.16
+  },
+  {
+   "n": 28,
+   "speaker": "Omar",
+   "en": "Trois semaines ? Et le repas, qui s'en occupe ?",
+   "ar": "ثلاثة أسابيع؟ والطعام، من يتولّاه؟",
+   "start": 167.062,
+   "end": 170.696
+  },
+  {
+   "n": 29,
+   "speaker": "Amina",
+   "en": "Les voisines. Chacune apporte un plat, c'est la tradition ici.",
+   "ar": "الجارات. كل واحدة تحضر طبقاً، هذه العادة هنا.",
+   "start": 171.602,
+   "end": 176.76
+  },
+  {
+   "n": 30,
+   "speaker": "Sara",
+   "en": "J'aime beaucoup cette tradition.",
+   "ar": "أحبّ هذه العادة كثيراً.",
+   "start": 177.663,
+   "end": 179.975
+  },
+  {
+   "n": 31,
+   "speaker": "Sara",
+   "en": "Chez nous, on commande tout au restaurant.",
+   "ar": "عندنا نطلب كل شيء من المطعم.",
+   "start": 180.883,
+   "end": 185.0
+  },
+  {
+   "n": 32,
+   "speaker": "Amina",
+   "en": "Ici, c'est différent.",
+   "ar": "هنا الأمر مختلف.",
+   "start": 185.903,
+   "end": 187.98
+  },
+  {
+   "n": 33,
+   "speaker": "Amina",
+   "en": "Le repas que les voisines préparent est toujours meilleur.",
+   "ar": "الطعام الذي تُعدّه الجارات أفضل دائماً.",
+   "start": 188.882,
+   "end": 193.32
+  },
+  {
+   "n": 34,
+   "speaker": "Karim",
+   "en": "Et la musique ? Il y a un groupe, ou c'est un enregistrement ?",
+   "ar": "والموسيقى؟ هل هناك فرقة، أم تسجيل؟",
+   "start": 194.223,
+   "end": 198.62
+  },
+  {
+   "n": 35,
+   "speaker": "Amina",
+   "en": "Un groupe du village, avec deux chanteurs.",
+   "ar": "فرقة من القرية، مع مغنّيين.",
+   "start": 199.523,
+   "end": 203.06
+  },
+  {
+   "n": 36,
+   "speaker": "Amina",
+   "en": "Ils vont jouer jusqu'à minuit.",
+   "ar": "سيعزفون حتى منتصف الليل.",
+   "start": 203.985,
+   "end": 206.693
+  },
+  {
+   "n": 37,
+   "speaker": "Omar",
+   "en": "Jusqu'à minuit ? Et nous, on rentre au Caire après ?",
+   "ar": "حتى منتصف الليل؟ ونحن، هل نعود إلى القاهرة بعدها؟",
+   "start": 207.607,
+   "end": 211.88
+  },
+  {
+   "n": 38,
+   "speaker": "Sara",
+   "en": "On va dormir chez ma tante, dans la chambre qui donne sur le jardin.",
+   "ar": "سننام عند خالتي، في الغرفة التي تطلّ على الحديقة.",
+   "start": 212.785,
+   "end": 217.455
+  },
+  {
+   "n": 39,
+   "speaker": "Amina",
+   "en": "Ma mère a préparé trois chambres pour la famille du Caire.",
+   "ar": "أمي أعدّت ثلاث غرف لعائلة القاهرة.",
+   "start": 218.363,
+   "end": 222.952
+  },
+  {
+   "n": 40,
+   "speaker": "Karim",
+   "en": "C'est gentil. Et ton père, il sera là ?",
+   "ar": "هذا لطف. ووالدك، هل سيكون هناك؟",
+   "start": 223.863,
+   "end": 227.34
+  },
+  {
+   "n": 41,
+   "speaker": "Amina",
+   "en": "Bien sûr. C'est lui qui donne la main à la mariée à l'entrée.",
+   "ar": "بالطبع. هو من يأخذ بيد العروس عند المدخل.",
+   "start": 228.241,
+   "end": 232.88
+  },
+  {
+   "n": 42,
+   "speaker": "Sara",
+   "en": "On est presque arrivés. On voit déjà les lumières du village.",
+   "ar": "وصلنا تقريباً. نرى أنوار القرية بالفعل.",
+   "start": 233.782,
+   "end": 237.74
+  },
+  {
+   "n": 43,
+   "speaker": "Omar",
+   "en": "Il y a beaucoup de voitures devant la maison. On va se garer loin.",
+   "ar": "هناك سيارات كثيرة أمام البيت. سنوقف بعيداً.",
+   "start": 238.644,
+   "end": 244.04
+  },
+  {
+   "n": 44,
+   "speaker": "Karim",
+   "en": "Regardez, les guirlandes dans le jardin. C'est joli, quand même.",
+   "ar": "انظروا، الزينات في الحديقة. إنها جميلة رغم كل شيء.",
+   "start": 244.944,
+   "end": 249.615
+  },
+  {
+   "n": 45,
+   "speaker": "Sara",
+   "en": "C'est la maison où ma mère a grandi.",
+   "ar": "إنه البيت الذي كبرت فيه أمي.",
+   "start": 250.525,
+   "end": 253.2
+  },
+  {
+   "n": 46,
+   "speaker": "Sara",
+   "en": "J'y venais chaque été, quand j'étais petite.",
+   "ar": "كنت آتي كل صيف، عندما كنت صغيرة.",
+   "start": 254.105,
+   "end": 257.42
+  },
+  {
+   "n": 47,
+   "speaker": "Amina",
+   "en": "Et moi, je venais avec toi, et on jouait dans le jardin pendant des heures.",
+   "ar": "وأنا كنت آتي معك، وكنّا نلعب في الحديقة ساعات.",
+   "start": 258.325,
+   "end": 263.72
+  },
+  {
+   "n": 48,
+   "speaker": "Sara",
+   "en": "C'est vrai.",
+   "ar": "صحيح.",
+   "start": 264.624,
+   "end": 265.616
+  },
+  {
+   "n": 49,
+   "speaker": "Sara",
+   "en": "Ma tante nous appelait pour le dîner, et on ne voulait jamais rentrer.",
+   "ar": "كانت خالتي تنادينا للعشاء، ولم نكن نريد العودة أبداً.",
+   "start": 266.52,
+   "end": 272.04
+  },
+  {
+   "n": 50,
+   "speaker": "Amina",
+   "en": "Ma grand-mère paternelle est assise sous le figuier, comme chaque matin.",
+   "ar": "جدّتي من جهة أبي جالسة تحت شجرة التين، كما كل صباح.",
+   "start": 272.942,
+   "end": 278.3
+  },
+  {
+   "n": 51,
+   "speaker": "Sara",
+   "en": "C'est la femme qui nous donnait des figues quand nous étions petites ?",
+   "ar": "إنها المرأة التي كانت تعطينا تيناً عندما كنّا صغيرات؟",
+   "start": 279.207,
+   "end": 282.944
+  },
+  {
+   "n": 52,
+   "speaker": "Amina",
+   "en": "Oui. Elle a quatre-vingt-cinq ans, et elle se souvient de tout.",
+   "ar": "نعم. عمرها خمسة وثمانون عاماً، وهي تتذكّر كل شيء.",
+   "start": 283.864,
+   "end": 288.922
+  },
+  {
+   "n": 53,
+   "speaker": "Karim",
+   "en": "La maison qui est derrière le figuier, c'est celle de ton oncle ?",
+   "ar": "البيت الذي خلف شجرة التين، هو بيت عمّك؟",
+   "start": 289.845,
+   "end": 293.476
+  },
+  {
+   "n": 54,
+   "speaker": "Amina",
+   "en": "C'est celle de mon oncle, mais il n'y habite plus depuis dix ans.",
+   "ar": "إنه بيت عمّي، لكنه لم يسكن فيه منذ عشر سنوات.",
+   "start": 294.384,
+   "end": 299.637
+  },
+  {
+   "n": 55,
+   "speaker": "Sara",
+   "en": "Pourquoi il est parti ?",
+   "ar": "لماذا رحل؟",
+   "start": 300.524,
+   "end": 302.36
+  },
+  {
+   "n": 56,
+   "speaker": "Amina",
+   "en": "Il a trouvé du travail à Alexandrie, et il a loué la maison à une famille.",
+   "ar": "وجد عملاً في الإسكندرية، وأجّر البيت لعائلة.",
+   "start": 303.265,
+   "end": 309.292
+  },
+  {
+   "n": 57,
+   "speaker": "Amina",
+   "en": "On est arrivés. Ma mère est là, à la porte, avec mon père.",
+   "ar": "وصلنا. أمي هناك، عند الباب، مع أبي.",
+   "start": 310.203,
+   "end": 315.48
+  },
+  {
+   "n": 58,
+   "speaker": "Amina",
+   "en": "Maman, voilà Sara, ma cousine du Caire, et ses amis.",
+   "ar": "ماما، هذه سارة، بنت عمّتي من القاهرة، ومعها أصدقاؤها.",
+   "start": 316.385,
+   "end": 320.562
+  },
+  {
+   "n": 59,
+   "speaker": "Sara",
+   "en": "Bonjour ma tante. Félicitations, la maison est magnifique aujourd'hui.",
+   "ar": "صباح الخير يا خالتي. مبروك، البيت رائع اليوم.",
+   "start": 321.482,
+   "end": 327.875
+  },
+  {
+   "n": 60,
+   "speaker": "Amina",
+   "en": "Merci ma chérie. Entrez, entrez. La mariée est dans la chambre du haut.",
+   "ar": "شكراً يا حبيبتي. ادخلوا، ادخلوا. العروس في الغرفة العلوية.",
+   "start": 328.782,
+   "end": 334.455
+  },
+  {
+   "n": 61,
+   "speaker": "Sara",
+   "en": "La robe qu'elle porte est blanche, avec des manches brodées.",
+   "ar": "الفستان الذي تلبسه أبيض، بأكمام مطرّزة.",
+   "start": 335.364,
+   "end": 340.433
+  },
+  {
+   "n": 62,
+   "speaker": "Karim",
+   "en": "Bonjour madame. C'est un très beau mariage.",
+   "ar": "صباح الخير يا سيدتي. إنه زفاف جميل جداً.",
+   "start": 341.342,
+   "end": 345.02
+  },
+  {
+   "n": 63,
+   "speaker": "Sara",
+   "en": "Omar, tu peux porter le cadeau ? Il est encore dans le coffre.",
+   "ar": "عمر، هل يمكنك أن تحمل الهدية؟ إنها ما زالت في صندوق السيارة.",
+   "start": 345.924,
+   "end": 349.96
+  },
+  {
+   "n": 64,
+   "speaker": "Omar",
+   "en": "Oui, je vais le chercher. La carte est avec toi ?",
+   "ar": "نعم، سأحضرها. البطاقة معك؟",
+   "start": 350.864,
+   "end": 354.935
+  },
+  {
+   "n": 65,
+   "speaker": "Sara",
+   "en": "Elle est dans mon sac, avec les photos que nous avons fait imprimer.",
+   "ar": "إنها في حقيبتي، مع الصور التي طبعناها.",
+   "start": 355.843,
+   "end": 359.996
+  },
+  {
+   "n": 66,
+   "speaker": "Amina",
+   "en": "Les photos de quoi ?",
+   "ar": "صور ماذا؟",
+   "start": 360.904,
+   "end": 362.62
+  },
+  {
+   "n": 67,
+   "speaker": "Sara",
+   "en": "De la mariée quand elle était petite, avec sa mère, dans ce jardin.",
+   "ar": "للعروس عندما كانت صغيرة، مع أمها، في هذه الحديقة.",
+   "start": 363.524,
+   "end": 368.56
+  },
+  {
+   "n": 68,
+   "speaker": "Amina",
+   "en": "C'est un cadeau que la famille va garder. Merci beaucoup.",
+   "ar": "إنها هدية ستحفظها العائلة. شكراً جزيلاً.",
+   "start": 369.465,
+   "end": 373.697
+  },
+  {
+   "n": 69,
+   "speaker": "Omar",
+   "en": "Le carton est lourd, mais ça va. Où est-ce que je le mets ?",
+   "ar": "الكرتون ثقيل، لكن لا بأس. أين أضعه؟",
+   "start": 374.603,
+   "end": 378.6
+  },
+  {
+   "n": 70,
+   "speaker": "Amina",
+   "en": "Sur la table, à côté du cadeau des voisins.",
+   "ar": "على الطاولة، بجانب هدية الجيران.",
+   "start": 379.504,
+   "end": 383.255
+  },
+  {
+   "n": 71,
+   "speaker": "Amina",
+   "en": "C'est la table où on met tout.",
+   "ar": "إنها الطاولة التي نضع عليها كل شيء.",
+   "start": 384.163,
+   "end": 386.475
+  },
+  {
+   "n": 72,
+   "speaker": "Sara",
+   "en": "Je monte voir la mariée. Tu viens avec moi, Amina ?",
+   "ar": "سأصعد لأرى العروس. هل تأتين معي يا أمينة؟",
+   "start": 387.383,
+   "end": 390.895
+  },
+  {
+   "n": 73,
+   "speaker": "Amina",
+   "en": "Oui, mais on ne reste pas longtemps. Elle est très occupée ce matin.",
+   "ar": "نعم، لكن لا نبقى طويلاً. هي مشغولة جداً هذا الصباح.",
+   "start": 391.798,
+   "end": 396.76
+  },
+  {
+   "n": 74,
+   "speaker": "Mariée",
+   "en": "Sara ! Je suis contente que tu sois venue. Entre, entre.",
+   "ar": "سارة! أنا سعيدة أنك جئتِ. ادخلي، ادخلي.",
+   "start": 397.662,
+   "end": 402.497
+  },
+  {
+   "n": 75,
+   "speaker": "Sara",
+   "en": "Félicitations ! Tu es magnifique dans cette robe, vraiment.",
+   "ar": "مبروك! أنت رائعة في هذا الفستان، حقاً.",
+   "start": 403.403,
+   "end": 407.676
+  },
+  {
+   "n": 76,
+   "speaker": "Mariée",
+   "en": "Ma mère a brodé les manches elle-même, et ma grand-mère a fait le voile.",
+   "ar": "أمي طرّزت الأكمام بنفسها، وجدّتي صنعت الطرحة.",
+   "start": 408.583,
+   "end": 413.692
+  },
+  {
+   "n": 77,
+   "speaker": "Sara",
+   "en": "C'est le voile que ta grand-mère gardait depuis des années ?",
+   "ar": "إنها الطرحة التي كانت جدّتك تحفظها منذ سنوات؟",
+   "start": 414.613,
+   "end": 418.0
+  },
+  {
+   "n": 78,
+   "speaker": "Mariée",
+   "en": "Oui, c'est celui de sa propre mère.",
+   "ar": "نعم، إنها طرحة أمها هي.",
+   "start": 418.904,
+   "end": 422.06
+  },
+  {
+   "n": 79,
+   "speaker": "Mariée",
+   "en": "C'est une tradition dans notre famille.",
+   "ar": "إنها عادة في عائلتنا.",
+   "start": 422.962,
+   "end": 425.515
+  },
+  {
+   "n": 80,
+   "speaker": "Amina",
+   "en": "Et toi, tu es nerveuse ?",
+   "ar": "وأنت، هل أنت متوترة؟",
+   "start": 426.423,
+   "end": 428.62
+  },
+  {
+   "n": 81,
+   "speaker": "Mariée",
+   "en": "Un peu.",
+   "ar": "قليلاً.",
+   "start": 429.524,
+   "end": 430.596
+  },
+  {
+   "n": 82,
+   "speaker": "Mariée",
+   "en": "C'est le jour que j'attendais depuis longtemps, et maintenant j'ai peur.",
+   "ar": "إنه اليوم الذي انتظرته طويلاً، والآن أخاف.",
+   "start": 431.503,
+   "end": 436.42
+  },
+  {
+   "n": 83,
+   "speaker": "Sara",
+   "en": "Tout le monde a peur.",
+   "ar": "الجميع يخافون.",
+   "start": 437.323,
+   "end": 439.48
+  },
+  {
+   "n": 84,
+   "speaker": "Sara",
+   "en": "Mon cousin avait les mains qui tremblaient pendant la cérémonie.",
+   "ar": "ابن عمّي كانت يداه ترتجفان أثناء المراسم.",
+   "start": 440.385,
+   "end": 445.299
+  },
+  {
+   "n": 85,
+   "speaker": "Mariée",
+   "en": "Vraiment ? Ça me rassure un peu.",
+   "ar": "حقاً؟ هذا يطمئنني قليلاً.",
+   "start": 446.205,
+   "end": 448.837
+  },
+  {
+   "n": 86,
+   "speaker": "Amina",
+   "en": "On descend, ils vont commencer dans dix minutes.",
+   "ar": "لننزل، سيبدأون بعد عشر دقائق.",
+   "start": 449.743,
+   "end": 452.976
+  },
+  {
+   "n": 87,
+   "speaker": "Amina",
+   "en": "Repose-toi un peu avant.",
+   "ar": "استريحي قليلاً قبل ذلك.",
+   "start": 453.884,
+   "end": 456.16
+  },
+  {
+   "n": 88,
+   "speaker": "Sara",
+   "en": "Bonne chance. Et après, on va danser, même si je danse mal.",
+   "ar": "حظاً سعيداً. وبعدها سنرقص، حتى لو كنت أرقص بشكل سيئ.",
+   "start": 457.07,
+   "end": 461.86
+  },
+  {
+   "n": 89,
+   "speaker": "Mariée",
+   "en": "Merci Sara. Ton cadeau est arrivé ? Ma mère m'a parlé des photos.",
+   "ar": "شكراً يا سارة. هل وصلت هديتك؟ أمي حدّثتني عن الصور.",
+   "start": 462.765,
+   "end": 467.8
+  },
+  {
+   "n": 90,
+   "speaker": "Sara",
+   "en": "Oui, il est en bas, sur la table où on met tout.",
+   "ar": "نعم، إنها في الأسفل، على الطاولة التي نضع عليها كل شيء.",
+   "start": 468.711,
+   "end": 472.26
+  },
+  {
+   "n": 91,
+   "speaker": "Sara",
+   "en": "L'imam qui est assis à côté du père, c'est un ami de la famille ?",
+   "ar": "الإمام الجالس بجانب الأب، هل هو صديق العائلة؟",
+   "start": 473.162,
+   "end": 477.796
+  },
+  {
+   "n": 92,
+   "speaker": "Amina",
+   "en": "C'est l'imam du village, celui qui a marié mes parents aussi.",
+   "ar": "إنه إمام القرية، الذي زوّج والديّ أيضاً.",
+   "start": 478.701,
+   "end": 482.856
+  },
+  {
+   "n": 93,
+   "speaker": "Karim",
+   "en": "Et le contrat, qui le lit ?",
+   "ar": "والعقد، من يقرأه؟",
+   "start": 483.765,
+   "end": 486.56
+  },
+  {
+   "n": 94,
+   "speaker": "Amina",
+   "en": "L'oncle de la mariée. C'est la tradition : le plus âgé lit le papier.",
+   "ar": "عمّ العروس. هذه العادة: الأكبر يقرأ الورقة.",
+   "start": 487.464,
+   "end": 493.14
+  },
+  {
+   "n": 95,
+   "speaker": "Sara",
+   "en": "Le papier que l'oncle lisait était long, et tout le monde écoutait en silence.",
+   "ar": "الورقة التي كان العمّ يقرأها كانت طويلة، والجميع يستمعون في صمت.",
+   "start": 494.043,
+   "end": 500.92
+  },
+  {
+   "n": 96,
+   "speaker": "Omar",
+   "en": "Quand il a fini, la salle a applaudi pendant deux minutes.",
+   "ar": "عندما انتهى، صفّقت القاعة دقيقتين.",
+   "start": 501.825,
+   "end": 506.3
+  },
+  {
+   "n": 97,
+   "speaker": "Sara",
+   "en": "À onze heures, tout le monde s'est assis, et la musique s'est arrêtée.",
+   "ar": "في الحادية عشرة، جلس الجميع، وتوقّفت الموسيقى.",
+   "start": 507.202,
+   "end": 511.952
+  },
+  {
+   "n": 98,
+   "speaker": "Sara",
+   "en": "Le père de la mariée est entré le premier, et il tenait la main de sa fille.",
+   "ar": "دخل والد العروس أولاً، وكان يمسك يد ابنته.",
+   "start": 512.864,
+   "end": 518.902
+  },
+  {
+   "n": 99,
+   "speaker": "Amina",
+   "en": "C'est le moment que je préfère. Regarde, elle ne pleure pas encore.",
+   "ar": "هذه هي اللحظة التي أفضّلها. انظري، إنها لا تبكي بعد.",
+   "start": 519.804,
+   "end": 524.48
+  },
+  {
+   "n": 100,
+   "speaker": "Karim",
+   "en": "Elle est calme.",
+   "ar": "إنها هادئة.",
+   "start": 525.381,
+   "end": 526.823
+  },
+  {
+   "n": 101,
+   "speaker": "Karim",
+   "en": "Moi, je ne pourrais pas rester calme devant deux cents personnes.",
+   "ar": "أما أنا، فلا أستطيع أن أبقى هادئاً أمام مئتي شخص.",
+   "start": 527.724,
+   "end": 531.687
+  },
+  {
+   "n": 102,
+   "speaker": "Omar",
+   "en": "Il y a deux cents personnes ? La salle est pleine, en tout cas.",
+   "ar": "هل هناك مئتا شخص؟ القاعة ممتلئة على أي حال.",
+   "start": 532.582,
+   "end": 536.575
+  },
+  {
+   "n": 103,
+   "speaker": "Sara",
+   "en": "La salle où ils ont mis les chaises est le vieux grenier de la famille.",
+   "ar": "القاعة التي وضعوا فيها الكراسي هي مخزن العائلة القديم.",
+   "start": 537.479,
+   "end": 543.16
+  },
+  {
+   "n": 104,
+   "speaker": "Amina",
+   "en": "Ils l'ont nettoyé pendant une semaine.",
+   "ar": "نظّفوها أسبوعاً كاملاً.",
+   "start": 544.065,
+   "end": 547.46
+  },
+  {
+   "n": 105,
+   "speaker": "Amina",
+   "en": "Ma tante était très fière du résultat.",
+   "ar": "كانت خالتي فخورة جداً بالنتيجة.",
+   "start": 548.367,
+   "end": 551.915
+  },
+  {
+   "n": 106,
+   "speaker": "Sara",
+   "en": "Le monsieur qui parle maintenant, c'est l'oncle de la mariée ?",
+   "ar": "الرجل الذي يتحدّث الآن، هو عمّ العروس؟",
+   "start": 552.821,
+   "end": 557.012
+  },
+  {
+   "n": 107,
+   "speaker": "Amina",
+   "en": "Oui, c'est lui qui connaît toute l'histoire de la famille.",
+   "ar": "نعم، هو من يعرف تاريخ العائلة كله.",
+   "start": 557.925,
+   "end": 562.115
+  },
+  {
+   "n": 108,
+   "speaker": "Karim",
+   "en": "Il parle depuis dix minutes. Qu'est-ce qu'il raconte ?",
+   "ar": "يتحدّث منذ عشر دقائق. ماذا يحكي؟",
+   "start": 563.023,
+   "end": 567.58
+  },
+  {
+   "n": 109,
+   "speaker": "Amina",
+   "en": "Il raconte l'histoire du grand-père, qui est arrivé dans ce village en 1950.",
+   "ar": "يحكي قصة الجدّ، الذي وصل إلى هذه القرية عام 1950.",
+   "start": 568.483,
+   "end": 575.72
+  },
+  {
+   "n": 110,
+   "speaker": "Omar",
+   "en": "En 1950 ? Donc la famille est ici depuis longtemps.",
+   "ar": "عام 1950؟ إذن العائلة هنا منذ زمن طويل.",
+   "start": 576.622,
+   "end": 581.373
+  },
+  {
+   "n": 111,
+   "speaker": "Sara",
+   "en": "C'est pour ça que la maison est si grande. Ils étaient sept enfants.",
+   "ar": "لهذا البيت كبير إلى هذا الحد. كانوا سبعة أطفال.",
+   "start": 582.285,
+   "end": 587.12
+  },
+  {
+   "n": 112,
+   "speaker": "Sara",
+   "en": "Après le discours, ils ont signé les papiers, et tout le monde a applaudi.",
+   "ar": "بعد الكلمة، وقّعوا الأوراق، وصفّق الجميع.",
+   "start": 588.024,
+   "end": 594.26
+  },
+  {
+   "n": 113,
+   "speaker": "Mariée",
+   "en": "Voilà, c'est fait.",
+   "ar": "ها هو، انتهى الأمر.",
+   "start": 595.167,
+   "end": 596.8
+  },
+  {
+   "n": 114,
+   "speaker": "Mariée",
+   "en": "Je suis mariée, et je n'arrive pas encore à y croire.",
+   "ar": "أنا متزوّجة، وما زلت لا أصدّق.",
+   "start": 597.709,
+   "end": 601.456
+  },
+  {
+   "n": 115,
+   "speaker": "Sara",
+   "en": "Félicitations ! Tu peux respirer maintenant.",
+   "ar": "مبروك! يمكنك أن تتنفّسي الآن.",
+   "start": 602.364,
+   "end": 605.635
+  },
+  {
+   "n": 116,
+   "speaker": "Mariée",
+   "en": "Merci.",
+   "ar": "شكراً.",
+   "start": 606.543,
+   "end": 607.615
+  },
+  {
+   "n": 117,
+   "speaker": "Mariée",
+   "en": "La partie difficile est finie, il reste seulement le repas et la danse.",
+   "ar": "الجزء الصعب انتهى، بقي الطعام والرقص فقط.",
+   "start": 608.521,
+   "end": 614.12
+  },
+  {
+   "n": 118,
+   "speaker": "Karim",
+   "en": "Et le repas, il est où ? J'ai faim depuis ce matin.",
+   "ar": "والطعام، أين هو؟ أنا جائع منذ الصباح.",
+   "start": 615.022,
+   "end": 618.78
+  },
+  {
+   "n": 119,
+   "speaker": "Amina",
+   "en": "Dans le jardin, sous les grandes tentes blanches. On y va maintenant.",
+   "ar": "في الحديقة، تحت الخيام البيضاء الكبيرة. لنذهب الآن.",
+   "start": 619.681,
+   "end": 624.36
+  },
+  {
+   "n": 120,
+   "speaker": "Omar",
+   "en": "Il y a combien de tables ?",
+   "ar": "كم طاولة هناك؟",
+   "start": 625.264,
+   "end": 627.42
+  },
+  {
+   "n": 121,
+   "speaker": "Amina",
+   "en": "Douze tables, et chacune a huit personnes.",
+   "ar": "اثنتا عشرة طاولة، وفي كل واحدة ثمانية أشخاص.",
+   "start": 628.321,
+   "end": 632.916
+  },
+  {
+   "n": 122,
+   "speaker": "Amina",
+   "en": "Ma mère a fait le plan elle-même.",
+   "ar": "أمي وضعت الخطة بنفسها.",
+   "start": 633.828,
+   "end": 637.012
+  },
+  {
+   "n": 123,
+   "speaker": "Sara",
+   "en": "C'est la table où nous sommes ? Celle qui est près de la porte ?",
+   "ar": "هل هذه طاولتنا؟ التي قرب الباب؟",
+   "start": 637.919,
+   "end": 641.84
+  },
+  {
+   "n": 124,
+   "speaker": "Amina",
+   "en": "Non, la nôtre est au fond, à côté de la famille de mon père.",
+   "ar": "لا، طاولتنا في الخلف، بجانب عائلة أبي.",
+   "start": 642.751,
+   "end": 647.38
+  },
+  {
+   "n": 125,
+   "speaker": "Sara",
+   "en": "Le repas était délicieux, et les voisines ont apporté six plats différents.",
+   "ar": "كان الطعام لذيذاً، وأحضرت الجارات ستة أطباق مختلفة.",
+   "start": 648.284,
+   "end": 654.941
+  },
+  {
+   "n": 126,
+   "speaker": "Karim",
+   "en": "Six plats ? Je n'ai jamais mangé autant dans un mariage.",
+   "ar": "ستة أطباق؟ لم آكل بهذا القدر في زفاف قطّ.",
+   "start": 655.869,
+   "end": 660.86
+  },
+  {
+   "n": 127,
+   "speaker": "Omar",
+   "en": "Et le dessert est arrivé après, avec le thé.",
+   "ar": "ثم جاء الحلوى بعد ذلك، مع الشاي.",
+   "start": 661.772,
+   "end": 665.112
+  },
+  {
+   "n": 128,
+   "speaker": "Omar",
+   "en": "C'était le meilleur moment.",
+   "ar": "كان ذلك أفضل وقت.",
+   "start": 666.023,
+   "end": 668.66
+  },
+  {
+   "n": 129,
+   "speaker": "Amina",
+   "en": "Ma tante a préparé le dessert pendant deux jours. C'est sa spécialité.",
+   "ar": "خالتي أعدّت الحلوى يومين. إنها تخصّصها.",
+   "start": 669.564,
+   "end": 675.08
+  },
+  {
+   "n": 130,
+   "speaker": "Sara",
+   "en": "Je vais lui demander la recette avant de partir.",
+   "ar": "سأطلب منها الوصفة قبل الرحيل.",
+   "start": 675.981,
+   "end": 679.696
+  },
+  {
+   "n": 131,
+   "speaker": "Amina",
+   "en": "Elle ne la donne à personne.",
+   "ar": "لا تعطيها لأحد.",
+   "start": 680.607,
+   "end": 683.315
+  },
+  {
+   "n": 132,
+   "speaker": "Amina",
+   "en": "C'est un secret de famille, comme la broderie.",
+   "ar": "إنه سرّ عائلي، مثل التطريز.",
+   "start": 684.224,
+   "end": 687.736
+  },
+  {
+   "n": 133,
+   "speaker": "Karim",
+   "en": "La table qui est près de la tente, c'est pour la famille du marié ?",
+   "ar": "الطاولة القريبة من الخيمة، هل هي لعائلة العريس؟",
+   "start": 688.646,
+   "end": 692.96
+  },
+  {
+   "n": 134,
+   "speaker": "Amina",
+   "en": "Oui, et sa mère est assise à côté de ma tante.",
+   "ar": "نعم، وأمه جالسة بجانب خالتي.",
+   "start": 693.862,
+   "end": 697.9
+  },
+  {
+   "n": 135,
+   "speaker": "Amina",
+   "en": "Elles se connaissent depuis longtemps.",
+   "ar": "هما تعرفان بعضهما منذ زمن طويل.",
+   "start": 698.803,
+   "end": 701.325
+  },
+  {
+   "n": 136,
+   "speaker": "Sara",
+   "en": "Le plat que je préfère, c'est celui avec les aubergines.",
+   "ar": "الطبق الذي أفضّله هو طبق الباذنجان.",
+   "start": 702.224,
+   "end": 707.112
+  },
+  {
+   "n": 137,
+   "speaker": "Amina",
+   "en": "C'est ma voisine qui l'a préparé.",
+   "ar": "جارتي هي التي أعدّته.",
+   "start": 708.003,
+   "end": 710.545
+  },
+  {
+   "n": 138,
+   "speaker": "Amina",
+   "en": "Elle en fait toujours pour les mariages.",
+   "ar": "هي تعدّه دائماً للأعراس.",
+   "start": 711.463,
+   "end": 714.2
+  },
+  {
+   "n": 139,
+   "speaker": "Omar",
+   "en": "Il y a aussi du riz avec de la viande, et deux sortes de pain.",
+   "ar": "هناك أيضاً أرزّ مع لحم، ونوعان من الخبز.",
+   "start": 715.133,
+   "end": 720.8
+  },
+  {
+   "n": 140,
+   "speaker": "Karim",
+   "en": "Deux sortes de pain ? Je vais goûter les deux.",
+   "ar": "نوعان من الخبز؟ سأتذوّق الاثنين.",
+   "start": 721.709,
+   "end": 724.94
+  },
+  {
+   "n": 141,
+   "speaker": "Sara",
+   "en": "Après le repas, le groupe a recommencé à jouer, et les enfants ont dansé d'abord.",
+   "ar": "بعد الطعام، بدأت الفرقة تعزف مرة أخرى، ورقص الأطفال أولاً.",
+   "start": 725.851,
+   "end": 732.242
+  },
+  {
+   "n": 142,
+   "speaker": "Karim",
+   "en": "Regarde Amina, elle danse mieux que tout le monde.",
+   "ar": "انظر إلى أمينة، إنها ترقص أفضل من الجميع.",
+   "start": 733.144,
+   "end": 737.02
+  },
+  {
+   "n": 143,
+   "speaker": "Omar",
+   "en": "Elle a appris ici, dans ce jardin, quand elle était petite.",
+   "ar": "تعلّمت هنا، في هذه الحديقة، عندما كانت صغيرة.",
+   "start": 737.924,
+   "end": 742.64
+  },
+  {
+   "n": 144,
+   "speaker": "Sara",
+   "en": "C'est vrai. On dansait toutes les deux pendant les mariages d'été.",
+   "ar": "صحيح. كنّا نرقص نحن الاثنتان في أعراس الصيف.",
+   "start": 743.542,
+   "end": 747.74
+  },
+  {
+   "n": 145,
+   "speaker": "Amina",
+   "en": "Et toi, tu dansais mal, mais tu étais contente quand même.",
+   "ar": "وأنت كنت ترقصين بشكل سيئ، لكنك كنت سعيدة رغم ذلك.",
+   "start": 748.645,
+   "end": 753.235
+  },
+  {
+   "n": 146,
+   "speaker": "Sara",
+   "en": "Je danse toujours mal, mais je suis toujours contente.",
+   "ar": "ما زلت أرقص بشكل سيئ، وما زلت سعيدة.",
+   "start": 754.147,
+   "end": 758.775
+  },
+  {
+   "n": 147,
+   "speaker": "Karim",
+   "en": "Omar, tu danses ? Je ne t'ai jamais vu danser.",
+   "ar": "عمر، هل ترقص؟ لم أرك ترقص قطّ.",
+   "start": 759.682,
+   "end": 763.48
+  },
+  {
+   "n": 148,
+   "speaker": "Omar",
+   "en": "Pas aujourd'hui. Je préfère regarder et manger du dessert.",
+   "ar": "ليس اليوم. أفضّل أن أنظر وآكل من الحلوى.",
+   "start": 764.385,
+   "end": 769.456
+  },
+  {
+   "n": 149,
+   "speaker": "Sara",
+   "en": "À onze heures du soir, la mariée a changé de robe.",
+   "ar": "في الحادية عشرة مساءً، غيّرت العروس فستانها.",
+   "start": 770.364,
+   "end": 775.08
+  },
+  {
+   "n": 150,
+   "speaker": "Mariée",
+   "en": "Vous partez déjà ? Restez encore une heure, la musique continue.",
+   "ar": "هل ترحلون بالفعل؟ ابقوا ساعة أخرى، الموسيقى مستمرة.",
+   "start": 775.984,
+   "end": 780.895
+  },
+  {
+   "n": 151,
+   "speaker": "Sara",
+   "en": "On va rester une heure, et après on va dormir chez ma tante.",
+   "ar": "سنبقى ساعة، وبعدها سننام عند خالتي.",
+   "start": 781.803,
+   "end": 786.96
+  },
+  {
+   "n": 152,
+   "speaker": "Amina",
+   "en": "La chambre où vous allez dormir est celle de mon frère, en haut.",
+   "ar": "الغرفة التي ستنامون فيها هي غرفة أخي، في الأعلى.",
+   "start": 787.865,
+   "end": 793.02
+  },
+  {
+   "n": 153,
+   "speaker": "Omar",
+   "en": "Merci Amina. C'était une journée que je n'oublierai pas.",
+   "ar": "شكراً يا أمينة. كان يوماً لن أنساه.",
+   "start": 793.933,
+   "end": 798.212
+  },
+  {
+   "n": 154,
+   "speaker": "Sara",
+   "en": "Moi non plus.",
+   "ar": "وأنا أيضاً.",
+   "start": 799.103,
+   "end": 800.46
+  },
+  {
+   "n": 155,
+   "speaker": "Sara",
+   "en": "Le mariage que nous avons vu aujourd'hui était le plus beau de l'année.",
+   "ar": "الزفاف الذي رأيناه اليوم كان أجمل زفاف في السنة.",
+   "start": 801.36,
+   "end": 806.4
+  },
+  {
+   "n": 156,
+   "speaker": "Karim",
+   "en": "Et le repas ! Je vais en parler pendant un mois.",
+   "ar": "والطعام! سأتحدّث عنه شهراً.",
+   "start": 807.304,
+   "end": 810.893
+  },
+  {
+   "n": 157,
+   "speaker": "Amina",
+   "en": "Vous allez revenir au Caire demain matin, ou lundi ?",
+   "ar": "هل ستعودون إلى القاهرة صباح غد، أم يوم الاثنين؟",
+   "start": 811.808,
+   "end": 816.6
+  },
+  {
+   "n": 158,
+   "speaker": "Sara",
+   "en": "Demain matin. Omar travaille à deux heures, et Karim aussi.",
+   "ar": "صباح غد. عمر يعمل في الثانية، وكريم أيضاً.",
+   "start": 817.503,
+   "end": 822.852
+  },
+  {
+   "n": 159,
+   "speaker": "Omar",
+   "en": "On va partir à huit heures, pour éviter la route du retour.",
+   "ar": "سننطلق في الثامنة، لتجنّب زحام العودة.",
+   "start": 823.764,
+   "end": 828.24
+  },
+  {
+   "n": 160,
+   "speaker": "Sara",
+   "en": "Le lendemain matin, nous nous sommes levés tôt, et la maison était silencieuse.",
+   "ar": "في صباح اليوم التالي، استيقظنا مبكراً، وكان البيت ساكناً.",
+   "start": 829.143,
+   "end": 835.54
+  },
+  {
+   "n": 161,
+   "speaker": "Sara",
+   "en": "Ma tante nous a préparé du thé, et elle nous a donné un gâteau pour la route.",
+   "ar": "أعدّت لنا خالتي الشاي، وأعطتنا كعكة للطريق.",
+   "start": 836.443,
+   "end": 841.991
+  },
+  {
+   "n": 162,
+   "speaker": "Amina",
+   "en": "Merci d'être venus. Ça compte beaucoup pour la mariée.",
+   "ar": "شكراً لأنكم جئتم. هذا يعني الكثير للعروس.",
+   "start": 842.901,
+   "end": 846.46
+  },
+  {
+   "n": 163,
+   "speaker": "Sara",
+   "en": "On revient en été, quand les enfants n'ont pas l'école.",
+   "ar": "سنعود في الصيف، عندما لا يكون عند الأطفال مدرسة.",
+   "start": 847.363,
+   "end": 851.72
+  },
+  {
+   "n": 164,
+   "speaker": "Karim",
+   "en": "Et on va revenir avec plus de temps, deux jours au moins.",
+   "ar": "وسنعود بوقت أطول، يومين على الأقل.",
+   "start": 852.626,
+   "end": 856.744
+  },
+  {
+   "n": 165,
+   "speaker": "Omar",
+   "en": "La voiture est chargée. On peut partir quand vous voulez.",
+   "ar": "السيارة محمّلة. يمكننا الانطلاق متى أردتم.",
+   "start": 857.644,
+   "end": 862.236
+  },
+  {
+   "n": 166,
+   "speaker": "Sara",
+   "en": "On part maintenant.",
+   "ar": "سننطلق الآن.",
+   "start": 863.144,
+   "end": 864.98
+  },
+  {
+   "n": 167,
+   "speaker": "Sara",
+   "en": "Le village où j'ai grandi est déjà loin derrière nous.",
+   "ar": "القرية التي كبرت فيها صارت بعيدة خلفنا.",
+   "start": 865.884,
+   "end": 870.061
+  },
+  {
+   "n": 168,
+   "speaker": "Sara",
+   "en": "Le groupe qui joue maintenant vient d'un village voisin.",
+   "ar": "الفرقة التي تعزف الآن جاءت من قرية مجاورة.",
+   "start": 870.982,
+   "end": 875.104
+  },
+  {
+   "n": 169,
+   "speaker": "Amina",
+   "en": "Ils jouent dans tous les mariages de la région depuis vingt ans.",
+   "ar": "يعزفون في كل أعراس المنطقة منذ عشرين سنة.",
+   "start": 876.0,
+   "end": 880.44
+  },
+  {
+   "n": 170,
+   "speaker": "Karim",
+   "en": "La chanson qu'ils jouent, je la connais, mais je ne me souviens pas des mots.",
+   "ar": "الأغنية التي يعزفونها أعرفها، لكنني لا أتذكّر الكلمات.",
+   "start": 881.343,
+   "end": 887.14
+  },
+  {
+   "n": 171,
+   "speaker": "Sara",
+   "en": "C'est normal. Moi, je ne connais que le refrain.",
+   "ar": "هذا طبيعي. أنا لا أعرف إلا اللازمة.",
+   "start": 888.045,
+   "end": 891.2
+  },
+  {
+   "n": 172,
+   "speaker": "Amina",
+   "en": "Les enfants qui dansent devant la scène sont les cousins de la mariée.",
+   "ar": "الأطفال الذين يرقصون أمام المسرح هم أولاد عمّ العروس.",
+   "start": 892.102,
+   "end": 897.732
+  },
+  {
+   "n": 173,
+   "speaker": "Omar",
+   "en": "Ils dansent mieux que nous. C'est un peu humiliant.",
+   "ar": "يرقصون أفضل منا. هذا محرج قليلاً.",
+   "start": 898.642,
+   "end": 903.032
+  },
+  {
+   "n": 174,
+   "speaker": "Sara",
+   "en": "À minuit, la musique s'est arrêtée, et les invités ont commencé à partir.",
+   "ar": "في منتصف الليل، توقّفت الموسيقى، وبدأ المدعوون بالرحيل.",
+   "start": 903.949,
+   "end": 909.856
+  },
+  {
+   "n": 175,
+   "speaker": "Amina",
+   "en": "La mariée va partir aussi, avec son mari, dans une voiture décorée.",
+   "ar": "العروس سترحل أيضاً، مع زوجها، في سيارة مزيّنة.",
+   "start": 910.761,
+   "end": 915.82
+  },
+  {
+   "n": 176,
+   "speaker": "Sara",
+   "en": "C'est le moment où les enfants pleurent, et les grands-mères aussi.",
+   "ar": "هذه هي اللحظة التي يبكي فيها الأطفال، والجدّات أيضاً.",
+   "start": 916.744,
+   "end": 921.46
+  },
+  {
+   "n": 177,
+   "speaker": "Omar",
+   "en": "Même toi, tu as pleuré ?",
+   "ar": "حتى أنتِ بكيتِ؟",
+   "start": 922.364,
+   "end": 924.52
+  },
+  {
+   "n": 178,
+   "speaker": "Sara",
+   "en": "Un peu. La mariée pleurait, alors j'ai pleuré avec elle.",
+   "ar": "قليلاً. كانت العروس تبكي، فبكيت معها.",
+   "start": 925.425,
+   "end": 930.736
+  },
+  {
+   "n": 179,
+   "speaker": "Sara",
+   "en": "Le village où j'ai grandi est après le canal.",
+   "ar": "القرية التي كبرت فيها بعد القناة.",
+   "start": 931.644,
+   "end": 935.84
+  },
+  {
+   "n": 180,
+   "speaker": "Sara",
+   "en": "La maison que je préfère est celle de ma tante.",
+   "ar": "البيت الذي أفضّله هو بيت خالتي.",
+   "start": 936.742,
+   "end": 940.361
+  },
+  {
+   "n": 181,
+   "speaker": "Sara",
+   "en": "C'est le voile que sa grand-mère gardait.",
+   "ar": "إنها الطرحة التي كانت جدّتها تحفظها.",
+   "start": 941.284,
+   "end": 944.32
+  },
+  {
+   "n": 182,
+   "speaker": "Sara",
+   "en": "C'est lui qui donne la main à la mariée.",
+   "ar": "هو من يأخذ بيد العروس.",
+   "start": 945.224,
+   "end": 948.671
+  },
+  {
+   "n": 183,
+   "speaker": "Sara",
+   "en": "C'est la table où on met les cadeaux.",
+   "ar": "إنها الطاولة التي نضع عليها الهدايا.",
+   "start": 949.561,
+   "end": 952.64
+  },
+  {
+   "n": 184,
+   "speaker": "Sara",
+   "en": "La robe qu'elle porte est blanche.",
+   "ar": "الفستان الذي تلبسه أبيض.",
+   "start": 953.542,
+   "end": 956.46
+  },
+  {
+   "n": 185,
+   "speaker": "Sara",
+   "en": "C'est une tradition dans notre famille.",
+   "ar": "إنها عادة في عائلتنا.",
+   "start": 957.36,
+   "end": 960.28
+  },
+  {
+   "n": 186,
+   "speaker": "Sara",
+   "en": "Ma tante a préparé trois chambres.",
+   "ar": "خالتي أعدّت ثلاث غرف.",
+   "start": 961.184,
+   "end": 964.776
+  },
+  {
+   "n": 187,
+   "speaker": "Sara",
+   "en": "Le repas que les voisines préparent est meilleur.",
+   "ar": "الطعام الذي تُعدّه الجارات أفضل.",
+   "start": 965.684,
+   "end": 969.68
+  },
+  {
+   "n": 188,
+   "speaker": "Sara",
+   "en": "C'était le plus beau mariage de l'année.",
+   "ar": "كان أجمل زفاف في السنة.",
+   "start": 970.583,
+   "end": 973.3
+  },
+  {
+   "n": 189,
+   "speaker": "Sara",
+   "en": "Aujourd'hui, vous avez relié les phrases avec qui, que et où, et raconté au passé.",
+   "ar": "اليوم ربطتم الجمل بـ«qui» و«que» و«où»، وحكيتم في الماضي.",
+   "start": 974.207,
+   "end": 981.555
+  },
+  {
+   "n": 190,
+   "speaker": "Sara",
+   "en": "Dans le prochain épisode, la valise d'Omar n'arrive pas à l'aéroport.",
+   "ar": "في الحلقة القادمة، لا تصل حقيبة عمر إلى المطار.",
+   "start": 982.463,
+   "end": 987.136
+  },
+  {
+   "n": 191,
+   "speaker": "Sara",
+   "en": "Ce podcast fait partie de votre voyage en français avec vos vidéos quotidiennes.",
+   "ar": "هذا البودكاست جزء من رحلتكم في تعلّم الفرنسية مع فيديوهاتكم اليومية.",
+   "start": 988.036,
+   "end": 993.302
+  },
+  {
+   "n": 192,
+   "speaker": "Sara",
+   "en": "Regardez votre vidéo chaque jour, enregistrez vos phrases et écoutez le podcast.",
+   "ar": "شاهدوا فيديوكم كل يوم، واحفظوا جملكم، واستمعوا إلى البودكاست.",
+   "start": 994.221,
+   "end": 1002.135
+  },
+  {
+   "n": 193,
+   "speaker": "Sara",
+   "en": "Petit à petit, jour après jour, vous allez parler français.",
+   "ar": "شيئاً فشيئاً، ويوماً بعد يوم، ستتحدثون الفرنسية.",
+   "start": 1003.044,
+   "end": 1008.84
+  },
+  {
+   "n": 194,
+   "speaker": "Sara",
+   "en": "Merci d'avoir écouté Français Facile, niveau A2.",
+   "ar": "شكراً لاستماعكم إلى «فرنسي فاسيل»، المستوى المبتدئ الثاني.",
+   "start": 1009.744,
+   "end": 1014.22
+  },
+  {
+   "n": 195,
+   "speaker": "Sara",
+   "en": "Continuez à pratiquer, continuez à sourire, et à très bientôt.",
+   "ar": "واصلوا التدريب، وواصلوا الابتسام، وإلى لقاء قريب.",
+   "start": 1015.123,
+   "end": 1020.08
+  },
+  {
+   "n": 196,
+   "speaker": "Sara",
+   "en": "Une dernière fois, notre devise : écouter, répéter, mémoriser.",
+   "ar": "مرة أخيرة، شعارنا: استمعوا، كرّروا، احفظوا.",
+   "start": 1020.985,
+   "end": 1026.911
+  },
+  {
+   "n": 197,
+   "speaker": "Sara",
+   "en": "Écouter. Répéter. Mémoriser.",
+   "ar": "استمعوا. كرّروا. احفظوا.",
+   "start": 1027.803,
+   "end": 1032.956
+  },
+  {
+   "n": 198,
+   "speaker": "Sara",
+   "en": "À la prochaine sur Français Facile.",
+   "ar": "إلى الحلقة القادمة على «فرنسي فاسيل».",
+   "start": 1033.863,
+   "end": 1036.78
+  }
+ ],
+ "lineAudio": {
+  "base": "https://raw.githubusercontent.com/ahmedelzeaky85/french-podcasts-a2/main/ep06/lines/",
+  "ext": "mp3",
+  "count": 198,
+  "ver": "58eb3b07",
+  "prefix": "fr-a2-ep06",
+  "bytes": 7006734
+ }
+}

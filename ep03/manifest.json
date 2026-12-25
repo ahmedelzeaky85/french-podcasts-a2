@@ -1,0 +1,42 @@
+{
+ "id": "fr-a2-ep03",
+ "order": 3,
+ "level": "A2",
+ "language": "fr",
+ "titleFr": "L'entretien d'embauche",
+ "titleAr": "مقابلة شغل",
+ "durationSeconds": 1074.18,
+ "renditions": {
+  "720p": {
+   "file": "720.mp4",
+   "bytes": 24447220,
+   "sha256": "12a3a9f34393d90604cc35ca638301250ae666c3cc1f4e651c0bba12faa860b9"
+  },
+  "480p": {
+   "file": "480.mp4",
+   "bytes": 19550512,
+   "sha256": "1a50f55474621f55dcd88798e4877ed0d05d62edde77e24ab50be02a35c5e9ef"
+  },
+  "240p": {
+   "file": "240.mp4",
+   "bytes": 15420582,
+   "sha256": "f4bfc1c635a88e8184d91d24cdb7da8824e31a3f1dc9d44bd951f07e0e165a37"
+  }
+ },
+ "width": 720,
+ "height": 1280,
+ "fps": 15,
+ "lines": 207,
+ "lineAudio": {
+  "base": "https://raw.githubusercontent.com/ahmedelzeaky85/french-podcasts-a2/main/ep03/lines/",
+  "ext": "mp3",
+  "count": 207,
+  "ver": "19e0d889",
+  "prefix": "fr-a2-ep03",
+  "bytes": 7246179
+ },
+ "arVtt": "ep03.ar.vtt",
+ "arVttBytes": 21930,
+ "arVttSha256": "7c663739234156cfbb62eb6d7d3e80b93d7e13ff49fc933c2888d3b133b7c660",
+ "arabicLatinLines": []
+}

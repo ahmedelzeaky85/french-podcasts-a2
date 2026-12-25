@@ -1,0 +1,1667 @@
+{
+ "id": "fr-a2-ep04",
+ "kind": "podcast",
+ "level": "A2",
+ "order": 4,
+ "titleEn": "À la pharmacie, puis aux urgences",
+ "titleAr": "في الصيدلية وبعدها الطوارئ",
+ "productionStatus": "ready",
+ "voiceRevision": "fr-aoede-charon-1",
+ "producerReleaseHold": false,
+ "releaseStatus": "preview_ready",
+ "holdReasons": [],
+ "durationSeconds": 1053.3,
+ "renditions": [],
+ "missing": [
+  "quizzes"
+ ],
+ "sentences": [],
+ "quiz": [],
+ "quizAvailable": false,
+ "arVtt": null,
+ "mediaNeedsReverify": false,
+ "contentMissing": false,
+ "format": "dialogue",
+ "transcript": [
+  {
+   "n": 1,
+   "speaker": "Sara",
+   "en": "Bonjour et bienvenue dans Français Facile, le podcast pour apprendre le français pas à pas.",
+   "ar": "أهلاً بكم في «فرنسي فاسيل»، البودكاست لتعلّم الفرنسية خطوة بخطوة.",
+   "start": 0.0,
+   "end": 6.915
+  },
+  {
+   "n": 2,
+   "speaker": "Sara",
+   "en": "C'est le niveau A2, épisode quatre.",
+   "ar": "هذا المستوى المبتدئ الثاني، الحلقة الرابعة.",
+   "start": 7.824,
+   "end": 11.54
+  },
+  {
+   "n": 3,
+   "speaker": "Sara",
+   "en": "Aujourd'hui, Sara a de la fièvre depuis trois jours, et elle ne dort plus.",
+   "ar": "اليوم، سارة مصابة بالحمّى منذ ثلاثة أيام، ولم تعد تنام.",
+   "start": 12.444,
+   "end": 17.515
+  },
+  {
+   "n": 4,
+   "speaker": "Sara",
+   "en": "Elle va d'abord à la pharmacie, et le pharmacien lui dira d'aller aux urgences.",
+   "ar": "ستذهب أولاً إلى الصيدلية، وسيقول لها الصيدلي أن تذهب إلى الطوارئ.",
+   "start": 18.424,
+   "end": 24.98
+  },
+  {
+   "n": 5,
+   "speaker": "Sara",
+   "en": "Nous allons apprendre l'impératif avec un pronom : prenez-le, prenez-en.",
+   "ar": "سنتعلّم صيغة الأمر مع الضمير: «prenez-le» و«prenez-en».",
+   "start": 25.883,
+   "end": 31.716
+  },
+  {
+   "n": 6,
+   "speaker": "Sara",
+   "en": "Nous allons aussi entendre il faut que, avec le subjonctif, pour donner un conseil.",
+   "ar": "وسنستمع أيضاً إلى «il faut que» مع صيغة النصب، لتقديم نصيحة.",
+   "start": 32.624,
+   "end": 39.615
+  },
+  {
+   "n": 7,
+   "speaker": "Sara",
+   "en": "Et nous allons distinguer pendant et depuis, qui se ressemblent beaucoup.",
+   "ar": "وسنميّز بين «pendant» و«depuis»، وهما متشابهان كثيراً.",
+   "start": 40.524,
+   "end": 45.795
+  },
+  {
+   "n": 8,
+   "speaker": "Sara",
+   "en": "Écoutez la conversation, puis écoutez encore et répétez à voix haute.",
+   "ar": "استمعوا إلى المحادثة، ثم استمعوا مرة أخرى وكرّروا بصوت عالٍ.",
+   "start": 46.701,
+   "end": 52.74
+  },
+  {
+   "n": 9,
+   "speaker": "Sara",
+   "en": "L'histoire a quatre parties, et après chaque partie je répète les phrases importantes, puis à la fin nous révisons dix phrases clés.",
+   "ar": "تتكوّن القصة من أربعة أجزاء، وبعد كل جزء أكرّر الجمل المهمة، وفي النهاية نراجع عشر جمل أساسية.",
+   "start": 53.641,
+   "end": 64.4
+  },
+  {
+   "n": 10,
+   "speaker": "Sara",
+   "en": "Vous êtes prêts ? Commençons.",
+   "ar": "هل أنتم مستعدون؟ لنبدأ.",
+   "start": 65.301,
+   "end": 67.615
+  },
+  {
+   "n": 11,
+   "speaker": "Sara",
+   "en": "Je vous fais écouter la scène, exactement comme elle s'est passée.",
+   "ar": "سأجعلكم تستمعون إلى المشهد، كما حدث تماماً.",
+   "start": 68.52,
+   "end": 73.0
+  },
+  {
+   "n": 12,
+   "speaker": "Sara",
+   "en": "Il était neuf heures du matin, et je n'avais pas dormi depuis deux nuits.",
+   "ar": "كانت الساعة التاسعة صباحاً، ولم أكن قد نمت منذ ليلتين.",
+   "start": 73.902,
+   "end": 79.06
+  },
+  {
+   "n": 13,
+   "speaker": "Sara",
+   "en": "J'avais de la fièvre depuis trois jours, et les comprimés ne faisaient rien.",
+   "ar": "كانت عندي حمّى منذ ثلاثة أيام، ولم تكن الحبوب تفعل شيئاً.",
+   "start": 79.964,
+   "end": 84.581
+  },
+  {
+   "n": 14,
+   "speaker": "Sara",
+   "en": "Alors j'ai pris mon sac et je suis descendue à la pharmacie du coin.",
+   "ar": "فأخذت حقيبتي ونزلت إلى صيدلية الحيّ.",
+   "start": 85.505,
+   "end": 90.62
+  },
+  {
+   "n": 15,
+   "speaker": "Pharmacien",
+   "en": "Bonjour madame. Qu'est-ce qui ne va pas ?",
+   "ar": "صباح الخير يا سيدتي. ما الذي يؤلمك؟",
+   "start": 91.523,
+   "end": 94.24
+  },
+  {
+   "n": 16,
+   "speaker": "Sara",
+   "en": "J'ai de la fièvre depuis trois jours, et j'ai mal à la tête.",
+   "ar": "عندي حمّى منذ ثلاثة أيام، وصداع.",
+   "start": 95.142,
+   "end": 99.42
+  },
+  {
+   "n": 17,
+   "speaker": "Pharmacien",
+   "en": "Vous avez mesuré la température ? Elle était de combien ?",
+   "ar": "هل قستِ الحرارة؟ كم كانت؟",
+   "start": 100.329,
+   "end": 104.36
+  },
+  {
+   "n": 18,
+   "speaker": "Sara",
+   "en": "Trente-huit et demi hier soir, et trente-neuf ce matin.",
+   "ar": "ثمانية وثلاثون ونصف مساء أمس، وتسعة وثلاثون هذا الصباح.",
+   "start": 105.264,
+   "end": 109.58
+  },
+  {
+   "n": 19,
+   "speaker": "Pharmacien",
+   "en": "Et vous toussez ? Vous avez mal à la gorge ?",
+   "ar": "وهل تسعلين؟ هل تؤلمك حلقك؟",
+   "start": 110.483,
+   "end": 114.36
+  },
+  {
+   "n": 20,
+   "speaker": "Sara",
+   "en": "Je tousse un peu la nuit, mais ma gorge va bien.",
+   "ar": "أسعل قليلاً في الليل، لكن حلقي بخير.",
+   "start": 115.265,
+   "end": 118.82
+  },
+  {
+   "n": 21,
+   "speaker": "Pharmacien",
+   "en": "Vous prenez un médicament en ce moment ?",
+   "ar": "هل تأخذين دواءً الآن؟",
+   "start": 119.724,
+   "end": 122.243
+  },
+  {
+   "n": 22,
+   "speaker": "Sara",
+   "en": "Je prends des comprimés pour la fièvre, mais ils ne font rien.",
+   "ar": "آخذ حبوباً للحمّى، لكنها لا تفعل شيئاً.",
+   "start": 123.142,
+   "end": 127.42
+  },
+  {
+   "n": 23,
+   "speaker": "Pharmacien",
+   "en": "Donnez-moi la boîte, s'il vous plaît. Je vais regarder le dosage.",
+   "ar": "أعطني العلبة، من فضلك. سأنظر إلى الجرعة.",
+   "start": 128.323,
+   "end": 132.64
+  },
+  {
+   "n": 24,
+   "speaker": "Sara",
+   "en": "Voilà. J'en prends un toutes les six heures, comme c'est écrit.",
+   "ar": "ها هي. آخذ حبة كل ست ساعات، كما هو مكتوب.",
+   "start": 133.545,
+   "end": 137.895
+  },
+  {
+   "n": 25,
+   "speaker": "Pharmacien",
+   "en": "Le dosage est correct, mais ce médicament ne suffit pas ici.",
+   "ar": "الجرعة صحيحة، لكن هذا الدواء لا يكفي في هذه الحالة.",
+   "start": 138.803,
+   "end": 143.68
+  },
+  {
+   "n": 26,
+   "speaker": "Sara",
+   "en": "Alors qu'est-ce que je dois faire ?",
+   "ar": "إذن ماذا يجب أن أفعل؟",
+   "start": 144.583,
+   "end": 147.14
+  },
+  {
+   "n": 27,
+   "speaker": "Pharmacien",
+   "en": "Vous devez voir un médecin aujourd'hui. Allez aux urgences.",
+   "ar": "يجب أن تري طبيباً اليوم. اذهبي إلى الطوارئ.",
+   "start": 148.042,
+   "end": 152.56
+  },
+  {
+   "n": 28,
+   "speaker": "Sara",
+   "en": "Aux urgences ? Ce n'est pas un peu trop, pour une fièvre ?",
+   "ar": "الطوارئ؟ أليس ذلك كثيراً على حمّى؟",
+   "start": 153.464,
+   "end": 157.38
+  },
+  {
+   "n": 29,
+   "speaker": "Pharmacien",
+   "en": "Trois jours de fièvre, c'est un médecin qui doit décider.",
+   "ar": "ثلاثة أيام من الحمّى، والطبيب هو من يجب أن يقرّر.",
+   "start": 158.28,
+   "end": 161.902
+  },
+  {
+   "n": 30,
+   "speaker": "Sara",
+   "en": "D'accord. Et en attendant, je prends quelque chose ?",
+   "ar": "حسناً. وفي أثناء ذلك، هل آخذ شيئاً؟",
+   "start": 162.824,
+   "end": 166.655
+  },
+  {
+   "n": 31,
+   "speaker": "Pharmacien",
+   "en": "Prenez-en un maintenant, et buvez beaucoup d'eau.",
+   "ar": "خذي حبة الآن، واشربي ماءً كثيراً.",
+   "start": 167.563,
+   "end": 170.96
+  },
+  {
+   "n": 32,
+   "speaker": "Pharmacien",
+   "en": "Prenez-le avec de l'eau, pas avec du thé, et pas à jeun.",
+   "ar": "خذيها مع الماء، لا مع الشاي، ولا على معدة فارغة.",
+   "start": 171.862,
+   "end": 176.66
+  },
+  {
+   "n": 33,
+   "speaker": "Sara",
+   "en": "Compris. Et pour la nuit, quelque chose pour dormir ?",
+   "ar": "فهمت. ولليل، شيء يساعد على النوم؟",
+   "start": 177.563,
+   "end": 181.635
+  },
+  {
+   "n": 34,
+   "speaker": "Pharmacien",
+   "en": "Pas sans ordonnance. Le médecin décidera après l'examen.",
+   "ar": "ليس بلا وصفة. الطبيب سيقرّر بعد الفحص.",
+   "start": 182.543,
+   "end": 187.22
+  },
+  {
+   "n": 35,
+   "speaker": "Sara",
+   "en": "D'accord. Les urgences, c'est où exactement ?",
+   "ar": "حسناً. الطوارئ، أين هي بالضبط؟",
+   "start": 188.13,
+   "end": 191.92
+  },
+  {
+   "n": 36,
+   "speaker": "Pharmacien",
+   "en": "À l'hôpital El Salam, à dix minutes en taxi. L'entrée est à droite.",
+   "ar": "في مستشفى السلام، على عشر دقائق بالتاكسي. المدخل على اليمين.",
+   "start": 192.823,
+   "end": 198.66
+  },
+  {
+   "n": 37,
+   "speaker": "Sara",
+   "en": "Et il faut prendre un rendez-vous, ou on y va directement ?",
+   "ar": "وهل يجب أخذ موعد، أم نذهب مباشرة؟",
+   "start": 199.564,
+   "end": 203.395
+  },
+  {
+   "n": 38,
+   "speaker": "Pharmacien",
+   "en": "Directement. Aux urgences, on ne prend pas de rendez-vous.",
+   "ar": "مباشرة. في الطوارئ لا نأخذ مواعيد.",
+   "start": 204.303,
+   "end": 208.38
+  },
+  {
+   "n": 39,
+   "speaker": "Sara",
+   "en": "Et avec mon assurance, je paie quelque chose ?",
+   "ar": "ومع تأميني، هل أدفع شيئاً؟",
+   "start": 209.28,
+   "end": 212.592
+  },
+  {
+   "n": 40,
+   "speaker": "Pharmacien",
+   "en": "Prenez votre carte d'assurance et votre pièce d'identité. Ils vous diront.",
+   "ar": "خذي بطاقة التأمين وبطاقة الهوية. هم سيخبرونك.",
+   "start": 213.504,
+   "end": 218.57
+  },
+  {
+   "n": 41,
+   "speaker": "Sara",
+   "en": "J'ai les deux dans mon sac. Merci beaucoup.",
+   "ar": "الاثنتان في حقيبتي. شكراً جزيلاً.",
+   "start": 219.484,
+   "end": 222.192
+  },
+  {
+   "n": 42,
+   "speaker": "Pharmacien",
+   "en": "Prenez ce papier, avec le nom du médicament et le dosage.",
+   "ar": "خذي هذه الورقة، فيها اسم الدواء والجرعة.",
+   "start": 223.104,
+   "end": 227.492
+  },
+  {
+   "n": 43,
+   "speaker": "Sara",
+   "en": "Merci. Je vais appeler un taxi tout de suite.",
+   "ar": "شكراً. سأتّصل بتاكسي الآن.",
+   "start": 228.404,
+   "end": 231.915
+  },
+  {
+   "n": 44,
+   "speaker": "Pharmacien",
+   "en": "Attendez cinq minutes. Prenez-en un maintenant, avant de sortir.",
+   "ar": "انتظري خمس دقائق. خذي حبة الآن، قبل الخروج.",
+   "start": 232.824,
+   "end": 237.74
+  },
+  {
+   "n": 45,
+   "speaker": "Sara",
+   "en": "D'accord. Je le prends ici, avec un verre d'eau.",
+   "ar": "حسناً. سآخذها هنا، مع كأس ماء.",
+   "start": 238.644,
+   "end": 242.235
+  },
+  {
+   "n": 46,
+   "speaker": "Pharmacien",
+   "en": "Bien. Et si la fièvre monte encore, dites-le à l'infirmière en arrivant.",
+   "ar": "جيد. وإذا ارتفعت الحمّى أكثر، أخبري الممرضة عند الوصول.",
+   "start": 243.142,
+   "end": 249.086
+  },
+  {
+   "n": 47,
+   "speaker": "Sara",
+   "en": "Je vais lui dire. Merci pour tout, vraiment.",
+   "ar": "سأخبرها. شكراً على كل شيء، حقاً.",
+   "start": 250.002,
+   "end": 253.355
+  },
+  {
+   "n": 48,
+   "speaker": "Pharmacien",
+   "en": "Bon courage, madame. Et reposez-vous dès que vous pouvez.",
+   "ar": "بالتوفيق يا سيدتي. واستريحي بمجرد أن تستطيعي.",
+   "start": 254.261,
+   "end": 258.416
+  },
+  {
+   "n": 49,
+   "speaker": "Sara",
+   "en": "Et ce médicament, il donne sommeil ? Je travaille demain matin.",
+   "ar": "وهذا الدواء، هل يُنعِس؟ أنا أعمل صباح غد.",
+   "start": 259.321,
+   "end": 263.64
+  },
+  {
+   "n": 50,
+   "speaker": "Pharmacien",
+   "en": "Il peut donner sommeil, alors prenez-le le soir, avant de dormir.",
+   "ar": "قد يُنعِس، فخذيه مساءً، قبل النوم.",
+   "start": 264.551,
+   "end": 270.02
+  },
+  {
+   "n": 51,
+   "speaker": "Sara",
+   "en": "Et si j'oublie une dose, je prends deux comprimés après ?",
+   "ar": "وإذا نسيت جرعة، هل آخذ حبتين بعدها؟",
+   "start": 270.923,
+   "end": 274.996
+  },
+  {
+   "n": 52,
+   "speaker": "Pharmacien",
+   "en": "Non, jamais deux. Prenez-en un seul, et notez l'heure sur ce papier.",
+   "ar": "لا، لا حبتين أبداً. خذي حبة واحدة، وسجّلي الساعة على هذه الورقة.",
+   "start": 275.903,
+   "end": 281.62
+  },
+  {
+   "n": 53,
+   "speaker": "Sara",
+   "en": "D'accord. Et le sirop, il faut le garder au frais ?",
+   "ar": "حسناً. والشراب، هل يجب حفظه في الثلاجة؟",
+   "start": 282.531,
+   "end": 287.12
+  },
+  {
+   "n": 54,
+   "speaker": "Pharmacien",
+   "en": "Pas au frais, mais à l'abri de la lumière, dans un placard fermé.",
+   "ar": "لا في الثلاجة، بل بعيداً عن الضوء، في خزانة مغلقة.",
+   "start": 288.024,
+   "end": 293.115
+  },
+  {
+   "n": 55,
+   "speaker": "Sara",
+   "en": "Et pour les enfants, ce médicament n'est pas dangereux ?",
+   "ar": "وللأطفال، هذا الدواء ليس خطراً؟",
+   "start": 294.043,
+   "end": 297.275
+  },
+  {
+   "n": 56,
+   "speaker": "Pharmacien",
+   "en": "Gardez-le en hauteur. Les enfants ne doivent pas le trouver.",
+   "ar": "احفظيه في مكان عالٍ. الأطفال لا يجب أن يجدوه.",
+   "start": 298.184,
+   "end": 302.9
+  },
+  {
+   "n": 57,
+   "speaker": "Sara",
+   "en": "J'ai deux enfants, alors je vais le mettre dans l'armoire du haut.",
+   "ar": "لديّ طفلان، لذلك سأضعه في الخزانة العلوية.",
+   "start": 303.803,
+   "end": 307.92
+  },
+  {
+   "n": 58,
+   "speaker": "Pharmacien",
+   "en": "Très bien. Et il faut que vous mangiez avant de le prendre.",
+   "ar": "جيد جداً. ويجب أن تأكلي قبل أخذه.",
+   "start": 308.823,
+   "end": 313.22
+  },
+  {
+   "n": 59,
+   "speaker": "Sara",
+   "en": "Même une biscotte, comme vous avez dit ?",
+   "ar": "حتى قطعة بسكويت، كما قلتم؟",
+   "start": 314.123,
+   "end": 317.12
+  },
+  {
+   "n": 60,
+   "speaker": "Pharmacien",
+   "en": "Même une biscotte. L'estomac vide, le comprimé fait mal.",
+   "ar": "حتى قطعة بسكويت. على معدة فارغة، الحبة تؤلم.",
+   "start": 318.022,
+   "end": 323.06
+  },
+  {
+   "n": 61,
+   "speaker": "Sara",
+   "en": "Compris. Je vais acheter quelque chose à manger en sortant.",
+   "ar": "فهمت. سأشتري شيئاً آكله عند الخروج.",
+   "start": 323.964,
+   "end": 327.632
+  },
+  {
+   "n": 62,
+   "speaker": "Pharmacien",
+   "en": "Il faut que vous mangiez quelque chose de léger avant chaque comprimé du matin.",
+   "ar": "يجب أن تأكلي شيئاً خفيفاً قبل كل حبة في الصباح.",
+   "start": 328.544,
+   "end": 333.66
+  },
+  {
+   "n": 63,
+   "speaker": "Sara",
+   "en": "Il faut que je mange maintenant, alors, sinon le comprimé va me faire mal.",
+   "ar": "إذن يجب أن آكل الآن، وإلا فستؤلمني الحبة.",
+   "start": 334.562,
+   "end": 339.24
+  },
+  {
+   "n": 64,
+   "speaker": "Sara",
+   "en": "Le taxi est arrivé en sept minutes, et je suis entrée aux urgences à dix heures.",
+   "ar": "وصل التاكسي في سبع دقائق، ودخلت الطوارئ في العاشرة.",
+   "start": 340.151,
+   "end": 347.415
+  },
+  {
+   "n": 65,
+   "speaker": "Sara",
+   "en": "La salle d'attente était pleine, et il y avait beaucoup de bruit.",
+   "ar": "كانت غرفة الانتظار ممتلئة، وكان الضجيج كثيراً.",
+   "start": 348.327,
+   "end": 353.115
+  },
+  {
+   "n": 66,
+   "speaker": "Omar",
+   "en": "Sara ? Qu'est-ce que tu fais ici ? Tu es malade ?",
+   "ar": "سارة؟ ماذا تفعلين هنا؟ هل أنت مريضة؟",
+   "start": 354.021,
+   "end": 358.092
+  },
+  {
+   "n": 67,
+   "speaker": "Sara",
+   "en": "Omar ! J'ai de la fièvre depuis trois jours, et le pharmacien m'a envoyée ici.",
+   "ar": "عمر! عندي حمّى منذ ثلاثة أيام، والصيدلي أرسلني هنا.",
+   "start": 359.002,
+   "end": 364.716
+  },
+  {
+   "n": 68,
+   "speaker": "Omar",
+   "en": "Tu as attendu longtemps ? Il y a combien de personnes avant toi ?",
+   "ar": "هل انتظرتِ طويلاً؟ كم شخصاً قبلك؟",
+   "start": 365.623,
+   "end": 370.02
+  },
+  {
+   "n": 69,
+   "speaker": "Sara",
+   "en": "Je suis arrivée à dix heures, et j'attends depuis quarante minutes.",
+   "ar": "وصلت في العاشرة، وأنتظر منذ أربعين دقيقة.",
+   "start": 370.92,
+   "end": 375.8
+  },
+  {
+   "n": 70,
+   "speaker": "Omar",
+   "en": "Je vais rester avec toi. Tu as mangé quelque chose ce matin ?",
+   "ar": "سأبقى معك. هل أكلتِ شيئاً هذا الصباح؟",
+   "start": 376.701,
+   "end": 380.62
+  },
+  {
+   "n": 71,
+   "speaker": "Sara",
+   "en": "Non, je n'avais pas faim. J'ai seulement bu de l'eau.",
+   "ar": "لا، لم تكن عندي شهية. شربت ماءً فقط.",
+   "start": 381.524,
+   "end": 385.891
+  },
+  {
+   "n": 72,
+   "speaker": "Omar",
+   "en": "Il faut que tu manges un peu, même une biscotte, avant les médicaments.",
+   "ar": "يجب أن تأكلي قليلاً، ولو قطعة بسكويت، قبل الأدوية.",
+   "start": 386.782,
+   "end": 391.338
+  },
+  {
+   "n": 73,
+   "speaker": "Sara",
+   "en": "Je sais, mais je n'ai pas envie. J'ai mal partout.",
+   "ar": "أعرف، لكن ليس عندي رغبة. كل شيء يؤلمني.",
+   "start": 392.244,
+   "end": 396.512
+  },
+  {
+   "n": 74,
+   "speaker": "Omar",
+   "en": "Attends ici, je vais chercher un café et une biscotte.",
+   "ar": "انتظري هنا، سأحضر قهوة وبسكويت.",
+   "start": 397.424,
+   "end": 401.66
+  },
+  {
+   "n": 75,
+   "speaker": "Sara",
+   "en": "Merci. Et prends-en deux, au cas où l'attente dure.",
+   "ar": "شكراً. وخذ اثنين، في حال طال الانتظار.",
+   "start": 402.563,
+   "end": 406.715
+  },
+  {
+   "n": 76,
+   "speaker": "Sara",
+   "en": "À onze heures, une infirmière a appelé mon nom.",
+   "ar": "في الحادية عشرة، نادت ممرضة اسمي.",
+   "start": 407.623,
+   "end": 411.375
+  },
+  {
+   "n": 77,
+   "speaker": "Médecin",
+   "en": "Bonjour madame, asseyez-vous. Qu'est-ce qui vous amène ?",
+   "ar": "صباح الخير يا سيدتي، تفضّلي بالجلوس. ما الذي جاء بك؟",
+   "start": 412.285,
+   "end": 416.045
+  },
+  {
+   "n": 78,
+   "speaker": "Sara",
+   "en": "J'ai de la fièvre depuis trois jours, et j'ai mal à la tête et au dos.",
+   "ar": "عندي حمّى منذ ثلاثة أيام، وصداع وألم في الظهر.",
+   "start": 416.982,
+   "end": 422.38
+  },
+  {
+   "n": 79,
+   "speaker": "Médecin",
+   "en": "Vous avez pris votre température ce matin ? Elle était de combien ?",
+   "ar": "هل قستِ حرارتك هذا الصباح؟ كم كانت؟",
+   "start": 423.284,
+   "end": 427.004
+  },
+  {
+   "n": 80,
+   "speaker": "Sara",
+   "en": "Trente-neuf à sept heures, et trente-huit six maintenant.",
+   "ar": "تسعة وثلاثون في السابعة، وثمانية وثلاثون وستة الآن.",
+   "start": 428.384,
+   "end": 433.3
+  },
+  {
+   "n": 81,
+   "speaker": "Médecin",
+   "en": "Et pendant ces trois jours, vous avez toussé ? Vous avez eu froid ?",
+   "ar": "وخلال هذه الأيام الثلاثة، هل سعلتِ؟ هل شعرتِ بالبرد؟",
+   "start": 434.203,
+   "end": 439.363
+  },
+  {
+   "n": 82,
+   "speaker": "Sara",
+   "en": "J'ai eu froid la nuit, et je tousse un peu, surtout le matin.",
+   "ar": "شعرت بالبرد في الليل، وأسعل قليلاً، خصوصاً في الصباح.",
+   "start": 439.503,
+   "end": 444.58
+  },
+  {
+   "n": 83,
+   "speaker": "Médecin",
+   "en": "Vous prenez un traitement en ce moment ? Pour autre chose ?",
+   "ar": "هل تأخذين علاجاً الآن؟ لشيء آخر؟",
+   "start": 445.484,
+   "end": 449.084
+  },
+  {
+   "n": 84,
+   "speaker": "Sara",
+   "en": "Seulement les comprimés pour la fièvre. Rien d'autre.",
+   "ar": "فقط حبوب الحمّى. لا شيء آخر.",
+   "start": 449.982,
+   "end": 453.655
+  },
+  {
+   "n": 85,
+   "speaker": "Médecin",
+   "en": "Très bien. Je vais vous examiner. Respirez fort, s'il vous plaît.",
+   "ar": "جيد جداً. سأفحصك. خذي نفساً عميقاً، من فضلك.",
+   "start": 454.562,
+   "end": 459.642
+  },
+  {
+   "n": 86,
+   "speaker": "Sara",
+   "en": "Comme ça ? Ça fait mal quand je respire profondément.",
+   "ar": "هكذا؟ يؤلمني عندما أتنفّس بعمق.",
+   "start": 459.868,
+   "end": 463.375
+  },
+  {
+   "n": 87,
+   "speaker": "Médecin",
+   "en": "Je vois. Ouvrez la bouche, et dites ah.",
+   "ar": "أرى. افتحي فمك، وقولي آه.",
+   "start": 464.291,
+   "end": 468.251
+  },
+  {
+   "n": 88,
+   "speaker": "Sara",
+   "en": "Ah... C'est grave, docteur ?",
+   "ar": "آه... هل الأمر خطير يا دكتور؟",
+   "start": 469.149,
+   "end": 472.021
+  },
+  {
+   "n": 89,
+   "speaker": "Médecin",
+   "en": "Ce n'est pas grave, mais vous devez faire une prise de sang.",
+   "ar": "ليس خطيراً، لكن يجب أن تجري تحليلاً للدم.",
+   "start": 472.922,
+   "end": 476.842
+  },
+  {
+   "n": 90,
+   "speaker": "Sara",
+   "en": "Une prise de sang ? Maintenant ?",
+   "ar": "تحليل دم؟ الآن؟",
+   "start": 477.784,
+   "end": 480.14
+  },
+  {
+   "n": 91,
+   "speaker": "Médecin",
+   "en": "Oui, tout de suite. Vous devez aussi rester ici deux heures.",
+   "ar": "نعم، الآن. ويجب أيضاً أن تبقي هنا ساعتين.",
+   "start": 481.044,
+   "end": 486.484
+  },
+  {
+   "n": 92,
+   "speaker": "Sara",
+   "en": "Deux heures ? Je dois appeler mon travail, alors.",
+   "ar": "ساعتان؟ إذن يجب أن أتّصل بعملي.",
+   "start": 486.623,
+   "end": 489.62
+  },
+  {
+   "n": 93,
+   "speaker": "Médecin",
+   "en": "Vous pouvez appeler, mais ne partez pas avant les résultats.",
+   "ar": "يمكنك أن تتّصلي، لكن لا تنصرفي قبل النتائج.",
+   "start": 490.523,
+   "end": 494.763
+  },
+  {
+   "n": 94,
+   "speaker": "Sara",
+   "en": "D'accord. Et je prends un médicament en attendant ?",
+   "ar": "حسناً. وهل آخذ دواءً في أثناء ذلك؟",
+   "start": 495.504,
+   "end": 499.22
+  },
+  {
+   "n": 95,
+   "speaker": "Médecin",
+   "en": "Prenez-le après la prise de sang, pas avant. L'infirmière vous le donnera.",
+   "ar": "خذيه بعد تحليل الدم، لا قبله. الممرضة ستعطيك إياه.",
+   "start": 500.127,
+   "end": 505.487
+  },
+  {
+   "n": 96,
+   "speaker": "Sara",
+   "en": "Et pour le travail, vous pouvez me donner un papier ?",
+   "ar": "وللعمل، هل يمكنكم أن تعطوني ورقة؟",
+   "start": 506.705,
+   "end": 510.372
+  },
+  {
+   "n": 97,
+   "speaker": "Médecin",
+   "en": "Bien sûr. Je vous ferai un certificat avant que vous partiez.",
+   "ar": "بالطبع. سأكتب لك شهادة قبل أن تنصرفي.",
+   "start": 511.282,
+   "end": 515.282
+  },
+  {
+   "n": 98,
+   "speaker": "Sara",
+   "en": "Merci. Je vais m'asseoir là-bas avec mon ami.",
+   "ar": "شكراً. سأجلس هناك مع صديقي.",
+   "start": 516.543,
+   "end": 520.34
+  },
+  {
+   "n": 99,
+   "speaker": "Médecin",
+   "en": "Parfait. Et buvez de l'eau, mais pas de café pendant deux heures.",
+   "ar": "ممتاز. واشربي ماءً، لا قهوة، لمدة ساعتين.",
+   "start": 521.244,
+   "end": 526.164
+  },
+  {
+   "n": 100,
+   "speaker": "Sara",
+   "en": "Omar va être déçu, il vient d'en acheter deux.",
+   "ar": "سيكون عمر خائباً، فقد اشترى اثنتين الآن.",
+   "start": 526.51,
+   "end": 530.5
+  },
+  {
+   "n": 101,
+   "speaker": "Médecin",
+   "en": "Il peut les boire lui-même. Vous, prenez de l'eau.",
+   "ar": "يمكنه أن يشربهما هو. أما أنتِ، فاشربي ماءً.",
+   "start": 531.404,
+   "end": 535.604
+  },
+  {
+   "n": 102,
+   "speaker": "Sara",
+   "en": "Compris, docteur. Merci beaucoup.",
+   "ar": "فهمت يا دكتور. شكراً جزيلاً.",
+   "start": 536.344,
+   "end": 538.895
+  },
+  {
+   "n": 103,
+   "speaker": "Médecin",
+   "en": "Vous avez voyagé ces dernières semaines, ou vous avez été en contact avec un malade ?",
+   "ar": "هل سافرتِ في الأسابيع الأخيرة، أم كنتِ على تواصل مع مريض؟",
+   "start": 539.806,
+   "end": 545.646
+  },
+  {
+   "n": 104,
+   "speaker": "Sara",
+   "en": "Mon collègue avait la grippe la semaine dernière, et je travaille à côté de lui.",
+   "ar": "زميلي كان مصاباً بالإنفلونزا الأسبوع الماضي، وأنا أعمل بجانبه.",
+   "start": 546.622,
+   "end": 552.06
+  },
+  {
+   "n": 105,
+   "speaker": "Médecin",
+   "en": "C'est probablement comme ça que vous l'avez attrapée.",
+   "ar": "على الأرجح هكذا أُصبتِ بها.",
+   "start": 552.965,
+   "end": 556.085
+  },
+  {
+   "n": 106,
+   "speaker": "Médecin",
+   "en": "Vous dormez combien d'heures ?",
+   "ar": "كم ساعة تنامين؟",
+   "start": 557.383,
+   "end": 559.503
+  },
+  {
+   "n": 107,
+   "speaker": "Sara",
+   "en": "Cinq ou six heures, et parfois moins quand j'ai beaucoup de travail.",
+   "ar": "خمس أو ست ساعات، وأحياناً أقلّ عندما يكون عندي عمل كثير.",
+   "start": 560.403,
+   "end": 564.632
+  },
+  {
+   "n": 108,
+   "speaker": "Médecin",
+   "en": "Cinq heures, ce n'est pas assez, et c'est pour ça que la fièvre dure.",
+   "ar": "خمس ساعات لا تكفي، ولهذا تطول الحمّى.",
+   "start": 565.543,
+   "end": 569.943
+  },
+  {
+   "n": 109,
+   "speaker": "Sara",
+   "en": "Je sais, mais je me lève à cinq heures pour préparer les enfants.",
+   "ar": "أعرف، لكنني أستيقظ في الخامسة لأُعدّ الأطفال.",
+   "start": 571.204,
+   "end": 575.616
+  },
+  {
+   "n": 110,
+   "speaker": "Médecin",
+   "en": "Vous devez dormir sept heures au moins cette semaine.",
+   "ar": "يجب أن تنامي سبع ساعات على الأقل هذا الأسبوع.",
+   "start": 576.503,
+   "end": 581.023
+  },
+  {
+   "n": 111,
+   "speaker": "Sara",
+   "en": "Sept heures, avec les enfants ? Je vais essayer, vraiment.",
+   "ar": "سبع ساعات، مع الأطفال؟ سأحاول، حقاً.",
+   "start": 581.244,
+   "end": 586.16
+  },
+  {
+   "n": 112,
+   "speaker": "Médecin",
+   "en": "Demandez de l'aide à votre famille pour trois ou quatre jours.",
+   "ar": "اطلبي المساعدة من عائلتك لثلاثة أو أربعة أيام.",
+   "start": 587.064,
+   "end": 591.464
+  },
+  {
+   "n": 113,
+   "speaker": "Sara",
+   "en": "Ma sœur peut prendre les enfants jeudi et vendredi.",
+   "ar": "أختي تستطيع أن تأخذ الأطفال يومي الخميس والجمعة.",
+   "start": 592.403,
+   "end": 596.32
+  },
+  {
+   "n": 114,
+   "speaker": "Médecin",
+   "en": "Parfait. Et vous, vous restez au lit ces deux jours-là.",
+   "ar": "ممتاز. وأنتِ، تبقي في السرير هذين اليومين.",
+   "start": 597.233,
+   "end": 602.073
+  },
+  {
+   "n": 115,
+   "speaker": "Médecin",
+   "en": "Avez-vous d'autres questions avant de partir ?",
+   "ar": "هل لديك أسئلة أخرى قبل الانصراف؟",
+   "start": 603.482,
+   "end": 606.282
+  },
+  {
+   "n": 116,
+   "speaker": "Sara",
+   "en": "Une seule : quand est-ce que je peux retourner au travail ?",
+   "ar": "سؤال واحد: متى أستطيع العودة إلى العمل؟",
+   "start": 607.503,
+   "end": 611.336
+  },
+  {
+   "n": 117,
+   "speaker": "Médecin",
+   "en": "Quand vous aurez deux jours sans fièvre, pas avant.",
+   "ar": "عندما تمضي يومان بلا حمّى، وليس قبل ذلك.",
+   "start": 612.241,
+   "end": 615.681
+  },
+  {
+   "n": 118,
+   "speaker": "Médecin",
+   "en": "Il faut que vous mangiez de la soupe le soir, et rien de gras pendant cinq jours.",
+   "ar": "يجب أن تأكلي شوربة مساءً، ولا شيء دسماً لخمسة أيام.",
+   "start": 616.944,
+   "end": 622.944
+  },
+  {
+   "n": 119,
+   "speaker": "Médecin",
+   "en": "Il faut que vous reveniez vendredi matin si la fièvre ne baisse pas avant.",
+   "ar": "يجب أن تعودي صباح الجمعة إن لم تنخفض الحمّى قبل ذلك.",
+   "start": 623.487,
+   "end": 629.327
+  },
+  {
+   "n": 120,
+   "speaker": "Sara",
+   "en": "Il faut que je revienne avec le certificat, ou vous l'envoyez par mail ?",
+   "ar": "هل يجب أن أعود بالشهادة، أم ترسلونها بالبريد؟",
+   "start": 629.544,
+   "end": 634.02
+  },
+  {
+   "n": 121,
+   "speaker": "Omar",
+   "en": "Il faut que tu reviennes me voir avant de repartir au travail, promets-le-moi.",
+   "ar": "يجب أن تعودي لتريني قبل أن تعودي إلى العمل، أعديني بذلك.",
+   "start": 634.924,
+   "end": 639.935
+  },
+  {
+   "n": 122,
+   "speaker": "Sara",
+   "en": "J'ai attendu deux heures, et l'infirmière m'a appelée pour les résultats.",
+   "ar": "انتظرت ساعتين، ثم نادتني الممرضة للنتائج.",
+   "start": 640.864,
+   "end": 645.644
+  },
+  {
+   "n": 123,
+   "speaker": "Médecin",
+   "en": "Les résultats sont bons, ce n'est pas une infection grave.",
+   "ar": "النتائج جيدة، ليست عدوى خطيرة.",
+   "start": 646.562,
+   "end": 650.562
+  },
+  {
+   "n": 124,
+   "speaker": "Sara",
+   "en": "Alors qu'est-ce que j'ai, exactement ?",
+   "ar": "إذن ما الذي عندي بالضبط؟",
+   "start": 651.464,
+   "end": 654.7
+  },
+  {
+   "n": 125,
+   "speaker": "Médecin",
+   "en": "C'est une grippe, avec de la fièvre qui dure. Il faut du repos.",
+   "ar": "إنها إنفلونزا، مع حمّى تطول. تحتاجين إلى راحة.",
+   "start": 655.604,
+   "end": 660.884
+  },
+  {
+   "n": 126,
+   "speaker": "Sara",
+   "en": "Combien de jours de repos ? Je travaille tous les jours.",
+   "ar": "كم يوماً من الراحة؟ أنا أعمل كل يوم.",
+   "start": 661.542,
+   "end": 665.34
+  },
+  {
+   "n": 127,
+   "speaker": "Médecin",
+   "en": "Cinq jours. Je vous fais un certificat pour votre travail.",
+   "ar": "خمسة أيام. سأكتب لك شهادة لعملك.",
+   "start": 666.244,
+   "end": 670.284
+  },
+  {
+   "n": 128,
+   "speaker": "Sara",
+   "en": "Cinq jours, c'est beaucoup. Je dois prévenir mon chef aujourd'hui.",
+   "ar": "خمسة أيام كثيرة. يجب أن أخبر مديري اليوم.",
+   "start": 671.343,
+   "end": 675.935
+  },
+  {
+   "n": 129,
+   "speaker": "Médecin",
+   "en": "Prévenez-le maintenant, et restez au lit jusqu'à lundi.",
+   "ar": "أخبريه الآن، وابقي في السرير حتى الاثنين.",
+   "start": 676.844,
+   "end": 681.484
+  },
+  {
+   "n": 130,
+   "speaker": "Sara",
+   "en": "Et les médicaments ? J'en ai besoin de combien ?",
+   "ar": "والأدوية؟ كم أحتاج منها؟",
+   "start": 681.823,
+   "end": 684.78
+  },
+  {
+   "n": 131,
+   "speaker": "Médecin",
+   "en": "Voici une ordonnance. Prenez-en un le matin et un le soir.",
+   "ar": "هذه وصفة. خذي حبة صباحاً وحبة مساءً.",
+   "start": 685.685,
+   "end": 691.045
+  },
+  {
+   "n": 132,
+   "speaker": "Sara",
+   "en": "Avec de l'eau, et pas à jeun, comme le pharmacien a dit ?",
+   "ar": "مع الماء، وليس على معدة فارغة، كما قال الصيدلي؟",
+   "start": 692.145,
+   "end": 696.476
+  },
+  {
+   "n": 133,
+   "speaker": "Médecin",
+   "en": "Exactement. Prenez-le après le repas, et buvez beaucoup.",
+   "ar": "بالضبط. خذيها بعد الأكل، واشربي كثيراً.",
+   "start": 697.364,
+   "end": 702.684
+  },
+  {
+   "n": 134,
+   "speaker": "Sara",
+   "en": "Et si la fièvre ne baisse pas en deux jours ?",
+   "ar": "وإذا لم تنخفض الحمّى في يومين؟",
+   "start": 703.665,
+   "end": 706.7
+  },
+  {
+   "n": 135,
+   "speaker": "Médecin",
+   "en": "Alors il faut que vous reveniez ici. Ne restez pas à la maison.",
+   "ar": "إذن يجب أن تعودي إلى هنا. لا تبقي في البيت.",
+   "start": 707.602,
+   "end": 712.282
+  },
+  {
+   "n": 136,
+   "speaker": "Sara",
+   "en": "Compris. Et pour manger, il y a des choses à éviter ?",
+   "ar": "فهمت. وللطعام، هل هناك أشياء يجب تجنّبها؟",
+   "start": 713.303,
+   "end": 717.261
+  },
+  {
+   "n": 137,
+   "speaker": "Médecin",
+   "en": "Évitez le café et les plats très gras pendant quelques jours.",
+   "ar": "تجنّبي القهوة والأطباق الدسمة جداً لبضعة أيام.",
+   "start": 718.164,
+   "end": 722.804
+  },
+  {
+   "n": 138,
+   "speaker": "Sara",
+   "en": "Et le travail sur l'ordinateur, c'est possible ?",
+   "ar": "والعمل على الحاسوب، هل هو ممكن؟",
+   "start": 724.389,
+   "end": 727.975
+  },
+  {
+   "n": 139,
+   "speaker": "Médecin",
+   "en": "Une heure par jour, pas plus. Vos yeux ont besoin de repos aussi.",
+   "ar": "ساعة في اليوم، لا أكثر. عيناك تحتاجان إلى راحة أيضاً.",
+   "start": 728.884,
+   "end": 734.004
+  },
+  {
+   "n": 140,
+   "speaker": "Sara",
+   "en": "D'accord. Merci docteur. Je passe à la pharmacie en sortant ?",
+   "ar": "حسناً. شكراً يا دكتور. هل أمرّ على الصيدلية عند الخروج؟",
+   "start": 734.502,
+   "end": 739.54
+  },
+  {
+   "n": 141,
+   "speaker": "Médecin",
+   "en": "Oui, celle de l'hôpital est au rez-de-chaussée, à gauche.",
+   "ar": "نعم، صيدلية المستشفى في الطابق الأرضي، على اليسار.",
+   "start": 740.445,
+   "end": 744.605
+  },
+  {
+   "n": 142,
+   "speaker": "Sara",
+   "en": "Je descends tout de suite. Merci pour votre aide.",
+   "ar": "سأنزل الآن. شكراً على مساعدتكم.",
+   "start": 745.545,
+   "end": 748.46
+  },
+  {
+   "n": 143,
+   "speaker": "Médecin",
+   "en": "Bon courage, et reposez-vous vraiment. C'est le plus important.",
+   "ar": "بالتوفيق، واستريحي حقاً. هذا هو الأهم.",
+   "start": 749.365,
+   "end": 753.645
+  },
+  {
+   "n": 144,
+   "speaker": "Sara",
+   "en": "Je suis passée à la pharmacie de l'hôpital, et j'ai donné l'ordonnance.",
+   "ar": "مررت على صيدلية المستشفى، وأعطيت الوصفة.",
+   "start": 754.67,
+   "end": 759.212
+  },
+  {
+   "n": 145,
+   "speaker": "Pharmacien",
+   "en": "Bonjour madame. Vous avez la fièvre depuis combien de temps maintenant ?",
+   "ar": "صباح الخير يا سيدتي. منذ متى والحمّى عندك الآن؟",
+   "start": 760.123,
+   "end": 764.8
+  },
+  {
+   "n": 146,
+   "speaker": "Sara",
+   "en": "Depuis quatre jours, et le médecin a dit que c'est une grippe.",
+   "ar": "منذ أربعة أيام، وقال الطبيب إنها إنفلونزا.",
+   "start": 765.705,
+   "end": 770.42
+  },
+  {
+   "n": 147,
+   "speaker": "Pharmacien",
+   "en": "Prenez ce sirop le soir, et ces comprimés le matin après le repas.",
+   "ar": "خذي هذا الشراب مساءً، وهذه الحبوب صباحاً بعد الأكل.",
+   "start": 771.325,
+   "end": 777.24
+  },
+  {
+   "n": 148,
+   "speaker": "Sara",
+   "en": "Pendant combien de jours je prends le sirop ?",
+   "ar": "لكم يوم آخذ الشراب؟",
+   "start": 778.144,
+   "end": 780.82
+  },
+  {
+   "n": 149,
+   "speaker": "Pharmacien",
+   "en": "Pendant cinq jours, pas plus. Après, vous devez arrêter.",
+   "ar": "خمسة أيام، لا أكثر. بعدها يجب أن تتوقّفي.",
+   "start": 781.724,
+   "end": 786.8
+  },
+  {
+   "n": 150,
+   "speaker": "Sara",
+   "en": "Et je peux prendre les deux en même temps ?",
+   "ar": "وهل أستطيع أخذ الاثنين في الوقت نفسه؟",
+   "start": 787.703,
+   "end": 790.02
+  },
+  {
+   "n": 151,
+   "speaker": "Pharmacien",
+   "en": "Oui, mais pas dans le même verre. Prenez-les séparément.",
+   "ar": "نعم، لكن ليس في الكأس نفسه. خذيهما منفصلين.",
+   "start": 790.921,
+   "end": 796.16
+  },
+  {
+   "n": 152,
+   "speaker": "Sara",
+   "en": "D'accord. Combien je paie avec mon assurance ?",
+   "ar": "حسناً. كم أدفع مع تأميني؟",
+   "start": 797.062,
+   "end": 800.74
+  },
+  {
+   "n": 153,
+   "speaker": "Pharmacien",
+   "en": "Avec l'assurance, cent vingt livres pour les deux.",
+   "ar": "مع التأمين، مئة وعشرون جنيهاً للاثنين.",
+   "start": 801.644,
+   "end": 805.462
+  },
+  {
+   "n": 154,
+   "speaker": "Sara",
+   "en": "C'est raisonnable. Je paie par carte, s'il vous plaît.",
+   "ar": "هذا معقول. سأدفع بالبطاقة، من فضلك.",
+   "start": 806.384,
+   "end": 809.816
+  },
+  {
+   "n": 155,
+   "speaker": "Pharmacien",
+   "en": "Voilà. Et voici le reçu, gardez-le pour l'assurance.",
+   "ar": "تفضّلي. وهذا الإيصال، احتفظي به للتأمين.",
+   "start": 810.725,
+   "end": 815.76
+  },
+  {
+   "n": 156,
+   "speaker": "Sara",
+   "en": "Merci. Je rentre à la maison maintenant.",
+   "ar": "شكراً. سأعود إلى البيت الآن.",
+   "start": 816.67,
+   "end": 819.74
+  },
+  {
+   "n": 157,
+   "speaker": "Sara",
+   "en": "Le soir, Omar est passé avec des fruits et une soupe.",
+   "ar": "في المساء، مرّ عمر ومعه فاكهة وشوربة.",
+   "start": 820.645,
+   "end": 825.0
+  },
+  {
+   "n": 158,
+   "speaker": "Omar",
+   "en": "Tu as mangé quelque chose depuis ce matin ?",
+   "ar": "هل أكلتِ شيئاً منذ هذا الصباح؟",
+   "start": 825.904,
+   "end": 829.02
+  },
+  {
+   "n": 159,
+   "speaker": "Sara",
+   "en": "Seulement une biscotte, et j'ai bu beaucoup d'eau.",
+   "ar": "قطعة بسكويت فقط، وشربت ماءً كثيراً.",
+   "start": 829.921,
+   "end": 833.684
+  },
+  {
+   "n": 160,
+   "speaker": "Omar",
+   "en": "Il faut que tu manges cette soupe maintenant, même un peu.",
+   "ar": "يجب أن تأكلي هذه الشوربة الآن، ولو قليلاً.",
+   "start": 834.583,
+   "end": 837.98
+  },
+  {
+   "n": 161,
+   "speaker": "Sara",
+   "en": "D'accord. Elle sent bon, en plus.",
+   "ar": "حسناً. رائحتها جيدة أيضاً.",
+   "start": 838.885,
+   "end": 842.115
+  },
+  {
+   "n": 162,
+   "speaker": "Omar",
+   "en": "Tu as les médicaments ? Tu les as pris à quelle heure ?",
+   "ar": "هل عندك الأدوية؟ وفي أي ساعة أخذتيها؟",
+   "start": 843.022,
+   "end": 846.464
+  },
+  {
+   "n": 163,
+   "speaker": "Sara",
+   "en": "J'ai pris les comprimés à deux heures, et le sirop à sept.",
+   "ar": "أخذت الحبوب في الثانية، والشراب في السابعة.",
+   "start": 847.364,
+   "end": 852.32
+  },
+  {
+   "n": 164,
+   "speaker": "Omar",
+   "en": "Bien. Et la fièvre, elle est de combien maintenant ?",
+   "ar": "جيد. والحمّى، كم هي الآن؟",
+   "start": 853.222,
+   "end": 857.5
+  },
+  {
+   "n": 165,
+   "speaker": "Sara",
+   "en": "Trente-huit deux. Elle baisse depuis cet après-midi.",
+   "ar": "ثمانية وثلاثون واثنان. إنها تنخفض منذ بعد الظهر.",
+   "start": 858.403,
+   "end": 862.28
+  },
+  {
+   "n": 166,
+   "speaker": "Omar",
+   "en": "Tu as appelé ton travail ?",
+   "ar": "هل اتّصلتِ بعملك؟",
+   "start": 863.184,
+   "end": 865.62
+  },
+  {
+   "n": 167,
+   "speaker": "Sara",
+   "en": "Oui, j'ai envoyé le certificat, et mon chef a dit de me reposer.",
+   "ar": "نعم، أرسلت الشهادة، وقال مديري أن أستريح.",
+   "start": 866.522,
+   "end": 871.982
+  },
+  {
+   "n": 168,
+   "speaker": "Omar",
+   "en": "Cinq jours, c'est bien. Tu avais besoin de ça depuis longtemps.",
+   "ar": "خمسة أيام جيدة. كنتِ بحاجة إلى ذلك منذ وقت طويل.",
+   "start": 872.905,
+   "end": 877.1
+  },
+  {
+   "n": 169,
+   "speaker": "Sara",
+   "en": "Je sais. Je travaillais tous les jours depuis six mois.",
+   "ar": "أعرف. كنت أعمل كل يوم منذ ستة أشهر.",
+   "start": 878.005,
+   "end": 882.56
+  },
+  {
+   "n": 170,
+   "speaker": "Omar",
+   "en": "Pendant six mois, sans un seul jour de repos ?",
+   "ar": "ستة أشهر، دون يوم راحة واحد؟",
+   "start": 883.464,
+   "end": 887.186
+  },
+  {
+   "n": 171,
+   "speaker": "Sara",
+   "en": "J'ai pris deux jours en mars, c'est tout.",
+   "ar": "أخذت يومين في مارس، هذا كل شيء.",
+   "start": 888.084,
+   "end": 891.08
+  },
+  {
+   "n": 172,
+   "speaker": "Omar",
+   "en": "Alors ces cinq jours ne sont pas du luxe.",
+   "ar": "إذن هذه الأيام الخمسة ليست رفاهية.",
+   "start": 891.983,
+   "end": 895.9
+  },
+  {
+   "n": 173,
+   "speaker": "Sara",
+   "en": "Non. Et demain, je vais dormir toute la matinée.",
+   "ar": "لا. وغداً سأنام طوال الصباح.",
+   "start": 896.804,
+   "end": 901.156
+  },
+  {
+   "n": 174,
+   "speaker": "Omar",
+   "en": "Je passerai demain soir avec autre chose à manger.",
+   "ar": "سأمرّ غداً مساءً بشيء آخر للأكل.",
+   "start": 902.062,
+   "end": 905.94
+  },
+  {
+   "n": 175,
+   "speaker": "Sara",
+   "en": "Tu n'es pas obligé, tu sais.",
+   "ar": "لست مضطراً، كما تعرف.",
+   "start": 906.845,
+   "end": 909.075
+  },
+  {
+   "n": 176,
+   "speaker": "Omar",
+   "en": "Je sais. Mais je viens quand même.",
+   "ar": "أعرف. لكنني سآتي رغم ذلك.",
+   "start": 909.991,
+   "end": 912.892
+  },
+  {
+   "n": 177,
+   "speaker": "Sara",
+   "en": "Merci Omar. Vraiment.",
+   "ar": "شكراً يا عمر. حقاً.",
+   "start": 913.767,
+   "end": 916.255
+  },
+  {
+   "n": 178,
+   "speaker": "Omar",
+   "en": "Prends le sirop à sept heures, et éteins ton téléphone après.",
+   "ar": "خذي الشراب في السابعة، وأغلقي هاتفك بعدها.",
+   "start": 917.182,
+   "end": 922.016
+  },
+  {
+   "n": 179,
+   "speaker": "Sara",
+   "en": "Je vais l'éteindre. Je n'ai pas besoin de regarder des écrans.",
+   "ar": "سأغلقه. لست بحاجة إلى النظر في الشاشات.",
+   "start": 922.922,
+   "end": 927.461
+  },
+  {
+   "n": 180,
+   "speaker": "Omar",
+   "en": "Tu as de l'eau à côté du lit ?",
+   "ar": "هل عندك ماء بجانب السرير؟",
+   "start": 928.385,
+   "end": 930.66
+  },
+  {
+   "n": 181,
+   "speaker": "Sara",
+   "en": "Oui, j'en ai une bouteille pleine.",
+   "ar": "نعم، عندي زجاجة ممتلئة.",
+   "start": 931.562,
+   "end": 933.96
+  },
+  {
+   "n": 182,
+   "speaker": "Omar",
+   "en": "Alors dors. Je ferme la porte en partant.",
+   "ar": "إذن نامي. سأغلق الباب عند خروجي.",
+   "start": 934.865,
+   "end": 938.74
+  },
+  {
+   "n": 183,
+   "speaker": "Sara",
+   "en": "Bonne nuit, et merci pour la soupe.",
+   "ar": "ليلة سعيدة، وشكراً على الشوربة.",
+   "start": 939.644,
+   "end": 942.72
+  },
+  {
+   "n": 184,
+   "speaker": "Omar",
+   "en": "Bonne nuit. Et si la fièvre monte, tu m'appelles, même à minuit.",
+   "ar": "ليلة سعيدة. وإذا ارتفعت الحمّى، هاتفيني، ولو في منتصف الليل.",
+   "start": 943.624,
+   "end": 948.173
+  },
+  {
+   "n": 185,
+   "speaker": "Sara",
+   "en": "Prenez-le avec de l'eau, pas avec du thé.",
+   "ar": "خذيها مع الماء، لا مع الشاي.",
+   "start": 949.084,
+   "end": 952.48
+  },
+  {
+   "n": 186,
+   "speaker": "Sara",
+   "en": "Prenez-en un maintenant, avant de sortir.",
+   "ar": "خذي حبة الآن، قبل الخروج.",
+   "start": 953.385,
+   "end": 956.14
+  },
+  {
+   "n": 187,
+   "speaker": "Sara",
+   "en": "Vous devez voir un médecin aujourd'hui.",
+   "ar": "يجب أن تري طبيباً اليوم.",
+   "start": 957.047,
+   "end": 959.96
+  },
+  {
+   "n": 188,
+   "speaker": "Sara",
+   "en": "Il faut que vous reveniez si la fièvre ne baisse pas.",
+   "ar": "يجب أن تعودي إن لم تنخفض الحمّى.",
+   "start": 960.862,
+   "end": 964.933
+  },
+  {
+   "n": 189,
+   "speaker": "Sara",
+   "en": "J'ai de la fièvre depuis trois jours.",
+   "ar": "عندي حمّى منذ ثلاثة أيام.",
+   "start": 965.843,
+   "end": 969.0
+  },
+  {
+   "n": 190,
+   "speaker": "Sara",
+   "en": "J'ai attendu pendant deux heures aux urgences.",
+   "ar": "انتظرت ساعتين في الطوارئ.",
+   "start": 969.903,
+   "end": 973.175
+  },
+  {
+   "n": 191,
+   "speaker": "Sara",
+   "en": "Je prends le sirop pendant cinq jours, pas plus.",
+   "ar": "آخذ الشراب خمسة أيام، لا أكثر.",
+   "start": 974.085,
+   "end": 977.8
+  },
+  {
+   "n": 192,
+   "speaker": "Sara",
+   "en": "Prenez votre carte d'assurance et votre pièce d'identité.",
+   "ar": "خذي بطاقة التأمين وبطاقة الهوية.",
+   "start": 978.708,
+   "end": 982.74
+  },
+  {
+   "n": 193,
+   "speaker": "Sara",
+   "en": "Je dois prévenir mon chef aujourd'hui.",
+   "ar": "يجب أن أخبر مديري اليوم.",
+   "start": 983.642,
+   "end": 986.235
+  },
+  {
+   "n": 194,
+   "speaker": "Sara",
+   "en": "Restez au lit, et buvez beaucoup d'eau.",
+   "ar": "ابقي في السرير، واشربي ماءً كثيراً.",
+   "start": 987.153,
+   "end": 990.14
+  },
+  {
+   "n": 195,
+   "speaker": "Sara",
+   "en": "Aujourd'hui, vous avez donné des instructions avec l'impératif et un pronom, et vous avez dit il faut que.",
+   "ar": "اليوم أعطيتم تعليمات بصيغة الأمر مع ضمير، وقلتم «il faut que».",
+   "start": 991.042,
+   "end": 998.48
+  },
+  {
+   "n": 196,
+   "speaker": "Sara",
+   "en": "Dans le prochain épisode, Sara et Omar prennent le train de nuit pour Assouan.",
+   "ar": "في الحلقة القادمة، تأخذ سارة وعمر قطار الليل إلى أسوان.",
+   "start": 999.383,
+   "end": 1004.813
+  },
+  {
+   "n": 197,
+   "speaker": "Sara",
+   "en": "Ce podcast fait partie de votre voyage en français avec vos vidéos quotidiennes.",
+   "ar": "هذا البودكاست جزء من رحلتكم في تعلّم الفرنسية مع فيديوهاتكم اليومية.",
+   "start": 1005.722,
+   "end": 1011.675
+  },
+  {
+   "n": 198,
+   "speaker": "Sara",
+   "en": "Regardez votre vidéo chaque jour, enregistrez vos phrases et écoutez le podcast.",
+   "ar": "شاهدوا فيديوكم كل يوم، واحفظوا جملكم، واستمعوا إلى البودكاست.",
+   "start": 1012.584,
+   "end": 1020.38
+  },
+  {
+   "n": 199,
+   "speaker": "Sara",
+   "en": "Petit à petit, jour après jour, vous allez parler français.",
+   "ar": "شيئاً فشيئاً، ويوماً بعد يوم، ستتحدثون الفرنسية.",
+   "start": 1021.285,
+   "end": 1026.72
+  },
+  {
+   "n": 200,
+   "speaker": "Sara",
+   "en": "Merci d'avoir écouté Français Facile, niveau A2.",
+   "ar": "شكراً لاستماعكم إلى «فرنسي فاسيل»، المستوى المبتدئ الثاني.",
+   "start": 1027.625,
+   "end": 1031.692
+  },
+  {
+   "n": 201,
+   "speaker": "Sara",
+   "en": "Continuez à pratiquer, continuez à sourire, et à très bientôt.",
+   "ar": "واصلوا التدريب، وواصلوا الابتسام، وإلى لقاء قريب.",
+   "start": 1032.599,
+   "end": 1038.0
+  },
+  {
+   "n": 202,
+   "speaker": "Sara",
+   "en": "Une dernière fois, notre devise : écouter, répéter, mémoriser.",
+   "ar": "مرة أخيرة، شعارنا: استمعوا، كرّروا، احفظوا.",
+   "start": 1038.903,
+   "end": 1044.641
+  },
+  {
+   "n": 203,
+   "speaker": "Sara",
+   "en": "Écouter. Répéter. Mémoriser.",
+   "ar": "استمعوا. كرّروا. احفظوا.",
+   "start": 1045.564,
+   "end": 1049.88
+  },
+  {
+   "n": 204,
+   "speaker": "Sara",
+   "en": "À la prochaine sur Français Facile.",
+   "ar": "إلى الحلقة القادمة على «فرنسي فاسيل».",
+   "start": 1050.783,
+   "end": 1053.3
+  }
+ ],
+ "lineAudio": {
+  "base": "https://raw.githubusercontent.com/ahmedelzeaky85/french-podcasts-a2/main/ep04/lines/",
+  "ext": "mp3",
+  "count": 204,
+  "ver": "0960989e",
+  "prefix": "fr-a2-ep04",
+  "bytes": 7111068
+ }
+}

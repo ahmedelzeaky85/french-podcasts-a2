@@ -1,0 +1,42 @@
+{
+ "id": "fr-a2-ep02",
+ "order": 2,
+ "level": "A2",
+ "language": "fr",
+ "titleFr": "Une fuite d'eau",
+ "titleAr": "تسريب مياه",
+ "durationSeconds": 1030.44,
+ "renditions": {
+  "720p": {
+   "file": "720.mp4",
+   "bytes": 23153896,
+   "sha256": "3882612eb0493168d53841be8b22f1e29d74cf9fab2cf5a92716be786b704cf9"
+  },
+  "480p": {
+   "file": "480.mp4",
+   "bytes": 18477326,
+   "sha256": "f3d6de7547ef5bd9f3cdf9dbe0fb88f21c09fd5369b4ce464e618a5a7629042f"
+  },
+  "240p": {
+   "file": "240.mp4",
+   "bytes": 14654642,
+   "sha256": "3408c7a09e5c130ad47c215af1a3dd24a86d56be33ff5b6a13539af7276f6f72"
+  }
+ },
+ "width": 720,
+ "height": 1280,
+ "fps": 15,
+ "lines": 202,
+ "lineAudio": {
+  "base": "https://raw.githubusercontent.com/ahmedelzeaky85/french-podcasts-a2/main/ep02/lines/",
+  "ext": "mp3",
+  "count": 202,
+  "ver": "2d2b3107",
+  "prefix": "fr-a2-ep02",
+  "bytes": 6930498
+ },
+ "arVtt": "ep02.ar.vtt",
+ "arVttBytes": 21713,
+ "arVttSha256": "3356a9a8448cdebc70e5bc2f9f2efa1bf16ad845d95cd899ba7909760140c84f",
+ "arabicLatinLines": []
+}

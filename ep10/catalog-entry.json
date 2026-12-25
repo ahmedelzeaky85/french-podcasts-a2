@@ -1,0 +1,1585 @@
+{
+ "id": "fr-a2-ep10",
+ "kind": "podcast",
+ "level": "A2",
+ "order": 10,
+ "titleEn": "Organiser une soirée",
+ "titleAr": "تنظيم سهرة",
+ "productionStatus": "ready",
+ "voiceRevision": "fr-aoede-charon-1",
+ "producerReleaseHold": false,
+ "releaseStatus": "preview_ready",
+ "holdReasons": [],
+ "durationSeconds": 975.08,
+ "renditions": [
+  {
+   "quality": "720p",
+   "url": "https://raw.githubusercontent.com/ahmedelzeaky85/french-podcasts-a2/main/ep10/720.mp4",
+   "bytes": 21605952,
+   "producerVerified": false,
+   "sha256": "1f0bf1e4967881c87026f2751654ccdec82578b364e94c457b50841572bf28ca"
+  },
+  {
+   "quality": "480p",
+   "url": "https://raw.githubusercontent.com/ahmedelzeaky85/french-podcasts-a2/main/ep10/480.mp4",
+   "bytes": 17319623,
+   "producerVerified": false,
+   "sha256": "8b4160ab64c18422aa09506e7c4b6e4f383c2dbe7e845d41018b147663600ba5"
+  },
+  {
+   "quality": "240p",
+   "url": "https://raw.githubusercontent.com/ahmedelzeaky85/french-podcasts-a2/main/ep10/240.mp4",
+   "bytes": 13829269,
+   "producerVerified": false,
+   "sha256": "a692db41f56e336f31b938ebd0e408961b9b2f92fa1241a646bab2358f5db195"
+  }
+ ],
+ "missing": [
+  "quizzes"
+ ],
+ "sentences": [],
+ "quiz": [],
+ "quizAvailable": false,
+ "arVtt": "ep10.ar.vtt",
+ "mediaNeedsReverify": false,
+ "contentMissing": false,
+ "format": "dialogue",
+ "transcript": [
+  {
+   "n": 1,
+   "speaker": "Sara",
+   "en": "Bonjour et bienvenue dans Français Facile, le podcast pour apprendre le français pas à pas.",
+   "ar": "أهلاً بكم في «فرنسي فاسيل»، البودكاست لتعلّم الفرنسية خطوة بخطوة.",
+   "start": 0.0,
+   "end": 7.08
+  },
+  {
+   "n": 2,
+   "speaker": "Sara",
+   "en": "C'est le niveau A2, épisode dix.",
+   "ar": "هذا المستوى المبتدئ الثاني، الحلقة العاشرة.",
+   "start": 7.98,
+   "end": 11.94
+  },
+  {
+   "n": 3,
+   "speaker": "Sara",
+   "en": "Dans cet épisode, Sara organise une soirée chez elle avec trois amis.",
+   "ar": "في هذه الحلقة، تنظّم سارة حفلة في بيتها مع ثلاثة أصدقاء.",
+   "start": 12.84,
+   "end": 18.32
+  },
+  {
+   "n": 4,
+   "speaker": "Sara",
+   "en": "Il faut choisir la date, partager le travail, et prévoir à manger.",
+   "ar": "يجب اختيار التاريخ، وتقاسم العمل، والتفكير في الطعام.",
+   "start": 19.22,
+   "end": 24.38
+  },
+  {
+   "n": 5,
+   "speaker": "Sara",
+   "en": "Nous allons entendre le futur simple : je ferai, tu apporteras, nous inviterons.",
+   "ar": "سنستمع إلى المستقبل البسيط: سأفعل، وستُحضر، وسندعو.",
+   "start": 25.28,
+   "end": 32.56
+  },
+  {
+   "n": 6,
+   "speaker": "Sara",
+   "en": "Nous allons aussi entendre si + présent : si tu viens, je ferai un gâteau.",
+   "ar": "وسنستمع أيضاً إلى «si» مع المضارع: إذا أتيت، سأصنع كعكة.",
+   "start": 33.46,
+   "end": 39.86
+  },
+  {
+   "n": 7,
+   "speaker": "Sara",
+   "en": "Et nous allons utiliser les doubles pronoms : je te le dis, tu me le donneras.",
+   "ar": "وسنستخدم الضمائر المزدوجة: أقولها لك، وستعطيني إياها.",
+   "start": 40.76,
+   "end": 47.36
+  },
+  {
+   "n": 8,
+   "speaker": "Sara",
+   "en": "Écoutez la conversation, puis écoutez encore et répétez à voix haute.",
+   "ar": "استمعوا إلى المحادثة، ثم استمعوا مرة أخرى وكرّروا بصوت عالٍ.",
+   "start": 48.26,
+   "end": 54.54
+  },
+  {
+   "n": 9,
+   "speaker": "Sara",
+   "en": "L'histoire a quatre parties, et après chaque partie je répète les phrases importantes, puis à la fin nous révisons dix phrases clés.",
+   "ar": "تتكوّن القصة من أربعة أجزاء، وبعد كل جزء أكرّر الجمل المهمة، وفي النهاية نراجع عشر جمل أساسية.",
+   "start": 55.44,
+   "end": 65.32
+  },
+  {
+   "n": 10,
+   "speaker": "Sara",
+   "en": "Vous êtes prêts ? Commençons.",
+   "ar": "هل أنتم مستعدون؟ لنبدأ.",
+   "start": 66.22,
+   "end": 68.66
+  },
+  {
+   "n": 11,
+   "speaker": "Sara",
+   "en": "Je vous fais écouter la réunion de préparation, exactement comme elle s'est passée.",
+   "ar": "سأجعلكم تستمعون إلى اجتماع التحضير، كما حدث تماماً.",
+   "start": 69.56,
+   "end": 75.28
+  },
+  {
+   "n": 12,
+   "speaker": "Sara",
+   "en": "Il était sept heures du soir, et nous étions tous les quatre dans mon salon.",
+   "ar": "كانت الساعة السابعة مساءً، وكنّا نحن الأربعة في صالوني.",
+   "start": 76.18,
+   "end": 81.9
+  },
+  {
+   "n": 13,
+   "speaker": "Omar",
+   "en": "Bon, on se décide ? Si nous attendons encore, il n'y aura plus de place nulle part.",
+   "ar": "حسناً، هل نقرّر؟ إذا انتظرنا أكثر، فلن نجد مكاناً في أي مطعم.",
+   "start": 82.8,
+   "end": 88.24
+  },
+  {
+   "n": 14,
+   "speaker": "Nadia",
+   "en": "Le samedi, c'est le meilleur jour.",
+   "ar": "يوم السبت هو أفضل يوم.",
+   "start": 89.14,
+   "end": 92.14
+  },
+  {
+   "n": 15,
+   "speaker": "Nadia",
+   "en": "Les gens ne travaillent pas le dimanche.",
+   "ar": "الناس لا يعملون يوم الأحد.",
+   "start": 93.04,
+   "end": 95.8
+  },
+  {
+   "n": 16,
+   "speaker": "Karim",
+   "en": "Samedi, je finis à six heures. Je serai là à sept heures et demie.",
+   "ar": "السبت أنتهي في السادسة. سأكون هنا في السابعة والنصف.",
+   "start": 96.7,
+   "end": 101.86
+  },
+  {
+   "n": 17,
+   "speaker": "Amina",
+   "en": "Moi aussi.",
+   "ar": "وأنا أيضاً.",
+   "start": 102.76,
+   "end": 104.24
+  },
+  {
+   "n": 18,
+   "speaker": "Amina",
+   "en": "Et si nous commençons à huit heures, les voisins ne diront rien.",
+   "ar": "وإذا بدأنا في الثامنة، فلن يقول الجيران شيئاً.",
+   "start": 105.14,
+   "end": 109.82
+  },
+  {
+   "n": 19,
+   "speaker": "Sara",
+   "en": "Alors samedi à huit heures, chez moi. Je préviendrai les voisins demain.",
+   "ar": "إذن السبت في الثامنة، في بيتي. سأخبر الجيران غداً.",
+   "start": 110.72,
+   "end": 116.4
+  },
+  {
+   "n": 20,
+   "speaker": "Omar",
+   "en": "Parfait. Maintenant, le travail. Qui fait quoi ?",
+   "ar": "ممتاز. والآن العمل. من يفعل ماذا؟",
+   "start": 117.3,
+   "end": 121.86
+  },
+  {
+   "n": 21,
+   "speaker": "Sara",
+   "en": "Je m'occupe de la maison, et je ferai deux gâteaux.",
+   "ar": "أنا أتولّى البيت، وسأصنع كعكتين.",
+   "start": 122.76,
+   "end": 126.84
+  },
+  {
+   "n": 22,
+   "speaker": "Nadia",
+   "en": "Je m'occuperai des boissons, et j'apporterai de la glace.",
+   "ar": "أنا أتولّى المشروبات، وسأحضر المثلجات.",
+   "start": 127.74,
+   "end": 131.5
+  },
+  {
+   "n": 23,
+   "speaker": "Karim",
+   "en": "Moi, je ferai la musique. J'ai un ami qui a un bon système.",
+   "ar": "وأنا أتولّى الموسيقى. لديّ صديق لديه نظام صوت جيد.",
+   "start": 132.4,
+   "end": 137.08
+  },
+  {
+   "n": 24,
+   "speaker": "Amina",
+   "en": "Et moi, j'inviterai les gens. Je connais tout le monde ici.",
+   "ar": "وأنا سأدعو الناس. أنا أعرف الجميع هنا.",
+   "start": 137.98,
+   "end": 142.34
+  },
+  {
+   "n": 25,
+   "speaker": "Omar",
+   "en": "Je m'occuperai de la nourriture, mais je ne cuisine pas très bien.",
+   "ar": "أنا أتولّى الطعام، لكنني لا أطبخ جيداً.",
+   "start": 143.24,
+   "end": 148.04
+  },
+  {
+   "n": 26,
+   "speaker": "Sara",
+   "en": "Si tu ne cuisines pas, tu achèteras les plats. C'est plus simple.",
+   "ar": "إذا كنت لا تطبخ، فستشتري الأطباق. هذا أبسط.",
+   "start": 148.94,
+   "end": 153.38
+  },
+  {
+   "n": 27,
+   "speaker": "Omar",
+   "en": "D'accord.",
+   "ar": "موافق.",
+   "start": 154.28,
+   "end": 155.52
+  },
+  {
+   "n": 28,
+   "speaker": "Omar",
+   "en": "Je commanderai chez le restaurant du coin, et je le dirai à Karim.",
+   "ar": "سأطلب من مطعم الحيّ، وسأخبر كريم بذلك.",
+   "start": 156.42,
+   "end": 161.18
+  },
+  {
+   "n": 29,
+   "speaker": "Karim",
+   "en": "Tu me le diras demain, parce que je dois savoir combien je paie.",
+   "ar": "ستخبرني غداً، لأنني يجب أن أعرف كم أدفع.",
+   "start": 162.08,
+   "end": 166.72
+  },
+  {
+   "n": 30,
+   "speaker": "Omar",
+   "en": "Je te le dirai demain matin, avant midi.",
+   "ar": "سأخبرك غداً صباحاً، قبل الظهر.",
+   "start": 167.62,
+   "end": 171.34
+  },
+  {
+   "n": 31,
+   "speaker": "Nadia",
+   "en": "Et les boissons, je les achèterai vendredi.",
+   "ar": "والمشروبات، سأشتريها يوم الجمعة.",
+   "start": 172.24,
+   "end": 175.36
+  },
+  {
+   "n": 32,
+   "speaker": "Nadia",
+   "en": "Il y a des soldes au supermarché.",
+   "ar": "هناك تخفيضات في السوق.",
+   "start": 176.26,
+   "end": 178.98
+  },
+  {
+   "n": 33,
+   "speaker": "Sara",
+   "en": "Tu me les apporteras samedi après-midi ?",
+   "ar": "ستحضرينها لي يوم السبت بعد الظهر؟",
+   "start": 179.88,
+   "end": 182.48
+  },
+  {
+   "n": 34,
+   "speaker": "Nadia",
+   "en": "Oui, je te les apporterai vers quatre heures.",
+   "ar": "نعم، سأحضرها لك نحو الرابعة.",
+   "start": 183.38,
+   "end": 186.62
+  },
+  {
+   "n": 35,
+   "speaker": "Amina",
+   "en": "Combien de personnes ? Je dois savoir avant d'inviter.",
+   "ar": "كم شخصاً؟ يجب أن أعرف قبل أن أدعو.",
+   "start": 187.52,
+   "end": 191.0
+  },
+  {
+   "n": 36,
+   "speaker": "Sara",
+   "en": "Vingt personnes, pas plus. Mon salon n'est pas très grand.",
+   "ar": "عشرون شخصاً، لا أكثر. صالوني ليس كبيراً جداً.",
+   "start": 191.9,
+   "end": 196.22
+  },
+  {
+   "n": 37,
+   "speaker": "Amina",
+   "en": "Vingt, c'est bien. J'enverrai les messages ce soir.",
+   "ar": "عشرون جيد. سأرسل الرسائل هذه الليلة.",
+   "start": 197.12,
+   "end": 201.0
+  },
+  {
+   "n": 38,
+   "speaker": "Karim",
+   "en": "Et si quelqu'un demande à venir avec un ami ?",
+   "ar": "وإذا طلب أحدهم أن يأتي مع صديق؟",
+   "start": 201.9,
+   "end": 205.06
+  },
+  {
+   "n": 39,
+   "speaker": "Sara",
+   "en": "Dis-le-moi, et je te dirai oui ou non. Mais pas plus de vingt-deux.",
+   "ar": "أخبرني، وأنا سأقول لك نعم أو لا. لكن ليس أكثر من اثنين وعشرين.",
+   "start": 205.96,
+   "end": 210.76
+  },
+  {
+   "n": 40,
+   "speaker": "Omar",
+   "en": "On se retrouvera ici samedi à sept heures pour préparer.",
+   "ar": "سنلتقي هنا يوم السبت في السابعة للتحضير.",
+   "start": 211.66,
+   "end": 215.98
+  },
+  {
+   "n": 41,
+   "speaker": "Nadia",
+   "en": "Sept heures, c'est un peu tôt pour moi.",
+   "ar": "السابعة مبكرة قليلاً بالنسبة لي.",
+   "start": 216.88,
+   "end": 219.44
+  },
+  {
+   "n": 42,
+   "speaker": "Nadia",
+   "en": "Je viendrai à sept heures et demie.",
+   "ar": "سآتي في السابعة والنصف.",
+   "start": 220.34,
+   "end": 223.02
+  },
+  {
+   "n": 43,
+   "speaker": "Nadia",
+   "en": "Si nous commençons à huit heures, à quelle heure est-ce que ça finira ?",
+   "ar": "إذا بدأنا في الثامنة، ففي أي ساعة سينتهي؟",
+   "start": 223.92,
+   "end": 228.8
+  },
+  {
+   "n": 44,
+   "speaker": "Sara",
+   "en": "À minuit, pas plus. Je me lèverai tôt dimanche, j'ai du travail.",
+   "ar": "في منتصف الليل، لا أكثر. سأستيقظ مبكراً يوم الأحد، لديّ عمل.",
+   "start": 229.7,
+   "end": 235.34
+  },
+  {
+   "n": 45,
+   "speaker": "Karim",
+   "en": "Minuit, c'est bien. Les gens partiront avant une heure du matin.",
+   "ar": "منتصف الليل جيد. سيغادر الناس قبل الواحدة صباحاً.",
+   "start": 236.24,
+   "end": 240.32
+  },
+  {
+   "n": 46,
+   "speaker": "Amina",
+   "en": "Je dirai aux invités d'apporter quelque chose à boire, si ils veulent.",
+   "ar": "سأطلب من المدعوين أن يحضروا شيئاً للشرب، إن أرادوا.",
+   "start": 241.22,
+   "end": 245.98
+  },
+  {
+   "n": 47,
+   "speaker": "Omar",
+   "en": "Bonne idée. Comme ça, on aura plus de choix.",
+   "ar": "فكرة جيدة. بهذه الطريقة ستكون لدينا خيارات أكثر.",
+   "start": 246.88,
+   "end": 250.6
+  },
+  {
+   "n": 48,
+   "speaker": "Sara",
+   "en": "Et les chaises ? J'en ai six, et nous serons vingt.",
+   "ar": "والكراسي؟ لديّ ستة، وسنكون عشرين.",
+   "start": 251.5,
+   "end": 255.42
+  },
+  {
+   "n": 49,
+   "speaker": "Nadia",
+   "en": "Je t'en apporterai quatre, et Karim peut en apporter six.",
+   "ar": "سأحضر لك أربعة، وكريم يستطيع أن يحضر ستة.",
+   "start": 256.32,
+   "end": 261.44
+  },
+  {
+   "n": 50,
+   "speaker": "Karim",
+   "en": "Six chaises, c'est lourd, mais je le ferai avec la voiture.",
+   "ar": "ستة كراسي ثقيلة، لكنني سأفعل ذلك بالسيارة.",
+   "start": 262.34,
+   "end": 266.9
+  },
+  {
+   "n": 51,
+   "speaker": "Karim",
+   "en": "Et la liste des invités, qui la tiendra à jour ?",
+   "ar": "وقائمة المدعوين، من سيبقيها محدّثة؟",
+   "start": 267.8,
+   "end": 271.2
+  },
+  {
+   "n": 52,
+   "speaker": "Amina",
+   "en": "Moi. Je noterai chaque nom, et je dirai non quand nous serons vingt-deux.",
+   "ar": "أنا. سأسجّل كل اسم، وسأقول لا عندما نصل إلى اثنين وعشرين.",
+   "start": 272.1,
+   "end": 277.74
+  },
+  {
+   "n": 53,
+   "speaker": "Sara",
+   "en": "Merci Amina. Si tu ne le fais pas, nous serons trente.",
+   "ar": "شكراً يا أمينة. إذا لم تفعلي ذلك، سنكون ثلاثين.",
+   "start": 278.64,
+   "end": 283.32
+  },
+  {
+   "n": 54,
+   "speaker": "Sara",
+   "en": "Le lendemain, j'ai parlé aux voisins, et le voisin du dessous a fait la grimace.",
+   "ar": "في اليوم التالي، تحدّثت إلى الجيران، وأبدى الجار الذي تحتي استياءه.",
+   "start": 284.22,
+   "end": 290.18
+  },
+  {
+   "n": 55,
+   "speaker": "Omar",
+   "en": "Qu'est-ce qu'il a dit exactement ?",
+   "ar": "ماذا قال بالضبط؟",
+   "start": 291.08,
+   "end": 293.4
+  },
+  {
+   "n": 56,
+   "speaker": "Sara",
+   "en": "Il a dit que la musique était trop forte la dernière fois, et qu'il travaillait tôt.",
+   "ar": "قال إن الموسيقى كانت عالية جداً في المرة الماضية، وإنه يعمل مبكراً.",
+   "start": 294.3,
+   "end": 299.34
+  },
+  {
+   "n": 57,
+   "speaker": "Omar",
+   "en": "Alors il faut que nous baissions la musique après onze heures.",
+   "ar": "إذن يجب أن نخفض الموسيقى بعد الحادية عشرة.",
+   "start": 300.24,
+   "end": 305.12
+  },
+  {
+   "n": 58,
+   "speaker": "Sara",
+   "en": "Je lui ai promis. Et il m'a dit qu'il partirait samedi soir chez sa sœur.",
+   "ar": "وعدته بذلك. وقال لي إنه سيسافر مساء السبت إلى بيت أخته.",
+   "start": 306.02,
+   "end": 312.22
+  },
+  {
+   "n": 59,
+   "speaker": "Omar",
+   "en": "Il part ? Alors on aura la maison tranquille.",
+   "ar": "سيسافر؟ إذن سيكون البيت هادئاً.",
+   "start": 313.12,
+   "end": 316.2
+  },
+  {
+   "n": 60,
+   "speaker": "Sara",
+   "en": "Il part à neuf heures, mais sa femme reste. Elle dort tôt.",
+   "ar": "سيسافر في التاسعة، لكن زوجته تبقى. هي تنام مبكراً.",
+   "start": 317.1,
+   "end": 321.7
+  },
+  {
+   "n": 61,
+   "speaker": "Omar",
+   "en": "On baissera la musique à onze heures, et on fermera les fenêtres.",
+   "ar": "سنخفض الموسيقى في الحادية عشرة، وسنغلق النوافذ.",
+   "start": 322.6,
+   "end": 327.52
+  },
+  {
+   "n": 62,
+   "speaker": "Sara",
+   "en": "C'est ce que je lui ai dit. Il m'a répondu que ça irait comme ça.",
+   "ar": "هذا ما قلته له. وأجابني أن الأمر سيكون كذلك.",
+   "start": 328.42,
+   "end": 332.58
+  },
+  {
+   "n": 63,
+   "speaker": "Omar",
+   "en": "Bien. Et les gâteaux, tu les feras vendredi ou samedi ?",
+   "ar": "جيد. والكعك، هل ستصنعينه الجمعة أم السبت؟",
+   "start": 333.48,
+   "end": 338.56
+  },
+  {
+   "n": 64,
+   "speaker": "Sara",
+   "en": "Vendredi soir. Samedi, je n'aurai pas le temps.",
+   "ar": "مساء الجمعة. يوم السبت لن يكون لديّ وقت.",
+   "start": 339.46,
+   "end": 343.18
+  },
+  {
+   "n": 65,
+   "speaker": "Omar",
+   "en": "Tu me les montreras avant la soirée ?",
+   "ar": "سترينني إياه قبل الحفلة؟",
+   "start": 344.08,
+   "end": 346.4
+  },
+  {
+   "n": 66,
+   "speaker": "Sara",
+   "en": "Je te les montrerai samedi à sept heures, et tu me diras ce que tu en penses.",
+   "ar": "سأريك إياه يوم السبت في السابعة، وستقولين لي ما رأيك فيه.",
+   "start": 347.3,
+   "end": 352.62
+  },
+  {
+   "n": 67,
+   "speaker": "Omar",
+   "en": "D'accord. Et Nadia, elle t'a dit qu'elle venait avec sa sœur ?",
+   "ar": "موافق. وندى، هل أخبرتك أنها ستأتي مع أختها؟",
+   "start": 353.52,
+   "end": 358.84
+  },
+  {
+   "n": 68,
+   "speaker": "Sara",
+   "en": "Non, elle ne me l'a pas dit. Elle te l'a dit à toi ?",
+   "ar": "لا، لم تخبرني. هل أخبرتك أنت؟",
+   "start": 359.74,
+   "end": 363.26
+  },
+  {
+   "n": 69,
+   "speaker": "Omar",
+   "en": "Elle me l'a dit hier soir, et elle m'a demandé si c'était possible.",
+   "ar": "أخبرتني مساء أمس، وسألتني إن كان ذلك ممكناً.",
+   "start": 364.16,
+   "end": 369.44
+  },
+  {
+   "n": 70,
+   "speaker": "Sara",
+   "en": "Si sa sœur vient, nous serons vingt-trois. Je vais le dire à Amina.",
+   "ar": "إذا جاءت أختها، سنكون ثلاثة وعشرين. سأخبر أمينة.",
+   "start": 370.34,
+   "end": 376.26
+  },
+  {
+   "n": 71,
+   "speaker": "Amina",
+   "en": "Vingt-trois, ça va. Mais je ne peux plus inviter les cousins.",
+   "ar": "ثلاثة وعشرون لا مشكلة. لكنني لن أستطيع دعوة أولاد العمّ بعد الآن.",
+   "start": 377.16,
+   "end": 381.0
+  },
+  {
+   "n": 72,
+   "speaker": "Sara",
+   "en": "Alors dis-leur que ce sera pour la prochaine fois.",
+   "ar": "إذن أخبريهم أن ذلك سيكون في المرة القادمة.",
+   "start": 381.9,
+   "end": 384.86
+  },
+  {
+   "n": 73,
+   "speaker": "Amina",
+   "en": "Je leur dirai demain, sans problème.",
+   "ar": "سأخبرهم غداً، بلا مشكلة.",
+   "start": 385.76,
+   "end": 388.44
+  },
+  {
+   "n": 74,
+   "speaker": "Karim",
+   "en": "Le système de mon ami est prêt. Il me le prêtera samedi matin.",
+   "ar": "نظام صديقي جاهز. سيعيرنيه صباح السبت.",
+   "start": 389.34,
+   "end": 394.46
+  },
+  {
+   "n": 75,
+   "speaker": "Omar",
+   "en": "Tu me le confirmeras vendredi ? Parce que si le système n'est pas là, on n'aura pas de musique.",
+   "ar": "ستؤكّد لي يوم الجمعة؟ لأننا إن لم يكن النظام موجوداً، فلن تكون لدينا موسيقى.",
+   "start": 395.36,
+   "end": 401.0
+  },
+  {
+   "n": 76,
+   "speaker": "Karim",
+   "en": "Je te le confirmerai vendredi avant six heures.",
+   "ar": "سأؤكّد لك يوم الجمعة قبل السادسة.",
+   "start": 401.9,
+   "end": 405.5
+  },
+  {
+   "n": 77,
+   "speaker": "Nadia",
+   "en": "J'ai acheté les boissons vendredi, et j'ai tout mis dans le coffre.",
+   "ar": "اشتريت المشروبات يوم الجمعة، ووضعت كل شيء في صندوق السيارة.",
+   "start": 406.4,
+   "end": 410.56
+  },
+  {
+   "n": 78,
+   "speaker": "Sara",
+   "en": "Tu me les apporteras à quatre heures, comme tu as dit ?",
+   "ar": "ستحضرينها لي في الرابعة، كما قلت؟",
+   "start": 411.46,
+   "end": 414.86
+  },
+  {
+   "n": 79,
+   "speaker": "Nadia",
+   "en": "Oui. Et j'ai pris plus d'eau que de jus, parce qu'il fera chaud.",
+   "ar": "نعم. وأخذت ماءً أكثر من العصير، لأن الجو سيكون حاراً.",
+   "start": 415.76,
+   "end": 420.32
+  },
+  {
+   "n": 80,
+   "speaker": "Sara",
+   "en": "Tu as bien fait. Les gens boivent beaucoup d'eau en été.",
+   "ar": "أحسنت. الناس يشربون كثيراً من الماء في الصيف.",
+   "start": 421.22,
+   "end": 425.14
+  },
+  {
+   "n": 81,
+   "speaker": "Nadia",
+   "en": "Et la glace ? Je l'apporterai dans une glacière.",
+   "ar": "والمثلجات؟ سأحضرها في حافظة باردة.",
+   "start": 426.04,
+   "end": 429.32
+  },
+  {
+   "n": 82,
+   "speaker": "Sara",
+   "en": "Parfait. Mets-la au congélateur en arrivant.",
+   "ar": "ممتاز. ضعيها في المجمّد عند الوصول.",
+   "start": 430.22,
+   "end": 433.58
+  },
+  {
+   "n": 83,
+   "speaker": "Omar",
+   "en": "J'ai vérifié le prix du traiteur, et il inclut les assiettes et les couverts.",
+   "ar": "تحقّقت من سعر المزوّد، وهو يشمل الأطباق وأدوات المائدة.",
+   "start": 434.48,
+   "end": 440.08
+  },
+  {
+   "n": 84,
+   "speaker": "Sara",
+   "en": "Alors on n'achètera rien d'autre ?",
+   "ar": "إذن لن نشتري شيئاً آخر؟",
+   "start": 440.98,
+   "end": 443.86
+  },
+  {
+   "n": 85,
+   "speaker": "Omar",
+   "en": "Rien, sauf les serviettes. Je les achèterai vendredi.",
+   "ar": "لا شيء، سوى المناديل. سأشتريها يوم الجمعة.",
+   "start": 444.76,
+   "end": 448.88
+  },
+  {
+   "n": 86,
+   "speaker": "Nadia",
+   "en": "Et les sacs pour la poubelle ? Il en faut toujours plus que prévu.",
+   "ar": "وأكياس القمامة؟ نحتاج دائماً أكثر مما نتوقّع.",
+   "start": 449.78,
+   "end": 453.62
+  },
+  {
+   "n": 87,
+   "speaker": "Omar",
+   "en": "Tu as raison. J'en achèterai deux paquets.",
+   "ar": "أنت محقّ. سأشتري علبتين.",
+   "start": 454.52,
+   "end": 457.76
+  },
+  {
+   "n": 88,
+   "speaker": "Sara",
+   "en": "Le vendredi, deux choses se sont mal passées.",
+   "ar": "يوم الجمعة، حدث أمران على نحو سيئ.",
+   "start": 458.66,
+   "end": 462.38
+  },
+  {
+   "n": 89,
+   "speaker": "Omar",
+   "en": "Le restaurant est fermé samedi.",
+   "ar": "المطعم مغلق يوم السبت.",
+   "start": 463.28,
+   "end": 466.4
+  },
+  {
+   "n": 90,
+   "speaker": "Omar",
+   "en": "Ils m'ont dit qu'ils fermaient pour un mariage.",
+   "ar": "قالوا لي إنهم يغلقون من أجل حفل زفاف.",
+   "start": 467.3,
+   "end": 469.86
+  },
+  {
+   "n": 91,
+   "speaker": "Sara",
+   "en": "Fermé ? Et tu l'as appris quand ?",
+   "ar": "مغلق؟ ومتى عرفت ذلك؟",
+   "start": 470.76,
+   "end": 473.44
+  },
+  {
+   "n": 92,
+   "speaker": "Omar",
+   "en": "Ce matin. Ils me l'ont dit au téléphone, et je n'ai rien pu faire.",
+   "ar": "هذا الصباح. قالوا لي ذلك في الهاتف، ولم أستطع فعل شيء.",
+   "start": 474.34,
+   "end": 479.58
+  },
+  {
+   "n": 93,
+   "speaker": "Nadia",
+   "en": "Si le restaurant est fermé, nous ferons la nourriture nous-mêmes.",
+   "ar": "إذا كان المطعم مغلقاً، فسنعدّ الطعام بأنفسنا.",
+   "start": 480.48,
+   "end": 485.16
+  },
+  {
+   "n": 94,
+   "speaker": "Omar",
+   "en": "Nous ne sommes pas assez pour cuisiner pour vingt personnes.",
+   "ar": "لسنا كافيين لطبخ طعام لعشرين شخصاً.",
+   "start": 486.06,
+   "end": 490.02
+  },
+  {
+   "n": 95,
+   "speaker": "Karim",
+   "en": "Et le système de mon ami ? Il me l'a promis, mais il ne l'a pas encore apporté.",
+   "ar": "ونظام صديقي؟ وعدني به، لكنه لم يحضره بعد.",
+   "start": 490.92,
+   "end": 496.44
+  },
+  {
+   "n": 96,
+   "speaker": "Sara",
+   "en": "Deux problèmes le même jour, c'est trop.",
+   "ar": "مشكلتان في اليوم نفسه، هذا كثير.",
+   "start": 497.34,
+   "end": 500.54
+  },
+  {
+   "n": 97,
+   "speaker": "Amina",
+   "en": "Attendez.",
+   "ar": "انتظروا.",
+   "start": 501.44,
+   "end": 502.64
+  },
+  {
+   "n": 98,
+   "speaker": "Amina",
+   "en": "Si nous commandons chez le traiteur, ils livreront samedi à six heures.",
+   "ar": "إذا طلبنا من المزوّد، فسيوصّلون يوم السبت في السادسة.",
+   "start": 503.54,
+   "end": 508.34
+  },
+  {
+   "n": 99,
+   "speaker": "Omar",
+   "en": "Le traiteur ? C'est plus cher que le restaurant.",
+   "ar": "المزوّد؟ إنه أغلى من المطعم.",
+   "start": 509.24,
+   "end": 512.64
+  },
+  {
+   "n": 100,
+   "speaker": "Amina",
+   "en": "Plus cher, mais ils livrent.",
+   "ar": "أغلى، لكنهم يوصّلون.",
+   "start": 513.54,
+   "end": 515.78
+  },
+  {
+   "n": 101,
+   "speaker": "Amina",
+   "en": "Et si nous partageons le prix, ce ne sera pas beaucoup.",
+   "ar": "وإذا تقاسمنا السعر، فلن يكون كثيراً.",
+   "start": 516.68,
+   "end": 520.48
+  },
+  {
+   "n": 102,
+   "speaker": "Sara",
+   "en": "Je suis d'accord. Je paierai ma part samedi.",
+   "ar": "أنا موافقة. سأدفع حصّتي يوم السبت.",
+   "start": 521.38,
+   "end": 524.98
+  },
+  {
+   "n": 103,
+   "speaker": "Nadia",
+   "en": "Moi aussi. Et pour la musique ?",
+   "ar": "وأنا أيضاً. والموسيقى؟",
+   "start": 525.88,
+   "end": 528.72
+  },
+  {
+   "n": 104,
+   "speaker": "Karim",
+   "en": "Je vais appeler mon ami maintenant.",
+   "ar": "سأتّصل بصديقي الآن.",
+   "start": 529.62,
+   "end": 532.34
+  },
+  {
+   "n": 105,
+   "speaker": "Karim",
+   "en": "S'il ne l'apporte pas, j'en louerai un.",
+   "ar": "إن لم يحضره، فسأستأجر واحداً.",
+   "start": 533.24,
+   "end": 536.28
+  },
+  {
+   "n": 106,
+   "speaker": "Omar",
+   "en": "Tu me le diras ce soir, dans tous les cas.",
+   "ar": "ستخبرني هذه الليلة، في كل الحالات.",
+   "start": 537.18,
+   "end": 539.94
+  },
+  {
+   "n": 107,
+   "speaker": "Karim",
+   "en": "Je te le dirai avant neuf heures.",
+   "ar": "سأخبرك قبل التاسعة.",
+   "start": 540.84,
+   "end": 543.76
+  },
+  {
+   "n": 108,
+   "speaker": "Sara",
+   "en": "Et si la musique arrive trop tard, on chantera sans musique.",
+   "ar": "وإذا وصلت الموسيقى متأخرة، فسنغنّي بلا موسيقى.",
+   "start": 544.66,
+   "end": 548.9
+  },
+  {
+   "n": 109,
+   "speaker": "Nadia",
+   "en": "Toi, tu chanteras ? Je ne t'ai jamais entendue chanter.",
+   "ar": "أنت ستغنّين؟ لم أسمعك تغنّين قطّ.",
+   "start": 549.8,
+   "end": 554.08
+  },
+  {
+   "n": 110,
+   "speaker": "Sara",
+   "en": "Je chanterai seulement si tout le monde chante avec moi.",
+   "ar": "سأغنّي فقط إذا غنّى الجميع معي.",
+   "start": 554.98,
+   "end": 559.34
+  },
+  {
+   "n": 111,
+   "speaker": "Omar",
+   "en": "Alors on chantera tous ensemble. Ce sera mieux que la musique.",
+   "ar": "إذن سنغنّي كلنا معاً. سيكون ذلك أفضل من الموسيقى.",
+   "start": 560.24,
+   "end": 565.24
+  },
+  {
+   "n": 112,
+   "speaker": "Sara",
+   "en": "Le samedi à six heures, le traiteur est arrivé, et à sept, tout était prêt.",
+   "ar": "يوم السبت في السادسة، وصل المزوّد، وفي السابعة كان كل شيء جاهزاً.",
+   "start": 566.14,
+   "end": 572.54
+  },
+  {
+   "n": 113,
+   "speaker": "Karim",
+   "en": "Le système est là. Mon ami me l'a apporté à cinq heures.",
+   "ar": "النظام هنا. صديقي أحضره لي في الخامسة.",
+   "start": 573.44,
+   "end": 578.92
+  },
+  {
+   "n": 114,
+   "speaker": "Omar",
+   "en": "Parfait. Tu me l'as promis, et tu l'as fait.",
+   "ar": "ممتاز. وعدتني به، وقد فعلت.",
+   "start": 579.82,
+   "end": 583.5
+  },
+  {
+   "n": 115,
+   "speaker": "Amina",
+   "en": "Les invités arriveront à huit heures. Ils m'ont confirmé ce matin.",
+   "ar": "سيصل المدعوون في الثامنة. أكّدوا لي ذلك هذا الصباح.",
+   "start": 584.4,
+   "end": 589.6
+  },
+  {
+   "n": 116,
+   "speaker": "Sara",
+   "en": "Et la voisine ? Elle m'a demandé si elle pouvait venir dix minutes.",
+   "ar": "والجارة؟ سألتني إن كانت تستطيع أن تأتي عشر دقائق.",
+   "start": 590.5,
+   "end": 595.06
+  },
+  {
+   "n": 117,
+   "speaker": "Nadia",
+   "en": "La voisine du dessous ? Elle vient, et elle restera une heure.",
+   "ar": "جارة الطابق السفلي؟ ستأتي، وستبقى ساعة.",
+   "start": 595.96,
+   "end": 600.96
+  },
+  {
+   "n": 118,
+   "speaker": "Amina",
+   "en": "Le traiteur a demandé vingt-deux personnes, et il a confirmé le prix.",
+   "ar": "طلب المزوّد اثنين وعشرين شخصاً، وأكّد السعر.",
+   "start": 601.86,
+   "end": 606.54
+  },
+  {
+   "n": 119,
+   "speaker": "Omar",
+   "en": "Combien par personne ?",
+   "ar": "كم للشخص؟",
+   "start": 607.44,
+   "end": 609.48
+  },
+  {
+   "n": 120,
+   "speaker": "Amina",
+   "en": "Cent vingt livres par personne, et ils apportent les assiettes.",
+   "ar": "مئة وعشرون جنيهاً للشخص، وهم يحضرون الأطباق.",
+   "start": 610.38,
+   "end": 614.78
+  },
+  {
+   "n": 121,
+   "speaker": "Sara",
+   "en": "Cent vingt, c'est raisonnable, et on partagera en quatre.",
+   "ar": "مئة وعشرون معقول، وسنتقاسمها بيننا أربعة.",
+   "start": 615.68,
+   "end": 619.72
+  },
+  {
+   "n": 122,
+   "speaker": "Karim",
+   "en": "Trente livres chacun, plus les boissons. Ça va.",
+   "ar": "ثلاثون جنيهاً لكل واحد، إضافة إلى المشروبات. هذا مقبول.",
+   "start": 620.62,
+   "end": 624.46
+  },
+  {
+   "n": 123,
+   "speaker": "Nadia",
+   "en": "Et si le traiteur annule aussi ?",
+   "ar": "وإذا ألغى المزوّد أيضاً؟",
+   "start": 625.36,
+   "end": 627.64
+  },
+  {
+   "n": 124,
+   "speaker": "Sara",
+   "en": "S'il annule, je ferai des pâtes pour tout le monde.",
+   "ar": "إذا ألغى، سأصنع معكرونة للجميع.",
+   "start": 628.54,
+   "end": 631.94
+  },
+  {
+   "n": 125,
+   "speaker": "Sara",
+   "en": "Ce ne sera pas la fin du monde.",
+   "ar": "لن تكون نهاية العالم.",
+   "start": 632.84,
+   "end": 635.04
+  },
+  {
+   "n": 126,
+   "speaker": "Karim",
+   "en": "Le système est arrivé, mais il manque un câble. Je vais en chercher un.",
+   "ar": "وصل النظام، لكن الكابل ناقص. سأذهب لأحضر واحداً.",
+   "start": 635.94,
+   "end": 641.38
+  },
+  {
+   "n": 127,
+   "speaker": "Sara",
+   "en": "Tu le trouveras où ? Les magasins ferment à sept heures.",
+   "ar": "من أين ستجده؟ المتاجر تغلق في السابعة.",
+   "start": 642.28,
+   "end": 646.2
+  },
+  {
+   "n": 128,
+   "speaker": "Karim",
+   "en": "Chez mon voisin. Il m'en prêtera un, il en a plusieurs.",
+   "ar": "عند جاري. سيعيرني واحداً، لديه عدة كابلات.",
+   "start": 647.1,
+   "end": 651.5
+  },
+  {
+   "n": 129,
+   "speaker": "Omar",
+   "en": "Alors tu me le confirmeras avant sept heures.",
+   "ar": "إذن ستؤكّد لي قبل السابعة.",
+   "start": 652.4,
+   "end": 655.72
+  },
+  {
+   "n": 130,
+   "speaker": "Karim",
+   "en": "Je te le confirme maintenant : j'ai le câble.",
+   "ar": "أؤكّد لك الآن: الكابل عندي.",
+   "start": 656.62,
+   "end": 659.98
+  },
+  {
+   "n": 131,
+   "speaker": "Nadia",
+   "en": "Et si la musique ne marche pas, on chantera, comme Sara a dit.",
+   "ar": "وإذا لم تعمل الموسيقى، سنغنّي، كما قالت سارة.",
+   "start": 660.88,
+   "end": 665.92
+  },
+  {
+   "n": 132,
+   "speaker": "Sara",
+   "en": "J'ai dit ça pour plaisanter, mais je le ferai si nécessaire.",
+   "ar": "قلت ذلك للمزاح، لكنني سأفعله إذا لزم الأمر.",
+   "start": 666.82,
+   "end": 671.02
+  },
+  {
+   "n": 133,
+   "speaker": "Sara",
+   "en": "À huit heures, vingt-deux personnes étaient dans mon salon.",
+   "ar": "في الثامنة، كان اثنان وعشرون شخصاً في صالوني.",
+   "start": 671.92,
+   "end": 676.36
+  },
+  {
+   "n": 134,
+   "speaker": "Sara",
+   "en": "La musique n'était pas trop forte, et la voisine a mangé avec nous.",
+   "ar": "لم تكن الموسيقى عالية جداً، وأكلت الجارة معنا.",
+   "start": 677.26,
+   "end": 682.9
+  },
+  {
+   "n": 135,
+   "speaker": "Omar",
+   "en": "Tu vois ? Si on organise bien, tout se passe bien.",
+   "ar": "أترى؟ إذا نظّمنا جيداً، فكل شيء يمضي جيداً.",
+   "start": 683.8,
+   "end": 687.52
+  },
+  {
+   "n": 136,
+   "speaker": "Sara",
+   "en": "Tu as raison. Mais on a eu deux problèmes le même jour.",
+   "ar": "أنت محقّ. لكن واجهتنا مشكلتان في اليوم نفسه.",
+   "start": 688.42,
+   "end": 692.86
+  },
+  {
+   "n": 137,
+   "speaker": "Nadia",
+   "en": "Et on les a réglés en parlant. C'est ça, organiser.",
+   "ar": "وحللناهما بالكلام. هذا هو التنظيم.",
+   "start": 693.76,
+   "end": 698.08
+  },
+  {
+   "n": 138,
+   "speaker": "Karim",
+   "en": "À onze heures, on a baissé la musique, comme promis.",
+   "ar": "في الحادية عشرة، خفّضنا الموسيقى، كما وعدنا.",
+   "start": 698.98,
+   "end": 702.62
+  },
+  {
+   "n": 139,
+   "speaker": "Amina",
+   "en": "Et à minuit, il restait six personnes, et elles chantaient.",
+   "ar": "وفي منتصف الليل، بقي ستة أشخاص، وكانوا يغنّون.",
+   "start": 703.52,
+   "end": 708.4
+  },
+  {
+   "n": 140,
+   "speaker": "Sara",
+   "en": "Le dimanche matin, la maison était calme, et il y avait beaucoup de vaisselle.",
+   "ar": "صباح الأحد، كان البيت هادئاً، وكانت الأواني كثيرة جداً.",
+   "start": 709.3,
+   "end": 714.98
+  },
+  {
+   "n": 141,
+   "speaker": "Omar",
+   "en": "Je viendrai t'aider à ranger à dix heures.",
+   "ar": "سآتي لأساعدك في الترتيب في العاشرة.",
+   "start": 715.88,
+   "end": 719.32
+  },
+  {
+   "n": 142,
+   "speaker": "Sara",
+   "en": "Tu me le promets ? Parce que la dernière fois, tu n'es pas venu.",
+   "ar": "أتعدني؟ لأنك في المرة الماضية لم تأتِ.",
+   "start": 720.22,
+   "end": 724.78
+  },
+  {
+   "n": 143,
+   "speaker": "Omar",
+   "en": "Je te le promets. Et je te l'ai déjà dit hier soir.",
+   "ar": "أعدك. وقد قلت لك ذلك مساء أمس.",
+   "start": 725.68,
+   "end": 729.92
+  },
+  {
+   "n": 144,
+   "speaker": "Sara",
+   "en": "Alors je t'attendrai à dix heures, avec du café.",
+   "ar": "إذن سأنتظرك في العاشرة، مع القهوة.",
+   "start": 730.82,
+   "end": 734.5
+  },
+  {
+   "n": 145,
+   "speaker": "Omar",
+   "en": "Avec du café, je viendrai sûrement.",
+   "ar": "مع القهوة، سآتي بالتأكيد.",
+   "start": 735.4,
+   "end": 738.64
+  },
+  {
+   "n": 146,
+   "speaker": "Sara",
+   "en": "Et la prochaine soirée ? On la fera chez toi, ou chez Karim ?",
+   "ar": "والحفلة القادمة؟ هل نقيمها في بيتك أم عند كريم؟",
+   "start": 739.54,
+   "end": 743.66
+  },
+  {
+   "n": 147,
+   "speaker": "Omar",
+   "en": "Chez moi, mais en septembre. Si je fais ça en août, mes voisins partiront.",
+   "ar": "في بيتي، لكن في سبتمبر. إذا فعلت ذلك في أغسطس، فسيسافر جيراني.",
+   "start": 744.56,
+   "end": 751.08
+  },
+  {
+   "n": 148,
+   "speaker": "Sara",
+   "en": "Septembre, c'est bien. On aura le temps de préparer.",
+   "ar": "سبتمبر جيد. سيكون لدينا وقت للتحضير.",
+   "start": 751.98,
+   "end": 755.38
+  },
+  {
+   "n": 149,
+   "speaker": "Omar",
+   "en": "Et cette fois, je m'occuperai de la nourriture dès le début.",
+   "ar": "وهذه المرة، سأتولّى الطعام من البداية.",
+   "start": 756.28,
+   "end": 760.36
+  },
+  {
+   "n": 150,
+   "speaker": "Sara",
+   "en": "Tu me l'as dit la dernière fois aussi.",
+   "ar": "قلت لي ذلك في المرة الماضية أيضاً.",
+   "start": 761.26,
+   "end": 763.7
+  },
+  {
+   "n": 151,
+   "speaker": "Omar",
+   "en": "Je sais. Mais cette fois, je le ferai vraiment.",
+   "ar": "أعرف. لكن هذه المرة سأفعله فعلاً.",
+   "start": 764.6,
+   "end": 768.48
+  },
+  {
+   "n": 152,
+   "speaker": "Amina",
+   "en": "À neuf heures, la voisine est venue avec un gâteau, et elle est restée une heure.",
+   "ar": "في التاسعة، جاءت الجارة بكعكة، وبقيت ساعة.",
+   "start": 769.38,
+   "end": 775.78
+  },
+  {
+   "n": 153,
+   "speaker": "Sara",
+   "en": "Elle m'a dit qu'elle avait entendu la musique, et qu'elle aimait la chanson.",
+   "ar": "قالت لي إنها سمعت الموسيقى، وإنها أحبّت الأغنية.",
+   "start": 776.68,
+   "end": 781.68
+  },
+  {
+   "n": 154,
+   "speaker": "Nadia",
+   "en": "Elle nous a demandé de baisser un peu, et nous l'avons fait tout de suite.",
+   "ar": "طلبت منّا أن نخفّض قليلاً، وفعلنا ذلك فوراً.",
+   "start": 782.58,
+   "end": 787.38
+  },
+  {
+   "n": 155,
+   "speaker": "Karim",
+   "en": "C'est comme ça qu'on garde de bons voisins.",
+   "ar": "هكذا نحافظ على جيران جيدين.",
+   "start": 788.28,
+   "end": 790.96
+  },
+  {
+   "n": 156,
+   "speaker": "Omar",
+   "en": "Et le lendemain, elle m'a dit que la soirée était très bien.",
+   "ar": "وفي اليوم التالي، قالت لي إن الحفلة كانت جيدة جداً.",
+   "start": 791.86,
+   "end": 796.18
+  },
+  {
+   "n": 157,
+   "speaker": "Sara",
+   "en": "Alors la prochaine fois, on l'invitera dès le début.",
+   "ar": "إذن في المرة القادمة، سندعوها من البداية.",
+   "start": 797.08,
+   "end": 801.0
+  },
+  {
+   "n": 158,
+   "speaker": "Omar",
+   "en": "À dix heures, tout le monde mangeait, et la musique était parfaite.",
+   "ar": "في العاشرة، كان الجميع يأكلون، وكانت الموسيقى ممتازة.",
+   "start": 801.9,
+   "end": 806.78
+  },
+  {
+   "n": 159,
+   "speaker": "Amina",
+   "en": "Deux personnes sont parties à onze heures, et le reste est resté.",
+   "ar": "غادر شخصان في الحادية عشرة، وبقي الباقون.",
+   "start": 807.68,
+   "end": 812.84
+  },
+  {
+   "n": 160,
+   "speaker": "Nadia",
+   "en": "Et à minuit, nous étions huit autour de la table, à parler.",
+   "ar": "وفي منتصف الليل، كنّا ثمانية حول الطاولة نتحدّث.",
+   "start": 813.74,
+   "end": 818.7
+  },
+  {
+   "n": 161,
+   "speaker": "Sara",
+   "en": "C'était la meilleure soirée depuis longtemps, malgré les problèmes.",
+   "ar": "كانت أفضل حفلة منذ وقت طويل، رغم المشاكل.",
+   "start": 819.6,
+   "end": 824.52
+  },
+  {
+   "n": 162,
+   "speaker": "Karim",
+   "en": "Les problèmes font partie de l'organisation. On les règle, et on continue.",
+   "ar": "المشاكل جزء من التنظيم. نحلّها، ونكمل.",
+   "start": 825.42,
+   "end": 831.18
+  },
+  {
+   "n": 163,
+   "speaker": "Sara",
+   "en": "Une dernière chose : personne n'entre dans la cuisine sans me le dire.",
+   "ar": "شيء أخير: لا أحد يدخل المطبخ دون أن يخبرني.",
+   "start": 832.08,
+   "end": 836.84
+  },
+  {
+   "n": 164,
+   "speaker": "Nadia",
+   "en": "Pourquoi ? Tu caches quelque chose ?",
+   "ar": "لماذا؟ هل تخفين شيئاً؟",
+   "start": 837.74,
+   "end": 840.7
+  },
+  {
+   "n": 165,
+   "speaker": "Sara",
+   "en": "Je cache le gâteau du milieu, pour ceux qui resteront à minuit.",
+   "ar": "أخفي الكعكة الوسطى، لمن سيبقى إلى منتصف الليل.",
+   "start": 841.6,
+   "end": 846.08
+  },
+  {
+   "n": 166,
+   "speaker": "Karim",
+   "en": "C'est une bonne idée. Moi, je resterai jusqu'à la fin.",
+   "ar": "فكرة جيدة. أنا سأبقى إلى النهاية.",
+   "start": 846.98,
+   "end": 850.7
+  },
+  {
+   "n": 167,
+   "speaker": "Omar",
+   "en": "Alors tu auras le gâteau. Et moi aussi, je resterai.",
+   "ar": "إذن ستحصل على الكعكة. وأنا أيضاً سأبقى.",
+   "start": 851.6,
+   "end": 856.88
+  },
+  {
+   "n": 168,
+   "speaker": "Amina",
+   "en": "Je resterai une heure, pas plus. Je travaille dimanche.",
+   "ar": "سأبقى ساعة، لا أكثر. أنا أعمل يوم الأحد.",
+   "start": 857.78,
+   "end": 861.74
+  },
+  {
+   "n": 169,
+   "speaker": "Sara",
+   "en": "Une heure, c'est déjà bien. Merci d'être venue.",
+   "ar": "ساعة جيدة بالفعل. شكراً لأنك أتيت.",
+   "start": 862.64,
+   "end": 866.4
+  },
+  {
+   "n": 170,
+   "speaker": "Amina",
+   "en": "Merci à toi. Si tu organises encore, tu me le diras, et je viendrai.",
+   "ar": "شكراً لك. إذا نظّمت مرة أخرى، أخبريني، وسآتي.",
+   "start": 867.3,
+   "end": 872.7
+  },
+  {
+   "n": 171,
+   "speaker": "Sara",
+   "en": "Je te le dirai, promis.",
+   "ar": "سأخبرك، وعد.",
+   "start": 873.6,
+   "end": 875.84
+  },
+  {
+   "n": 172,
+   "speaker": "Sara",
+   "en": "Si nous commençons à huit heures, ça finira à minuit.",
+   "ar": "إذا بدأنا في الثامنة، فسينتهي في منتصف الليل.",
+   "start": 876.74,
+   "end": 881.06
+  },
+  {
+   "n": 173,
+   "speaker": "Sara",
+   "en": "Je ferai deux gâteaux vendredi soir.",
+   "ar": "سأصنع كعكتين مساء الجمعة.",
+   "start": 881.96,
+   "end": 885.04
+  },
+  {
+   "n": 174,
+   "speaker": "Sara",
+   "en": "Tu apporteras les boissons samedi.",
+   "ar": "ستحضر المشروبات يوم السبت.",
+   "start": 885.94,
+   "end": 888.94
+  },
+  {
+   "n": 175,
+   "speaker": "Sara",
+   "en": "Je te le dirai demain matin.",
+   "ar": "سأخبرك غداً صباحاً.",
+   "start": 889.84,
+   "end": 892.6
+  },
+  {
+   "n": 176,
+   "speaker": "Sara",
+   "en": "Tu me le confirmeras vendredi.",
+   "ar": "ستؤكّد لي يوم الجمعة.",
+   "start": 893.5,
+   "end": 896.18
+  },
+  {
+   "n": 177,
+   "speaker": "Sara",
+   "en": "Elle me l'a dit hier soir.",
+   "ar": "أخبرتني مساء أمس.",
+   "start": 897.08,
+   "end": 899.36
+  },
+  {
+   "n": 178,
+   "speaker": "Sara",
+   "en": "Je te les apporterai vers quatre heures.",
+   "ar": "سأحضرها لك نحو الرابعة.",
+   "start": 900.26,
+   "end": 902.74
+  },
+  {
+   "n": 179,
+   "speaker": "Sara",
+   "en": "Nous inviterons vingt personnes, pas plus.",
+   "ar": "سندعو عشرين شخصاً، لا أكثر.",
+   "start": 903.64,
+   "end": 907.28
+  },
+  {
+   "n": 180,
+   "speaker": "Sara",
+   "en": "S'il annule, je ferai des pâtes.",
+   "ar": "إذا ألغى، سأصنع معكرونة.",
+   "start": 908.18,
+   "end": 910.78
+  },
+  {
+   "n": 181,
+   "speaker": "Sara",
+   "en": "On baissera la musique à onze heures.",
+   "ar": "سنخفض الموسيقى في الحادية عشرة.",
+   "start": 911.68,
+   "end": 914.28
+  },
+  {
+   "n": 182,
+   "speaker": "Sara",
+   "en": "Aujourd'hui, vous avez organisé une soirée avec le futur, et vous avez partagé le travail.",
+   "ar": "اليوم نظّمتم حفلة باستخدام المستقبل، وتقاسمتم العمل.",
+   "start": 915.18,
+   "end": 922.86
+  },
+  {
+   "n": 183,
+   "speaker": "Sara",
+   "en": "Dans le prochain épisode, je vous raconte le jour où j'ai déménagé.",
+   "ar": "في الحلقة القادمة، أحكي لكم يوم انتقلت إلى بيت جديد.",
+   "start": 923.76,
+   "end": 928.12
+  },
+  {
+   "n": 184,
+   "speaker": "Sara",
+   "en": "Ce podcast fait partie de votre voyage en français avec vos vidéos quotidiennes.",
+   "ar": "هذا البودكاست جزء من رحلتكم في تعلّم الفرنسية مع فيديوهاتكم اليومية.",
+   "start": 929.02,
+   "end": 935.1
+  },
+  {
+   "n": 185,
+   "speaker": "Sara",
+   "en": "Regardez votre vidéo chaque jour, enregistrez vos phrases et écoutez le podcast.",
+   "ar": "شاهدوا فيديوكم كل يوم، واحفظوا جملكم، واستمعوا إلى البودكاست.",
+   "start": 936.0,
+   "end": 942.44
+  },
+  {
+   "n": 186,
+   "speaker": "Sara",
+   "en": "Petit à petit, jour après jour, vous allez parler français.",
+   "ar": "شيئاً فشيئاً، ويوماً بعد يوم، ستتحدثون الفرنسية.",
+   "start": 943.34,
+   "end": 948.42
+  },
+  {
+   "n": 187,
+   "speaker": "Sara",
+   "en": "Merci d'avoir écouté Français Facile, niveau A2.",
+   "ar": "شكراً لاستماعكم إلى «فرنسي فاسيل»، المستوى المبتدئ الثاني.",
+   "start": 949.32,
+   "end": 953.2
+  },
+  {
+   "n": 188,
+   "speaker": "Sara",
+   "en": "Continuez à pratiquer, continuez à sourire, et à très bientôt.",
+   "ar": "واصلوا التدريب، وواصلوا الابتسام، وإلى لقاء قريب.",
+   "start": 954.1,
+   "end": 959.22
+  },
+  {
+   "n": 189,
+   "speaker": "Sara",
+   "en": "Une dernière fois, notre devise : écouter, répéter, mémoriser.",
+   "ar": "مرة أخيرة، شعارنا: استمعوا، كرّروا، احفظوا.",
+   "start": 960.12,
+   "end": 966.0
+  },
+  {
+   "n": 190,
+   "speaker": "Sara",
+   "en": "Écouter. Répéter. Mémoriser.",
+   "ar": "استمعوا. كرّروا. احفظوا.",
+   "start": 966.9,
+   "end": 971.62
+  },
+  {
+   "n": 191,
+   "speaker": "Sara",
+   "en": "À la prochaine sur Français Facile.",
+   "ar": "إلى الحلقة القادمة على «فرنسي فاسيل».",
+   "start": 972.52,
+   "end": 975.08
+  }
+ ],
+ "lineAudio": {
+  "base": "https://raw.githubusercontent.com/ahmedelzeaky85/french-podcasts-a2/main/ep10/lines/",
+  "ext": "mp3",
+  "count": 191,
+  "ver": "10b1a6de",
+  "prefix": "fr-a2-ep10",
+  "bytes": 6561939
+ }
+}

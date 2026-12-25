@@ -1,0 +1,42 @@
+{
+ "id": "fr-a2-ep05",
+ "order": 5,
+ "level": "A2",
+ "language": "fr",
+ "titleFr": "Le train pour Assouan",
+ "titleAr": "القطر لأسوان",
+ "durationSeconds": 1001.16,
+ "renditions": {
+  "720p": {
+   "file": "720.mp4",
+   "bytes": 22303006,
+   "sha256": "c4ee6f8ffd8f5a20dcd17c33257566b41b95915767d68f73fd073c7d826f8003"
+  },
+  "480p": {
+   "file": "480.mp4",
+   "bytes": 17858746,
+   "sha256": "618f2d6bb2e45fc50aee7b3fab0a1653d13ed5cf597bed29808304ba880e80c8"
+  },
+  "240p": {
+   "file": "240.mp4",
+   "bytes": 14191388,
+   "sha256": "0ea09ff1740e8ff180569fc5f07fd85afff649e6281a104f3396f43f60f5fe7f"
+  }
+ },
+ "width": 720,
+ "height": 1280,
+ "fps": 15,
+ "lines": 195,
+ "lineAudio": {
+  "base": "https://raw.githubusercontent.com/ahmedelzeaky85/french-podcasts-a2/main/ep05/lines/",
+  "ext": "mp3",
+  "count": 195,
+  "ver": "a41c2d18",
+  "prefix": "fr-a2-ep05",
+  "bytes": 6740295
+ },
+ "arVtt": "ep05.ar.vtt",
+ "arVttBytes": 20295,
+ "arVttSha256": "201fa78d805e516d8b9c72086f76c4a04364080958ea02989c0c125550ac44f4",
+ "arabicLatinLines": []
+}

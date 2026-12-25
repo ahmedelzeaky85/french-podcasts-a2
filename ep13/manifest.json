@@ -1,0 +1,42 @@
+{
+ "id": "fr-a2-ep13",
+ "order": 13,
+ "level": "A2",
+ "language": "fr",
+ "titleFr": "Mes projets pour l'année prochaine",
+ "titleAr": "خططي للسنة الجاية",
+ "durationSeconds": 1019.1,
+ "renditions": {
+  "720p": {
+   "file": "720.mp4",
+   "bytes": 23219325,
+   "sha256": "a7262b8858e94d0b7f5b22cfc32a9b99596f7bbdfd5be3c6c3fe21203220f648"
+  },
+  "480p": {
+   "file": "480.mp4",
+   "bytes": 18089825,
+   "sha256": "f83d18bc3d9310c2c69f11a9893c6f76b05de5ae89b06d72a70f81e1a8261cac"
+  },
+  "240p": {
+   "file": "240.mp4",
+   "bytes": 14372601,
+   "sha256": "595ddb2e9098eff2b97ab8d8d33c47f84fd7bddd8a1d31e6db5255046ed2b4ea"
+  }
+ },
+ "width": 720,
+ "height": 1280,
+ "fps": 15,
+ "lines": 190,
+ "lineAudio": {
+  "base": "https://raw.githubusercontent.com/ahmedelzeaky85/french-podcasts-a2/main/ep13/lines/",
+  "ext": "mp3",
+  "count": 190,
+  "ver": "7d1a3716",
+  "prefix": "fr-a2-ep13",
+  "bytes": 6921126
+ },
+ "arVtt": "ep13.ar.vtt",
+ "arVttBytes": 20900,
+ "arVttSha256": "8bd326e60399c9e90917fab4783ca1e6192d742d0e7406d77edede037cd8b254",
+ "arabicLatinLines": []
+}

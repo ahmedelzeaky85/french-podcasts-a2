@@ -1,0 +1,1665 @@
+{
+ "id": "fr-a2-ep11",
+ "kind": "podcast",
+ "level": "A2",
+ "order": 11,
+ "titleEn": "Le jour où j'ai déménagé",
+ "titleAr": "اليوم اللي اتنقلت فيه",
+ "productionStatus": "ready",
+ "voiceRevision": "fr-aoede-charon-1",
+ "producerReleaseHold": false,
+ "releaseStatus": "preview_ready",
+ "holdReasons": [],
+ "durationSeconds": 1068.68,
+ "renditions": [
+  {
+   "quality": "720p",
+   "url": "https://raw.githubusercontent.com/ahmedelzeaky85/french-podcasts-a2/main/ep11/720.mp4",
+   "bytes": 24215362,
+   "producerVerified": false,
+   "sha256": "bba2953d6f37bfc47c999de4ce5033adedf5be80aea60da514fe3d81827a1fcd"
+  },
+  {
+   "quality": "480p",
+   "url": "https://raw.githubusercontent.com/ahmedelzeaky85/french-podcasts-a2/main/ep11/480.mp4",
+   "bytes": 18946300,
+   "producerVerified": false,
+   "sha256": "a33ac9ecdfad482bbb90b2188e00fa18ecfdc50504cc6e6b4b6237635c08dab3"
+  },
+  {
+   "quality": "240p",
+   "url": "https://raw.githubusercontent.com/ahmedelzeaky85/french-podcasts-a2/main/ep11/240.mp4",
+   "bytes": 15050104,
+   "producerVerified": false,
+   "sha256": "f926c24f3827a12c745cf4caa67fc062981adeeebbd3e89a8d491439000eb016"
+  }
+ ],
+ "missing": [
+  "quizzes"
+ ],
+ "sentences": [],
+ "quiz": [],
+ "quizAvailable": false,
+ "arVtt": "ep11.ar.vtt",
+ "mediaNeedsReverify": false,
+ "contentMissing": false,
+ "format": "solo",
+ "transcript": [
+  {
+   "n": 1,
+   "speaker": "Sara",
+   "en": "Bonjour et bienvenue dans Français Facile, le podcast pour apprendre le français pas à pas.",
+   "ar": "أهلاً بكم في «فرنسي فاسيل»، البودكاست لتعلّم الفرنسية خطوة بخطوة.",
+   "start": 0.0,
+   "end": 6.96
+  },
+  {
+   "n": 2,
+   "speaker": "Sara",
+   "en": "C'est le niveau A2, épisode onze.",
+   "ar": "هذا المستوى المبتدئ الثاني، الحلقة الحادية عشرة.",
+   "start": 7.86,
+   "end": 11.62
+  },
+  {
+   "n": 3,
+   "speaker": "Sara",
+   "en": "Aujourd'hui, je suis seule avec vous, et je vous raconte une histoire.",
+   "ar": "اليوم أنا وحدي معكم، وأحكي لكم قصة.",
+   "start": 12.52,
+   "end": 16.88
+  },
+  {
+   "n": 4,
+   "speaker": "Sara",
+   "en": "Je vais vous raconter le jour où j'ai déménagé, il y a quatre ans.",
+   "ar": "سأحكي لكم يوم انتقلت إلى بيت جديد، قبل أربع سنوات.",
+   "start": 17.78,
+   "end": 22.58
+  },
+  {
+   "n": 5,
+   "speaker": "Sara",
+   "en": "Dans cette histoire, nous allons écouter le passé composé et l'imparfait ensemble.",
+   "ar": "في هذه القصة، سنستمع إلى الماضي المركّب والماضي الناقص معاً.",
+   "start": 23.48,
+   "end": 29.88
+  },
+  {
+   "n": 6,
+   "speaker": "Sara",
+   "en": "Le passé composé raconte ce qui est arrivé. L'imparfait décrit ce qui était autour.",
+   "ar": "الماضي المركّب يحكي ما حدث. والماضي الناقص يصف ما كان حولنا.",
+   "start": 30.78,
+   "end": 37.38
+  },
+  {
+   "n": 7,
+   "speaker": "Sara",
+   "en": "Nous allons aussi utiliser d'abord, ensuite et enfin, pour mettre de l'ordre.",
+   "ar": "وسنستخدم أيضاً «d'abord» و«ensuite» و«enfin»، لترتيب الأحداث.",
+   "start": 38.28,
+   "end": 45.32
+  },
+  {
+   "n": 8,
+   "speaker": "Sara",
+   "en": "Écoutez l'histoire, puis écoutez encore et répétez à voix haute.",
+   "ar": "استمعوا إلى القصة، ثم استمعوا مرة أخرى وكرّروا بصوت عالٍ.",
+   "start": 46.22,
+   "end": 51.9
+  },
+  {
+   "n": 9,
+   "speaker": "Sara",
+   "en": "L'histoire a quatre parties, et après chaque partie je répète les phrases importantes, puis à la fin nous révisons dix phrases clés.",
+   "ar": "تتكوّن القصة من أربعة أجزاء، وبعد كل جزء أكرّر الجمل المهمة، وفي النهاية نراجع عشر جمل أساسية.",
+   "start": 52.8,
+   "end": 61.8
+  },
+  {
+   "n": 10,
+   "speaker": "Sara",
+   "en": "Vous êtes prêts ? Commençons.",
+   "ar": "هل أنتم مستعدون؟ لنبدأ.",
+   "start": 62.7,
+   "end": 65.18
+  },
+  {
+   "n": 11,
+   "speaker": "Sara",
+   "en": "Je vais commencer par le début, parce que c'est une longue journée.",
+   "ar": "سأبدأ من البداية، لأن ذلك كان يوماً طويلاً.",
+   "start": 66.08,
+   "end": 70.0
+  },
+  {
+   "n": 12,
+   "speaker": "Sara",
+   "en": "C'était un vendredi de septembre, et il faisait très chaud au Caire.",
+   "ar": "كان يوم جمعة في سبتمبر، وكان الجو حاراً جداً في القاهرة.",
+   "start": 70.9,
+   "end": 76.26
+  },
+  {
+   "n": 13,
+   "speaker": "Sara",
+   "en": "Je me suis réveillée à six heures, et j'ai bu un café debout dans la cuisine.",
+   "ar": "استيقظت في السادسة، وشربت فنجان قهوة واقفة في المطبخ.",
+   "start": 77.16,
+   "end": 83.76
+  },
+  {
+   "n": 14,
+   "speaker": "Sara",
+   "en": "L'appartement était presque vide.",
+   "ar": "كانت الشقة فارغة تقريباً.",
+   "start": 84.66,
+   "end": 87.5
+  },
+  {
+   "n": 15,
+   "speaker": "Sara",
+   "en": "Et les murs avaient encore des traces de tableaux.",
+   "ar": "وكانت على الجدران آثار لوحات.",
+   "start": 88.4,
+   "end": 91.92
+  },
+  {
+   "n": 16,
+   "speaker": "Sara",
+   "en": "D'abord, j'ai regardé les cartons, et j'ai compté : dix-huit.",
+   "ar": "أولاً، نظرت إلى الصناديق، وأحصيتها: ثمانية عشر صندوقاً.",
+   "start": 92.82,
+   "end": 98.18
+  },
+  {
+   "n": 17,
+   "speaker": "Sara",
+   "en": "Ensuite, j'ai appelé le camion, parce qu'il était déjà huit heures.",
+   "ar": "ثم اتّصلت بالشاحنة، لأن الساعة كانت الثامنة بالفعل.",
+   "start": 99.08,
+   "end": 103.76
+  },
+  {
+   "n": 18,
+   "speaker": "Sara",
+   "en": "Le chauffeur m'a dit qu'il arrivait dans vingt minutes.",
+   "ar": "قال لي السائق إنه سيصل بعد عشرين دقيقة.",
+   "start": 104.66,
+   "end": 108.42
+  },
+  {
+   "n": 19,
+   "speaker": "Sara",
+   "en": "Et il est arrivé une heure après.",
+   "ar": "ووصل بعد ساعة.",
+   "start": 109.32,
+   "end": 112.24
+  },
+  {
+   "n": 20,
+   "speaker": "Sara",
+   "en": "Pendant que j'attendais, j'ai bu un deuxième café.",
+   "ar": "وأثناء انتظاري، شربت فنجان قهوة ثانياً.",
+   "start": 113.14,
+   "end": 117.14
+  },
+  {
+   "n": 21,
+   "speaker": "Sara",
+   "en": "Et j'ai regardé par la fenêtre.",
+   "ar": "ونظرت من النافذة.",
+   "start": 118.04,
+   "end": 120.84
+  },
+  {
+   "n": 22,
+   "speaker": "Sara",
+   "en": "La rue était calme, et une femme promenait son chien devant la boulangerie.",
+   "ar": "كان الشارع هادئاً، وكانت امرأة تمشي بكلبها أمام المخبز.",
+   "start": 121.74,
+   "end": 127.34
+  },
+  {
+   "n": 23,
+   "speaker": "Sara",
+   "en": "Quand le camion est arrivé, deux hommes sont descendus.",
+   "ar": "عندما وصلت الشاحنة، نزل رجلان.",
+   "start": 128.24,
+   "end": 132.28
+  },
+  {
+   "n": 24,
+   "speaker": "Sara",
+   "en": "Et ils avaient l'air fatigués.",
+   "ar": "وكانا يبدوان متعبين.",
+   "start": 133.18,
+   "end": 136.14
+  },
+  {
+   "n": 25,
+   "speaker": "Sara",
+   "en": "Le premier s'appelait Said, et il m'a demandé si l'ascenseur marchait.",
+   "ar": "كان اسم الأول سعيداً، وسألني إن كان المصعد يعمل.",
+   "start": 137.04,
+   "end": 142.6
+  },
+  {
+   "n": 26,
+   "speaker": "Sara",
+   "en": "Je lui ai dit que oui, mais qu'il était petit.",
+   "ar": "قلت له نعم، لكنه صغير.",
+   "start": 143.5,
+   "end": 147.42
+  },
+  {
+   "n": 27,
+   "speaker": "Sara",
+   "en": "Il a ri, et il a répondu que tous les ascenseurs du Caire étaient petits.",
+   "ar": "فضحك، وأجاب أن كل مصاعد القاهرة صغيرة.",
+   "start": 148.32,
+   "end": 153.76
+  },
+  {
+   "n": 28,
+   "speaker": "Sara",
+   "en": "Nous avons commencé par les meubles, parce qu'ils étaient les plus lourds.",
+   "ar": "بدأنا بالأثاث، لأنه كان الأثقل.",
+   "start": 154.66,
+   "end": 159.74
+  },
+  {
+   "n": 29,
+   "speaker": "Sara",
+   "en": "Ensuite, nous avons porté les cartons, un par un, pendant deux heures.",
+   "ar": "ثم حملنا الصناديق، واحداً واحداً، ساعتين.",
+   "start": 160.64,
+   "end": 166.84
+  },
+  {
+   "n": 30,
+   "speaker": "Sara",
+   "en": "À midi, nous avions fini la moitié, et nous étions tous très fatigués.",
+   "ar": "في الظهر، كنّا قد أنهينا النصف، وكنّا جميعاً متعبين جداً.",
+   "start": 167.74,
+   "end": 173.86
+  },
+  {
+   "n": 31,
+   "speaker": "Sara",
+   "en": "J'ai commandé à manger pour trois, et nous avons mangé assis sur les marches.",
+   "ar": "طلبت طعاماً لثلاثة، وأكلنا جلوساً على الدرج.",
+   "start": 174.76,
+   "end": 180.84
+  },
+  {
+   "n": 32,
+   "speaker": "Sara",
+   "en": "Said m'a raconté qu'il travaillait dans ce métier depuis vingt ans.",
+   "ar": "حكى لي سعيد أنه يعمل في هذه المهنة منذ عشرين سنة.",
+   "start": 181.74,
+   "end": 186.78
+  },
+  {
+   "n": 33,
+   "speaker": "Sara",
+   "en": "Il m'a dit qu'il avait vu des centaines d'appartements, et qu'il connaissait les quartiers par cœur.",
+   "ar": "وقال إنه رأى مئات الشقق، وإنه يعرف الأحياء عن ظهر قلب.",
+   "start": 187.68,
+   "end": 194.52
+  },
+  {
+   "n": 34,
+   "speaker": "Sara",
+   "en": "La veille, j'avais préparé les cartons toute la soirée.",
+   "ar": "في اليوم السابق، كنت قد جهّزت الصناديق طوال المساء.",
+   "start": 195.42,
+   "end": 199.7
+  },
+  {
+   "n": 35,
+   "speaker": "Sara",
+   "en": "Et je n'avais pas fini.",
+   "ar": "ولم أكن قد انتهيت.",
+   "start": 200.6,
+   "end": 202.72
+  },
+  {
+   "n": 36,
+   "speaker": "Sara",
+   "en": "Ma sœur m'avait aidée jusqu'à dix heures.",
+   "ar": "كانت أختي قد ساعدتني حتى العاشرة.",
+   "start": 203.62,
+   "end": 207.34
+  },
+  {
+   "n": 37,
+   "speaker": "Sara",
+   "en": "Et après elle était rentrée chez elle.",
+   "ar": "وبعد ذلك عادت إلى بيتها.",
+   "start": 208.24,
+   "end": 210.92
+  },
+  {
+   "n": 38,
+   "speaker": "Sara",
+   "en": "J'ai écrit « cuisine » sur six cartons, et « livres » sur trois autres.",
+   "ar": "كتبت «مطبخ» على ستة صناديق، و«كتب» على ثلاثة أخرى.",
+   "start": 211.82,
+   "end": 217.7
+  },
+  {
+   "n": 39,
+   "speaker": "Sara",
+   "en": "Le matin, je ne trouvais plus le ruban adhésif.",
+   "ar": "في الصباح، لم أعد أجد الشريط اللاصق.",
+   "start": 218.6,
+   "end": 222.6
+  },
+  {
+   "n": 40,
+   "speaker": "Sara",
+   "en": "Et j'ai cherché pendant vingt minutes.",
+   "ar": "وبحثت عنه عشرين دقيقة.",
+   "start": 223.5,
+   "end": 226.14
+  },
+  {
+   "n": 41,
+   "speaker": "Sara",
+   "en": "Il était dans ma poche, depuis la veille, et je ne l'avais pas senti.",
+   "ar": "كان في جيبي، من اليوم السابق، ولم أشعر به.",
+   "start": 227.04,
+   "end": 231.4
+  },
+  {
+   "n": 42,
+   "speaker": "Sara",
+   "en": "Le voisin du troisième est sorti quand il a entendu du bruit dans l'escalier.",
+   "ar": "خرج جار الطابق الثالث عندما سمع صوتاً في السلّم.",
+   "start": 232.3,
+   "end": 237.46
+  },
+  {
+   "n": 43,
+   "speaker": "Sara",
+   "en": "Il m'a demandé si je partais vraiment, et il avait l'air un peu triste.",
+   "ar": "سألني إن كنت سأرحل فعلاً، وكان يبدو حزيناً قليلاً.",
+   "start": 238.36,
+   "end": 244.24
+  },
+  {
+   "n": 44,
+   "speaker": "Sara",
+   "en": "Je lui ai dit que oui, et je lui ai donné la clé de la boîte aux lettres.",
+   "ar": "قلت له نعم، وأعطيته مفتاح صندوق البريد.",
+   "start": 245.14,
+   "end": 250.22
+  },
+  {
+   "n": 45,
+   "speaker": "Sara",
+   "en": "Il m'a dit qu'il garderait mon courrier jusqu'à la fin du mois.",
+   "ar": "قال إنه سيحفظ بريدي إلى نهاية الشهر.",
+   "start": 251.12,
+   "end": 255.44
+  },
+  {
+   "n": 46,
+   "speaker": "Sara",
+   "en": "Sa femme m'a apporté un petit sac de dattes, pour le voyage.",
+   "ar": "أحضرت لي زوجته كيساً صغيراً من التمر، للطريق.",
+   "start": 256.34,
+   "end": 261.26
+  },
+  {
+   "n": 47,
+   "speaker": "Sara",
+   "en": "J'ai failli pleurer dans l'escalier, mais je me suis retenue.",
+   "ar": "كدت أبكي على السلّم، لكنني تمالكت نفسي.",
+   "start": 262.16,
+   "end": 266.12
+  },
+  {
+   "n": 48,
+   "speaker": "Sara",
+   "en": "Ce sont les petites choses qui font mal, pas les grandes.",
+   "ar": "الأشياء الصغيرة هي التي تؤلم، لا الكبيرة.",
+   "start": 267.02,
+   "end": 270.98
+  },
+  {
+   "n": 49,
+   "speaker": "Sara",
+   "en": "L'après-midi, nous avons continué, mais plus lentement.",
+   "ar": "بعد الظهر، واصلنا، لكن ببطء أكثر.",
+   "start": 271.88,
+   "end": 276.08
+  },
+  {
+   "n": 50,
+   "speaker": "Sara",
+   "en": "Le deuxième homme ne parlait pas beaucoup.",
+   "ar": "الرجل الثاني لم يكن يتحدّث كثيراً.",
+   "start": 276.98,
+   "end": 280.22
+  },
+  {
+   "n": 51,
+   "speaker": "Sara",
+   "en": "Il portait et il soupirait.",
+   "ar": "كان يحمل ويتنفّس بعمق.",
+   "start": 281.12,
+   "end": 283.96
+  },
+  {
+   "n": 52,
+   "speaker": "Sara",
+   "en": "À trois heures, tout était dans le camion.",
+   "ar": "في الثالثة، كان كل شيء في الشاحنة.",
+   "start": 284.86,
+   "end": 288.26
+  },
+  {
+   "n": 53,
+   "speaker": "Sara",
+   "en": "Et l'appartement était vraiment vide.",
+   "ar": "وكانت الشقة فارغة حقاً.",
+   "start": 289.16,
+   "end": 291.72
+  },
+  {
+   "n": 54,
+   "speaker": "Sara",
+   "en": "Je me suis assise par terre, dans le salon.",
+   "ar": "جلست على الأرض، في الصالون.",
+   "start": 292.62,
+   "end": 296.06
+  },
+  {
+   "n": 55,
+   "speaker": "Sara",
+   "en": "Et j'ai regardé la pièce une dernière fois.",
+   "ar": "ونظرت إلى الغرفة نظرة أخيرة.",
+   "start": 296.96,
+   "end": 300.16
+  },
+  {
+   "n": 56,
+   "speaker": "Sara",
+   "en": "Les murs étaient blancs, la lumière entrait par la fenêtre, et la pièce semblait plus grande.",
+   "ar": "كانت الجدران بيضاء، والضوء يدخل من النافذة، وكانت الغرفة تبدو أكبر.",
+   "start": 301.06,
+   "end": 309.62
+  },
+  {
+   "n": 57,
+   "speaker": "Sara",
+   "en": "C'est étrange, un appartement vide.",
+   "ar": "الشقة الفارغة شيء غريب.",
+   "start": 310.52,
+   "end": 313.6
+  },
+  {
+   "n": 58,
+   "speaker": "Sara",
+   "en": "Il ne ressemble plus à rien.",
+   "ar": "لم تعد تشبه شيئاً.",
+   "start": 314.5,
+   "end": 317.54
+  },
+  {
+   "n": 59,
+   "speaker": "Sara",
+   "en": "J'ai fermé la porte, et j'ai donné les clés au propriétaire en bas.",
+   "ar": "أغلقت الباب، وأعطيت المفاتيح لصاحب البيت في الأسفل.",
+   "start": 318.44,
+   "end": 323.68
+  },
+  {
+   "n": 60,
+   "speaker": "Sara",
+   "en": "Il m'a demandé si tout allait bien, et j'ai répondu que oui, mais je n'étais pas sûre.",
+   "ar": "سألني إن كان كل شيء بخير، فأجبت بنعم، لكنني لم أكن متأكدة.",
+   "start": 324.58,
+   "end": 330.98
+  },
+  {
+   "n": 61,
+   "speaker": "Sara",
+   "en": "Ensuite, je suis montée dans le camion avec Said.",
+   "ar": "ثم صعدت إلى الشاحنة مع سعيد.",
+   "start": 331.88,
+   "end": 335.84
+  },
+  {
+   "n": 62,
+   "speaker": "Sara",
+   "en": "Et nous avons traversé la ville.",
+   "ar": "وعبرنا المدينة.",
+   "start": 336.74,
+   "end": 339.26
+  },
+  {
+   "n": 63,
+   "speaker": "Sara",
+   "en": "Le chemin a duré une heure, parce qu'il y avait des travaux sur la route.",
+   "ar": "استغرق الطريق ساعة، لأن الطريق كان فيه أعمال.",
+   "start": 340.16,
+   "end": 345.16
+  },
+  {
+   "n": 64,
+   "speaker": "Sara",
+   "en": "Dans le camion, il faisait chaud, et la radio jouait une vieille chanson.",
+   "ar": "في الشاحنة، كان الجو حاراً، والمذياع يشغّل أغنية قديمة.",
+   "start": 346.06,
+   "end": 351.58
+  },
+  {
+   "n": 65,
+   "speaker": "Sara",
+   "en": "Said m'a demandé pourquoi je déménageais.",
+   "ar": "سألني سعيد لماذا أنتقل.",
+   "start": 352.48,
+   "end": 356.28
+  },
+  {
+   "n": 66,
+   "speaker": "Sara",
+   "en": "Et je lui ai expliqué que je changeais de travail.",
+   "ar": "وشرحت له أنني أغيّر عملي.",
+   "start": 357.18,
+   "end": 360.78
+  },
+  {
+   "n": 67,
+   "speaker": "Sara",
+   "en": "Il m'a dit que c'était une bonne raison, et qu'il avait fait la même chose à trente ans.",
+   "ar": "قال إن ذلك سبب جيد، وإنه فعل الشيء نفسه في الثلاثين.",
+   "start": 361.68,
+   "end": 367.28
+  },
+  {
+   "n": 68,
+   "speaker": "Sara",
+   "en": "Quand nous sommes arrivés, le nouveau quartier était plus calme que l'ancien.",
+   "ar": "عندما وصلنا، كان الحيّ الجديد أهدأ من القديم.",
+   "start": 368.18,
+   "end": 373.1
+  },
+  {
+   "n": 69,
+   "speaker": "Sara",
+   "en": "Les rues étaient plus étroites.",
+   "ar": "كانت الشوارع أضيق.",
+   "start": 374.0,
+   "end": 376.92
+  },
+  {
+   "n": 70,
+   "speaker": "Sara",
+   "en": "Et il y avait des arbres devant les immeubles.",
+   "ar": "وكانت هناك أشجار أمام المباني.",
+   "start": 377.82,
+   "end": 381.26
+  },
+  {
+   "n": 71,
+   "speaker": "Sara",
+   "en": "Sur la route, Said m'a demandé si j'avais des enfants.",
+   "ar": "على الطريق، سألني سعيد إن كان لديّ أطفال.",
+   "start": 382.16,
+   "end": 386.2
+  },
+  {
+   "n": 72,
+   "speaker": "Sara",
+   "en": "Je lui ai dit que j'en avais deux, et qu'ils étaient chez ma mère cette semaine.",
+   "ar": "قلت له إن لديّ اثنين، وإنهما عند أمي هذا الأسبوع.",
+   "start": 387.1,
+   "end": 392.02
+  },
+  {
+   "n": 73,
+   "speaker": "Sara",
+   "en": "Il a souri, et il m'a dit que le quartier était bon pour les enfants.",
+   "ar": "فابتسم، وقال لي إن الحيّ جيد للأطفال.",
+   "start": 392.92,
+   "end": 398.0
+  },
+  {
+   "n": 74,
+   "speaker": "Sara",
+   "en": "Il y a une école à cinq minutes, et un jardin public derrière la mosquée.",
+   "ar": "هناك مدرسة على خمس دقائق، وحديقة عامة خلف المسجد.",
+   "start": 398.9,
+   "end": 404.34
+  },
+  {
+   "n": 75,
+   "speaker": "Sara",
+   "en": "Quand le camion s'est garé, une femme est sortie de l'immeuble d'en face.",
+   "ar": "عندما وقفت الشاحنة، خرجت امرأة من المبنى المقابل.",
+   "start": 405.24,
+   "end": 410.16
+  },
+  {
+   "n": 76,
+   "speaker": "Sara",
+   "en": "Elle m'a dit bonjour, et elle m'a demandé si j'étais la nouvelle voisine.",
+   "ar": "قالت لي صباح الخير، وسألتني إن كنت الجارة الجديدة.",
+   "start": 411.06,
+   "end": 415.78
+  },
+  {
+   "n": 77,
+   "speaker": "Sara",
+   "en": "Je lui ai dit oui, et elle m'a répondu que le quartier était calme le soir.",
+   "ar": "قلت لها نعم، فأجابت أن الحيّ هادئ في المساء.",
+   "start": 416.68,
+   "end": 422.2
+  },
+  {
+   "n": 78,
+   "speaker": "Sara",
+   "en": "Elle s'appelait Oum Khaled, et elle m'a proposé de l'aider si j'avais besoin.",
+   "ar": "كان اسمها أم خالد، وعرضت عليّ المساعدة إن احتجت.",
+   "start": 423.1,
+   "end": 428.42
+  },
+  {
+   "n": 79,
+   "speaker": "Sara",
+   "en": "Je ne connaissais personne, et en cinq minutes j'avais déjà une voisine.",
+   "ar": "لم أكن أعرف أحداً، وفي خمس دقائق كان لديّ جارة.",
+   "start": 429.32,
+   "end": 434.6
+  },
+  {
+   "n": 80,
+   "speaker": "Sara",
+   "en": "Le camion s'est arrêté devant le numéro douze, et Said a coupé le moteur.",
+   "ar": "توقفت الشاحنة أمام الرقم اثني عشر، وأطفأ سعيد المحرك.",
+   "start": 435.5,
+   "end": 441.5
+  },
+  {
+   "n": 81,
+   "speaker": "Sara",
+   "en": "L'immeuble était vieux, mais la porte était neuve et peinte en bleu.",
+   "ar": "كان المبنى قديماً، لكن الباب كان جديداً ومصبوغاً بالأزرق.",
+   "start": 442.4,
+   "end": 447.92
+  },
+  {
+   "n": 82,
+   "speaker": "Sara",
+   "en": "Le gardien est sorti, et il m'a demandé si j'étais la nouvelle locataire.",
+   "ar": "خرج الحارس، وسألني إن كنت المستأجرة الجديدة.",
+   "start": 448.82,
+   "end": 453.86
+  },
+  {
+   "n": 83,
+   "speaker": "Sara",
+   "en": "Je lui ai dit oui, et il m'a donné les clés avec un grand sourire.",
+   "ar": "قلت له نعم، فأعطاني المفاتيح بابتسامة عريضة.",
+   "start": 454.76,
+   "end": 459.56
+  },
+  {
+   "n": 84,
+   "speaker": "Sara",
+   "en": "Il s'appelait Am Ahmed, et il habitait au rez-de-chaussée depuis trente ans.",
+   "ar": "كان اسمه عم أحمد، وكان يسكن في الطابق الأرضي منذ ثلاثين سنة.",
+   "start": 460.46,
+   "end": 466.62
+  },
+  {
+   "n": 85,
+   "speaker": "Sara",
+   "en": "Il m'a expliqué que l'ascenseur était lent, mais qu'il ne tombait jamais en panne.",
+   "ar": "شرح لي أن المصعد بطيء، لكنه لا يتعطّل أبداً.",
+   "start": 467.52,
+   "end": 473.88
+  },
+  {
+   "n": 86,
+   "speaker": "Sara",
+   "en": "Ensuite, nous avons monté les cartons, et cette fois c'était plus difficile.",
+   "ar": "ثم صعدنا الصناديق، وهذه المرة كانت أصعب.",
+   "start": 474.78,
+   "end": 480.42
+  },
+  {
+   "n": 87,
+   "speaker": "Sara",
+   "en": "Le nouvel appartement était au quatrième étage.",
+   "ar": "كانت الشقة الجديدة في الطابق الرابع.",
+   "start": 481.32,
+   "end": 485.72
+  },
+  {
+   "n": 88,
+   "speaker": "Sara",
+   "en": "Et il n'y avait pas d'ascenseur.",
+   "ar": "ولم يكن هناك مصعد.",
+   "start": 486.62,
+   "end": 489.78
+  },
+  {
+   "n": 89,
+   "speaker": "Sara",
+   "en": "Said m'a regardée, et il a dit une phrase que je n'oublierai pas.",
+   "ar": "نظر إليّ سعيد، وقال جملة لن أنساها.",
+   "start": 490.68,
+   "end": 495.28
+  },
+  {
+   "n": 90,
+   "speaker": "Sara",
+   "en": "Il a dit : « Madame, les escaliers sont le sport des pauvres. »",
+   "ar": "قال: «يا سيدتي، السلالم رياضة الفقراء.»",
+   "start": 496.18,
+   "end": 500.9
+  },
+  {
+   "n": 91,
+   "speaker": "Sara",
+   "en": "J'ai ri pendant deux minutes, et après j'ai monté le premier carton.",
+   "ar": "ضحكت دقيقتين، ثم صعدت الصندوق الأول.",
+   "start": 501.8,
+   "end": 506.96
+  },
+  {
+   "n": 92,
+   "speaker": "Sara",
+   "en": "Nous avons monté dix-huit cartons et six meubles.",
+   "ar": "صعدنا ثمانية عشر صندوقاً وست قطع أثاث.",
+   "start": 507.86,
+   "end": 512.38
+  },
+  {
+   "n": 93,
+   "speaker": "Sara",
+   "en": "Et nous avons fini à sept heures.",
+   "ar": "وانتهينا في السابعة.",
+   "start": 513.28,
+   "end": 515.96
+  },
+  {
+   "n": 94,
+   "speaker": "Sara",
+   "en": "Quand ils sont partis, je me suis assise sur le sol de la cuisine.",
+   "ar": "عندما رحلوا، جلست على أرض المطبخ.",
+   "start": 516.86,
+   "end": 521.3
+  },
+  {
+   "n": 95,
+   "speaker": "Sara",
+   "en": "Et j'ai pleuré un peu.",
+   "ar": "وبكيت قليلاً.",
+   "start": 522.2,
+   "end": 524.6
+  },
+  {
+   "n": 96,
+   "speaker": "Sara",
+   "en": "Ce n'étaient pas des larmes tristes.",
+   "ar": "لم تكن دموع حزن.",
+   "start": 525.5,
+   "end": 527.9
+  },
+  {
+   "n": 97,
+   "speaker": "Sara",
+   "en": "C'étaient des larmes de fatigue.",
+   "ar": "كانت دموع تعب.",
+   "start": 528.8,
+   "end": 531.28
+  },
+  {
+   "n": 98,
+   "speaker": "Sara",
+   "en": "Ensuite, j'ai cherché la bouilloire, et je ne l'ai pas trouvée.",
+   "ar": "ثم بحثت عن الغلاية، ولم أجدها.",
+   "start": 532.18,
+   "end": 536.86
+  },
+  {
+   "n": 99,
+   "speaker": "Sara",
+   "en": "Elle était dans le carton numéro sept, avec les tasses et les assiettes.",
+   "ar": "كانت في الصندوق رقم سبعة، مع الأكواب والأطباق.",
+   "start": 537.76,
+   "end": 543.32
+  },
+  {
+   "n": 100,
+   "speaker": "Sara",
+   "en": "J'ai bu un thé par terre, et j'ai regardé les murs vides de mon nouveau salon.",
+   "ar": "شربت شاياً على الأرض، ونظرت إلى جدران صالوني الجديد الفارغة.",
+   "start": 544.22,
+   "end": 549.5
+  },
+  {
+   "n": 101,
+   "speaker": "Sara",
+   "en": "Le premier soir, j'ai mangé du pain et du fromage, assise sur un carton.",
+   "ar": "في المساء الأول، أكلت خبزاً وجبناً، جالسة على صندوق.",
+   "start": 550.4,
+   "end": 557.16
+  },
+  {
+   "n": 102,
+   "speaker": "Sara",
+   "en": "Je n'avais pas encore trouvé les assiettes.",
+   "ar": "لم أكن قد وجدت الأطباق بعد.",
+   "start": 558.06,
+   "end": 561.18
+  },
+  {
+   "n": 103,
+   "speaker": "Sara",
+   "en": "Et je n'avais pas envie de chercher.",
+   "ar": "ولم يكن لي مزاج للبحث.",
+   "start": 562.08,
+   "end": 564.44
+  },
+  {
+   "n": 104,
+   "speaker": "Sara",
+   "en": "J'ai téléphoné à ma mère, et elle m'a demandé si tout allait bien.",
+   "ar": "هاتفت أمي، وسألتني إن كان كل شيء بخير.",
+   "start": 565.34,
+   "end": 569.98
+  },
+  {
+   "n": 105,
+   "speaker": "Sara",
+   "en": "Je lui ai dit oui, et elle a compris que ce n'était pas vrai.",
+   "ar": "قلت لها نعم، ففهمت أن ذلك لم يكن صحيحاً.",
+   "start": 570.88,
+   "end": 575.52
+  },
+  {
+   "n": 106,
+   "speaker": "Sara",
+   "en": "Les mères comprennent toujours, même quand on ne dit rien.",
+   "ar": "الأمهات يفهمن دائماً، حتى عندما لا نقول شيئاً.",
+   "start": 576.42,
+   "end": 581.02
+  },
+  {
+   "n": 107,
+   "speaker": "Sara",
+   "en": "Elle m'a dit d'ouvrir les cartons un par un, et de ne pas me presser.",
+   "ar": "قالت لي أن أفتح الصناديق واحداً واحداً، وألّا أستعجل.",
+   "start": 581.92,
+   "end": 586.64
+  },
+  {
+   "n": 108,
+   "speaker": "Sara",
+   "en": "J'ai suivi son conseil, et j'ai commencé par la chambre.",
+   "ar": "اتّبعت نصيحتها، وبدأت بغرفة النوم.",
+   "start": 587.54,
+   "end": 591.34
+  },
+  {
+   "n": 109,
+   "speaker": "Sara",
+   "en": "La première nuit, je n'ai pas bien dormi.",
+   "ar": "في الليلة الأولى، لم أنم جيداً.",
+   "start": 592.24,
+   "end": 595.44
+  },
+  {
+   "n": 110,
+   "speaker": "Sara",
+   "en": "Parce que les bruits étaient différents.",
+   "ar": "لأن الأصوات كانت مختلفة.",
+   "start": 596.34,
+   "end": 599.14
+  },
+  {
+   "n": 111,
+   "speaker": "Sara",
+   "en": "Dans l'ancien appartement, j'entendais la rue.",
+   "ar": "في الشقة القديمة، كنت أسمع الشارع.",
+   "start": 600.04,
+   "end": 603.44
+  },
+  {
+   "n": 112,
+   "speaker": "Sara",
+   "en": "Ici, j'entendais les voisins.",
+   "ar": "هنا، كنت أسمع الجيران.",
+   "start": 604.34,
+   "end": 607.14
+  },
+  {
+   "n": 113,
+   "speaker": "Sara",
+   "en": "Le matin, je me suis réveillée à sept heures.",
+   "ar": "في الصباح، استيقظت في السابعة.",
+   "start": 608.04,
+   "end": 611.48
+  },
+  {
+   "n": 114,
+   "speaker": "Sara",
+   "en": "Et je ne savais pas où était la cuisine.",
+   "ar": "ولم أكن أعرف أين المطبخ.",
+   "start": 612.38,
+   "end": 615.62
+  },
+  {
+   "n": 115,
+   "speaker": "Sara",
+   "en": "C'est drôle, mais pendant deux secondes, j'ai eu peur.",
+   "ar": "من الطريف أنني خفت لثانيتين.",
+   "start": 616.52,
+   "end": 620.08
+  },
+  {
+   "n": 116,
+   "speaker": "Sara",
+   "en": "Ensuite, j'ai ouvert les rideaux, et j'ai vu un arbre devant la fenêtre.",
+   "ar": "ثم فتحت الستائر، ورأيت شجرة أمام النافذة.",
+   "start": 620.98,
+   "end": 627.26
+  },
+  {
+   "n": 117,
+   "speaker": "Sara",
+   "en": "Un arbre, au quatrième étage.",
+   "ar": "شجرة، في الطابق الرابع.",
+   "start": 628.16,
+   "end": 630.96
+  },
+  {
+   "n": 118,
+   "speaker": "Sara",
+   "en": "C'était la première bonne surprise.",
+   "ar": "كانت أول مفاجأة سارة.",
+   "start": 631.86,
+   "end": 634.54
+  },
+  {
+   "n": 119,
+   "speaker": "Sara",
+   "en": "Am Ahmed m'a apporté du pain et du fromage, parce qu'il pensait que je n'avais rien.",
+   "ar": "أحضر لي عم أحمد خبزاً وجبناً، لأنه ظنّ أنه ليس عندي شيء.",
+   "start": 635.44,
+   "end": 640.72
+  },
+  {
+   "n": 120,
+   "speaker": "Sara",
+   "en": "Je l'ai remercié, et je lui ai demandé où était la boulangerie.",
+   "ar": "شكرته، وسألته أين المخبز.",
+   "start": 641.62,
+   "end": 646.3
+  },
+  {
+   "n": 121,
+   "speaker": "Sara",
+   "en": "Il m'a dit qu'elle était à deux rues, à droite, et qu'elle ouvrait à six heures.",
+   "ar": "قال إنه على بُعد شارعين، على اليمين، وإنه يفتح في السادسة.",
+   "start": 647.2,
+   "end": 653.6
+  },
+  {
+   "n": 122,
+   "speaker": "Sara",
+   "en": "Le premier jour, j'ai défait trois cartons seulement.",
+   "ar": "في اليوم الأول، فتحت ثلاثة صناديق فقط.",
+   "start": 654.5,
+   "end": 658.42
+  },
+  {
+   "n": 123,
+   "speaker": "Sara",
+   "en": "Et j'ai laissé les autres.",
+   "ar": "وتركت الباقي.",
+   "start": 659.32,
+   "end": 661.32
+  },
+  {
+   "n": 124,
+   "speaker": "Sara",
+   "en": "Le deuxième jour, j'ai trouvé la bouilloire.",
+   "ar": "في اليوم الثاني، وجدت الغلاية.",
+   "start": 662.22,
+   "end": 665.42
+  },
+  {
+   "n": 125,
+   "speaker": "Sara",
+   "en": "Et j'ai fait du thé pour la première fois.",
+   "ar": "وصنعت الشاي لأول مرة.",
+   "start": 666.32,
+   "end": 669.28
+  },
+  {
+   "n": 126,
+   "speaker": "Sara",
+   "en": "Enfin, le troisième jour, j'ai invité ma sœur.",
+   "ar": "أخيراً، في اليوم الثالث، دعوت أختي.",
+   "start": 670.18,
+   "end": 673.82
+  },
+  {
+   "n": 127,
+   "speaker": "Sara",
+   "en": "Et elle m'a aidée à ranger la cuisine.",
+   "ar": "وساعدتني في ترتيب المطبخ.",
+   "start": 674.72,
+   "end": 678.2
+  },
+  {
+   "n": 128,
+   "speaker": "Sara",
+   "en": "Elle m'a dit que l'appartement était plus petit que l'ancien.",
+   "ar": "قالت لي إن الشقة أصغر من القديمة.",
+   "start": 679.1,
+   "end": 683.26
+  },
+  {
+   "n": 129,
+   "speaker": "Sara",
+   "en": "Mais plus lumineux.",
+   "ar": "لكنها أكثر إضاءة.",
+   "start": 684.16,
+   "end": 685.96
+  },
+  {
+   "n": 130,
+   "speaker": "Sara",
+   "en": "Et elle avait raison.",
+   "ar": "وكانت محقّة.",
+   "start": 686.86,
+   "end": 688.42
+  },
+  {
+   "n": 131,
+   "speaker": "Sara",
+   "en": "Le soleil entre ici toute la matinée.",
+   "ar": "الشمس تدخل هنا طوال الصباح.",
+   "start": 689.32,
+   "end": 693.28
+  },
+  {
+   "n": 132,
+   "speaker": "Sara",
+   "en": "Aujourd'hui, quatre ans après, je suis contente d'avoir déménagé.",
+   "ar": "اليوم، بعد أربع سنوات، أنا سعيدة بأنني انتقلت.",
+   "start": 694.18,
+   "end": 699.14
+  },
+  {
+   "n": 133,
+   "speaker": "Sara",
+   "en": "Ce jour-là, j'étais fatiguée et un peu triste, mais j'ai appris quelque chose.",
+   "ar": "في ذلك اليوم، كنت متعبة وحزينة قليلاً، لكنني تعلّمت شيئاً.",
+   "start": 700.04,
+   "end": 705.76
+  },
+  {
+   "n": 134,
+   "speaker": "Sara",
+   "en": "J'ai appris qu'un déménagement, c'est une fin et un début dans la même journée.",
+   "ar": "تعلّمت أن الانتقال نهاية وبداية في اليوم نفسه.",
+   "start": 706.66,
+   "end": 712.02
+  },
+  {
+   "n": 135,
+   "speaker": "Sara",
+   "en": "Et j'ai appris que les escaliers sont le sport des pauvres.",
+   "ar": "وتعلّمت أن السلالم رياضة الفقراء.",
+   "start": 712.92,
+   "end": 717.32
+  },
+  {
+   "n": 136,
+   "speaker": "Sara",
+   "en": "Merci Said.",
+   "ar": "شكراً يا سعيد.",
+   "start": 718.22,
+   "end": 719.94
+  },
+  {
+   "n": 137,
+   "speaker": "Sara",
+   "en": "Le deuxième jour, je suis allée au marché du quartier.",
+   "ar": "في اليوم الثاني، ذهبت إلى سوق الحيّ.",
+   "start": 720.84,
+   "end": 725.36
+  },
+  {
+   "n": 138,
+   "speaker": "Sara",
+   "en": "Et j'ai acheté des rideaux.",
+   "ar": "واشتريت ستائر.",
+   "start": 726.26,
+   "end": 728.94
+  },
+  {
+   "n": 139,
+   "speaker": "Sara",
+   "en": "Le vendeur m'a demandé la taille de la fenêtre, et je ne la connaissais pas.",
+   "ar": "سألني البائع عن مقاس النافذة، ولم أكن أعرفه.",
+   "start": 729.84,
+   "end": 734.96
+  },
+  {
+   "n": 140,
+   "speaker": "Sara",
+   "en": "Il m'a dit de mesurer avec une ficelle, et de revenir le lendemain.",
+   "ar": "قال لي أن أقيس بخيط، وأعود في اليوم التالي.",
+   "start": 735.86,
+   "end": 740.66
+  },
+  {
+   "n": 141,
+   "speaker": "Sara",
+   "en": "J'ai mesuré avec une ficelle, comme il avait dit.",
+   "ar": "قست بخيط، كما قال.",
+   "start": 741.56,
+   "end": 744.96
+  },
+  {
+   "n": 142,
+   "speaker": "Sara",
+   "en": "Et je suis revenue le lendemain.",
+   "ar": "وعدت في اليوم التالي.",
+   "start": 745.86,
+   "end": 748.46
+  },
+  {
+   "n": 143,
+   "speaker": "Sara",
+   "en": "Les rideaux étaient trop longs, alors je les ai coupés et cousus moi-même.",
+   "ar": "كانت الستائر طويلة جداً، فقطعتها وخِطتها بنفسي.",
+   "start": 749.36,
+   "end": 754.64
+  },
+  {
+   "n": 144,
+   "speaker": "Sara",
+   "en": "Ma mère m'aurait dit de les emporter chez la couturière.",
+   "ar": "كانت أمي ستقول لي أن آخذها إلى الخياطة.",
+   "start": 755.54,
+   "end": 759.74
+  },
+  {
+   "n": 145,
+   "speaker": "Sara",
+   "en": "Mais je voulais essayer.",
+   "ar": "لكنني أردت أن أجرّب.",
+   "start": 760.64,
+   "end": 762.56
+  },
+  {
+   "n": 146,
+   "speaker": "Sara",
+   "en": "Le résultat n'était pas parfait, mais j'étais fière de moi.",
+   "ar": "لم تكن النتيجة مثالية، لكنني كنت فخورة بنفسي.",
+   "start": 763.46,
+   "end": 768.38
+  },
+  {
+   "n": 147,
+   "speaker": "Sara",
+   "en": "Le samedi, mes enfants sont arrivés avec ma mère.",
+   "ar": "يوم السبت، وصل أطفالي مع أمي.",
+   "start": 769.28,
+   "end": 774.04
+  },
+  {
+   "n": 148,
+   "speaker": "Sara",
+   "en": "Et ils ont couru dans l'appartement.",
+   "ar": "وركضوا في الشقة.",
+   "start": 774.94,
+   "end": 777.58
+  },
+  {
+   "n": 149,
+   "speaker": "Sara",
+   "en": "Ma fille a choisi sa chambre tout de suite.",
+   "ar": "اختارت ابنتي غرفتها فوراً.",
+   "start": 778.48,
+   "end": 782.0
+  },
+  {
+   "n": 150,
+   "speaker": "Sara",
+   "en": "Et mon fils a choisi la plus grande.",
+   "ar": "واختار ابني الأكبر.",
+   "start": 782.9,
+   "end": 785.94
+  },
+  {
+   "n": 151,
+   "speaker": "Sara",
+   "en": "Ils ont mis une heure à décider où mettre le lit.",
+   "ar": "أخذوا ساعة ليقرّروا أين يضعون السرير.",
+   "start": 786.84,
+   "end": 791.16
+  },
+  {
+   "n": 152,
+   "speaker": "Sara",
+   "en": "Et ils ont changé trois fois d'avis.",
+   "ar": "وغيّروا رأيهم ثلاث مرات.",
+   "start": 792.06,
+   "end": 794.78
+  },
+  {
+   "n": 153,
+   "speaker": "Sara",
+   "en": "Ma mère a regardé la cuisine, et elle a dit que tout était propre, ce qui est un compliment.",
+   "ar": "نظرت أمي إلى المطبخ، وقالت إن كل شيء نظيف، وهذا مدح.",
+   "start": 795.68,
+   "end": 803.08
+  },
+  {
+   "n": 154,
+   "speaker": "Sara",
+   "en": "Elle m'a demandé combien je payais, et elle a trouvé que c'était raisonnable.",
+   "ar": "سألتني كم أدفع، ورأت أن ذلك معقول.",
+   "start": 803.98,
+   "end": 808.7
+  },
+  {
+   "n": 155,
+   "speaker": "Sara",
+   "en": "Le soir, nous avons mangé ensemble pour la première fois dans le nouvel appartement.",
+   "ar": "في المساء، أكلنا معاً لأول مرة في الشقة الجديدة.",
+   "start": 809.6,
+   "end": 815.04
+  },
+  {
+   "n": 156,
+   "speaker": "Sara",
+   "en": "J'avais oublié les couverts, alors nous avons mangé avec deux cuillères et un couteau.",
+   "ar": "كنت قد نسيت أدوات المائدة، فأكلنا بملعقتين وسكين.",
+   "start": 815.94,
+   "end": 821.46
+  },
+  {
+   "n": 157,
+   "speaker": "Sara",
+   "en": "Mes enfants ont trouvé ça très drôle, et ils en parlent encore aujourd'hui.",
+   "ar": "رأى أطفالي في ذلك أمراً طريفاً جداً، وما زالوا يتحدّثون عنه حتى اليوم.",
+   "start": 822.36,
+   "end": 827.84
+  },
+  {
+   "n": 158,
+   "speaker": "Sara",
+   "en": "Le dimanche, Oum Khaled m'a invitée à boire un thé chez elle, au premier étage.",
+   "ar": "يوم الأحد، دعتني أم خالد لشرب الشاي عندها، في الطابق الأول.",
+   "start": 828.74,
+   "end": 835.18
+  },
+  {
+   "n": 159,
+   "speaker": "Sara",
+   "en": "Elle m'a raconté l'histoire de l'immeuble.",
+   "ar": "حكت لي تاريخ المبنى.",
+   "start": 836.08,
+   "end": 839.32
+  },
+  {
+   "n": 160,
+   "speaker": "Sara",
+   "en": "Et elle connaissait tous les voisins.",
+   "ar": "وكانت تعرف كل الجيران.",
+   "start": 840.22,
+   "end": 842.86
+  },
+  {
+   "n": 161,
+   "speaker": "Sara",
+   "en": "Elle m'a dit que l'ancienne locataire était partie en Arabie, et qu'elle était très gentille.",
+   "ar": "قالت لي إن المستأجرة السابقة سافرت إلى السعودية، وإنها كانت لطيفة جداً.",
+   "start": 843.76,
+   "end": 850.64
+  },
+  {
+   "n": 162,
+   "speaker": "Sara",
+   "en": "Elle m'a aussi dit que le quatrième étage était le meilleur, parce qu'il n'y a pas d'ascenseur.",
+   "ar": "وقالت أيضاً إن الطابق الرابع هو الأفضل، لأنه لا يوجد مصعد.",
+   "start": 851.54,
+   "end": 858.26
+  },
+  {
+   "n": 163,
+   "speaker": "Sara",
+   "en": "J'ai ri, et je lui ai répondu que je montais les escaliers deux fois par jour.",
+   "ar": "ضحكت، وأجبتها أنني أصعد السلالم مرتين في اليوم.",
+   "start": 859.16,
+   "end": 864.92
+  },
+  {
+   "n": 164,
+   "speaker": "Sara",
+   "en": "Elle a répondu que c'était bon pour la santé, et qu'elle montait aussi, à soixante ans.",
+   "ar": "فأجابت أن ذلك مفيد للصحة، وإنها تصعد أيضاً، في الستين.",
+   "start": 865.82,
+   "end": 872.42
+  },
+  {
+   "n": 165,
+   "speaker": "Sara",
+   "en": "Le premier mois, je me suis perdue deux fois en rentrant du travail.",
+   "ar": "في الشهر الأول، ضللت الطريق مرتين وأنا عائدة من العمل.",
+   "start": 873.32,
+   "end": 878.88
+  },
+  {
+   "n": 166,
+   "speaker": "Sara",
+   "en": "Le quartier est plus petit que l'ancien, mais les rues se ressemblent toutes.",
+   "ar": "الحيّ أصغر من القديم، لكن الشوارع كلها متشابهة.",
+   "start": 879.78,
+   "end": 884.54
+  },
+  {
+   "n": 167,
+   "speaker": "Sara",
+   "en": "La deuxième fois, j'ai demandé à un enfant.",
+   "ar": "في المرة الثانية، سألت طفلاً.",
+   "start": 885.44,
+   "end": 889.2
+  },
+  {
+   "n": 168,
+   "speaker": "Sara",
+   "en": "Et il m'a accompagnée jusqu'à la porte.",
+   "ar": "فرافقني إلى الباب.",
+   "start": 890.1,
+   "end": 894.26
+  },
+  {
+   "n": 169,
+   "speaker": "Sara",
+   "en": "Il a sonné chez moi et il est parti en courant.",
+   "ar": "قرع جرس بيتي ورحل مسرعاً.",
+   "start": 895.16,
+   "end": 898.64
+  },
+  {
+   "n": 170,
+   "speaker": "Sara",
+   "en": "Et je n'ai même pas pu le remercier.",
+   "ar": "ولم أستطع حتى أن أشكره.",
+   "start": 899.54,
+   "end": 902.5
+  },
+  {
+   "n": 171,
+   "speaker": "Sara",
+   "en": "Aujourd'hui, je connais le quartier mieux que l'ancien.",
+   "ar": "اليوم، أعرف الحيّ أفضل من القديم.",
+   "start": 903.4,
+   "end": 907.12
+  },
+  {
+   "n": 172,
+   "speaker": "Sara",
+   "en": "Je connais le boulanger, le pharmacien, et le vendeur de légumes.",
+   "ar": "أعرف الخبّاز، والصيدلي، وبائع الخضار.",
+   "start": 908.02,
+   "end": 913.7
+  },
+  {
+   "n": 173,
+   "speaker": "Sara",
+   "en": "Et je sais à quelle heure ils ferment, ce qui est très important ici.",
+   "ar": "وأعرف في أي ساعة يغلقون، وهذا مهم جداً هنا.",
+   "start": 914.6,
+   "end": 919.4
+  },
+  {
+   "n": 174,
+   "speaker": "Sara",
+   "en": "Le lendemain matin, je me suis réveillée avant le réveil.",
+   "ar": "في صباح اليوم التالي، استيقظت قبل المنبّه.",
+   "start": 920.3,
+   "end": 924.62
+  },
+  {
+   "n": 175,
+   "speaker": "Sara",
+   "en": "Et j'ai écouté les bruits du quartier.",
+   "ar": "واستمعت إلى أصوات الحيّ.",
+   "start": 925.52,
+   "end": 929.04
+  },
+  {
+   "n": 176,
+   "speaker": "Sara",
+   "en": "Un vendeur de lait passait dans la rue.",
+   "ar": "كان بائع الحليب يمرّ في الشارع.",
+   "start": 929.94,
+   "end": 933.1
+  },
+  {
+   "n": 177,
+   "speaker": "Sara",
+   "en": "Et il criait quelque chose que je ne comprenais pas.",
+   "ar": "وكان ينادي بشيء لم أفهمه.",
+   "start": 934.0,
+   "end": 937.84
+  },
+  {
+   "n": 178,
+   "speaker": "Sara",
+   "en": "En bas, le gardien balayait l'entrée.",
+   "ar": "في الأسفل، كان الحارس يكنس المدخل.",
+   "start": 938.74,
+   "end": 942.14
+  },
+  {
+   "n": 179,
+   "speaker": "Sara",
+   "en": "Et il m'a dit bonjour sans lever la tête.",
+   "ar": "وقال لي صباح الخير دون أن يرفع رأسه.",
+   "start": 943.04,
+   "end": 946.08
+  },
+  {
+   "n": 180,
+   "speaker": "Sara",
+   "en": "J'ai compris que je commençais à connaître les habitudes de l'immeuble.",
+   "ar": "فهمت أنني بدأت أعرف عادات المبنى.",
+   "start": 946.98,
+   "end": 951.38
+  },
+  {
+   "n": 181,
+   "speaker": "Sara",
+   "en": "Ce sont les habitudes qui font qu'un appartement devient une maison.",
+   "ar": "العادات هي التي تجعل الشقة بيتاً.",
+   "start": 952.28,
+   "end": 956.6
+  },
+  {
+   "n": 182,
+   "speaker": "Sara",
+   "en": "C'était un vendredi de septembre, et il faisait très chaud.",
+   "ar": "كان يوم جمعة في سبتمبر، وكان الجو حاراً جداً.",
+   "start": 957.5,
+   "end": 961.9
+  },
+  {
+   "n": 183,
+   "speaker": "Sara",
+   "en": "D'abord, j'ai regardé les cartons.",
+   "ar": "أولاً، نظرت إلى الصناديق.",
+   "start": 962.8,
+   "end": 965.96
+  },
+  {
+   "n": 184,
+   "speaker": "Sara",
+   "en": "Ensuite, j'ai appelé le camion.",
+   "ar": "ثم اتّصلت بالشاحنة.",
+   "start": 966.86,
+   "end": 969.7
+  },
+  {
+   "n": 185,
+   "speaker": "Sara",
+   "en": "Pendant que j'attendais, j'ai bu un café.",
+   "ar": "وأثناء انتظاري، شربت فنجان قهوة.",
+   "start": 970.6,
+   "end": 974.12
+  },
+  {
+   "n": 186,
+   "speaker": "Sara",
+   "en": "Quand le camion est arrivé, deux hommes sont descendus.",
+   "ar": "عندما وصلت الشاحنة، نزل رجلان.",
+   "start": 975.02,
+   "end": 979.46
+  },
+  {
+   "n": 187,
+   "speaker": "Sara",
+   "en": "Nous avons porté les cartons pendant deux heures.",
+   "ar": "حملنا الصناديق ساعتين.",
+   "start": 980.36,
+   "end": 984.36
+  },
+  {
+   "n": 188,
+   "speaker": "Sara",
+   "en": "L'appartement était vraiment vide. Les murs étaient blancs.",
+   "ar": "كانت الشقة فارغة حقاً. وكانت الجدران بيضاء.",
+   "start": 985.26,
+   "end": 990.26
+  },
+  {
+   "n": 189,
+   "speaker": "Sara",
+   "en": "Enfin, le troisième jour, j'ai invité ma sœur.",
+   "ar": "أخيراً، في اليوم الثالث، دعوت أختي.",
+   "start": 991.16,
+   "end": 995.32
+  },
+  {
+   "n": 190,
+   "speaker": "Sara",
+   "en": "J'ai appris qu'un déménagement est une fin et un début.",
+   "ar": "تعلّمت أن الانتقال نهاية وبداية.",
+   "start": 996.22,
+   "end": 1000.42
+  },
+  {
+   "n": 191,
+   "speaker": "Sara",
+   "en": "Les escaliers sont le sport des pauvres.",
+   "ar": "السلالم رياضة الفقراء.",
+   "start": 1001.32,
+   "end": 1005.2
+  },
+  {
+   "n": 192,
+   "speaker": "Sara",
+   "en": "Aujourd'hui, je vous ai raconté une histoire au passé, avec d'abord, ensuite et enfin.",
+   "ar": "اليوم حكيت لكم قصة في الماضي، باستخدام «d'abord» و«ensuite» و«enfin».",
+   "start": 1006.1,
+   "end": 1014.26
+  },
+  {
+   "n": 193,
+   "speaker": "Sara",
+   "en": "Dans le prochain épisode, Omar vous raconte son enfance dans un quartier du Caire.",
+   "ar": "في الحلقة القادمة، يحكي لكم عمر عن طفولته في حيّ من أحياء القاهرة.",
+   "start": 1015.16,
+   "end": 1020.56
+  },
+  {
+   "n": 194,
+   "speaker": "Sara",
+   "en": "Ce podcast fait partie de votre voyage en français avec vos vidéos quotidiennes.",
+   "ar": "هذا البودكاست جزء من رحلتكم في تعلّم الفرنسية مع فيديوهاتكم اليومية.",
+   "start": 1021.46,
+   "end": 1026.98
+  },
+  {
+   "n": 195,
+   "speaker": "Sara",
+   "en": "Regardez votre vidéo chaque jour, enregistrez vos phrases et écoutez le podcast.",
+   "ar": "شاهدوا فيديوكم كل يوم، واحفظوا جملكم، واستمعوا إلى البودكاست.",
+   "start": 1027.88,
+   "end": 1035.24
+  },
+  {
+   "n": 196,
+   "speaker": "Sara",
+   "en": "Petit à petit, jour après jour, vous allez parler français.",
+   "ar": "شيئاً فشيئاً، ويوماً بعد يوم، ستتحدثون الفرنسية.",
+   "start": 1036.14,
+   "end": 1041.34
+  },
+  {
+   "n": 197,
+   "speaker": "Sara",
+   "en": "Merci d'avoir écouté Français Facile, niveau A2.",
+   "ar": "شكراً لاستماعكم إلى «فرنسي فاسيل»، المستوى المبتدئ الثاني.",
+   "start": 1042.24,
+   "end": 1046.16
+  },
+  {
+   "n": 198,
+   "speaker": "Sara",
+   "en": "Continuez à pratiquer, continuez à sourire, et à très bientôt.",
+   "ar": "واصلوا التدريب، وواصلوا الابتسام، وإلى لقاء قريب.",
+   "start": 1047.06,
+   "end": 1052.74
+  },
+  {
+   "n": 199,
+   "speaker": "Sara",
+   "en": "Une dernière fois, notre devise : écouter, répéter, mémoriser.",
+   "ar": "مرة أخيرة، شعارنا: استمعوا، كرّروا، احفظوا.",
+   "start": 1053.64,
+   "end": 1059.76
+  },
+  {
+   "n": 200,
+   "speaker": "Sara",
+   "en": "Écouter. Répéter. Mémoriser.",
+   "ar": "استمعوا. كرّروا. احفظوا.",
+   "start": 1060.66,
+   "end": 1064.86
+  },
+  {
+   "n": 201,
+   "speaker": "Sara",
+   "en": "À la prochaine sur Français Facile.",
+   "ar": "إلى الحلقة القادمة على «فرنسي فاسيل».",
+   "start": 1065.76,
+   "end": 1068.68
+  }
+ ],
+ "lineAudio": {
+  "base": "https://raw.githubusercontent.com/ahmedelzeaky85/french-podcasts-a2/main/ep11/lines/",
+  "ext": "mp3",
+  "count": 201,
+  "ver": "7789036d",
+  "prefix": "fr-a2-ep11",
+  "bytes": 7246101
+ }
+}

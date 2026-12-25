@@ -1,0 +1,1691 @@
+{
+ "id": "fr-a2-ep03",
+ "kind": "podcast",
+ "level": "A2",
+ "order": 3,
+ "titleEn": "L'entretien d'embauche",
+ "titleAr": "مقابلة شغل",
+ "productionStatus": "ready",
+ "voiceRevision": "fr-aoede-charon-1",
+ "producerReleaseHold": false,
+ "releaseStatus": "preview_ready",
+ "holdReasons": [],
+ "durationSeconds": 1074.18,
+ "renditions": [],
+ "missing": [
+  "quizzes"
+ ],
+ "sentences": [],
+ "quiz": [],
+ "quizAvailable": false,
+ "arVtt": null,
+ "mediaNeedsReverify": false,
+ "contentMissing": false,
+ "format": "dialogue",
+ "transcript": [
+  {
+   "n": 1,
+   "speaker": "Sara",
+   "en": "Bonjour et bienvenue dans Français Facile, le podcast pour apprendre le français pas à pas.",
+   "ar": "أهلاً بكم في «فرنسي فاسيل»، البودكاست لتعلّم الفرنسية خطوة بخطوة.",
+   "start": 0.0,
+   "end": 6.912
+  },
+  {
+   "n": 2,
+   "speaker": "Sara",
+   "en": "C'est le niveau A2, épisode trois.",
+   "ar": "هذا المستوى المبتدئ الثاني، الحلقة الثالثة.",
+   "start": 7.825,
+   "end": 11.38
+  },
+  {
+   "n": 3,
+   "speaker": "Sara",
+   "en": "Aujourd'hui, Omar a un entretien d'embauche dans une grande entreprise, et il est un peu stressé.",
+   "ar": "اليوم لدى عمر مقابلة عمل في شركة كبيرة، وهو متوتر قليلاً.",
+   "start": 12.285,
+   "end": 19.675
+  },
+  {
+   "n": 4,
+   "speaker": "Sara",
+   "en": "Sara va l'aider à préparer ses phrases le soir, et demain il parlera avec la directrice.",
+   "ar": "ستساعده سارة في تحضير جمله مساءً، وغداً سيتحدّث مع المديرة.",
+   "start": 20.582,
+   "end": 27.06
+  },
+  {
+   "n": 5,
+   "speaker": "Sara",
+   "en": "Nous allons entendre comment parler de l'avenir avec le futur simple : je dirai, je serai, je travaillerai.",
+   "ar": "سنستمع إلى الحديث عن المستقبل بالمستقبل البسيط: سأقول، وسأكون، وسأعمل.",
+   "start": 27.97,
+   "end": 37.0
+  },
+  {
+   "n": 6,
+   "speaker": "Sara",
+   "en": "Et nous allons apprendre la politesse dans les demandes : je voudrais, pourriez-vous.",
+   "ar": "وسنتعلّم التأدّب في الطلبات: «je voudrais» و«pourriez-vous».",
+   "start": 37.904,
+   "end": 43.98
+  },
+  {
+   "n": 7,
+   "speaker": "Sara",
+   "en": "Nous allons aussi relier les phrases avec qui et que, pour parler plus longuement.",
+   "ar": "وسنربط الجمل بـ«qui» و«que»، لكي نتحدّث أطول.",
+   "start": 44.881,
+   "end": 51.56
+  },
+  {
+   "n": 8,
+   "speaker": "Sara",
+   "en": "Écoutez la conversation, puis écoutez encore et répétez à voix haute.",
+   "ar": "استمعوا إلى المحادثة، ثم استمعوا مرة أخرى وكرّروا بصوت عالٍ.",
+   "start": 52.461,
+   "end": 58.335
+  },
+  {
+   "n": 9,
+   "speaker": "Sara",
+   "en": "L'histoire a quatre parties, et après chaque partie je répète les phrases importantes, puis à la fin nous révisons dix phrases clés.",
+   "ar": "تتكوّن القصة من أربعة أجزاء، وبعد كل جزء أكرّر الجمل المهمة، وفي النهاية نراجع عشر جمل أساسية.",
+   "start": 59.245,
+   "end": 71.12
+  },
+  {
+   "n": 10,
+   "speaker": "Sara",
+   "en": "Vous êtes prêts ? Commençons.",
+   "ar": "هل أنتم مستعدون؟ لنبدأ.",
+   "start": 72.024,
+   "end": 74.46
+  },
+  {
+   "n": 11,
+   "speaker": "Sara",
+   "en": "Omar, tu lis la même ligne depuis dix minutes.",
+   "ar": "عمر، أنت تقرأ السطر نفسه منذ عشر دقائق.",
+   "start": 75.362,
+   "end": 78.956
+  },
+  {
+   "n": 12,
+   "speaker": "Sara",
+   "en": "Qu'est-ce qu'il y a ?",
+   "ar": "ما الأمر؟",
+   "start": 79.863,
+   "end": 81.14
+  },
+  {
+   "n": 13,
+   "speaker": "Omar",
+   "en": "Mon entretien est demain matin à neuf heures, et je ne sais pas par où commencer.",
+   "ar": "مقابلتي غداً صباحاً في التاسعة، ولا أعرف من أين أبدأ.",
+   "start": 82.044,
+   "end": 87.92
+  },
+  {
+   "n": 14,
+   "speaker": "Sara",
+   "en": "On commence par le CV, et ensuite on prépare les réponses aux questions probables.",
+   "ar": "نبدأ بسيرة العمل، ثم نُعدّ الأجوبة عن الأسئلة المحتملة.",
+   "start": 88.822,
+   "end": 94.46
+  },
+  {
+   "n": 15,
+   "speaker": "Omar",
+   "en": "J'ai peur qu'ils me demandent mon expérience, et je n'ai travaillé que deux ans.",
+   "ar": "أخاف أن يسألوني عن خبرتي، ولم أعمل إلا سنتين.",
+   "start": 95.363,
+   "end": 101.12
+  },
+  {
+   "n": 16,
+   "speaker": "Sara",
+   "en": "Deux ans, ce n'est pas peu.",
+   "ar": "سنتان ليست قليلة.",
+   "start": 102.022,
+   "end": 104.3
+  },
+  {
+   "n": 17,
+   "speaker": "Sara",
+   "en": "Tu leur diras ce que tu as appris pendant ces deux ans.",
+   "ar": "ستقول لهم ما تعلّمته خلال هاتين السنتين.",
+   "start": 105.204,
+   "end": 108.955
+  },
+  {
+   "n": 18,
+   "speaker": "Omar",
+   "en": "Et je dirai aussi que j'aime travailler avec les gens, et que c'est ce qui change tout.",
+   "ar": "وسأقول أيضاً إنني أحبّ العمل مع الناس، وإن هذا هو ما يغيّر كل شيء.",
+   "start": 109.863,
+   "end": 115.58
+  },
+  {
+   "n": 19,
+   "speaker": "Sara",
+   "en": "Très bien.",
+   "ar": "جيد جداً.",
+   "start": 116.481,
+   "end": 117.436
+  },
+  {
+   "n": 20,
+   "speaker": "Sara",
+   "en": "Demain tu diras : je voudrais travailler dans votre équipe.",
+   "ar": "غداً ستقول: «je voudrais travailler dans votre équipe».",
+   "start": 118.342,
+   "end": 123.18
+  },
+  {
+   "n": 21,
+   "speaker": "Omar",
+   "en": "Je voudrais, c'est plus facile que je veux, non ?",
+   "ar": "«je voudrais» أسهل من «je veux»، أليس كذلك؟",
+   "start": 124.082,
+   "end": 127.436
+  },
+  {
+   "n": 22,
+   "speaker": "Sara",
+   "en": "Oui, je voudrais est plus poli, et ça rend la phrase calme et respectueuse.",
+   "ar": "نعم، «je voudrais» أكثر تأدّباً، وهي تجعل الجملة هادئة ومحترمة.",
+   "start": 128.344,
+   "end": 134.38
+  },
+  {
+   "n": 23,
+   "speaker": "Omar",
+   "en": "Et je lui demanderai : pourriez-vous m'expliquer le poste ? C'est correct ?",
+   "ar": "وسأسألها: «pourriez-vous m'expliquer le poste؟». هل هذا صحيح؟",
+   "start": 135.283,
+   "end": 141.08
+  },
+  {
+   "n": 24,
+   "speaker": "Sara",
+   "en": "C'est correct, et c'est une bonne question, parce qu'elle montre que le travail t'intéresse.",
+   "ar": "صحيح، وهو سؤال جيد، لأنه يُظهر أن العمل يهمّك.",
+   "start": 141.983,
+   "end": 147.48
+  },
+  {
+   "n": 25,
+   "speaker": "Omar",
+   "en": "Et le CV ? Il manque quelque chose ?",
+   "ar": "وسيرة العمل؟ هل ينقصها شيء؟",
+   "start": 148.402,
+   "end": 151.2
+  },
+  {
+   "n": 26,
+   "speaker": "Sara",
+   "en": "Non, mais tu ajouteras une ligne sur la formation que tu as terminée le mois dernier.",
+   "ar": "لا، لكنك ستضيف سطراً عن التدريب الذي أنهيته الشهر الماضي.",
+   "start": 152.105,
+   "end": 157.26
+  },
+  {
+   "n": 27,
+   "speaker": "Omar",
+   "en": "Cette formation a duré quatre mois, et j'y ai appris un nouveau logiciel.",
+   "ar": "استمرّ هذا التدريب أربعة أشهر، وتعلّمت فيه برنامجاً جديداً.",
+   "start": 158.168,
+   "end": 164.52
+  },
+  {
+   "n": 28,
+   "speaker": "Sara",
+   "en": "Tu leur diras : j'ai suivi une formation que j'ai terminée en mars.",
+   "ar": "ستقول لهم: «j'ai suivi une formation que j'ai terminée en mars».",
+   "start": 165.424,
+   "end": 170.46
+  },
+  {
+   "n": 29,
+   "speaker": "Omar",
+   "en": "Que j'ai terminée... pourquoi que, ici ?",
+   "ar": "«que j'ai terminée»... لماذا «que» هنا؟",
+   "start": 171.362,
+   "end": 175.299
+  },
+  {
+   "n": 30,
+   "speaker": "Sara",
+   "en": "Parce que que relie la formation à ce que tu as terminé.",
+   "ar": "لأن «que» تربط التدريب بما أنهيته.",
+   "start": 176.183,
+   "end": 180.412
+  },
+  {
+   "n": 31,
+   "speaker": "Sara",
+   "en": "C'est la formation que tu as finie.",
+   "ar": "إنه التدريب الذي أنهيته.",
+   "start": 181.323,
+   "end": 184.12
+  },
+  {
+   "n": 32,
+   "speaker": "Omar",
+   "en": "Et il y a aussi qui : la personne qui m'a formé ?",
+   "ar": "وهناك أيضاً «qui»: الشخص الذي درّبني؟",
+   "start": 185.024,
+   "end": 189.096
+  },
+  {
+   "n": 33,
+   "speaker": "Sara",
+   "en": "Exactement.",
+   "ar": "بالضبط.",
+   "start": 190.003,
+   "end": 191.32
+  },
+  {
+   "n": 34,
+   "speaker": "Sara",
+   "en": "Qui remplace le sujet, et que remplace l'objet.",
+   "ar": "«qui» تحلّ محلّ الفاعل، و«que» تحلّ محلّ المفعول.",
+   "start": 192.225,
+   "end": 197.132
+  },
+  {
+   "n": 35,
+   "speaker": "Omar",
+   "en": "Bon, et demain je m'habille comment ? Le costume sombre ou la chemise bleue ?",
+   "ar": "حسناً، وغداً كيف ألبس؟ البدلة الغامقة أم القميص الأزرق؟",
+   "start": 198.045,
+   "end": 203.68
+  },
+  {
+   "n": 36,
+   "speaker": "Sara",
+   "en": "Le costume sombre, et tu prendras le dossier avec deux copies de ton CV.",
+   "ar": "البدلة الغامقة، وستأخذ الملف مع نسختين من سيرتك.",
+   "start": 204.583,
+   "end": 209.7
+  },
+  {
+   "n": 37,
+   "speaker": "Omar",
+   "en": "J'arriverai un quart d'heure avant l'heure, et je m'assiérai pour me calmer avant d'entrer.",
+   "ar": "سأصل قبل الموعد بربع ساعة، وسأجلس لأهدأ قبل الدخول.",
+   "start": 210.611,
+   "end": 216.44
+  },
+  {
+   "n": 38,
+   "speaker": "Sara",
+   "en": "C'est la meilleure chose à faire.",
+   "ar": "هذا أفضل ما تفعله.",
+   "start": 217.342,
+   "end": 219.655
+  },
+  {
+   "n": 39,
+   "speaker": "Sara",
+   "en": "Et ton téléphone, tu le laisseras en silencieux dans ta poche.",
+   "ar": "وهاتفك، ستتركه صامتاً في جيبك.",
+   "start": 220.562,
+   "end": 225.44
+  },
+  {
+   "n": 40,
+   "speaker": "Omar",
+   "en": "Bien sûr.",
+   "ar": "بالطبع.",
+   "start": 226.344,
+   "end": 227.54
+  },
+  {
+   "n": 41,
+   "speaker": "Omar",
+   "en": "Et après l'entretien je t'appellerai tout de suite pour te raconter.",
+   "ar": "وبعد المقابلة سأهاتفك فوراً لأحكي لك.",
+   "start": 228.442,
+   "end": 232.44
+  },
+  {
+   "n": 42,
+   "speaker": "Sara",
+   "en": "J'attends ton appel.",
+   "ar": "أنتظر مكالمتك.",
+   "start": 233.343,
+   "end": 235.335
+  },
+  {
+   "n": 43,
+   "speaker": "Sara",
+   "en": "Et Karim passera te prendre demain matin en voiture.",
+   "ar": "وكريم سيمرّ ليأخذك غداً صباحاً بالسيارة.",
+   "start": 236.245,
+   "end": 240.315
+  },
+  {
+   "n": 44,
+   "speaker": "Omar",
+   "en": "Karim a dit qu'il passera à huit heures et quart, et c'est une bonne heure.",
+   "ar": "قال كريم إنه سيمرّ في الثامنة والربع، وهي ساعة جيدة.",
+   "start": 241.221,
+   "end": 246.22
+  },
+  {
+   "n": 45,
+   "speaker": "Karim",
+   "en": "Je suis prêt, Omar.",
+   "ar": "أنا مستعد يا عمر.",
+   "start": 247.121,
+   "end": 249.12
+  },
+  {
+   "n": 46,
+   "speaker": "Karim",
+   "en": "Mais dis-moi, tu es stressé ou ça va ?",
+   "ar": "لكن قل لي، هل أنت متوتر أم الأمر بخير؟",
+   "start": 250.023,
+   "end": 253.26
+  },
+  {
+   "n": 47,
+   "speaker": "Omar",
+   "en": "Un peu stressé, mais Sara m'a aidé à préparer mes phrases, et je suis plus calme.",
+   "ar": "متوتر قليلاً، لكن سارة ساعدتني في تحضير جملي، وأنا أهدأ.",
+   "start": 254.162,
+   "end": 260.56
+  },
+  {
+   "n": 48,
+   "speaker": "Karim",
+   "en": "Cette entreprise est grande, et j'ai entendu qu'ils posent des questions sur l'équipe, pas seulement sur toi.",
+   "ar": "هذه الشركة كبيرة، وسمعت أنهم يسألون عن الفريق، لا عنك وحدك.",
+   "start": 261.462,
+   "end": 268.216
+  },
+  {
+   "n": 49,
+   "speaker": "Omar",
+   "en": "Alors je leur dirai que je travaille bien en équipe, et c'est ce qui leur plaît.",
+   "ar": "إذن سأقول لهم إنني أعمل جيداً في الفريق، وهذا ما يعجبهم.",
+   "start": 269.125,
+   "end": 273.916
+  },
+  {
+   "n": 50,
+   "speaker": "Karim",
+   "en": "Et tu leur diras quoi sur le salaire ?",
+   "ar": "وماذا ستقول لهم عن الراتب؟",
+   "start": 274.822,
+   "end": 277.54
+  },
+  {
+   "n": 51,
+   "speaker": "Omar",
+   "en": "J'attendrai qu'ils me le demandent, et je donnerai un chiffre raisonnable, pas trop élevé.",
+   "ar": "سأنتظر حتى يسألوني، وسأعطي رقماً معقولاً، غير مرتفع كثيراً.",
+   "start": 278.443,
+   "end": 284.04
+  },
+  {
+   "n": 52,
+   "speaker": "Sara",
+   "en": "C'est une bonne décision.",
+   "ar": "هذا قرار جيد.",
+   "start": 284.943,
+   "end": 287.136
+  },
+  {
+   "n": 53,
+   "speaker": "Sara",
+   "en": "Ne commence pas par le chiffre, laisse-les commencer.",
+   "ar": "لا تبدأ بالرقم، دعهم يبدأون.",
+   "start": 288.053,
+   "end": 291.6
+  },
+  {
+   "n": 54,
+   "speaker": "Omar",
+   "en": "Et demain soir je m'assiérai pour écrire ce qui s'est passé, pour ne rien oublier.",
+   "ar": "وغداً مساءً سأجلس لأكتب ما حدث، لكي لا أنسى شيئاً.",
+   "start": 292.502,
+   "end": 299.095
+  },
+  {
+   "n": 55,
+   "speaker": "Sara",
+   "en": "Bonne idée.",
+   "ar": "فكرة جيدة.",
+   "start": 300.001,
+   "end": 301.276
+  },
+  {
+   "n": 56,
+   "speaker": "Sara",
+   "en": "Allez, couche-toi tôt, et demain tu te lèveras tôt.",
+   "ar": "هيا، نم مبكراً، وغداً تستيقظ مبكراً.",
+   "start": 302.184,
+   "end": 306.22
+  },
+  {
+   "n": 57,
+   "speaker": "Omar",
+   "en": "Je me coucherai à dix heures, je me lèverai à sept, et je serai chez eux à huit heures quarante.",
+   "ar": "سأنام في العاشرة، وأستيقظ في السابعة، وأكون عندهم في الثامنة وأربعين دقيقة.",
+   "start": 307.125,
+   "end": 315.16
+  },
+  {
+   "n": 58,
+   "speaker": "Sara",
+   "en": "Parfait.",
+   "ar": "ممتاز.",
+   "start": 316.064,
+   "end": 317.256
+  },
+  {
+   "n": 59,
+   "speaker": "Sara",
+   "en": "Et moi, j'attendrai ton appel après l'entretien.",
+   "ar": "وأنا سأنتظر مكالمتك بعد المقابلة.",
+   "start": 318.162,
+   "end": 321.68
+  },
+  {
+   "n": 60,
+   "speaker": "Directrice",
+   "en": "Bonjour monsieur Omar, entrez.",
+   "ar": "صباح الخير يا سيد عمر، تفضّل بالدخول.",
+   "start": 322.581,
+   "end": 325.321
+  },
+  {
+   "n": 61,
+   "speaker": "Directrice",
+   "en": "Je suis la directrice du service, je m'appelle Hala.",
+   "ar": "أنا مديرة القسم، اسمي هالة.",
+   "start": 326.243,
+   "end": 329.833
+  },
+  {
+   "n": 62,
+   "speaker": "Omar",
+   "en": "Bonjour madame, enchanté. Merci pour votre temps.",
+   "ar": "صباح الخير يا سيدتي، تشرّفت. شكراً على وقتكم.",
+   "start": 330.741,
+   "end": 335.186
+  },
+  {
+   "n": 63,
+   "speaker": "Directrice",
+   "en": "Asseyez-vous, je vous prie.",
+   "ar": "تفضّل بالجلوس، من فضلك.",
+   "start": 336.084,
+   "end": 338.035
+  },
+  {
+   "n": 64,
+   "speaker": "Directrice",
+   "en": "Dites-moi d'abord, comment avez-vous connu ce poste ?",
+   "ar": "قل لي أولاً، كيف عرفت هذا المنصب؟",
+   "start": 338.943,
+   "end": 342.538
+  },
+  {
+   "n": 65,
+   "speaker": "Omar",
+   "en": "J'ai vu l'annonce sur le site de l'entreprise, et j'ai lu des choses sur l'équipe qui travaille ici.",
+   "ar": "رأيت الإعلان على موقع الشركة، وقرأت أشياء عن الفريق الذي يعمل هنا.",
+   "start": 343.443,
+   "end": 349.115
+  },
+  {
+   "n": 66,
+   "speaker": "Directrice",
+   "en": "Bien.",
+   "ar": "جيد.",
+   "start": 350.024,
+   "end": 350.94
+  },
+  {
+   "n": 67,
+   "speaker": "Directrice",
+   "en": "Et qu'est-ce qui vous a donné envie de postuler à ce poste précisément ?",
+   "ar": "وما الذي جعلك ترغب في التقدّم لهذا المنصب بالتحديد؟",
+   "start": 351.843,
+   "end": 356.796
+  },
+  {
+   "n": 68,
+   "speaker": "Omar",
+   "en": "Le poste parle de former les gens, et j'aime beaucoup cette partie de mon travail.",
+   "ar": "المنصب يتحدّث عن تدريب الناس، وأنا أحبّ هذا الجزء من عملي كثيراً.",
+   "start": 357.702,
+   "end": 362.7
+  },
+  {
+   "n": 69,
+   "speaker": "Directrice",
+   "en": "Parlez-moi de votre expérience pendant ces deux dernières années.",
+   "ar": "حدّثني عن خبرتك في السنتين الماضيتين.",
+   "start": 363.604,
+   "end": 368.352
+  },
+  {
+   "n": 70,
+   "speaker": "Omar",
+   "en": "J'ai travaillé deux ans dans une petite entreprise, et je m'occupais de la formation des nouveaux employés.",
+   "ar": "عملت سنتين في شركة صغيرة، وكنت أتولّى تدريب الموظفين الجدد.",
+   "start": 369.262,
+   "end": 376.98
+  },
+  {
+   "n": 71,
+   "speaker": "Directrice",
+   "en": "Et combien d'employés avez-vous formés pendant ces deux ans ?",
+   "ar": "وكم موظفاً درّبت خلال هاتين السنتين؟",
+   "start": 377.884,
+   "end": 382.32
+  },
+  {
+   "n": 72,
+   "speaker": "Omar",
+   "en": "Environ quinze employés, et je leur ai écrit un guide de formation qu'ils utilisent encore aujourd'hui.",
+   "ar": "حوالي خمسة عشر موظفاً، وكتبت لهم دليل تدريب ما زالوا يستخدمونه حتى اليوم.",
+   "start": 383.223,
+   "end": 390.131
+  },
+  {
+   "n": 73,
+   "speaker": "Directrice",
+   "en": "Un guide de formation ? C'est intéressant. Pouvez-vous m'en dire plus ?",
+   "ar": "دليل تدريب؟ هذا مهم. هل يمكنك أن تشرح لي أكثر؟",
+   "start": 391.044,
+   "end": 395.796
+  },
+  {
+   "n": 74,
+   "speaker": "Omar",
+   "en": "Le guide que j'ai écrit contient les étapes de la première semaine, et chaque nouvel employé le lit.",
+   "ar": "الدليل الذي كتبته يحتوي مراحل الأسبوع الأول، وكل موظف جديد يقرأه.",
+   "start": 396.703,
+   "end": 403.322
+  },
+  {
+   "n": 75,
+   "speaker": "Directrice",
+   "en": "Et quelle a été la chose la plus difficile dans ce travail ?",
+   "ar": "وما كان أصعب شيء في هذا العمل؟",
+   "start": 404.25,
+   "end": 408.861
+  },
+  {
+   "n": 76,
+   "speaker": "Omar",
+   "en": "Le plus difficile a été l'employé qui ne voulait pas apprendre, et je l'ai réglé en parlant, pas en insistant.",
+   "ar": "أصعب شيء كان الموظف الذي لم يكن يريد التعلّم، وحللت الأمر بالكلام، لا بالإصرار.",
+   "start": 409.784,
+   "end": 417.532
+  },
+  {
+   "n": 77,
+   "speaker": "Directrice",
+   "en": "C'est bien dit.",
+   "ar": "أحسنت القول.",
+   "start": 418.444,
+   "end": 419.64
+  },
+  {
+   "n": 78,
+   "speaker": "Directrice",
+   "en": "Et que faites-vous quand toute l'équipe est stressée avant une échéance ?",
+   "ar": "وماذا تفعل عندما يكون الفريق كله متوتراً قبل موعد نهائي؟",
+   "start": 420.546,
+   "end": 425.293
+  },
+  {
+   "n": 79,
+   "speaker": "Omar",
+   "en": "Je divise le travail en petites tâches, on commence par les plus faciles, et le stress baisse tout seul.",
+   "ar": "أقسّم العمل إلى مهام صغيرة، نبدأ بالأسهل، ويهدأ التوتر وحده.",
+   "start": 426.202,
+   "end": 433.267
+  },
+  {
+   "n": 80,
+   "speaker": "Directrice",
+   "en": "Très bien. Si vous veniez travailler avec nous, quelle serait la première chose que vous feriez ?",
+   "ar": "جيد جداً. لو جئت للعمل معنا، فما أول شيء ستفعله؟",
+   "start": 434.185,
+   "end": 440.121
+  },
+  {
+   "n": 81,
+   "speaker": "Omar",
+   "en": "Je m'assiérais avec l'équipe et je comprendrais leur travail actuel avant de changer quoi que ce soit.",
+   "ar": "سأجلس مع الفريق وأفهم عملهم الحالي قبل أن أغيّر أي شيء.",
+   "start": 441.044,
+   "end": 447.4
+  },
+  {
+   "n": 82,
+   "speaker": "Directrice",
+   "en": "C'est une réponse mûre.",
+   "ar": "هذا جواب ناضج.",
+   "start": 448.306,
+   "end": 450.54
+  },
+  {
+   "n": 83,
+   "speaker": "Directrice",
+   "en": "Et que savez-vous de notre entreprise ?",
+   "ar": "وماذا تعرف عن شركتنا؟",
+   "start": 451.441,
+   "end": 454.12
+  },
+  {
+   "n": 84,
+   "speaker": "Omar",
+   "en": "L'entreprise a des bureaux dans trois villes, et elle forme ses employés tous les six mois.",
+   "ar": "للشركة مكاتب في ثلاث مدن، وهي تدرّب موظفيها كل ستة أشهر.",
+   "start": 455.025,
+   "end": 461.78
+  },
+  {
+   "n": 85,
+   "speaker": "Directrice",
+   "en": "C'est exact.",
+   "ar": "هذا صحيح.",
+   "start": 462.684,
+   "end": 464.076
+  },
+  {
+   "n": 86,
+   "speaker": "Directrice",
+   "en": "Et qu'est-ce que vous aimeriez apprendre cette année ?",
+   "ar": "وماذا تحبّ أن تتعلّم هذه السنة؟",
+   "start": 464.987,
+   "end": 468.06
+  },
+  {
+   "n": 87,
+   "speaker": "Omar",
+   "en": "J'apprendrai un logiciel d'analyse de données, parce qu'il fera gagner beaucoup de temps dans les rapports.",
+   "ar": "سأتعلّم برنامجاً لتحليل البيانات، لأنه سوف يوفّر وقتاً كثيراً في التقارير.",
+   "start": 468.961,
+   "end": 475.28
+  },
+  {
+   "n": 88,
+   "speaker": "Directrice",
+   "en": "Et vous prendrez cette formation à vos frais ou aux frais de l'entreprise ?",
+   "ar": "وهل ستأخذ هذا التدريب على حسابك أم على حساب الشركة؟",
+   "start": 476.185,
+   "end": 481.416
+  },
+  {
+   "n": 89,
+   "speaker": "Omar",
+   "en": "Si l'entreprise aide, je demanderai un soutien, et sinon je paierai la formation moi-même.",
+   "ar": "إذا ساعدت الشركة، سأطلب دعماً، وإلا فسأدفع التدريب بنفسي.",
+   "start": 482.323,
+   "end": 489.761
+  },
+  {
+   "n": 90,
+   "speaker": "Directrice",
+   "en": "Très bien. Avez-vous une question pour moi ?",
+   "ar": "جيد جداً. هل لديك سؤال لي؟",
+   "start": 490.663,
+   "end": 493.74
+  },
+  {
+   "n": 91,
+   "speaker": "Omar",
+   "en": "Oui, s'il vous plaît : pourriez-vous m'expliquer comment l'équipe travaille ?",
+   "ar": "نعم، من فضلك: هل يمكنكم أن تشرحوا لي كيف يعمل الفريق؟",
+   "start": 494.644,
+   "end": 499.393
+  },
+  {
+   "n": 92,
+   "speaker": "Directrice",
+   "en": "Bonne question.",
+   "ar": "سؤال جيد.",
+   "start": 500.304,
+   "end": 501.62
+  },
+  {
+   "n": 93,
+   "speaker": "Directrice",
+   "en": "L'équipe compte quatre personnes, et nous nous réunissons chaque mardi pendant une demi-heure.",
+   "ar": "الفريق أربعة أشخاص، ونجتمع كل ثلاثاء نصف ساعة.",
+   "start": 502.529,
+   "end": 508.64
+  },
+  {
+   "n": 94,
+   "speaker": "Omar",
+   "en": "Et aussi : je voudrais savoir si le poste inclut de la formation.",
+   "ar": "وأيضاً: أريد أن أعرف إن كان المنصب يشمل تدريباً.",
+   "start": 509.55,
+   "end": 514.298
+  },
+  {
+   "n": 95,
+   "speaker": "Directrice",
+   "en": "Oui, il y a une formation le premier mois, et ensuite une évaluation avec le responsable direct.",
+   "ar": "نعم، هناك تدريب في الشهر الأول، ثم تقييم مع المسؤول المباشر.",
+   "start": 515.204,
+   "end": 521.96
+  },
+  {
+   "n": 96,
+   "speaker": "Omar",
+   "en": "Merci madame, cela m'éclaire beaucoup.",
+   "ar": "شكراً يا سيدتي، هذا يوضّح لي الكثير.",
+   "start": 522.861,
+   "end": 525.976
+  },
+  {
+   "n": 97,
+   "speaker": "Directrice",
+   "en": "Parlons du salaire. Combien attendez-vous par mois ?",
+   "ar": "لنتحدّث عن الراتب. كم تتوقّع في الشهر؟",
+   "start": 526.884,
+   "end": 530.36
+  },
+  {
+   "n": 98,
+   "speaker": "Omar",
+   "en": "Je pense à un chiffre raisonnable, mais je ne connais pas les salaires ici.",
+   "ar": "أفكّر في رقم معقول، لكنني لا أعرف الرواتب هنا.",
+   "start": 531.263,
+   "end": 536.38
+  },
+  {
+   "n": 99,
+   "speaker": "Directrice",
+   "en": "Dites-moi le chiffre que vous avez en tête, et nous verrons.",
+   "ar": "قل لي الرقم الذي في ذهنك، وسنرى.",
+   "start": 537.283,
+   "end": 540.84
+  },
+  {
+   "n": 100,
+   "speaker": "Omar",
+   "en": "Je pensais à huit mille livres, et un peu moins s'il y a la formation.",
+   "ar": "كنت أفكّر في ثمانية آلاف جنيه، وأقلّ قليلاً إن كان هناك تدريب.",
+   "start": 541.743,
+   "end": 546.46
+  },
+  {
+   "n": 101,
+   "speaker": "Directrice",
+   "en": "Huit mille, c'est proche de ce que nous proposons à ce niveau.",
+   "ar": "ثمانية آلاف قريبة من ما نعرضه في هذا المستوى.",
+   "start": 547.365,
+   "end": 550.993
+  },
+  {
+   "n": 102,
+   "speaker": "Omar",
+   "en": "Et il y a un transport ? J'habite un peu loin du bureau.",
+   "ar": "وهل هناك بدل نقل؟ أسكن بعيداً قليلاً عن المكتب.",
+   "start": 551.903,
+   "end": 556.18
+  },
+  {
+   "n": 103,
+   "speaker": "Directrice",
+   "en": "Oui, il y a une indemnité de transport de mille livres, ajoutée chaque mois.",
+   "ar": "نعم، هناك بدل نقل ألف جنيه، يُضاف كل شهر.",
+   "start": 557.083,
+   "end": 562.84
+  },
+  {
+   "n": 104,
+   "speaker": "Omar",
+   "en": "C'est bien. Et les horaires de travail ?",
+   "ar": "هذا جيد. وما ساعات العمل؟",
+   "start": 563.743,
+   "end": 567.092
+  },
+  {
+   "n": 105,
+   "speaker": "Directrice",
+   "en": "De neuf heures à cinq heures, et un jour par semaine nous pouvons travailler de la maison.",
+   "ar": "من التاسعة إلى الخامسة، ويوماً واحداً في الأسبوع نستطيع العمل من البيت.",
+   "start": 568.002,
+   "end": 574.201
+  },
+  {
+   "n": 106,
+   "speaker": "Omar",
+   "en": "Un jour de la maison, c'est très important pour moi.",
+   "ar": "يوم من البيت مهم جداً بالنسبة لي.",
+   "start": 575.104,
+   "end": 578.82
+  },
+  {
+   "n": 107,
+   "speaker": "Directrice",
+   "en": "Mais il faut savoir que le premier mois est une formation complète au bureau.",
+   "ar": "لكن يجب أن تعرف أن الشهر الأول تدريب كامل في المكتب.",
+   "start": 579.723,
+   "end": 584.92
+  },
+  {
+   "n": 108,
+   "speaker": "Omar",
+   "en": "Pas de problème. J'aime apprendre sur place.",
+   "ar": "لا مشكلة. أحبّ التعلّم في المكان.",
+   "start": 585.827,
+   "end": 588.775
+  },
+  {
+   "n": 109,
+   "speaker": "Directrice",
+   "en": "Il y a aussi une évaluation après trois mois, et ensuite nous pourrons augmenter le salaire.",
+   "ar": "وهناك أيضاً تقييم بعد ثلاثة أشهر، ثم نستطيع زيادة الراتب.",
+   "start": 589.683,
+   "end": 596.24
+  },
+  {
+   "n": 110,
+   "speaker": "Omar",
+   "en": "Cela m'encourage.",
+   "ar": "هذا يشجّعني.",
+   "start": 597.143,
+   "end": 598.78
+  },
+  {
+   "n": 111,
+   "speaker": "Omar",
+   "en": "Et je suis prêt à commencer le mois prochain.",
+   "ar": "وأنا مستعدّ للبدء الشهر القادم.",
+   "start": 599.684,
+   "end": 602.48
+  },
+  {
+   "n": 112,
+   "speaker": "Directrice",
+   "en": "Bien, si nous vous proposons le poste, combien de temps vous faut-il pour décider ?",
+   "ar": "جيد، إذا عرضنا عليك المنصب، فكم من الوقت تحتاج لتقرّر؟",
+   "start": 603.383,
+   "end": 608.652
+  },
+  {
+   "n": 113,
+   "speaker": "Omar",
+   "en": "Deux jours au maximum.",
+   "ar": "يومان على الأكثر.",
+   "start": 609.563,
+   "end": 612.315
+  },
+  {
+   "n": 114,
+   "speaker": "Omar",
+   "en": "Je n'aime pas traîner dans les décisions.",
+   "ar": "لا أحبّ التلكّؤ في القرارات.",
+   "start": 613.223,
+   "end": 616.62
+  },
+  {
+   "n": 115,
+   "speaker": "Directrice",
+   "en": "C'est clair.",
+   "ar": "واضح.",
+   "start": 617.523,
+   "end": 618.84
+  },
+  {
+   "n": 116,
+   "speaker": "Directrice",
+   "en": "Et une dernière question : pourquoi avez-vous quitté votre ancien travail ?",
+   "ar": "وسؤال أخير: لماذا تركت عملك السابق؟",
+   "start": 619.743,
+   "end": 624.58
+  },
+  {
+   "n": 117,
+   "speaker": "Omar",
+   "en": "Parce qu'il n'y avait pas de promotion là-bas, et je veux apprendre des choses nouvelles.",
+   "ar": "لأنه لم يكن هناك ترقية هناك، وأنا أريد أن أتعلّم أشياء جديدة.",
+   "start": 625.483,
+   "end": 630.88
+  },
+  {
+   "n": 118,
+   "speaker": "Directrice",
+   "en": "Et le salaire était plus bas aussi ?",
+   "ar": "وكان الراتب أقلّ أيضاً؟",
+   "start": 631.783,
+   "end": 634.336
+  },
+  {
+   "n": 119,
+   "speaker": "Omar",
+   "en": "Oui, mais la raison principale était l'apprentissage, pas l'argent.",
+   "ar": "نعم، لكن السبب الرئيسي كان التعلّم، لا المال.",
+   "start": 635.244,
+   "end": 640.48
+  },
+  {
+   "n": 120,
+   "speaker": "Directrice",
+   "en": "Une réponse honnête.",
+   "ar": "جواب صادق.",
+   "start": 641.385,
+   "end": 643.54
+  },
+  {
+   "n": 121,
+   "speaker": "Directrice",
+   "en": "Nous aimons les gens qui apprennent vite.",
+   "ar": "نحن نحبّ الناس الذين يتعلّمون بسرعة.",
+   "start": 644.443,
+   "end": 647.44
+  },
+  {
+   "n": 122,
+   "speaker": "Omar",
+   "en": "Et j'aime le travail où l'on apprend chaque jour.",
+   "ar": "وأنا أحبّ العمل الذي نتعلّم فيه كل يوم.",
+   "start": 648.343,
+   "end": 652.1
+  },
+  {
+   "n": 123,
+   "speaker": "Directrice",
+   "en": "Bien, parlons de l'équipe avec laquelle vous travaillerez.",
+   "ar": "حسناً، لنتحدّث عن الفريق الذي ستعمل معه.",
+   "start": 653.001,
+   "end": 656.597
+  },
+  {
+   "n": 124,
+   "speaker": "Omar",
+   "en": "Oui, s'il vous plaît.",
+   "ar": "نعم، من فضلك.",
+   "start": 657.501,
+   "end": 659.1
+  },
+  {
+   "n": 125,
+   "speaker": "Omar",
+   "en": "L'équipe avec qui je travaillerai compte combien de personnes ?",
+   "ar": "الفريق الذي سأعمل معه كم شخصاً فيه؟",
+   "start": 660.001,
+   "end": 663.956
+  },
+  {
+   "n": 126,
+   "speaker": "Directrice",
+   "en": "Quatre, et chacun est responsable de la formation d'un service.",
+   "ar": "أربعة، وكل واحد مسؤول عن تدريب قسم.",
+   "start": 664.867,
+   "end": 669.973
+  },
+  {
+   "n": 127,
+   "speaker": "Omar",
+   "en": "Et la personne avec qui je travaillerai, c'est elle qui forme, ou le directeur ?",
+   "ar": "والشخص الذي سأعمل معه، هل هو الذي يدرّب، أم المدير؟",
+   "start": 670.882,
+   "end": 676.0
+  },
+  {
+   "n": 128,
+   "speaker": "Directrice",
+   "en": "Les deux.",
+   "ar": "الاثنان.",
+   "start": 676.903,
+   "end": 677.975
+  },
+  {
+   "n": 129,
+   "speaker": "Directrice",
+   "en": "Le directeur fixe le plan, et le collègue vous montre le travail quotidien.",
+   "ar": "المدير يضع الخطة، والزميل يريك العمل اليومي.",
+   "start": 678.885,
+   "end": 684.68
+  },
+  {
+   "n": 130,
+   "speaker": "Omar",
+   "en": "C'est clair.",
+   "ar": "واضح.",
+   "start": 685.583,
+   "end": 686.82
+  },
+  {
+   "n": 131,
+   "speaker": "Omar",
+   "en": "Et j'aime le travail qui a un plan écrit.",
+   "ar": "وأحبّ العمل الذي له خطة مكتوبة.",
+   "start": 687.721,
+   "end": 691.44
+  },
+  {
+   "n": 132,
+   "speaker": "Directrice",
+   "en": "Le plan que nous utilisons est écrit, et vous en aurez une copie le premier jour.",
+   "ar": "الخطة التي نستخدمها مكتوبة، وستحصل على نسخة في اليوم الأول.",
+   "start": 692.343,
+   "end": 697.975
+  },
+  {
+   "n": 133,
+   "speaker": "Omar",
+   "en": "Merci. Cela m'aidera à commencer vite.",
+   "ar": "شكراً. سيساعدني ذلك على البدء بسرعة.",
+   "start": 698.884,
+   "end": 702.2
+  },
+  {
+   "n": 134,
+   "speaker": "Directrice",
+   "en": "Dernière chose : voyager une fois par mois dans un autre bureau vous pose un problème ?",
+   "ar": "شيء أخير: هل يزعجك أن تسافر مرة في الشهر إلى مكتب آخر؟",
+   "start": 703.101,
+   "end": 708.651
+  },
+  {
+   "n": 135,
+   "speaker": "Omar",
+   "en": "Non, mais j'aime le savoir une semaine avant pour organiser mon emploi du temps.",
+   "ar": "لا، لكنني أحبّ أن أعرف قبل أسبوع لتنظيم جدولي.",
+   "start": 709.563,
+   "end": 715.048
+  },
+  {
+   "n": 136,
+   "speaker": "Directrice",
+   "en": "C'est possible.",
+   "ar": "هذا ممكن.",
+   "start": 715.943,
+   "end": 717.42
+  },
+  {
+   "n": 137,
+   "speaker": "Directrice",
+   "en": "Nous prévenons dix jours avant, en général.",
+   "ar": "نُخبر عادة قبل عشرة أيام.",
+   "start": 718.321,
+   "end": 721.8
+  },
+  {
+   "n": 138,
+   "speaker": "Omar",
+   "en": "Alors il n'y a aucun problème.",
+   "ar": "إذن لا مشكلة على الإطلاق.",
+   "start": 722.706,
+   "end": 725.98
+  },
+  {
+   "n": 139,
+   "speaker": "Directrice",
+   "en": "Bien.",
+   "ar": "جيد.",
+   "start": 726.884,
+   "end": 727.952
+  },
+  {
+   "n": 140,
+   "speaker": "Directrice",
+   "en": "Je vous enverrai une offre écrite demain, avec tous les détails.",
+   "ar": "سأرسل لك عرضاً مكتوباً غداً، بكل التفاصيل.",
+   "start": 728.869,
+   "end": 733.233
+  },
+  {
+   "n": 141,
+   "speaker": "Omar",
+   "en": "J'attends l'e-mail.",
+   "ar": "أنتظر البريد.",
+   "start": 734.165,
+   "end": 735.955
+  },
+  {
+   "n": 142,
+   "speaker": "Omar",
+   "en": "Et merci pour l'entretien, madame.",
+   "ar": "وشكراً على المقابلة يا سيدتي.",
+   "start": 736.863,
+   "end": 739.78
+  },
+  {
+   "n": 143,
+   "speaker": "Directrice",
+   "en": "Merci à vous.",
+   "ar": "شكراً لك.",
+   "start": 740.683,
+   "end": 742.152
+  },
+  {
+   "n": 144,
+   "speaker": "Directrice",
+   "en": "C'était une bonne conversation, et je parlerai de vous à l'équipe.",
+   "ar": "كان حديثاً جيداً، وسأتحدّث عنك مع الفريق.",
+   "start": 743.061,
+   "end": 747.318
+  },
+  {
+   "n": 145,
+   "speaker": "Omar",
+   "en": "C'est un honneur. Je vous laisse.",
+   "ar": "هذا شرف لي. أترككم.",
+   "start": 748.244,
+   "end": 750.672
+  },
+  {
+   "n": 146,
+   "speaker": "Directrice",
+   "en": "Au revoir monsieur Omar, et bonne journée.",
+   "ar": "إلى اللقاء يا سيد عمر، ونهاراً سعيداً.",
+   "start": 751.583,
+   "end": 754.815
+  },
+  {
+   "n": 147,
+   "speaker": "Sara",
+   "en": "Dis-moi vite, comment s'est passé l'entretien ? J'attends depuis ce matin.",
+   "ar": "قل لي بسرعة، كيف كانت المقابلة؟ أنتظر منذ الصباح.",
+   "start": 755.723,
+   "end": 760.315
+  },
+  {
+   "n": 148,
+   "speaker": "Omar",
+   "en": "C'était mieux que ce que j'attendais.",
+   "ar": "كانت أفضل مما توقّعت.",
+   "start": 761.225,
+   "end": 763.682
+  },
+  {
+   "n": 149,
+   "speaker": "Omar",
+   "en": "La directrice était calme et nous avons beaucoup parlé.",
+   "ar": "كانت المديرة هادئة، وتحدّثنا كثيراً.",
+   "start": 764.603,
+   "end": 768.716
+  },
+  {
+   "n": 150,
+   "speaker": "Sara",
+   "en": "Et elle t'a interrogé sur ton expérience ou sur la formation ?",
+   "ar": "وهل سألتك عن خبرتك أم عن التدريب؟",
+   "start": 769.623,
+   "end": 774.06
+  },
+  {
+   "n": 151,
+   "speaker": "Omar",
+   "en": "Sur les deux.",
+   "ar": "عن الاثنين.",
+   "start": 774.961,
+   "end": 776.24
+  },
+  {
+   "n": 152,
+   "speaker": "Omar",
+   "en": "Et elle a aimé que je parle du guide que j'ai écrit.",
+   "ar": "وأعجبها أنني تحدّثت عن الدليل الذي كتبته.",
+   "start": 777.143,
+   "end": 780.736
+  },
+  {
+   "n": 153,
+   "speaker": "Omar",
+   "en": "Un guide de formation que j'ai écrit dans mon ancien travail, et chaque nouvel employé le lit.",
+   "ar": "دليل تدريب كتبته في عملي السابق، وكل موظف جديد يقرأه.",
+   "start": 781.644,
+   "end": 788.16
+  },
+  {
+   "n": 154,
+   "speaker": "Omar",
+   "en": "Oui, et la directrice a dit qu'elle parlerait de moi à l'équipe.",
+   "ar": "نعم، وقالت المديرة إنها ستتحدّث عني مع الفريق.",
+   "start": 789.064,
+   "end": 793.944
+  },
+  {
+   "n": 155,
+   "speaker": "Sara",
+   "en": "Ça veut dire quoi ? Que tu es proche du poste ?",
+   "ar": "ماذا يعني ذلك؟ أنك قريب من المنصب؟",
+   "start": 794.844,
+   "end": 798.04
+  },
+  {
+   "n": 156,
+   "speaker": "Omar",
+   "en": "C'est proche, mais il y a encore une offre écrite dont ils parleront demain.",
+   "ar": "قريب، لكن هناك عرض مكتوب سيتحدّثون عنه غداً.",
+   "start": 798.945,
+   "end": 803.94
+  },
+  {
+   "n": 157,
+   "speaker": "Karim",
+   "en": "Et le salaire ? Tu leur as donné un chiffre ?",
+   "ar": "والراتب؟ هل أعطيتهم رقماً؟",
+   "start": 804.843,
+   "end": 807.72
+  },
+  {
+   "n": 158,
+   "speaker": "Omar",
+   "en": "J'ai dit huit mille, et elle a dit que c'était proche de ce qu'ils proposent.",
+   "ar": "قلت ثمانية آلاف، فقالت إنه قريب من ما يعرضونه.",
+   "start": 808.625,
+   "end": 813.02
+  },
+  {
+   "n": 159,
+   "speaker": "Sara",
+   "en": "Bien. Et il y a autre chose qu'ils ont proposé ?",
+   "ar": "جيد. وهل عرضوا شيئاً آخر؟",
+   "start": 813.924,
+   "end": 817.88
+  },
+  {
+   "n": 160,
+   "speaker": "Omar",
+   "en": "Il y a une indemnité de transport de mille livres, et un jour par semaine de la maison.",
+   "ar": "هناك بدل نقل ألف جنيه، ويوم في الأسبوع من البيت.",
+   "start": 818.782,
+   "end": 825.02
+  },
+  {
+   "n": 161,
+   "speaker": "Karim",
+   "en": "Un jour de la maison, c'est très bien avec les embouteillages.",
+   "ar": "يوم من البيت جيد جداً مع الزحام.",
+   "start": 825.924,
+   "end": 830.04
+  },
+  {
+   "n": 162,
+   "speaker": "Sara",
+   "en": "Et quand commenceras-tu si tu obtiens le poste ?",
+   "ar": "ومتى ستبدأ إذا حصلت على المنصب؟",
+   "start": 830.943,
+   "end": 834.22
+  },
+  {
+   "n": 163,
+   "speaker": "Omar",
+   "en": "Je commencerai le mois prochain, et j'aurai fini un mois de formation avant l'été.",
+   "ar": "سأبدأ الشهر القادم، وسأكون قد أنهيت شهر تدريب قبل الصيف.",
+   "start": 835.122,
+   "end": 841.0
+  },
+  {
+   "n": 164,
+   "speaker": "Karim",
+   "en": "Alors tu quitteras ton ancien travail bientôt.",
+   "ar": "إذن ستترك عملك القديم قريباً.",
+   "start": 841.905,
+   "end": 845.42
+  },
+  {
+   "n": 165,
+   "speaker": "Omar",
+   "en": "Je quitterai mon travail à la fin du mois, et je parlerai à mon directeur demain.",
+   "ar": "سأترك عملي في نهاية الشهر، وسأتحدّث مع مديري غداً.",
+   "start": 846.326,
+   "end": 852.56
+  },
+  {
+   "n": 166,
+   "speaker": "Sara",
+   "en": "Qu'est-ce que tu diras exactement à ton directeur ?",
+   "ar": "وماذا ستقول بالضبط لمديرك؟",
+   "start": 853.461,
+   "end": 857.092
+  },
+  {
+   "n": 167,
+   "speaker": "Omar",
+   "en": "Je dirai : j'ai trouvé un poste qui correspond à ma formation.",
+   "ar": "سأقول: وجدت منصباً يناسب تدريبي.",
+   "start": 858.002,
+   "end": 863.38
+  },
+  {
+   "n": 168,
+   "speaker": "Sara",
+   "en": "Une bonne phrase, polie, et qui ne blesse personne.",
+   "ar": "جملة جيدة، مؤدّبة، ولا تجرح أحداً.",
+   "start": 864.304,
+   "end": 868.292
+  },
+  {
+   "n": 169,
+   "speaker": "Karim",
+   "en": "Et il pourrait se vexer ?",
+   "ar": "وهل قد يغضب؟",
+   "start": 869.203,
+   "end": 871.64
+  },
+  {
+   "n": 170,
+   "speaker": "Omar",
+   "en": "Peut-être, mais je le remercierai pour les deux ans, et je lui demanderai une attestation.",
+   "ar": "ربما، لكنني سأشكره على السنتين، وسأطلب منه شهادة خبرة.",
+   "start": 872.541,
+   "end": 878.572
+  },
+  {
+   "n": 171,
+   "speaker": "Sara",
+   "en": "Cette attestation est importante, ne quitte pas le travail sans elle.",
+   "ar": "شهادة الخبرة مهمة، لا تترك العمل بدونها.",
+   "start": 879.483,
+   "end": 884.381
+  },
+  {
+   "n": 172,
+   "speaker": "Omar",
+   "en": "Je la demanderai le même jour, et je la recevrai avant la dernière semaine.",
+   "ar": "سأطلبها في اليوم نفسه، وسأستلمها قبل الأسبوع الأخير.",
+   "start": 885.304,
+   "end": 891.66
+  },
+  {
+   "n": 173,
+   "speaker": "Karim",
+   "en": "Et après ? Que feras-tu le premier jour du nouveau travail ?",
+   "ar": "وبعد ذلك؟ ماذا ستفعل في أول يوم في العمل الجديد؟",
+   "start": 892.562,
+   "end": 896.715
+  },
+  {
+   "n": 174,
+   "speaker": "Omar",
+   "en": "J'arriverai tôt, je m'assiérai avec l'équipe, et j'écouterai plus que je ne parlerai.",
+   "ar": "سأصل مبكراً، وأجلس مع الفريق، وأستمع أكثر مما أتحدّث.",
+   "start": 897.622,
+   "end": 904.732
+  },
+  {
+   "n": 175,
+   "speaker": "Sara",
+   "en": "C'est la meilleure décision.",
+   "ar": "هذا أفضل قرار.",
+   "start": 905.644,
+   "end": 907.8
+  },
+  {
+   "n": 176,
+   "speaker": "Sara",
+   "en": "Et je te préparerai un petit-déjeuner le premier jour.",
+   "ar": "وسأُعدّ لك فطوراً في اليوم الأول.",
+   "start": 908.704,
+   "end": 912.136
+  },
+  {
+   "n": 177,
+   "speaker": "Omar",
+   "en": "C'est gentil. Tu viendras à huit heures ?",
+   "ar": "هذا لطف. هل ستأتي في الثامنة؟",
+   "start": 913.044,
+   "end": 916.24
+  },
+  {
+   "n": 178,
+   "speaker": "Sara",
+   "en": "J'apporterai le petit-déjeuner en allant au travail, et je te le donnerai en route.",
+   "ar": "سأحضر الفطور وأنا ذاهبة إلى العمل، وأعطيك إياه في الطريق.",
+   "start": 917.143,
+   "end": 923.015
+  },
+  {
+   "n": 179,
+   "speaker": "Karim",
+   "en": "Bien, et quel est le plan si le poste ne vient pas ?",
+   "ar": "جيد، وما الخطة إن لم يأتِ المنصب؟",
+   "start": 923.923,
+   "end": 927.96
+  },
+  {
+   "n": 180,
+   "speaker": "Omar",
+   "en": "J'écrirai à deux autres entreprises la même semaine, et je ne m'arrêterai pas.",
+   "ar": "سأكتب إلى شركتين أخريين في الأسبوع نفسه، ولن أتوقّف.",
+   "start": 928.863,
+   "end": 934.602
+  },
+  {
+   "n": 181,
+   "speaker": "Sara",
+   "en": "C'est la bonne façon de penser.",
+   "ar": "هذه طريقة التفكير الصحيحة.",
+   "start": 935.522,
+   "end": 937.795
+  },
+  {
+   "n": 182,
+   "speaker": "Sara",
+   "en": "La première occasion n'est pas toujours la dernière.",
+   "ar": "الفرصة الأولى ليست دائماً الأخيرة.",
+   "start": 938.705,
+   "end": 942.455
+  },
+  {
+   "n": 183,
+   "speaker": "Karim",
+   "en": "Je suis fier de toi, Omar. Vraiment.",
+   "ar": "أنا فخور بك يا عمر. حقاً.",
+   "start": 943.363,
+   "end": 946.712
+  },
+  {
+   "n": 184,
+   "speaker": "Omar",
+   "en": "Merci Karim.",
+   "ar": "شكراً يا كريم.",
+   "start": 947.624,
+   "end": 949.221
+  },
+  {
+   "n": 185,
+   "speaker": "Omar",
+   "en": "Et merci Sara pour toutes les phrases d'hier soir.",
+   "ar": "وشكراً يا سارة على كل جمل أمس.",
+   "start": 950.123,
+   "end": 954.313
+  },
+  {
+   "n": 186,
+   "speaker": "Sara",
+   "en": "C'est à toi qu'il faut dire merci.",
+   "ar": "أنت من يجب أن يُشكر.",
+   "start": 955.221,
+   "end": 957.576
+  },
+  {
+   "n": 187,
+   "speaker": "Sara",
+   "en": "C'est toi qui as préparé et travaillé.",
+   "ar": "أنت من حضّر وعمل.",
+   "start": 958.485,
+   "end": 961.782
+  },
+  {
+   "n": 188,
+   "speaker": "Sara",
+   "en": "Demain, je dirai ce que j'ai appris pendant ces deux ans.",
+   "ar": "غداً سأقول ما تعلّمته خلال هاتين السنتين.",
+   "start": 962.702,
+   "end": 967.062
+  },
+  {
+   "n": 189,
+   "speaker": "Sara",
+   "en": "Je leur dirai que j'aime travailler avec les gens.",
+   "ar": "سأقول لهم إنني أحبّ العمل مع الناس.",
+   "start": 967.973,
+   "end": 970.88
+  },
+  {
+   "n": 190,
+   "speaker": "Sara",
+   "en": "Je voudrais travailler dans votre équipe.",
+   "ar": "أريد أن أعمل في فريقكم.",
+   "start": 971.781,
+   "end": 974.42
+  },
+  {
+   "n": 191,
+   "speaker": "Sara",
+   "en": "Pourriez-vous m'expliquer comment l'équipe travaille ?",
+   "ar": "هل يمكنكم أن تشرحوا لي كيف يعمل الفريق؟",
+   "start": 975.327,
+   "end": 978.915
+  },
+  {
+   "n": 192,
+   "speaker": "Sara",
+   "en": "J'ai suivi une formation que j'ai terminée en mars.",
+   "ar": "تابعت تدريباً أنهيته في مارس.",
+   "start": 979.824,
+   "end": 983.976
+  },
+  {
+   "n": 193,
+   "speaker": "Sara",
+   "en": "La personne qui m'a formé travaille encore là-bas.",
+   "ar": "الشخص الذي درّبني ما زال يعمل هناك.",
+   "start": 984.885,
+   "end": 988.715
+  },
+  {
+   "n": 194,
+   "speaker": "Sara",
+   "en": "J'arriverai un quart d'heure avant l'heure.",
+   "ar": "سأصل قبل الموعد بربع ساعة.",
+   "start": 989.624,
+   "end": 992.415
+  },
+  {
+   "n": 195,
+   "speaker": "Sara",
+   "en": "Je commencerai le mois prochain, et je serai là le premier jour.",
+   "ar": "سأبدأ الشهر القادم، وسأكون هناك في اليوم الأول.",
+   "start": 993.325,
+   "end": 997.88
+  },
+  {
+   "n": 196,
+   "speaker": "Sara",
+   "en": "Je leur demanderai une attestation avant de partir.",
+   "ar": "سأطلب منهم شهادة خبرة قبل الرحيل.",
+   "start": 998.783,
+   "end": 1002.58
+  },
+  {
+   "n": 197,
+   "speaker": "Sara",
+   "en": "Si le poste ne vient pas, j'écrirai à deux autres entreprises.",
+   "ar": "إذا لم يأتِ المنصب، سأكتب إلى شركتين أخريين.",
+   "start": 1003.483,
+   "end": 1008.32
+  },
+  {
+   "n": 198,
+   "speaker": "Sara",
+   "en": "Aujourd'hui, vous avez appris à parler de l'avenir avec le futur simple, et à demander poliment avec je voudrais.",
+   "ar": "اليوم تعلّمتم الحديث عن المستقبل بالمستقبل البسيط، والطلب بأدب بـ«je voudrais».",
+   "start": 1009.222,
+   "end": 1017.692
+  },
+  {
+   "n": 199,
+   "speaker": "Sara",
+   "en": "Dans le prochain épisode, Sara a de la fièvre, et elle ira à la pharmacie puis aux urgences.",
+   "ar": "في الحلقة القادمة، تصاب سارة بالحمّى، وتذهب إلى الصيدلية ثم إلى الطوارئ.",
+   "start": 1018.613,
+   "end": 1025.312
+  },
+  {
+   "n": 200,
+   "speaker": "Sara",
+   "en": "Ce podcast fait partie de votre voyage en français avec vos vidéos quotidiennes.",
+   "ar": "هذا البودكاست جزء من رحلتكم في تعلّم الفرنسية مع فيديوهاتكم اليومية.",
+   "start": 1026.224,
+   "end": 1031.773
+  },
+  {
+   "n": 201,
+   "speaker": "Sara",
+   "en": "Regardez votre vidéo chaque jour, enregistrez vos phrases et écoutez le podcast.",
+   "ar": "شاهدوا فيديوكم كل يوم، واحفظوا جملكم، واستمعوا إلى البودكاست.",
+   "start": 1032.685,
+   "end": 1039.515
+  },
+  {
+   "n": 202,
+   "speaker": "Sara",
+   "en": "Petit à petit, jour après jour, vous allez parler français.",
+   "ar": "شيئاً فشيئاً، ويوماً بعد يوم، ستتحدثون الفرنسية.",
+   "start": 1040.428,
+   "end": 1046.655
+  },
+  {
+   "n": 203,
+   "speaker": "Sara",
+   "en": "Merci d'avoir écouté Français Facile, niveau A2.",
+   "ar": "شكراً لاستماعكم إلى «فرنسي فاسيل»، المستوى المبتدئ الثاني.",
+   "start": 1047.562,
+   "end": 1051.96
+  },
+  {
+   "n": 204,
+   "speaker": "Sara",
+   "en": "Continuez à pratiquer, continuez à sourire, et à très bientôt.",
+   "ar": "واصلوا التدريب، وواصلوا الابتسام، وإلى لقاء قريب.",
+   "start": 1052.87,
+   "end": 1057.973
+  },
+  {
+   "n": 205,
+   "speaker": "Sara",
+   "en": "Une dernière fois, notre devise : écouter, répéter, mémoriser.",
+   "ar": "مرة أخيرة، شعارنا: استمعوا، كرّروا، احفظوا.",
+   "start": 1058.884,
+   "end": 1064.502
+  },
+  {
+   "n": 206,
+   "speaker": "Sara",
+   "en": "Écouter. Répéter. Mémoriser.",
+   "ar": "استمعوا. كرّروا. احفظوا.",
+   "start": 1065.425,
+   "end": 1069.655
+  },
+  {
+   "n": 207,
+   "speaker": "Sara",
+   "en": "À la prochaine sur Français Facile.",
+   "ar": "إلى الحلقة القادمة على «فرنسي فاسيل».",
+   "start": 1070.564,
+   "end": 1074.18
+  }
+ ],
+ "lineAudio": {
+  "base": "https://raw.githubusercontent.com/ahmedelzeaky85/french-podcasts-a2/main/ep03/lines/",
+  "ext": "mp3",
+  "count": 207,
+  "ver": "19e0d889",
+  "prefix": "fr-a2-ep03",
+  "bytes": 7246179
+ }
+}

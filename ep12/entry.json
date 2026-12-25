@@ -1,0 +1,1611 @@
+{
+ "id": "fr-a2-ep12",
+ "kind": "podcast",
+ "level": "A2",
+ "order": 12,
+ "titleEn": "Mon enfance au Caire",
+ "titleAr": "طفولتي في القاهرة",
+ "productionStatus": "ready",
+ "voiceRevision": "fr-aoede-charon-1",
+ "producerReleaseHold": false,
+ "releaseStatus": "preview_ready",
+ "holdReasons": [],
+ "durationSeconds": 1064.92,
+ "renditions": [],
+ "missing": [
+  "quizzes"
+ ],
+ "sentences": [],
+ "quiz": [],
+ "quizAvailable": false,
+ "arVtt": null,
+ "mediaNeedsReverify": false,
+ "contentMissing": false,
+ "format": "solo",
+ "transcript": [
+  {
+   "n": 1,
+   "speaker": "Omar",
+   "en": "Bonjour et bienvenue dans Français Facile, le podcast pour apprendre le français pas à pas.",
+   "ar": "أهلاً بكم في «فرنسي فاسيل»، البودكاست لتعلّم الفرنسية خطوة بخطوة.",
+   "start": 0.0,
+   "end": 7.12
+  },
+  {
+   "n": 2,
+   "speaker": "Omar",
+   "en": "C'est le niveau A2, épisode douze.",
+   "ar": "هذا المستوى المبتدئ الثاني، الحلقة الثانية عشرة.",
+   "start": 8.02,
+   "end": 11.5
+  },
+  {
+   "n": 3,
+   "speaker": "Omar",
+   "en": "Aujourd'hui, je suis seul avec vous, et je vous parle de mon enfance.",
+   "ar": "اليوم أنا وحدي معكم، وأحدّثكم عن طفولتي.",
+   "start": 12.4,
+   "end": 17.4
+  },
+  {
+   "n": 4,
+   "speaker": "Omar",
+   "en": "Je vais vous raconter le quartier où j'ai grandi, au Caire.",
+   "ar": "سأحكي لكم عن الحيّ الذي كبرت فيه، في القاهرة.",
+   "start": 18.3,
+   "end": 23.02
+  },
+  {
+   "n": 5,
+   "speaker": "Omar",
+   "en": "Dans cette histoire, nous allons écouter l'imparfait presque tout le temps.",
+   "ar": "في هذه القصة، سنستمع إلى الماضي الناقص في معظم الوقت.",
+   "start": 23.92,
+   "end": 28.72
+  },
+  {
+   "n": 6,
+   "speaker": "Omar",
+   "en": "L'imparfait décrit comment c'était, avant. Il ne raconte pas un événement.",
+   "ar": "الماضي الناقص يصف كيف كان الأمر من قبل. وهو لا يحكي حدثاً.",
+   "start": 29.62,
+   "end": 36.1
+  },
+  {
+   "n": 7,
+   "speaker": "Omar",
+   "en": "Nous allons aussi entendre il y avait, et quand j'étais petit.",
+   "ar": "وسنستمع أيضاً إلى «il y avait» و«quand j'étais petit».",
+   "start": 37.0,
+   "end": 42.84
+  },
+  {
+   "n": 8,
+   "speaker": "Omar",
+   "en": "Écoutez l'histoire, puis écoutez encore et répétez à voix haute.",
+   "ar": "استمعوا إلى القصة، ثم استمعوا مرة أخرى وكرّروا بصوت عالٍ.",
+   "start": 43.74,
+   "end": 50.38
+  },
+  {
+   "n": 9,
+   "speaker": "Omar",
+   "en": "L'histoire a quatre parties, et après chaque partie je répète les phrases importantes, puis à la fin nous révisons dix phrases clés.",
+   "ar": "تتكوّن القصة من أربعة أجزاء، وبعد كل جزء أكرّر الجمل المهمة، وفي النهاية نراجع عشر جمل أساسية.",
+   "start": 51.28,
+   "end": 60.92
+  },
+  {
+   "n": 10,
+   "speaker": "Omar",
+   "en": "Vous êtes prêts ? Commençons.",
+   "ar": "هل أنتم مستعدون؟ لنبدأ.",
+   "start": 61.82,
+   "end": 64.3
+  },
+  {
+   "n": 11,
+   "speaker": "Omar",
+   "en": "Quand j'étais petit, j'habitais dans un quartier populaire, près du centre du Caire.",
+   "ar": "عندما كنت صغيراً، كنت أسكن في حيّ شعبي، قريباً من وسط القاهرة.",
+   "start": 65.2,
+   "end": 71.28
+  },
+  {
+   "n": 12,
+   "speaker": "Omar",
+   "en": "Notre immeuble était vieux, et il y avait cinq étages sans ascenseur.",
+   "ar": "كان مبنانا قديماً، وكان فيه خمسة طوابق بلا مصعد.",
+   "start": 72.18,
+   "end": 77.7
+  },
+  {
+   "n": 13,
+   "speaker": "Omar",
+   "en": "Il y avait une cour au milieu, et tous les enfants jouaient là, le soir.",
+   "ar": "وكان في الوسط فناء، يلعب فيه كل الأطفال مساءً.",
+   "start": 78.6,
+   "end": 84.36
+  },
+  {
+   "n": 14,
+   "speaker": "Omar",
+   "en": "Nous habitions au troisième étage, et la fenêtre donnait sur la rue.",
+   "ar": "كنّا نسكن في الطابق الثالث، وكانت النافذة تطلّ على الشارع.",
+   "start": 85.26,
+   "end": 90.62
+  },
+  {
+   "n": 15,
+   "speaker": "Omar",
+   "en": "La rue était étroite.",
+   "ar": "كان الشارع ضيقاً.",
+   "start": 91.52,
+   "end": 94.36
+  },
+  {
+   "n": 16,
+   "speaker": "Omar",
+   "en": "Et il y avait toujours quelqu'un assis devant sa porte.",
+   "ar": "وكان هناك دائماً أحد جالساً أمام بابه.",
+   "start": 95.26,
+   "end": 99.34
+  },
+  {
+   "n": 17,
+   "speaker": "Omar",
+   "en": "Le matin, un vendeur de fèves passait avec sa charrette.",
+   "ar": "في الصباح، كان بائع الفول يمرّ بعربته.",
+   "start": 100.24,
+   "end": 105.44
+  },
+  {
+   "n": 18,
+   "speaker": "Omar",
+   "en": "Et il criait très fort.",
+   "ar": "وكان ينادي بصوت عالٍ جداً.",
+   "start": 106.34,
+   "end": 108.62
+  },
+  {
+   "n": 19,
+   "speaker": "Omar",
+   "en": "Ma mère l'appelait par la fenêtre.",
+   "ar": "وكانت أمي تناديه من النافذة.",
+   "start": 109.52,
+   "end": 112.44
+  },
+  {
+   "n": 20,
+   "speaker": "Omar",
+   "en": "Et elle achetait un kilo pour le petit-déjeuner.",
+   "ar": "وتشتري كيلوغراماً للفطور.",
+   "start": 113.34,
+   "end": 116.66
+  },
+  {
+   "n": 21,
+   "speaker": "Omar",
+   "en": "Il y avait aussi un boulanger au coin.",
+   "ar": "وكان هناك أيضاً خبّاز عند الناصية.",
+   "start": 117.56,
+   "end": 121.2
+  },
+  {
+   "n": 22,
+   "speaker": "Omar",
+   "en": "Et l'odeur du pain remplissait la rue.",
+   "ar": "وكانت رائحة الخبز تملأ الشارع.",
+   "start": 122.1,
+   "end": 125.9
+  },
+  {
+   "n": 23,
+   "speaker": "Omar",
+   "en": "Quand j'étais petit, je me levais à sept heures.",
+   "ar": "عندما كنت صغيراً، كنت أستيقظ في السابعة.",
+   "start": 126.8,
+   "end": 130.2
+  },
+  {
+   "n": 24,
+   "speaker": "Omar",
+   "en": "Et je descendais chercher le pain.",
+   "ar": "وكنت أنزل لأحضر الخبز.",
+   "start": 131.1,
+   "end": 133.62
+  },
+  {
+   "n": 25,
+   "speaker": "Omar",
+   "en": "Ma mère me disait toujours de faire attention en traversant.",
+   "ar": "كانت أمي تقول لي دائماً أن أنتبه عند عبور الشارع.",
+   "start": 134.52,
+   "end": 139.56
+  },
+  {
+   "n": 26,
+   "speaker": "Omar",
+   "en": "Et je faisais attention.",
+   "ar": "وكنت أنتبه.",
+   "start": 140.46,
+   "end": 142.42
+  },
+  {
+   "n": 27,
+   "speaker": "Omar",
+   "en": "Elle disait aussi que le pain devait être chaud, sinon il n'était pas bon.",
+   "ar": "وكانت تقول أيضاً إن الخبز يجب أن يكون ساخناً، وإلا لم يكن جيداً.",
+   "start": 143.32,
+   "end": 149.04
+  },
+  {
+   "n": 28,
+   "speaker": "Omar",
+   "en": "Notre appartement était petit : deux chambres, une cuisine et un salon.",
+   "ar": "كانت شقتنا صغيرة: غرفتان، ومطبخ، وصالون.",
+   "start": 149.94,
+   "end": 156.14
+  },
+  {
+   "n": 29,
+   "speaker": "Omar",
+   "en": "Dans le salon, il y avait un grand canapé vert.",
+   "ar": "في الصالون، كانت هناك أريكة خضراء كبيرة.",
+   "start": 157.04,
+   "end": 161.2
+  },
+  {
+   "n": 30,
+   "speaker": "Omar",
+   "en": "Et une télévision qui marchait mal.",
+   "ar": "وتلفاز يعمل بشكل سيئ.",
+   "start": 162.1,
+   "end": 164.9
+  },
+  {
+   "n": 31,
+   "speaker": "Omar",
+   "en": "Le soir, nous regardions les matchs tous ensemble.",
+   "ar": "في المساء، كنّا نشاهد المباريات كلنا معاً.",
+   "start": 165.8,
+   "end": 169.84
+  },
+  {
+   "n": 32,
+   "speaker": "Omar",
+   "en": "Et les voisins venaient aussi.",
+   "ar": "وكان الجيران يأتون أيضاً.",
+   "start": 170.74,
+   "end": 173.62
+  },
+  {
+   "n": 33,
+   "speaker": "Omar",
+   "en": "Il y avait sept personnes dans trois pièces, et personne ne se plaignait.",
+   "ar": "كان في ثلاث غرف سبعة أشخاص، ولم يكن أحد يشتكي.",
+   "start": 174.52,
+   "end": 180.96
+  },
+  {
+   "n": 34,
+   "speaker": "Omar",
+   "en": "Ma grand-mère habitait avec nous, et elle cuisinait tous les jours.",
+   "ar": "كانت جدّتي تسكن معنا، وكانت تطبخ كل يوم.",
+   "start": 181.86,
+   "end": 186.9
+  },
+  {
+   "n": 35,
+   "speaker": "Omar",
+   "en": "Elle faisait le meilleur riz du quartier.",
+   "ar": "وكانت تصنع أفضل أرزّ في الحيّ.",
+   "start": 187.8,
+   "end": 191.04
+  },
+  {
+   "n": 36,
+   "speaker": "Omar",
+   "en": "Et elle ne voulait pas donner la recette.",
+   "ar": "ولم تكن تريد أن تعطي الوصفة.",
+   "start": 191.94,
+   "end": 194.82
+  },
+  {
+   "n": 37,
+   "speaker": "Omar",
+   "en": "Elle disait que la recette était un secret de famille, et qu'elle mourrait avec elle.",
+   "ar": "كانت تقول إن الوصفة سرّ عائلي، وإنها ستموت معها.",
+   "start": 195.72,
+   "end": 201.28
+  },
+  {
+   "n": 38,
+   "speaker": "Omar",
+   "en": "Mon école était à cinq minutes, et j'y allais à pied avec mes cousins.",
+   "ar": "كانت مدرستي على خمس دقائق، وكنت أذهب سيراً مع أولاد عمّي.",
+   "start": 202.18,
+   "end": 207.22
+  },
+  {
+   "n": 39,
+   "speaker": "Omar",
+   "en": "Il y avait quarante élèves dans la classe, et les bancs étaient vieux.",
+   "ar": "كان في الصف أربعون تلميذاً، وكانت المقاعد قديمة.",
+   "start": 208.12,
+   "end": 213.16
+  },
+  {
+   "n": 40,
+   "speaker": "Omar",
+   "en": "Notre maîtresse s'appelait madame Souad, et elle était très stricte.",
+   "ar": "كانت معلّمتنا اسمها مدام سعاد، وكانت صارمة جداً.",
+   "start": 214.06,
+   "end": 219.7
+  },
+  {
+   "n": 41,
+   "speaker": "Omar",
+   "en": "Elle nous frappait avec une règle quand nous parlions trop.",
+   "ar": "كانت تضربنا بمسطرة عندما نتحدّث كثيراً.",
+   "start": 220.6,
+   "end": 224.72
+  },
+  {
+   "n": 42,
+   "speaker": "Omar",
+   "en": "Et nous parlions toujours trop.",
+   "ar": "وكنّا نتحدّث كثيراً دائماً.",
+   "start": 225.62,
+   "end": 228.1
+  },
+  {
+   "n": 43,
+   "speaker": "Omar",
+   "en": "Mais elle nous aimait bien, et elle nous apportait des bonbons le jeudi.",
+   "ar": "لكنها كانت تحبّنا، وكانت تحضر لنا حلوى يوم الخميس.",
+   "start": 229.0,
+   "end": 234.04
+  },
+  {
+   "n": 44,
+   "speaker": "Omar",
+   "en": "Le jeudi, il n'y avait pas classe l'après-midi.",
+   "ar": "يوم الخميس، لم تكن هناك دراسة بعد الظهر.",
+   "start": 234.94,
+   "end": 238.18
+  },
+  {
+   "n": 45,
+   "speaker": "Omar",
+   "en": "Et c'était le meilleur moment de la semaine.",
+   "ar": "وكان ذلك أفضل وقت في الأسبوع.",
+   "start": 239.08,
+   "end": 242.28
+  },
+  {
+   "n": 46,
+   "speaker": "Omar",
+   "en": "Nous jouions au football dans un terrain vague, derrière l'école.",
+   "ar": "كنّا نلعب كرة القدم في أرض خالية، خلف المدرسة.",
+   "start": 243.18,
+   "end": 248.38
+  },
+  {
+   "n": 47,
+   "speaker": "Omar",
+   "en": "Il y avait deux pierres pour faire les buts, et une balle en plastique.",
+   "ar": "وكان هناك حجران للمرمى، وكرة من البلاستيك.",
+   "start": 249.28,
+   "end": 254.04
+  },
+  {
+   "n": 48,
+   "speaker": "Omar",
+   "en": "Mon cousin était le meilleur joueur, et il marquait toujours trois buts.",
+   "ar": "كان ابن عمّي أفضل لاعب، وكان يسجّل ثلاثة أهداف دائماً.",
+   "start": 254.94,
+   "end": 260.18
+  },
+  {
+   "n": 49,
+   "speaker": "Omar",
+   "en": "Moi, j'étais gardien.",
+   "ar": "وأنا كنت حارساً.",
+   "start": 261.08,
+   "end": 263.04
+  },
+  {
+   "n": 50,
+   "speaker": "Omar",
+   "en": "Parce que je courais vite et que je n'avais pas peur du ballon.",
+   "ar": "لأنني كنت أجري بسرعة، ولم أكن أخاف الكرة.",
+   "start": 263.94,
+   "end": 268.1
+  },
+  {
+   "n": 51,
+   "speaker": "Omar",
+   "en": "Quand je rentrais, mes vêtements étaient pleins de poussière.",
+   "ar": "عندما كنت أعود، كانت ثيابي مليئة بالغبار.",
+   "start": 269.0,
+   "end": 273.04
+  },
+  {
+   "n": 52,
+   "speaker": "Omar",
+   "en": "Et ma mère se fâchait.",
+   "ar": "وكانت أمي تغضب.",
+   "start": 273.94,
+   "end": 275.9
+  },
+  {
+   "n": 53,
+   "speaker": "Omar",
+   "en": "Elle me disait de me laver avant de manger.",
+   "ar": "وكانت تقول لي أن أغتسل قبل الأكل.",
+   "start": 276.8,
+   "end": 280.44
+  },
+  {
+   "n": 54,
+   "speaker": "Omar",
+   "en": "Et je le faisais toujours, ou presque.",
+   "ar": "وكنت أفعل ذلك دائماً، أو تقريباً.",
+   "start": 281.34,
+   "end": 284.58
+  },
+  {
+   "n": 55,
+   "speaker": "Omar",
+   "en": "L'été, il faisait très chaud, et nous dormions sur le toit de l'immeuble.",
+   "ar": "في الصيف، كان الجو حاراً جداً، وكنّا ننام على سطح المبنى.",
+   "start": 285.48,
+   "end": 291.2
+  },
+  {
+   "n": 56,
+   "speaker": "Omar",
+   "en": "Il y avait des matelas par terre, et tout le monde dormait dehors.",
+   "ar": "كانت هناك فرش على الأرض، وكان الجميع ينامون في الخارج.",
+   "start": 292.1,
+   "end": 297.74
+  },
+  {
+   "n": 57,
+   "speaker": "Omar",
+   "en": "Ma grand-mère racontait des histoires, et nous écoutions jusqu'à minuit.",
+   "ar": "كانت جدّتي تحكي قصصاً، وكنّا نستمع حتى منتصف الليل.",
+   "start": 298.64,
+   "end": 304.36
+  },
+  {
+   "n": 58,
+   "speaker": "Omar",
+   "en": "Elle parlait des djinns et des trésors cachés, et nous avions un peu peur.",
+   "ar": "كانت تحكي عن الجنّ والكنوز المخبأة، وكنّا نخاف قليلاً.",
+   "start": 305.26,
+   "end": 310.9
+  },
+  {
+   "n": 59,
+   "speaker": "Omar",
+   "en": "Mais nous ne voulions pas monter dormir, même quand nous avions peur.",
+   "ar": "لكننا لم نكن نريد أن نصعد للنوم، حتى عندما كنّا نخاف.",
+   "start": 311.8,
+   "end": 316.48
+  },
+  {
+   "n": 60,
+   "speaker": "Omar",
+   "en": "Le toit était mon endroit préféré, parce qu'on voyait toute la ville.",
+   "ar": "كان السطح مكاني المفضّل، لأننا كنّا نرى المدينة كلها.",
+   "start": 317.38,
+   "end": 322.66
+  },
+  {
+   "n": 61,
+   "speaker": "Omar",
+   "en": "Mon père travaillait dans un magasin de tissus.",
+   "ar": "كان أبي يعمل في متجر أقمشة.",
+   "start": 323.56,
+   "end": 326.88
+  },
+  {
+   "n": 62,
+   "speaker": "Omar",
+   "en": "Il partait à sept heures et il rentrait à huit heures.",
+   "ar": "كان يخرج في السابعة ويعود في الثامنة.",
+   "start": 327.78,
+   "end": 332.5
+  },
+  {
+   "n": 63,
+   "speaker": "Omar",
+   "en": "Il sentait toujours le coton quand il rentrait.",
+   "ar": "وكانت تفوح منه رائحة القطن عندما يعود.",
+   "start": 333.4,
+   "end": 336.72
+  },
+  {
+   "n": 64,
+   "speaker": "Omar",
+   "en": "Il ne parlait pas beaucoup, mais il écoutait.",
+   "ar": "لم يكن يتحدّث كثيراً، لكنه كان يستمع.",
+   "start": 337.62,
+   "end": 340.82
+  },
+  {
+   "n": 65,
+   "speaker": "Omar",
+   "en": "Ma mère était à la maison avec nous.",
+   "ar": "كانت أمي في البيت معنا.",
+   "start": 341.72,
+   "end": 344.76
+  },
+  {
+   "n": 66,
+   "speaker": "Omar",
+   "en": "Elle cousait des robes pour les voisines.",
+   "ar": "وكانت تخيط فساتين للجارات.",
+   "start": 345.66,
+   "end": 348.78
+  },
+  {
+   "n": 67,
+   "speaker": "Omar",
+   "en": "Elle gagnait un peu d'argent, et elle le cachait dans une boîte.",
+   "ar": "وكانت تكسب قليلاً من المال، وتخفيه في صندوق.",
+   "start": 349.68,
+   "end": 354.44
+  },
+  {
+   "n": 68,
+   "speaker": "Omar",
+   "en": "Elle disait que cet argent était pour les jours difficiles.",
+   "ar": "كانت تقول إن ذلك المال للأيام الصعبة.",
+   "start": 355.34,
+   "end": 359.06
+  },
+  {
+   "n": 69,
+   "speaker": "Omar",
+   "en": "Il y avait aussi mon oncle, qui habitait au deuxième étage.",
+   "ar": "وكان هناك أيضاً عمّي، الذي كان يسكن في الطابق الثاني.",
+   "start": 359.96,
+   "end": 365.48
+  },
+  {
+   "n": 70,
+   "speaker": "Omar",
+   "en": "Il avait un taxi jaune, et il travaillait la nuit.",
+   "ar": "كان لديه سيارة أجرة صفراء، وكان يعمل في الليل.",
+   "start": 366.38,
+   "end": 370.82
+  },
+  {
+   "n": 71,
+   "speaker": "Omar",
+   "en": "Il nous emmenait parfois au bord du Nil, le vendredi.",
+   "ar": "وكان يأخذنا أحياناً إلى جانب النيل، يوم الجمعة.",
+   "start": 371.72,
+   "end": 375.84
+  },
+  {
+   "n": 72,
+   "speaker": "Omar",
+   "en": "Nous achetions des graines de tournesol et nous les mangions sur le mur.",
+   "ar": "كنّا نشتري بذور عبّاد الشمس ونأكلها على السور.",
+   "start": 376.74,
+   "end": 382.34
+  },
+  {
+   "n": 73,
+   "speaker": "Omar",
+   "en": "Le vendredi, la rue était différente : les magasins fermaient.",
+   "ar": "يوم الجمعة كان الشارع مختلفاً: المتاجر تغلق.",
+   "start": 383.24,
+   "end": 388.72
+  },
+  {
+   "n": 74,
+   "speaker": "Omar",
+   "en": "Et les gens se reposaient.",
+   "ar": "والناس يستريحون.",
+   "start": 389.62,
+   "end": 392.06
+  },
+  {
+   "n": 75,
+   "speaker": "Omar",
+   "en": "Mon grand-père venait déjeuner avec nous.",
+   "ar": "كان جدّي يأتي ليتغدّى معنا.",
+   "start": 392.96,
+   "end": 396.52
+  },
+  {
+   "n": 76,
+   "speaker": "Omar",
+   "en": "Et il arrivait toujours en retard.",
+   "ar": "وكان يصل دائماً متأخراً.",
+   "start": 397.42,
+   "end": 400.5
+  },
+  {
+   "n": 77,
+   "speaker": "Omar",
+   "en": "Il s'asseyait dans le même fauteuil, et il racontait la même histoire.",
+   "ar": "كان يجلس في المقعد نفسه، ويحكي القصة نفسها.",
+   "start": 401.4,
+   "end": 407.08
+  },
+  {
+   "n": 78,
+   "speaker": "Omar",
+   "en": "Personne ne l'interrompait, même si nous la connaissions par cœur.",
+   "ar": "لم يكن أحد يقاطعه، مع أننا كنّا نعرفها عن ظهر قلب.",
+   "start": 407.98,
+   "end": 412.58
+  },
+  {
+   "n": 79,
+   "speaker": "Omar",
+   "en": "Il y avait un perroquet chez le voisin, et il criait mon nom le matin.",
+   "ar": "كان عند الجار ببغاء، وكان ينادي اسمي في الصباح.",
+   "start": 413.48,
+   "end": 419.4
+  },
+  {
+   "n": 80,
+   "speaker": "Omar",
+   "en": "Je croyais qu'il me connaissait, et j'étais très fier.",
+   "ar": "كنت أظنّ أنه يعرفني، وكنت فخوراً جداً.",
+   "start": 420.3,
+   "end": 424.5
+  },
+  {
+   "n": 81,
+   "speaker": "Omar",
+   "en": "Un jour, il a crié le nom d'un autre enfant, et j'ai été déçu.",
+   "ar": "في يوم، نادى اسم طفل آخر، فشعرت بخيبة أمل.",
+   "start": 425.4,
+   "end": 431.24
+  },
+  {
+   "n": 82,
+   "speaker": "Omar",
+   "en": "Le quartier avait un cinéma, et il coûtait cinq livres.",
+   "ar": "كان في الحيّ سينما، وكانت التذكرة بخمسة جنيهات.",
+   "start": 432.14,
+   "end": 436.78
+  },
+  {
+   "n": 83,
+   "speaker": "Omar",
+   "en": "Nous y allions rarement, parce que c'était cher pour nous.",
+   "ar": "كنّا نذهب نادراً، لأنها كانت غالية علينا.",
+   "start": 437.68,
+   "end": 441.96
+  },
+  {
+   "n": 84,
+   "speaker": "Omar",
+   "en": "Ma mère disait que le cinéma était un luxe, pas un besoin.",
+   "ar": "كانت أمي تقول إن السينما رفاهية، لا ضرورة.",
+   "start": 442.86,
+   "end": 447.86
+  },
+  {
+   "n": 85,
+   "speaker": "Omar",
+   "en": "Quand j'avais dix ans, j'ai eu un vélo, et c'était le plus beau jour.",
+   "ar": "عندما كان عمري عشر سنوات، حصلت على دراجة، وكان ذلك أجمل يوم.",
+   "start": 448.76,
+   "end": 454.64
+  },
+  {
+   "n": 86,
+   "speaker": "Omar",
+   "en": "Il était rouge, et il venait d'un cousin plus âgé.",
+   "ar": "كانت حمراء، وجاءت من ابن عمّ أكبر.",
+   "start": 455.54,
+   "end": 459.9
+  },
+  {
+   "n": 87,
+   "speaker": "Omar",
+   "en": "Je l'ai gardé quatre ans, et je l'ai réparé dix fois.",
+   "ar": "احتفظت بها أربع سنوات، وأصلحتها عشر مرات.",
+   "start": 460.8,
+   "end": 465.44
+  },
+  {
+   "n": 88,
+   "speaker": "Omar",
+   "en": "Il y avait une petite rue derrière chez nous, où il n'y avait jamais de voitures.",
+   "ar": "كان هناك شارع صغير خلف بيتنا، لم تكن فيه سيارات أبداً.",
+   "start": 466.34,
+   "end": 471.74
+  },
+  {
+   "n": 89,
+   "speaker": "Omar",
+   "en": "C'est là que j'ai appris à faire du vélo.",
+   "ar": "هناك تعلّمت ركوب الدراجة.",
+   "start": 472.64,
+   "end": 475.12
+  },
+  {
+   "n": 90,
+   "speaker": "Omar",
+   "en": "Et je suis tombé beaucoup de fois.",
+   "ar": "وسقطت مرات كثيرة.",
+   "start": 476.02,
+   "end": 478.58
+  },
+  {
+   "n": 91,
+   "speaker": "Omar",
+   "en": "Ma mère regardait de la fenêtre, et elle criait de faire attention.",
+   "ar": "كانت أمي تنظر من النافذة، وتنادي أن أنتبه.",
+   "start": 479.48,
+   "end": 484.88
+  },
+  {
+   "n": 92,
+   "speaker": "Omar",
+   "en": "Le soir, nous faisions les devoirs sur la table de la cuisine.",
+   "ar": "في المساء، كنّا نعمل الواجبات على طاولة المطبخ.",
+   "start": 485.78,
+   "end": 490.5
+  },
+  {
+   "n": 93,
+   "speaker": "Omar",
+   "en": "Il y avait une seule lampe, et elle éclairait mal.",
+   "ar": "كان هناك مصباح واحد، وكان يضيء بشكل سيئ.",
+   "start": 491.4,
+   "end": 496.0
+  },
+  {
+   "n": 94,
+   "speaker": "Omar",
+   "en": "Mon père nous aidait en maths, mais il n'aimait pas les autres matières.",
+   "ar": "كان أبي يساعدنا في الرياضيات، لكنه لم يكن يحبّ المواد الأخرى.",
+   "start": 496.9,
+   "end": 502.1
+  },
+  {
+   "n": 95,
+   "speaker": "Omar",
+   "en": "Il disait que les maths étaient la seule chose vraiment utile.",
+   "ar": "كان يقول إن الرياضيات هي الشيء الوحيد المفيد حقاً.",
+   "start": 503.0,
+   "end": 508.12
+  },
+  {
+   "n": 96,
+   "speaker": "Omar",
+   "en": "Il y avait un atelier de menuiserie en bas.",
+   "ar": "كان في الأسفل ورشة نجارة.",
+   "start": 509.02,
+   "end": 512.9
+  },
+  {
+   "n": 97,
+   "speaker": "Omar",
+   "en": "Et le bruit commençait à huit heures.",
+   "ar": "وكان الصوت يبدأ في الثامنة.",
+   "start": 513.8,
+   "end": 516.88
+  },
+  {
+   "n": 98,
+   "speaker": "Omar",
+   "en": "Le menuisier s'appelait Abou Khaled, et il travaillait pour toute la rue.",
+   "ar": "كان النجّار اسمه أبو خالد، وكان يعمل للشارع كله.",
+   "start": 517.78,
+   "end": 523.58
+  },
+  {
+   "n": 99,
+   "speaker": "Omar",
+   "en": "Il réparait les chaises des voisins, et il ne prenait presque rien.",
+   "ar": "كان يصلح كراسي الجيران، ولم يكن يأخذ شيئاً تقريباً.",
+   "start": 524.48,
+   "end": 529.32
+  },
+  {
+   "n": 100,
+   "speaker": "Omar",
+   "en": "Pendant le Ramadan, la rue changeait complètement.",
+   "ar": "في رمضان، كان الشارع يتغيّر تماماً.",
+   "start": 530.22,
+   "end": 534.86
+  },
+  {
+   "n": 101,
+   "speaker": "Omar",
+   "en": "Il y avait des lampes partout, et les gens parlaient jusqu'à deux heures.",
+   "ar": "كانت هناك مصابيح في كل مكان، وكان الناس يتحدّثون حتى الثانية.",
+   "start": 535.76,
+   "end": 541.04
+  },
+  {
+   "n": 102,
+   "speaker": "Omar",
+   "en": "Nous mangions dehors, sur une longue table, avec trois familles.",
+   "ar": "كنّا نأكل في الخارج، على طاولة طويلة، مع ثلاث عائلات.",
+   "start": 541.94,
+   "end": 547.62
+  },
+  {
+   "n": 103,
+   "speaker": "Omar",
+   "en": "Ma mère préparait les mêmes plats chaque année.",
+   "ar": "كانت أمي تعدّ الأطباق نفسها كل سنة.",
+   "start": 548.52,
+   "end": 552.32
+  },
+  {
+   "n": 104,
+   "speaker": "Omar",
+   "en": "Et personne ne s'en plaignait.",
+   "ar": "ولم يكن أحد يشتكي من ذلك.",
+   "start": 553.22,
+   "end": 555.74
+  },
+  {
+   "n": 105,
+   "speaker": "Omar",
+   "en": "Il y avait un garçon de mon âge qui s'appelait Hicham.",
+   "ar": "كان هناك ولد في سنّي اسمه هشام.",
+   "start": 556.64,
+   "end": 561.52
+  },
+  {
+   "n": 106,
+   "speaker": "Omar",
+   "en": "Nous étions toujours ensemble, à l'école et dans la rue.",
+   "ar": "كنّا دائماً معاً، في المدرسة وفي الشارع.",
+   "start": 562.42,
+   "end": 567.02
+  },
+  {
+   "n": 107,
+   "speaker": "Omar",
+   "en": "Il avait un frère plus grand, qui nous protégeait des autres enfants.",
+   "ar": "كان له أخ أكبر، يحمينا من الأطفال الآخرين.",
+   "start": 567.92,
+   "end": 572.32
+  },
+  {
+   "n": 108,
+   "speaker": "Omar",
+   "en": "Un jour, Hicham a cassé une vitre avec son ballon.",
+   "ar": "في يوم، كسر هشام نافذة بكرته.",
+   "start": 573.22,
+   "end": 578.34
+  },
+  {
+   "n": 109,
+   "speaker": "Omar",
+   "en": "Nous avons couru, et nous nous sommes cachés chez moi pendant une heure.",
+   "ar": "فركضنا، واختبأنا في بيتي ساعة.",
+   "start": 579.24,
+   "end": 584.4
+  },
+  {
+   "n": 110,
+   "speaker": "Omar",
+   "en": "Sa mère est venue, et elle a parlé avec ma mère très calmement.",
+   "ar": "جاءت أمه، وتحدّثت مع أمي بهدوء شديد.",
+   "start": 585.3,
+   "end": 590.58
+  },
+  {
+   "n": 111,
+   "speaker": "Omar",
+   "en": "Ma mère a payé la vitre.",
+   "ar": "دفعت أمي ثمن النافذة.",
+   "start": 591.48,
+   "end": 594.28
+  },
+  {
+   "n": 112,
+   "speaker": "Omar",
+   "en": "Et elle m'a dit de ne rien dire au père de Hicham.",
+   "ar": "وقالت لي ألّا أقول شيئاً لأبي هشام.",
+   "start": 595.18,
+   "end": 598.74
+  },
+  {
+   "n": 113,
+   "speaker": "Omar",
+   "en": "Elle disait qu'il valait mieux aider un ami que le dénoncer.",
+   "ar": "كانت تقول إن مساعدة صديق أفضل من الإبلاغ عنه.",
+   "start": 599.64,
+   "end": 604.0
+  },
+  {
+   "n": 114,
+   "speaker": "Omar",
+   "en": "Je n'ai jamais oublié cette phrase.",
+   "ar": "لم أنسَ هذه الجملة أبداً.",
+   "start": 604.9,
+   "end": 607.82
+  },
+  {
+   "n": 115,
+   "speaker": "Omar",
+   "en": "Il y avait aussi une vieille dame, au premier étage, qui ne sortait jamais.",
+   "ar": "كانت هناك أيضاً سيدة عجوز، في الطابق الأول، لا تخرج أبداً.",
+   "start": 608.72,
+   "end": 614.76
+  },
+  {
+   "n": 116,
+   "speaker": "Omar",
+   "en": "Nous lui apportions son pain tous les matins, à tour de rôle.",
+   "ar": "كنّا نحضر لها خبزها كل صباح، بالدور.",
+   "start": 615.66,
+   "end": 620.66
+  },
+  {
+   "n": 117,
+   "speaker": "Omar",
+   "en": "Elle nous donnait des bonbons en échange.",
+   "ar": "وكانت تعطينا حلوى في المقابل.",
+   "start": 621.56,
+   "end": 624.72
+  },
+  {
+   "n": 118,
+   "speaker": "Omar",
+   "en": "Et elle nous appelait ses petits.",
+   "ar": "وكانت تنادينا «أولادي الصغار».",
+   "start": 625.62,
+   "end": 628.06
+  },
+  {
+   "n": 119,
+   "speaker": "Omar",
+   "en": "Quand elle est morte, tout l'immeuble est allé à l'enterrement.",
+   "ar": "عندما ماتت، ذهب المبنى كله إلى الجنازة.",
+   "start": 628.96,
+   "end": 632.8
+  },
+  {
+   "n": 120,
+   "speaker": "Omar",
+   "en": "Je me souviens du silence dans l'escalier, ce jour-là.",
+   "ar": "أتذكّر السكون في السلّم في ذلك اليوم.",
+   "start": 633.7,
+   "end": 637.82
+  },
+  {
+   "n": 121,
+   "speaker": "Omar",
+   "en": "L'école primaire durait six ans, et j'aimais beaucoup les maths.",
+   "ar": "استمرّت المدرسة الابتدائية ست سنوات، وكنت أحبّ الرياضيات كثيراً.",
+   "start": 638.72,
+   "end": 643.56
+  },
+  {
+   "n": 122,
+   "speaker": "Omar",
+   "en": "Le français était plus difficile, mais j'avais une bonne mémoire.",
+   "ar": "كانت الفرنسية أصعب، لكن كانت لديّ ذاكرة جيدة.",
+   "start": 644.46,
+   "end": 649.7
+  },
+  {
+   "n": 123,
+   "speaker": "Omar",
+   "en": "Je récitais les poèmes sans les comprendre, et j'avais de bonnes notes.",
+   "ar": "كنت أتلو القصائد دون أن أفهمها، وكانت درجاتي جيدة.",
+   "start": 650.6,
+   "end": 655.48
+  },
+  {
+   "n": 124,
+   "speaker": "Omar",
+   "en": "Mon père vérifiait mes cahiers le soir, et il ne disait presque rien.",
+   "ar": "كان أبي يتفقّد دفاتري مساءً، ولم يكن يقول شيئاً تقريباً.",
+   "start": 656.38,
+   "end": 661.38
+  },
+  {
+   "n": 125,
+   "speaker": "Omar",
+   "en": "Quand il était content, il me donnait deux livres pour acheter des bonbons.",
+   "ar": "عندما كان راضياً، كان يعطيني جنيهين لأشتري حلوى.",
+   "start": 662.28,
+   "end": 667.16
+  },
+  {
+   "n": 126,
+   "speaker": "Omar",
+   "en": "Je les gardais pour le vendredi.",
+   "ar": "كنت أحتفظ بهما ليوم الجمعة.",
+   "start": 668.06,
+   "end": 670.62
+  },
+  {
+   "n": 127,
+   "speaker": "Omar",
+   "en": "Parce que le vendredi, il y avait le cinéma.",
+   "ar": "لأن يوم الجمعة كان هناك السينما.",
+   "start": 671.52,
+   "end": 675.2
+  },
+  {
+   "n": 128,
+   "speaker": "Omar",
+   "en": "Le cinéma du quartier montrait de vieux films égyptiens en noir et blanc.",
+   "ar": "كانت سينما الحيّ تعرض أفلاماً مصرية قديمة بالأبيض والأسود.",
+   "start": 676.1,
+   "end": 682.26
+  },
+  {
+   "n": 129,
+   "speaker": "Omar",
+   "en": "J'imitais les acteurs avec mes cousins, et nous inventions des dialogues.",
+   "ar": "كنت أقلّد الممثلين مع أولاد عمّي، وكنّا نخترع الحوارات.",
+   "start": 683.16,
+   "end": 688.52
+  },
+  {
+   "n": 130,
+   "speaker": "Omar",
+   "en": "Ma tante disait que je serais acteur, et ma mère disait non.",
+   "ar": "كانت خالتي تقول إنني سأصبح ممثلاً، وكانت أمي تقول لا.",
+   "start": 689.42,
+   "end": 694.3
+  },
+  {
+   "n": 131,
+   "speaker": "Omar",
+   "en": "Ma mère voulait que je devienne ingénieur, comme mon oncle.",
+   "ar": "كانت أمي تريد أن أصبح مهندساً، مثل عمّي.",
+   "start": 695.2,
+   "end": 700.12
+  },
+  {
+   "n": 132,
+   "speaker": "Omar",
+   "en": "Je ne savais pas ce que je voulais.",
+   "ar": "لم أكن أعرف ما أريد.",
+   "start": 701.02,
+   "end": 703.66
+  },
+  {
+   "n": 133,
+   "speaker": "Omar",
+   "en": "Et je ne le savais pas encore à vingt ans.",
+   "ar": "ولم أكن أعرفه حتى في العشرين.",
+   "start": 704.56,
+   "end": 707.64
+  },
+  {
+   "n": 134,
+   "speaker": "Omar",
+   "en": "Il y avait un escalier de service, derrière l'immeuble, où personne ne passait.",
+   "ar": "كان هناك سلّم للخدمة، خلف المبنى، لا يمرّ فيه أحد.",
+   "start": 708.54,
+   "end": 714.54
+  },
+  {
+   "n": 135,
+   "speaker": "Omar",
+   "en": "C'était notre cachette, avec Hicham, quand nous ne voulions pas rentrer.",
+   "ar": "كان مخبأنا، أنا وهشام، عندما لا نريد العودة.",
+   "start": 715.44,
+   "end": 719.96
+  },
+  {
+   "n": 136,
+   "speaker": "Omar",
+   "en": "Nous restions là une heure, à parler de tout et de rien.",
+   "ar": "كنّا نبقى هناك ساعة، نتحدّث في كل شيء ولا شيء.",
+   "start": 720.86,
+   "end": 725.54
+  },
+  {
+   "n": 137,
+   "speaker": "Omar",
+   "en": "Ma mère descendait me chercher, et elle n'était pas contente du tout.",
+   "ar": "كانت أمي تنزل لتأخذني، ولم تكن راضية على الإطلاق.",
+   "start": 726.44,
+   "end": 731.88
+  },
+  {
+   "n": 138,
+   "speaker": "Omar",
+   "en": "Elle disait que cet escalier était dangereux, et elle avait raison.",
+   "ar": "كانت تقول إن هذا السلّم خطر، وكانت محقّة.",
+   "start": 732.78,
+   "end": 737.26
+  },
+  {
+   "n": 139,
+   "speaker": "Omar",
+   "en": "Un jour, une marche a cassé sous mon pied, et j'ai eu très peur.",
+   "ar": "في يوم، انكسرت درجة تحت قدمي، وخفت كثيراً.",
+   "start": 738.16,
+   "end": 744.52
+  },
+  {
+   "n": 140,
+   "speaker": "Omar",
+   "en": "Après ça, nous n'y sommes plus jamais retournés.",
+   "ar": "بعد ذلك، لم نعد إليه أبداً.",
+   "start": 745.42,
+   "end": 748.98
+  },
+  {
+   "n": 141,
+   "speaker": "Omar",
+   "en": "Le quartier avait un marché le samedi, et il était très bruyant.",
+   "ar": "كان في الحيّ سوق يوم السبت، وكان صاخباً جداً.",
+   "start": 749.88,
+   "end": 754.84
+  },
+  {
+   "n": 142,
+   "speaker": "Omar",
+   "en": "Ma mère y allait tôt le matin, et elle revenait avec deux grands sacs.",
+   "ar": "كانت أمي تذهب إليه مبكراً، وتعود بكيسين كبيرين.",
+   "start": 755.74,
+   "end": 761.5
+  },
+  {
+   "n": 143,
+   "speaker": "Omar",
+   "en": "Elle marchandait pendant vingt minutes pour gagner une livre.",
+   "ar": "كانت تفاصل عشرين دقيقة لتوفّر جنيهاً واحداً.",
+   "start": 762.4,
+   "end": 767.92
+  },
+  {
+   "n": 144,
+   "speaker": "Omar",
+   "en": "Elle disait que ce n'était pas la livre qui comptait, mais le principe.",
+   "ar": "كانت تقول إن الجنيه ليس المهم، بل المبدأ.",
+   "start": 768.82,
+   "end": 773.7
+  },
+  {
+   "n": 145,
+   "speaker": "Omar",
+   "en": "J'avais honte quand elle marchandait, et maintenant je fais la même chose.",
+   "ar": "كنت أخجل عندما تفاصل، والآن أفعل الشيء نفسه.",
+   "start": 774.6,
+   "end": 779.88
+  },
+  {
+   "n": 146,
+   "speaker": "Omar",
+   "en": "Il y avait un vieux café en face, où les hommes jouaient aux dominos.",
+   "ar": "كان هناك مقهى قديم في المقابل، يلعب فيه الرجال الدومينو.",
+   "start": 780.78,
+   "end": 786.5
+  },
+  {
+   "n": 147,
+   "speaker": "Omar",
+   "en": "Mon père y allait le jeudi soir, et il rentrait avant dix heures.",
+   "ar": "كان أبي يذهب إليه مساء الخميس، ويعود قبل العاشرة.",
+   "start": 787.4,
+   "end": 793.28
+  },
+  {
+   "n": 148,
+   "speaker": "Omar",
+   "en": "Il ne buvait pas de café, il buvait du thé, comme tout le monde ici.",
+   "ar": "لم يكن يشرب القهوة، كان يشرب الشاي، مثل الجميع هنا.",
+   "start": 794.18,
+   "end": 799.46
+  },
+  {
+   "n": 149,
+   "speaker": "Omar",
+   "en": "Le propriétaire du café connaissait tout le quartier, et il savait tout.",
+   "ar": "كان صاحب المقهى يعرف الحيّ كله، وكان يعرف كل شيء.",
+   "start": 800.36,
+   "end": 806.08
+  },
+  {
+   "n": 150,
+   "speaker": "Omar",
+   "en": "Il nous donnait des biscuits quand nous passions devant.",
+   "ar": "كان يعطينا بسكويتاً عندما نمرّ أمامه.",
+   "start": 806.98,
+   "end": 810.62
+  },
+  {
+   "n": 151,
+   "speaker": "Omar",
+   "en": "Et il nous posait des questions.",
+   "ar": "وكان يسألنا أسئلة.",
+   "start": 811.52,
+   "end": 813.96
+  },
+  {
+   "n": 152,
+   "speaker": "Omar",
+   "en": "Il demandait toujours comment allait l'école, et il écoutait la réponse.",
+   "ar": "كان يسأل دائماً كيف حال المدرسة، وكان يستمع إلى الجواب.",
+   "start": 814.86,
+   "end": 819.78
+  },
+  {
+   "n": 153,
+   "speaker": "Omar",
+   "en": "Quand j'ai eu mon premier travail, il m'a offert un thé et il a payé.",
+   "ar": "عندما حصلت على عملي الأول، قدّم لي شاياً ودفع الحساب.",
+   "start": 820.68,
+   "end": 825.4
+  },
+  {
+   "n": 154,
+   "speaker": "Omar",
+   "en": "Il a dit qu'il connaissait mon père, et que j'étais un bon garçon.",
+   "ar": "قال إنه كان يعرف أبي، وإنني ولد جيد.",
+   "start": 826.3,
+   "end": 830.98
+  },
+  {
+   "n": 155,
+   "speaker": "Omar",
+   "en": "Ce jour-là, j'ai compris que le quartier me connaissait aussi.",
+   "ar": "في ذلك اليوم، فهمت أن الحيّ يعرفني أيضاً.",
+   "start": 831.88,
+   "end": 836.0
+  },
+  {
+   "n": 156,
+   "speaker": "Omar",
+   "en": "Il y avait des disputes, bien sûr, surtout pour les places de parking.",
+   "ar": "كانت هناك خلافات، بالطبع، خصوصاً على أماكن الوقوف.",
+   "start": 836.9,
+   "end": 841.46
+  },
+  {
+   "n": 157,
+   "speaker": "Omar",
+   "en": "Mais le lendemain, les mêmes personnes buvaient le thé ensemble.",
+   "ar": "لكن في اليوم التالي، كان الأشخاص أنفسهم يشربون الشاي معاً.",
+   "start": 842.36,
+   "end": 847.6
+  },
+  {
+   "n": 158,
+   "speaker": "Omar",
+   "en": "C'est comme ça que j'ai appris à ne pas garder la colère.",
+   "ar": "هكذا تعلّمت ألّا أحمل الغضب.",
+   "start": 848.5,
+   "end": 852.54
+  },
+  {
+   "n": 159,
+   "speaker": "Omar",
+   "en": "Ma mère disait qu'un voisin est un membre de la famille qu'on n'a pas choisi.",
+   "ar": "كانت أمي تقول إن الجار فرد من العائلة لم نختره.",
+   "start": 853.44,
+   "end": 858.12
+  },
+  {
+   "n": 160,
+   "speaker": "Omar",
+   "en": "Aujourd'hui, le quartier a changé, mais pas complètement.",
+   "ar": "اليوم، تغيّر الحيّ، لكن ليس تماماً.",
+   "start": 859.02,
+   "end": 863.82
+  },
+  {
+   "n": 161,
+   "speaker": "Omar",
+   "en": "Il y a des immeubles neufs à la place du terrain vague.",
+   "ar": "هناك مبانٍ جديدة مكان الأرض الخالية.",
+   "start": 864.72,
+   "end": 868.92
+  },
+  {
+   "n": 162,
+   "speaker": "Omar",
+   "en": "Le boulanger est encore là, mais il a un four électrique.",
+   "ar": "الخبّاز ما زال هناك، لكن لديه فرن كهربائي.",
+   "start": 869.82,
+   "end": 874.3
+  },
+  {
+   "n": 163,
+   "speaker": "Omar",
+   "en": "Le vendeur de fèves est parti, et personne ne l'a remplacé.",
+   "ar": "بائع الفول رحل، ولم يحلّ أحد مكانه.",
+   "start": 875.2,
+   "end": 880.32
+  },
+  {
+   "n": 164,
+   "speaker": "Omar",
+   "en": "L'école est toujours à cinq minutes, mais elle est plus grande.",
+   "ar": "المدرسة ما زالت على خمس دقائق، لكنها أكبر.",
+   "start": 881.22,
+   "end": 886.06
+  },
+  {
+   "n": 165,
+   "speaker": "Omar",
+   "en": "Madame Souad est morte il y a quelques années.",
+   "ar": "ماتت مدام سعاد منذ بضع سنوات.",
+   "start": 886.96,
+   "end": 890.56
+  },
+  {
+   "n": 166,
+   "speaker": "Omar",
+   "en": "J'ai su la nouvelle par ma mère, et j'ai été triste.",
+   "ar": "عرفت الخبر من أمي، وحزنت.",
+   "start": 891.46,
+   "end": 896.18
+  },
+  {
+   "n": 167,
+   "speaker": "Omar",
+   "en": "Elle m'a dit qu'elle avait été une bonne maîtresse, et que tout le monde s'en souvenait.",
+   "ar": "قالت لي إنها كانت معلّمة جيدة، وإن الجميع يتذكّرها.",
+   "start": 897.08,
+   "end": 902.64
+  },
+  {
+   "n": 168,
+   "speaker": "Omar",
+   "en": "La cour est encore là, mais les enfants jouent avec des téléphones.",
+   "ar": "الفناء ما زال هناك، لكن الأطفال يلعبون بالهواتف.",
+   "start": 903.54,
+   "end": 908.42
+  },
+  {
+   "n": 169,
+   "speaker": "Omar",
+   "en": "Ma grand-mère est morte aussi, et la recette du riz est perdue.",
+   "ar": "ماتت جدّتي أيضاً، وضاعت وصفة الأرزّ.",
+   "start": 909.32,
+   "end": 914.08
+  },
+  {
+   "n": 170,
+   "speaker": "Omar",
+   "en": "J'ai essayé de la refaire trois fois, et ce n'était jamais la même.",
+   "ar": "حاولت إعادتها ثلاث مرات، ولم تكن هي أبداً.",
+   "start": 914.98,
+   "end": 920.54
+  },
+  {
+   "n": 171,
+   "speaker": "Omar",
+   "en": "Quand j'y retourne, je monte sur le toit, et je regarde la ville.",
+   "ar": "عندما أعود إلى هناك، أصعد إلى السطح، وأنظر إلى المدينة.",
+   "start": 921.44,
+   "end": 926.4
+  },
+  {
+   "n": 172,
+   "speaker": "Omar",
+   "en": "Il y a plus d'immeubles, plus de voitures, et moins de silence.",
+   "ar": "هناك مبانٍ أكثر، وسيارات أكثر، وسكون أقلّ.",
+   "start": 927.3,
+   "end": 933.1
+  },
+  {
+   "n": 173,
+   "speaker": "Omar",
+   "en": "Mais l'air du soir est le même, et je reconnais l'odeur du pain.",
+   "ar": "لكن هواء المساء هو نفسه، وأعرف رائحة الخبز.",
+   "start": 934.0,
+   "end": 939.12
+  },
+  {
+   "n": 174,
+   "speaker": "Omar",
+   "en": "Mon enfance n'était pas riche, mais elle était pleine.",
+   "ar": "لم تكن طفولتي غنية، لكنها كانت ممتلئة.",
+   "start": 940.02,
+   "end": 943.86
+  },
+  {
+   "n": 175,
+   "speaker": "Omar",
+   "en": "Il y avait peu d'argent, et beaucoup de monde autour de nous.",
+   "ar": "كان المال قليلاً، وكان الناس حولنا كثيرين.",
+   "start": 944.76,
+   "end": 949.36
+  },
+  {
+   "n": 176,
+   "speaker": "Omar",
+   "en": "Ma mère disait que c'était ça, la richesse.",
+   "ar": "كانت أمي تقول إن هذه هي الثروة.",
+   "start": 950.26,
+   "end": 953.98
+  },
+  {
+   "n": 177,
+   "speaker": "Omar",
+   "en": "Je crois qu'elle avait raison.",
+   "ar": "أظنّ أنها كانت محقّة.",
+   "start": 954.88,
+   "end": 956.84
+  },
+  {
+   "n": 178,
+   "speaker": "Omar",
+   "en": "Quand j'étais petit, j'habitais dans un quartier populaire.",
+   "ar": "عندما كنت صغيراً، كنت أسكن في حيّ شعبي.",
+   "start": 957.74,
+   "end": 962.22
+  },
+  {
+   "n": 179,
+   "speaker": "Omar",
+   "en": "Il y avait cinq étages sans ascenseur.",
+   "ar": "كان فيه خمسة طوابق بلا مصعد.",
+   "start": 963.12,
+   "end": 967.08
+  },
+  {
+   "n": 180,
+   "speaker": "Omar",
+   "en": "Il y avait une cour au milieu, et les enfants jouaient là.",
+   "ar": "وكان في الوسط فناء، يلعب فيه الأطفال.",
+   "start": 967.98,
+   "end": 973.18
+  },
+  {
+   "n": 181,
+   "speaker": "Omar",
+   "en": "Ma mère me disait de faire attention en traversant.",
+   "ar": "كانت أمي تقول لي أن أنتبه عند عبور الشارع.",
+   "start": 974.08,
+   "end": 977.48
+  },
+  {
+   "n": 182,
+   "speaker": "Omar",
+   "en": "Elle disait que le pain devait être chaud.",
+   "ar": "كانت تقول إن الخبز يجب أن يكون ساخناً.",
+   "start": 978.38,
+   "end": 981.46
+  },
+  {
+   "n": 183,
+   "speaker": "Omar",
+   "en": "Nous dormions sur le toit en été.",
+   "ar": "كنّا ننام على السطح في الصيف.",
+   "start": 982.36,
+   "end": 985.4
+  },
+  {
+   "n": 184,
+   "speaker": "Omar",
+   "en": "Ma grand-mère racontait des histoires jusqu'à minuit.",
+   "ar": "كانت جدّتي تحكي قصصاً حتى منتصف الليل.",
+   "start": 986.3,
+   "end": 990.86
+  },
+  {
+   "n": 185,
+   "speaker": "Omar",
+   "en": "Il y avait quarante élèves dans la classe.",
+   "ar": "كان في الصف أربعون تلميذاً.",
+   "start": 991.76,
+   "end": 995.32
+  },
+  {
+   "n": 186,
+   "speaker": "Omar",
+   "en": "Nous jouions au football dans un terrain vague.",
+   "ar": "كنّا نلعب كرة القدم في أرض خالية.",
+   "start": 996.22,
+   "end": 1000.02
+  },
+  {
+   "n": 187,
+   "speaker": "Omar",
+   "en": "Ma mère disait que c'était ça, la richesse.",
+   "ar": "كانت أمي تقول إن هذه هي الثروة.",
+   "start": 1000.92,
+   "end": 1004.28
+  },
+  {
+   "n": 188,
+   "speaker": "Omar",
+   "en": "Aujourd'hui, je vous ai parlé de mon enfance, presque tout le temps à l'imparfait.",
+   "ar": "اليوم حدّثتكم عن طفولتي، في الماضي الناقص معظم الوقت.",
+   "start": 1005.18,
+   "end": 1010.42
+  },
+  {
+   "n": 189,
+   "speaker": "Omar",
+   "en": "Dans le prochain épisode, Sara vous parle de ses projets pour l'année prochaine.",
+   "ar": "في الحلقة القادمة، تحدّثكم سارة عن خططها للسنة القادمة.",
+   "start": 1011.32,
+   "end": 1016.16
+  },
+  {
+   "n": 190,
+   "speaker": "Omar",
+   "en": "Ce podcast fait partie de votre voyage en français avec vos vidéos quotidiennes.",
+   "ar": "هذا البودكاست جزء من رحلتكم في تعلّم الفرنسية مع فيديوهاتكم اليومية.",
+   "start": 1017.06,
+   "end": 1022.98
+  },
+  {
+   "n": 191,
+   "speaker": "Omar",
+   "en": "Regardez votre vidéo chaque jour, enregistrez vos phrases et écoutez le podcast.",
+   "ar": "شاهدوا فيديوكم كل يوم، واحفظوا جملكم، واستمعوا إلى البودكاست.",
+   "start": 1023.88,
+   "end": 1031.72
+  },
+  {
+   "n": 192,
+   "speaker": "Omar",
+   "en": "Petit à petit, jour après jour, vous allez parler français.",
+   "ar": "شيئاً فشيئاً، ويوماً بعد يوم، ستتحدثون الفرنسية.",
+   "start": 1032.62,
+   "end": 1037.62
+  },
+  {
+   "n": 193,
+   "speaker": "Omar",
+   "en": "Merci d'avoir écouté Français Facile, niveau A2.",
+   "ar": "شكراً لاستماعكم إلى «فرنسي فاسيل»، المستوى المبتدئ الثاني.",
+   "start": 1038.52,
+   "end": 1042.84
+  },
+  {
+   "n": 194,
+   "speaker": "Omar",
+   "en": "Continuez à pratiquer, continuez à sourire, et à très bientôt.",
+   "ar": "واصلوا التدريب، وواصلوا الابتسام، وإلى لقاء قريب.",
+   "start": 1043.74,
+   "end": 1048.94
+  },
+  {
+   "n": 195,
+   "speaker": "Omar",
+   "en": "Une dernière fois, notre devise : écouter, répéter, mémoriser.",
+   "ar": "مرة أخيرة، شعارنا: استمعوا، كرّروا، احفظوا.",
+   "start": 1049.84,
+   "end": 1055.92
+  },
+  {
+   "n": 196,
+   "speaker": "Omar",
+   "en": "Écouter. Répéter. Mémoriser.",
+   "ar": "استمعوا. كرّروا. احفظوا.",
+   "start": 1056.82,
+   "end": 1060.94
+  },
+  {
+   "n": 197,
+   "speaker": "Omar",
+   "en": "À la prochaine sur Français Facile.",
+   "ar": "إلى الحلقة القادمة على «فرنسي فاسيل».",
+   "start": 1061.84,
+   "end": 1064.92
+  }
+ ],
+ "lineAudio": {
+  "base": "https://raw.githubusercontent.com/ahmedelzeaky85/french-podcasts-a2/main/ep12/lines/",
+  "ext": "mp3",
+  "count": 197,
+  "ver": "2a3381ab",
+  "prefix": "fr-a2-ep12",
+  "bytes": 7243809
+ }
+}

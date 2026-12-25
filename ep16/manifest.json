@@ -1,0 +1,42 @@
+{
+ "id": "fr-a2-ep16",
+ "order": 16,
+ "level": "A2",
+ "language": "fr",
+ "titleFr": "Le métier que je veux vraiment",
+ "titleAr": "الشغل اللي أنا عايزه بجد",
+ "durationSeconds": 1117.12,
+ "renditions": {
+  "720p": {
+   "file": "720.mp4",
+   "bytes": 33026895,
+   "sha256": "58a4e13ce77d3ef511cc56d23ae49d643f6ef55cfd9c6772b3ad868df94f98d7"
+  },
+  "480p": {
+   "file": "480.mp4",
+   "bytes": 23112107,
+   "sha256": "55532739322c002f11bd484bd843e21ea87446904b6d384d5a19893081ac75de"
+  },
+  "240p": {
+   "file": "240.mp4",
+   "bytes": 16838457,
+   "sha256": "0fd63502fc50cd4f0fc3ebfa9e604db43baa10a8067fc69372bcabbdfbb37b96"
+  }
+ },
+ "width": 720,
+ "height": 1280,
+ "fps": 15,
+ "lines": 207,
+ "lineAudio": {
+  "base": "https://raw.githubusercontent.com/ahmedelzeaky85/french-podcasts-a2/main/ep16/lines/",
+  "ext": "mp3",
+  "count": 207,
+  "ver": "b97c5c33",
+  "prefix": "fr-a2-ep16",
+  "bytes": 7595427
+ },
+ "arVtt": "ep16.ar.vtt",
+ "arVttBytes": 22125,
+ "arVttSha256": "a4d48eb536ddbc3cce14b4655124cdad12756347d95023b8ca4ac9c187fecbe1",
+ "arabicLatinLines": []
+}

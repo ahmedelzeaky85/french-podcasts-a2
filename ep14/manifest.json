@@ -1,0 +1,42 @@
+{
+ "id": "fr-a2-ep14",
+ "order": 14,
+ "level": "A2",
+ "language": "fr",
+ "titleFr": "Comment j'apprends le français",
+ "titleAr": "إزاي بتعلم الفرنساوي",
+ "durationSeconds": 1083.7,
+ "renditions": {
+  "720p": {
+   "file": "720.mp4",
+   "bytes": 32313542,
+   "sha256": "b88d9ddb005a728c4881a9e27e88f8be4155a617943cea355a51c3dd9c46d325"
+  },
+  "480p": {
+   "file": "480.mp4",
+   "bytes": 22617997,
+   "sha256": "0c0f0b9caf83c4fc50613a4c573bae7d6f09aa019f1a97d5d923dcb1fe175d23"
+  },
+  "240p": {
+   "file": "240.mp4",
+   "bytes": 16497365,
+   "sha256": "026a5d345de0d3cea60f4d56fd788b0903e183d1910e45ae3cbb220d42ad2ca3"
+  }
+ },
+ "width": 720,
+ "height": 1280,
+ "fps": 15,
+ "lines": 192,
+ "lineAudio": {
+  "base": "https://raw.githubusercontent.com/ahmedelzeaky85/french-podcasts-a2/main/ep14/lines/",
+  "ext": "mp3",
+  "count": 192,
+  "ver": "1905e26a",
+  "prefix": "fr-a2-ep14",
+  "bytes": 7426752
+ },
+ "arVtt": "ep14.ar.vtt",
+ "arVttBytes": 21390,
+ "arVttSha256": "83f45956dfdc1ecce6efecb1c00b839c61448c3b73f91eb0296cd5cb0a40ccf2",
+ "arabicLatinLines": []
+}

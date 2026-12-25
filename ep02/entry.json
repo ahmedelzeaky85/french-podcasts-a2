@@ -1,0 +1,1651 @@
+{
+ "id": "fr-a2-ep02",
+ "kind": "podcast",
+ "level": "A2",
+ "order": 2,
+ "titleEn": "Une fuite d'eau",
+ "titleAr": "تسريب مياه",
+ "productionStatus": "ready",
+ "voiceRevision": "fr-aoede-charon-1",
+ "producerReleaseHold": false,
+ "releaseStatus": "preview_ready",
+ "holdReasons": [],
+ "durationSeconds": 1030.44,
+ "renditions": [],
+ "missing": [
+  "quizzes"
+ ],
+ "sentences": [],
+ "quiz": [],
+ "quizAvailable": false,
+ "arVtt": null,
+ "mediaNeedsReverify": false,
+ "contentMissing": false,
+ "format": "dialogue",
+ "transcript": [
+  {
+   "n": 1,
+   "speaker": "Sara",
+   "en": "Bonjour et bienvenue dans Français Facile, le podcast pour apprendre le français pas à pas.",
+   "ar": "أهلاً بكم في «فرنسي فاسيل»، البودكاست لتعلّم الفرنسية خطوة بخطوة.",
+   "start": 0.0,
+   "end": 7.84
+  },
+  {
+   "n": 2,
+   "speaker": "Sara",
+   "en": "C'est le niveau A2, épisode deux.",
+   "ar": "هذا المستوى المبتدئ الثاني، الحلقة الثانية.",
+   "start": 8.743,
+   "end": 12.622
+  },
+  {
+   "n": 3,
+   "speaker": "Sara",
+   "en": "Il y a une fuite d'eau dans la salle de bain.",
+   "ar": "هناك تسرّب ماء في الحمام.",
+   "start": 13.524,
+   "end": 16.481
+  },
+  {
+   "n": 4,
+   "speaker": "Sara",
+   "en": "Elle téléphone au propriétaire, et un plombier vient le lendemain.",
+   "ar": "تتّصل سارة بصاحب البيت، ويأتي سبّاك في اليوم التالي.",
+   "start": 17.383,
+   "end": 22.455
+  },
+  {
+   "n": 5,
+   "speaker": "Sara",
+   "en": "Nous allons apprendre à raconter au passé.",
+   "ar": "سنتعلّم كيف نحكي في الماضي.",
+   "start": 23.365,
+   "end": 26.995
+  },
+  {
+   "n": 6,
+   "speaker": "Sara",
+   "en": "Le passé composé raconte une action finie.",
+   "ar": "الماضي المركّب يحكي حدثاً منتهياً.",
+   "start": 27.91,
+   "end": 31.7
+  },
+  {
+   "n": 7,
+   "speaker": "Sara",
+   "en": "L'imparfait décrit la situation, le décor et l'habitude.",
+   "ar": "والماضي الناقص يصف الحال، والخلفية، والعادة.",
+   "start": 32.61,
+   "end": 37.795
+  },
+  {
+   "n": 8,
+   "speaker": "Sara",
+   "en": "Écoutez la conversation, puis écoutez encore et répétez à voix haute.",
+   "ar": "استمعوا إلى المحادثة، ثم استمعوا مرة أخرى وكرّروا بصوت عالٍ.",
+   "start": 38.706,
+   "end": 44.856
+  },
+  {
+   "n": 9,
+   "speaker": "Sara",
+   "en": "L'histoire a quatre parties, et après chaque partie je répète les phrases importantes, puis à la fin nous révisons dix phrases clés.",
+   "ar": "تتكوّن القصة من أربعة أجزاء، وبعد كل جزء أكرّر الجمل المهمة، وفي النهاية نراجع عشر جمل أساسية.",
+   "start": 45.763,
+   "end": 55.88
+  },
+  {
+   "n": 10,
+   "speaker": "Sara",
+   "en": "Vous êtes prêts ? Commençons.",
+   "ar": "هل أنتم مستعدون؟ لنبدأ.",
+   "start": 56.782,
+   "end": 58.94
+  },
+  {
+   "n": 11,
+   "speaker": "Sara",
+   "en": "Il était huit heures du matin, et je préparais le café tranquillement.",
+   "ar": "كانت الساعة الثامنة صباحاً، وكنت أُعدّ القهوة بهدوء.",
+   "start": 59.844,
+   "end": 65.08
+  },
+  {
+   "n": 12,
+   "speaker": "Sara",
+   "en": "Soudain, j'ai entendu un bruit bizarre dans la salle de bain, comme un robinet ouvert.",
+   "ar": "فجأة، سمعت صوتاً غريباً في الحمام، كأنّ صنبوراً مفتوح.",
+   "start": 65.982,
+   "end": 72.06
+  },
+  {
+   "n": 13,
+   "speaker": "Sara",
+   "en": "J'ai ouvert la porte, et j'ai vu de l'eau par terre, partout sur le carrelage.",
+   "ar": "فتحت الباب، ورأيت ماءً على الأرض، في كل مكان على البلاط.",
+   "start": 72.964,
+   "end": 78.28
+  },
+  {
+   "n": 14,
+   "speaker": "Sara",
+   "en": "Le plafond était mouillé, et l'eau tombait doucement sur le lavabo.",
+   "ar": "كان السقف مبلّلاً، وكان الماء ينزل بهدوء على المغسلة.",
+   "start": 79.182,
+   "end": 84.7
+  },
+  {
+   "n": 15,
+   "speaker": "Sara",
+   "en": "J'ai appelé Omar tout de suite, parce qu'il habite en bas et qu'il connaît l'immeuble.",
+   "ar": "اتّصلت بعمر فوراً، لأنه يسكن في الأسفل ويعرف المبنى.",
+   "start": 85.603,
+   "end": 91.08
+  },
+  {
+   "n": 16,
+   "speaker": "Sara",
+   "en": "Je vous fais écouter l'appel, exactement comme il s'est passé.",
+   "ar": "سأجعلكم تستمعون إلى المكالمة، كما حدثت تماماً.",
+   "start": 91.985,
+   "end": 96.38
+  },
+  {
+   "n": 17,
+   "speaker": "Omar",
+   "en": "Allô, Sara ? Qu'est-ce qui se passe ? Tu as l'air inquiète ce matin.",
+   "ar": "ألو، سارة؟ ماذا يحدث؟ تبدين قلقة هذا الصباح.",
+   "start": 97.285,
+   "end": 101.64
+  },
+  {
+   "n": 18,
+   "speaker": "Sara",
+   "en": "Il y a de l'eau dans ma salle de bain, et je ne sais pas quoi faire maintenant.",
+   "ar": "هناك ماء في حمامي، ولا أعرف ماذا أفعل الآن.",
+   "start": 102.543,
+   "end": 106.9
+  },
+  {
+   "n": 19,
+   "speaker": "Omar",
+   "en": "Ferme le robinet principal, celui qui est derrière la cuisine, et ne touche à rien d'autre.",
+   "ar": "أغلقي الصنبور الرئيسي، الذي خلف المطبخ، ولا تلمسي شيئاً آخر.",
+   "start": 107.803,
+   "end": 113.796
+  },
+  {
+   "n": 20,
+   "speaker": "Sara",
+   "en": "Je l'ai fermé, mais l'eau tombe encore un peu, et j'ai peur pour le carrelage.",
+   "ar": "أغلقته، لكن الماء ما زال ينزل قليلاً، وأخاف على البلاط.",
+   "start": 114.701,
+   "end": 120.18
+  },
+  {
+   "n": 21,
+   "speaker": "Omar",
+   "en": "Je monte tout de suite.",
+   "ar": "سأصعد الآن.",
+   "start": 121.081,
+   "end": 122.875
+  },
+  {
+   "n": 22,
+   "speaker": "Omar",
+   "en": "Prends des photos du plafond et du mur avant que je monte.",
+   "ar": "خذي صوراً للسقف والجدار قبل أن أصعد.",
+   "start": 123.785,
+   "end": 127.7
+  },
+  {
+   "n": 23,
+   "speaker": "Sara",
+   "en": "J'ai pris six photos, et j'ai mis une serviette par terre pour protéger le sol.",
+   "ar": "أخذت ست صور، ووضعت منشفة على الأرض لحماية الأرضية.",
+   "start": 128.604,
+   "end": 134.355
+  },
+  {
+   "n": 24,
+   "speaker": "Omar",
+   "en": "C'est bien.",
+   "ar": "هذا جيد.",
+   "start": 135.262,
+   "end": 136.333
+  },
+  {
+   "n": 25,
+   "speaker": "Omar",
+   "en": "Le propriétaire a besoin de voir les dégâts pour envoyer quelqu'un.",
+   "ar": "صاحب البيت يحتاج أن يرى الأضرار ليرسل أحداً.",
+   "start": 137.244,
+   "end": 142.12
+  },
+  {
+   "n": 26,
+   "speaker": "Sara",
+   "en": "Hier soir, la salle de bain était parfaite.",
+   "ar": "مساء أمس، كان الحمام مثالياً.",
+   "start": 143.023,
+   "end": 146.82
+  },
+  {
+   "n": 27,
+   "speaker": "Sara",
+   "en": "Je ne comprends pas ce qui a changé.",
+   "ar": "لا أفهم ما الذي تغيّر.",
+   "start": 147.722,
+   "end": 150.196
+  },
+  {
+   "n": 28,
+   "speaker": "Omar",
+   "en": "Le voisin du dessus a peut-être un problème chez lui, et l'eau descend par le plafond.",
+   "ar": "ربما عند جار الطابق الأعلى مشكلة في بيته، والماء ينزل من السقف.",
+   "start": 151.103,
+   "end": 157.34
+  },
+  {
+   "n": 29,
+   "speaker": "Sara",
+   "en": "Tu crois ? Alors ce n'est pas mon installation, et je n'aurai rien à réparer ?",
+   "ar": "أتظنّ ذلك؟ إذن ليست مشكلتي في التمديدات، ولن أضطر إلى إصلاح شيء؟",
+   "start": 158.245,
+   "end": 163.351
+  },
+  {
+   "n": 30,
+   "speaker": "Omar",
+   "en": "Je ne sais pas encore si c'est ton installation, mais le plombier va regarder demain.",
+   "ar": "لا أعرف بعد إن كانت المشكلة في تمديداتك، لكن السبّاك سينظر غداً.",
+   "start": 164.263,
+   "end": 170.42
+  },
+  {
+   "n": 31,
+   "speaker": "Sara",
+   "en": "J'ai peur de devoir payer les réparations, parce que mon ancien propriétaire ne payait rien.",
+   "ar": "أخاف أن أضطر إلى دفع تكاليف الإصلاح، لأن صاحب البيت القديم لم يكن يدفع شيئاً.",
+   "start": 171.332,
+   "end": 177.781
+  },
+  {
+   "n": 32,
+   "speaker": "Omar",
+   "en": "Ici, c'est écrit dans le contrat, et j'ai lu la même clause chez moi la semaine dernière.",
+   "ar": "هنا مكتوب في العقد، وقد قرأت البند نفسه في عقدي الأسبوع الماضي.",
+   "start": 178.703,
+   "end": 185.62
+  },
+  {
+   "n": 33,
+   "speaker": "Sara",
+   "en": "D'accord.",
+   "ar": "حسناً.",
+   "start": 186.524,
+   "end": 187.641
+  },
+  {
+   "n": 34,
+   "speaker": "Sara",
+   "en": "Alors j'appelle le propriétaire directement, et je lui envoie les photos.",
+   "ar": "إذن سأتّصل بصاحب البيت مباشرة، وأرسل له الصور.",
+   "start": 188.543,
+   "end": 193.655
+  },
+  {
+   "n": 35,
+   "speaker": "Omar",
+   "en": "Appelle-le maintenant, et envoie le message avec les photos juste après l'appel.",
+   "ar": "اتّصلي به الآن، وأرسلي الرسالة مع الصور بعد المكالمة مباشرة.",
+   "start": 194.564,
+   "end": 200.145
+  },
+  {
+   "n": 36,
+   "speaker": "Sara",
+   "en": "Bonjour monsieur, je vous appelle parce qu'il y a une fuite d'eau dans ma salle de bain.",
+   "ar": "صباح الخير يا سيدي، أتّصل بكم لأن هناك تسرّب ماء في حمامي.",
+   "start": 201.061,
+   "end": 206.1
+  },
+  {
+   "n": 37,
+   "speaker": "Propriétaire",
+   "en": "Bonjour madame. Une fuite ? Où exactement, et depuis quand ?",
+   "ar": "صباح الخير يا سيدتي. تسرّب؟ أين بالضبط، ومنذ متى؟",
+   "start": 207.001,
+   "end": 212.155
+  },
+  {
+   "n": 38,
+   "speaker": "Sara",
+   "en": "Dans la salle de bain, ce matin vers huit heures.",
+   "ar": "في الحمام، هذا الصباح نحو الثامنة.",
+   "start": 213.065,
+   "end": 217.136
+  },
+  {
+   "n": 39,
+   "speaker": "Sara",
+   "en": "L'eau venait du plafond.",
+   "ar": "كان الماء ينزل من السقف.",
+   "start": 218.042,
+   "end": 220.44
+  },
+  {
+   "n": 40,
+   "speaker": "Propriétaire",
+   "en": "Du plafond ? Alors le problème vient de l'appartement au-dessus, pas de chez vous.",
+   "ar": "من السقف؟ إذن المشكلة في الشقة التي فوقكم، لا في شقتكم.",
+   "start": 221.344,
+   "end": 226.78
+  },
+  {
+   "n": 41,
+   "speaker": "Sara",
+   "en": "C'est ce que pense mon voisin aussi, et j'ai fermé le robinet principal tout de suite.",
+   "ar": "هذا ما يظنّه جاري أيضاً، وقد أغلقت الصنبور الرئيسي فوراً.",
+   "start": 227.683,
+   "end": 232.88
+  },
+  {
+   "n": 42,
+   "speaker": "Propriétaire",
+   "en": "Vous avez bien fait.",
+   "ar": "أحسنتِ.",
+   "start": 233.783,
+   "end": 235.398
+  },
+  {
+   "n": 43,
+   "speaker": "Propriétaire",
+   "en": "Vous avez des photos des dégâts que je peux regarder ?",
+   "ar": "هل لديك صور للأضرار أستطيع أن أراها؟",
+   "start": 236.28,
+   "end": 239.24
+  },
+  {
+   "n": 44,
+   "speaker": "Sara",
+   "en": "Oui, je vous en ai envoyé six ce matin, avec le plafond et le mur.",
+   "ar": "نعم، أرسلت لكم ست صور هذا الصباح، فيها السقف والجدار.",
+   "start": 240.141,
+   "end": 245.62
+  },
+  {
+   "n": 45,
+   "speaker": "Propriétaire",
+   "en": "Je les ai vues.",
+   "ar": "رأيتها.",
+   "start": 246.524,
+   "end": 248.24
+  },
+  {
+   "n": 46,
+   "speaker": "Propriétaire",
+   "en": "Les dégâts sont petits, heureusement, et le mur va sécher.",
+   "ar": "الأضرار صغيرة، لحسن الحظ، والجدار سيجفّ.",
+   "start": 249.142,
+   "end": 254.02
+  },
+  {
+   "n": 47,
+   "speaker": "Sara",
+   "en": "Le carrelage est un peu abîmé, et j'ai peur de devoir changer des choses.",
+   "ar": "البلاط تلف قليلاً، وأخاف أن أضطر إلى تغيير أشياء.",
+   "start": 254.925,
+   "end": 259.636
+  },
+  {
+   "n": 48,
+   "speaker": "Propriétaire",
+   "en": "J'envoie un plombier demain matin, et il peut venir chez vous à neuf heures.",
+   "ar": "سأرسل سبّاكاً صباح غد، ويمكنه أن يأتي إليكم في التاسعة.",
+   "start": 260.542,
+   "end": 266.215
+  },
+  {
+   "n": 49,
+   "speaker": "Sara",
+   "en": "Neuf heures, c'est parfait, parce que je travaille à la maison le matin.",
+   "ar": "التاسعة ممتازة، لأنني أعمل في البيت صباحاً.",
+   "start": 267.123,
+   "end": 271.062
+  },
+  {
+   "n": 50,
+   "speaker": "Propriétaire",
+   "en": "Le plombier s'appelle Hassan, et il va vous appeler une heure avant.",
+   "ar": "اسم السبّاك حسن، وسيتّصل بكم قبل ساعة.",
+   "start": 271.984,
+   "end": 277.06
+  },
+  {
+   "n": 51,
+   "speaker": "Sara",
+   "en": "Merci.",
+   "ar": "شكراً.",
+   "start": 277.965,
+   "end": 278.955
+  },
+  {
+   "n": 52,
+   "speaker": "Sara",
+   "en": "Et pour les réparations, c'est vous qui payez, ou c'est moi ?",
+   "ar": "وعن الإصلاحات، هل تدفعون أنتم أم أدفع أنا؟",
+   "start": 279.86,
+   "end": 284.015
+  },
+  {
+   "n": 53,
+   "speaker": "Propriétaire",
+   "en": "Moi, bien sûr. La plomberie est dans le contrat, et l'entretien aussi.",
+   "ar": "أنا، بالطبع. السباكة في العقد، والصيانة أيضاً.",
+   "start": 284.927,
+   "end": 289.678
+  },
+  {
+   "n": 54,
+   "speaker": "Sara",
+   "en": "C'est ce que mon voisin m'a dit, mais je voulais être sûre avant de commencer.",
+   "ar": "هذا ما قاله لي جاري، لكنني أردت التأكّد قبل أن أبدأ.",
+   "start": 290.59,
+   "end": 295.481
+  },
+  {
+   "n": 55,
+   "speaker": "Propriétaire",
+   "en": "Vous avez raison de demander.",
+   "ar": "أنت محقّة في السؤال.",
+   "start": 296.402,
+   "end": 298.44
+  },
+  {
+   "n": 56,
+   "speaker": "Propriétaire",
+   "en": "Et si la fuite vient du voisin, son assurance paiera.",
+   "ar": "وإذا كان التسرّب من الجار، فتأمينه هو الذي يدفع.",
+   "start": 299.343,
+   "end": 303.22
+  },
+  {
+   "n": 57,
+   "speaker": "Sara",
+   "en": "D'accord. Donc demain à neuf heures, avec Hassan. Merci beaucoup, monsieur.",
+   "ar": "حسناً. إذن غداً في التاسعة، مع حسن. شكراً جزيلاً يا سيدي.",
+   "start": 304.122,
+   "end": 309.8
+  },
+  {
+   "n": 58,
+   "speaker": "Plombier",
+   "en": "Bonjour madame, je suis Hassan, le plombier que le propriétaire a envoyé.",
+   "ar": "صباح الخير يا سيدتي، أنا حسن، السبّاك الذي أرسله صاحب البيت.",
+   "start": 310.702,
+   "end": 316.056
+  },
+  {
+   "n": 59,
+   "speaker": "Sara",
+   "en": "Bonjour, entrez s'il vous plaît.",
+   "ar": "صباح الخير، تفضّل بالدخول.",
+   "start": 316.965,
+   "end": 319.361
+  },
+  {
+   "n": 60,
+   "speaker": "Sara",
+   "en": "La salle de bain est au fond du couloir.",
+   "ar": "الحمام في نهاية الممر.",
+   "start": 320.264,
+   "end": 323.18
+  },
+  {
+   "n": 61,
+   "speaker": "Plombier",
+   "en": "Merci. Vous avez fermé l'eau hier matin, vers quelle heure exactement ?",
+   "ar": "شكراً. أغلقتِ الماء صباح أمس، في أي ساعة بالضبط؟",
+   "start": 324.083,
+   "end": 329.28
+  },
+  {
+   "n": 62,
+   "speaker": "Sara",
+   "en": "Vers huit heures et demie, juste après avoir appelé mon voisin Omar.",
+   "ar": "نحو الثامنة والنصف، بعد أن اتّصلت بجاري عمر مباشرة.",
+   "start": 330.182,
+   "end": 334.935
+  },
+  {
+   "n": 63,
+   "speaker": "Plombier",
+   "en": "D'accord.",
+   "ar": "حسناً.",
+   "start": 335.841,
+   "end": 336.92
+  },
+  {
+   "n": 64,
+   "speaker": "Plombier",
+   "en": "Je vais regarder le plafond et le mur avant de toucher aux tuyaux.",
+   "ar": "سأنظر إلى السقف والجدار قبل أن ألمس الأنابيب.",
+   "start": 337.822,
+   "end": 342.46
+  },
+  {
+   "n": 65,
+   "speaker": "Omar",
+   "en": "Vous pensez que la fuite vient d'en haut, ou de l'installation de Sara ?",
+   "ar": "أتظنّ أن التسرّب من الأعلى، أم من تمديدات سارة؟",
+   "start": 343.365,
+   "end": 348.2
+  },
+  {
+   "n": 66,
+   "speaker": "Plombier",
+   "en": "D'en haut, je pense, parce que le carrelage du voisin est vieux et fissuré.",
+   "ar": "من الأعلى، كما أظنّ، لأن بلاط الجار قديم ومتشقّق.",
+   "start": 349.101,
+   "end": 354.14
+  },
+  {
+   "n": 67,
+   "speaker": "Sara",
+   "en": "Alors je ne dois rien réparer chez moi, et le tuyau est encore bon ?",
+   "ar": "إذن لا يجب أن أصلح شيئاً في شقتي، والأنبوب ما زال جيداً؟",
+   "start": 355.043,
+   "end": 359.835
+  },
+  {
+   "n": 68,
+   "speaker": "Plombier",
+   "en": "Pas pour l'instant.",
+   "ar": "ليس في الوقت الحالي.",
+   "start": 360.744,
+   "end": 362.157
+  },
+  {
+   "n": 69,
+   "speaker": "Plombier",
+   "en": "Le tuyau est bon chez vous, mais le mur doit sécher.",
+   "ar": "الأنبوب جيد عندكم، لكن الجدار يجب أن يجفّ.",
+   "start": 363.045,
+   "end": 367.08
+  },
+  {
+   "n": 70,
+   "speaker": "Sara",
+   "en": "Et le mur, il va sécher tout seul, ou je dois faire quelque chose ?",
+   "ar": "والجدار، هل سيجفّ وحده، أم يجب أن أفعل شيئاً؟",
+   "start": 367.985,
+   "end": 372.7
+  },
+  {
+   "n": 71,
+   "speaker": "Plombier",
+   "en": "En trois ou quatre jours, si vous laissez la fenêtre ouverte le matin.",
+   "ar": "في ثلاثة أو أربعة أيام، إذا تركتِ النافذة مفتوحة صباحاً.",
+   "start": 373.604,
+   "end": 379.36
+  },
+  {
+   "n": 72,
+   "speaker": "Sara",
+   "en": "Je dois laisser la fenêtre ouverte le matin, et la fermer le soir, c'est ça ?",
+   "ar": "يجب أن أترك النافذة مفتوحة صباحاً، وأغلقها مساءً، أليس كذلك؟",
+   "start": 380.263,
+   "end": 386.001
+  },
+  {
+   "n": 73,
+   "speaker": "Plombier",
+   "en": "Exactement.",
+   "ar": "بالضبط.",
+   "start": 386.925,
+   "end": 388.36
+  },
+  {
+   "n": 74,
+   "speaker": "Plombier",
+   "en": "J'ai parlé au voisin avant de monter, et il était au courant.",
+   "ar": "تحدّثت إلى الجار قبل أن أصعد، وكان على علم.",
+   "start": 389.262,
+   "end": 393.74
+  },
+  {
+   "n": 75,
+   "speaker": "Omar",
+   "en": "Il savait qu'il avait une fuite, ou il ne savait rien du tout ?",
+   "ar": "هل كان يعرف أن عنده تسرّباً، أم لم يكن يعرف شيئاً؟",
+   "start": 394.644,
+   "end": 398.368
+  },
+  {
+   "n": 76,
+   "speaker": "Plombier",
+   "en": "Il avait remarqué de l'humidité, mais il ne savait pas d'où ça venait.",
+   "ar": "كان قد لاحظ رطوبة، لكنه لم يعرف من أين تأتي.",
+   "start": 399.261,
+   "end": 404.42
+  },
+  {
+   "n": 77,
+   "speaker": "Sara",
+   "en": "Et il va réparer son carrelage, ou il attend encore quelques semaines ?",
+   "ar": "وهل سيصلح بلاطه، أم ينتظر أسابيع أخرى؟",
+   "start": 405.325,
+   "end": 409.395
+  },
+  {
+   "n": 78,
+   "speaker": "Plombier",
+   "en": "Aujourd'hui ou demain. Son assurance a accepté de payer la moitié.",
+   "ar": "اليوم أو غداً. تأمينه قبل دفع النصف.",
+   "start": 410.302,
+   "end": 416.14
+  },
+  {
+   "n": 79,
+   "speaker": "Sara",
+   "en": "Donc personne ne paie chez moi, et je peux rester tranquille ?",
+   "ar": "إذن لا أحد يدفع في شقتي، وأستطيع أن أطمئن؟",
+   "start": 417.043,
+   "end": 421.035
+  },
+  {
+   "n": 80,
+   "speaker": "Plombier",
+   "en": "Je vais mettre un produit sur le mur pour éviter la moisissure.",
+   "ar": "سأضع مادة على الجدار لمنع العفن.",
+   "start": 421.944,
+   "end": 426.535
+  },
+  {
+   "n": 81,
+   "speaker": "Sara",
+   "en": "Merci beaucoup. Ça coûte combien, ce produit, et qui le paie ?",
+   "ar": "شكراً جزيلاً. كم تكلّف هذه المادة، ومن يدفع؟",
+   "start": 427.44,
+   "end": 432.32
+  },
+  {
+   "n": 82,
+   "speaker": "Plombier",
+   "en": "Rien du tout. C'est le propriétaire qui paie, comme pour la plomberie.",
+   "ar": "لا شيء. صاحب البيت هو الذي يدفع، كما في السباكة.",
+   "start": 433.223,
+   "end": 437.34
+  },
+  {
+   "n": 83,
+   "speaker": "Omar",
+   "en": "Alors tout est réglé, et tu peux respirer un peu, Sara.",
+   "ar": "إذن كل شيء انتهى، ويمكنك أن تتنفّسي قليلاً يا سارة.",
+   "start": 438.251,
+   "end": 442.886
+  },
+  {
+   "n": 84,
+   "speaker": "Sara",
+   "en": "Oui.",
+   "ar": "نعم.",
+   "start": 443.784,
+   "end": 444.86
+  },
+  {
+   "n": 85,
+   "speaker": "Sara",
+   "en": "Hier matin, je pensais vraiment que c'était grave et que j'allais payer.",
+   "ar": "صباح أمس، ظننت حقاً أن الأمر خطير وأنني سأدفع.",
+   "start": 445.763,
+   "end": 451.035
+  },
+  {
+   "n": 86,
+   "speaker": "Plombier",
+   "en": "C'était un petit problème, mais vous avez bien réagi en fermant l'eau.",
+   "ar": "كانت مشكلة صغيرة، لكنك تصرّفتِ جيداً بإغلاق الماء.",
+   "start": 451.944,
+   "end": 456.74
+  },
+  {
+   "n": 87,
+   "speaker": "Omar",
+   "en": "Mais tu as plus de placards ici.",
+   "ar": "لكن لديك خزائن أكثر هنا.",
+   "start": 457.647,
+   "end": 459.876
+  },
+  {
+   "n": 88,
+   "speaker": "Sara",
+   "en": "C'est vrai. J'ai mis les casseroles en haut.",
+   "ar": "صحيح. وضعت القدور في الأعلى.",
+   "start": 460.782,
+   "end": 463.98
+  },
+  {
+   "n": 89,
+   "speaker": "Omar",
+   "en": "Attention, tu es petite. Prends un tabouret.",
+   "ar": "انتبهي، أنت قصيرة. خذي كرسياً صغيراً.",
+   "start": 464.882,
+   "end": 468.503
+  },
+  {
+   "n": 90,
+   "speaker": "Sara",
+   "en": "J'en ai acheté un hier. Il est dans le couloir.",
+   "ar": "اشتريت واحداً أمس. إنه في الممر.",
+   "start": 469.423,
+   "end": 472.98
+  },
+  {
+   "n": 91,
+   "speaker": "Omar",
+   "en": "Bien. Et les livres ? Tu en as beaucoup.",
+   "ar": "جيد. والكتب؟ لديك كتب كثيرة.",
+   "start": 473.88,
+   "end": 477.36
+  },
+  {
+   "n": 92,
+   "speaker": "Sara",
+   "en": "Trois cartons. Je vais acheter une étagère.",
+   "ar": "ثلاثة صناديق. سأشتري رفّاً.",
+   "start": 478.263,
+   "end": 481.852
+  },
+  {
+   "n": 93,
+   "speaker": "Omar",
+   "en": "Tu peux en mettre dans le salon, à côté de la fenêtre.",
+   "ar": "يمكنك أن تضعي بعضها في الصالون، بجانب النافذة.",
+   "start": 482.763,
+   "end": 486.684
+  },
+  {
+   "n": 94,
+   "speaker": "Sara",
+   "en": "Bonne idée. La lumière est bonne à cet endroit.",
+   "ar": "فكرة جيدة. الضوء جيد في ذلك المكان.",
+   "start": 487.584,
+   "end": 491.735
+  },
+  {
+   "n": 95,
+   "speaker": "Omar",
+   "en": "Tu as parlé à l'agence pour le loyer de ce mois ?",
+   "ar": "هل تحدّثتِ إلى الوكالة عن إيجار هذا الشهر؟",
+   "start": 492.644,
+   "end": 495.96
+  },
+  {
+   "n": 96,
+   "speaker": "Sara",
+   "en": "Oui, j'ai payé hier. Ils ont envoyé le reçu par message.",
+   "ar": "نعم، دفعت أمس. أرسلوا الوصل برسالة.",
+   "start": 496.865,
+   "end": 501.136
+  },
+  {
+   "n": 97,
+   "speaker": "Omar",
+   "en": "Et la caution, tu as payé en deux fois ?",
+   "ar": "والتأمين، هل دفعتِه على قسطين؟",
+   "start": 502.044,
+   "end": 505.24
+  },
+  {
+   "n": 98,
+   "speaker": "Sara",
+   "en": "Oui. La deuxième fois, c'est le mois prochain.",
+   "ar": "نعم. القسط الثاني الشهر القادم.",
+   "start": 506.145,
+   "end": 509.86
+  },
+  {
+   "n": 99,
+   "speaker": "Omar",
+   "en": "Tu as gardé l'argent pour la deuxième fois ?",
+   "ar": "هل احتفظتِ بالمال للقسط الثاني؟",
+   "start": 510.765,
+   "end": 514.08
+  },
+  {
+   "n": 100,
+   "speaker": "Sara",
+   "en": "Bien sûr. J'ai mis trois mille livres de côté.",
+   "ar": "بالطبع. وضعت ثلاثة آلاف جنيه جانباً.",
+   "start": 514.983,
+   "end": 518.335
+  },
+  {
+   "n": 101,
+   "speaker": "Omar",
+   "en": "Tu es sérieuse. C'est bien.",
+   "ar": "أنت جدية. هذا جيد.",
+   "start": 519.243,
+   "end": 522.12
+  },
+  {
+   "n": 102,
+   "speaker": "Sara",
+   "en": "Mon ancien propriétaire m'a appris ça. Il était très strict.",
+   "ar": "صاحب البيت القديم علّمني ذلك. كان صارماً جداً.",
+   "start": 523.022,
+   "end": 527.86
+  },
+  {
+   "n": 103,
+   "speaker": "Omar",
+   "en": "Strict, mais correct ?",
+   "ar": "صارم، لكنه منصف؟",
+   "start": 528.763,
+   "end": 531.2
+  },
+  {
+   "n": 104,
+   "speaker": "Sara",
+   "en": "Correct. Il a rendu la caution en une semaine.",
+   "ar": "منصف. أعاد التأمين في أسبوع.",
+   "start": 532.103,
+   "end": 536.58
+  },
+  {
+   "n": 105,
+   "speaker": "Omar",
+   "en": "Alors tu as eu de la chance. Beaucoup de propriétaires ne rendent pas.",
+   "ar": "إذن كان حظك جيداً. كثير من أصحاب البيوت لا يعيدون التأمين.",
+   "start": 537.484,
+   "end": 542.4
+  },
+  {
+   "n": 106,
+   "speaker": "Sara",
+   "en": "Je sais. C'est pour ça que j'ai lu le nouveau contrat deux fois.",
+   "ar": "أعرف. لهذا قرأت العقد الجديد مرتين.",
+   "start": 543.304,
+   "end": 547.48
+  },
+  {
+   "n": 107,
+   "speaker": "Omar",
+   "en": "Deux fois ? Tu as trouvé une erreur ?",
+   "ar": "مرتين؟ هل وجدتِ خطأً؟",
+   "start": 548.403,
+   "end": 551.2
+  },
+  {
+   "n": 108,
+   "speaker": "Sara",
+   "en": "Non, mais j'ai trouvé une phrase importante sur la plomberie.",
+   "ar": "لا، لكنني وجدت جملة مهمة عن السباكة.",
+   "start": 552.103,
+   "end": 556.78
+  },
+  {
+   "n": 109,
+   "speaker": "Omar",
+   "en": "Celle dont tu m'as parlé hier.",
+   "ar": "تلك التي حدّثتني عنها أمس.",
+   "start": 557.686,
+   "end": 560.44
+  },
+  {
+   "n": 110,
+   "speaker": "Sara",
+   "en": "Oui.",
+   "ar": "نعم.",
+   "start": 561.345,
+   "end": 562.296
+  },
+  {
+   "n": 111,
+   "speaker": "Sara",
+   "en": "Le propriétaire paie les réparations, et c'est écrit noir sur blanc.",
+   "ar": "صاحب البيت يدفع الإصلاحات، وهذا مكتوب بالحرف.",
+   "start": 563.203,
+   "end": 567.72
+  },
+  {
+   "n": 112,
+   "speaker": "Omar",
+   "en": "Noir sur blanc. Nouvelle expression pour toi.",
+   "ar": "«مكتوب بالحرف». تعبير جديد لك.",
+   "start": 568.623,
+   "end": 572.5
+  },
+  {
+   "n": 113,
+   "speaker": "Sara",
+   "en": "J'en apprends une chaque semaine, avec cet appartement.",
+   "ar": "أتعلّم واحداً كل أسبوع، مع هذه الشقة.",
+   "start": 573.403,
+   "end": 576.838
+  },
+  {
+   "n": 114,
+   "speaker": "Omar",
+   "en": "Et le mur ? Il est sec ?",
+   "ar": "والجدار؟ هل جفّ؟",
+   "start": 577.743,
+   "end": 580.02
+  },
+  {
+   "n": 115,
+   "speaker": "Sara",
+   "en": "Presque. Il reste une tache claire au milieu.",
+   "ar": "تقريباً. بقيت بقعة فاتحة في الوسط.",
+   "start": 580.921,
+   "end": 584.875
+  },
+  {
+   "n": 116,
+   "speaker": "Omar",
+   "en": "Le plombier revient jeudi, non ?",
+   "ar": "السبّاك يعود يوم الخميس، أليس كذلك؟",
+   "start": 585.785,
+   "end": 588.7
+  },
+  {
+   "n": 117,
+   "speaker": "Sara",
+   "en": "Oui, jeudi matin. Je vais lui montrer la tache.",
+   "ar": "نعم، صباح الخميس. سأريه البقعة.",
+   "start": 589.605,
+   "end": 593.14
+  },
+  {
+   "n": 118,
+   "speaker": "Omar",
+   "en": "Tu veux que je vienne ? Je peux partir plus tard du travail.",
+   "ar": "أتريدين أن آتي؟ أستطيع أن أخرج من العمل متأخراً.",
+   "start": 594.063,
+   "end": 597.9
+  },
+  {
+   "n": 119,
+   "speaker": "Sara",
+   "en": "Non, ça va. Je commence à connaître les mots.",
+   "ar": "لا، الأمر بخير. بدأت أعرف الكلمات.",
+   "start": 598.802,
+   "end": 602.28
+  },
+  {
+   "n": 120,
+   "speaker": "Omar",
+   "en": "Alors je vais préparer le thé et on continue les cartons.",
+   "ar": "إذن سأُعدّ الشاي ونكمل الصناديق.",
+   "start": 603.186,
+   "end": 607.38
+  },
+  {
+   "n": 121,
+   "speaker": "Sara",
+   "en": "Avec plaisir. Celui-là, c'est les vêtements d'hiver.",
+   "ar": "بكل سرور. هذا الصندوق فيه ثياب الشتاء.",
+   "start": 608.28,
+   "end": 612.275
+  },
+  {
+   "n": 122,
+   "speaker": "Omar",
+   "en": "En avril ? Tu ne vas pas les mettre maintenant.",
+   "ar": "في أبريل؟ لن تلبسيها الآن.",
+   "start": 613.183,
+   "end": 616.22
+  },
+  {
+   "n": 123,
+   "speaker": "Sara",
+   "en": "Je sais, mais ils prennent de la place.",
+   "ar": "أعرف، لكنها تأخذ مكاناً.",
+   "start": 617.125,
+   "end": 620.12
+  },
+  {
+   "n": 124,
+   "speaker": "Sara",
+   "en": "Je les mets dans le placard du haut.",
+   "ar": "سأضعها في الخزانة العلوية.",
+   "start": 621.025,
+   "end": 623.181
+  },
+  {
+   "n": 125,
+   "speaker": "Omar",
+   "en": "Tu as encore besoin du tabouret, alors.",
+   "ar": "إذن ما زلت بحاجة إلى الكرسي الصغير.",
+   "start": 624.084,
+   "end": 627.0
+  },
+  {
+   "n": 126,
+   "speaker": "Sara",
+   "en": "Oui. Il était un bon achat.",
+   "ar": "نعم. كان شراءً جيداً.",
+   "start": 627.904,
+   "end": 630.54
+  },
+  {
+   "n": 127,
+   "speaker": "Sara",
+   "en": "Vers cinq heures, Nadia est passée avec un gâteau.",
+   "ar": "نحو الخامسة، مرّت ندى ومعها كعكة.",
+   "start": 631.442,
+   "end": 635.56
+  },
+  {
+   "n": 128,
+   "speaker": "Sara",
+   "en": "Elle voulait voir l'appartement et la fameuse tache.",
+   "ar": "كانت تريد أن ترى الشقة والبقعة الشهيرة.",
+   "start": 636.465,
+   "end": 640.78
+  },
+  {
+   "n": 129,
+   "speaker": "Nadia",
+   "en": "Alors, cette fuite ? Omar m'a tout raconté au téléphone.",
+   "ar": "إذن، هذا التسرّب؟ عمر حكى لي كل شيء في الهاتف.",
+   "start": 641.683,
+   "end": 645.955
+  },
+  {
+   "n": 130,
+   "speaker": "Sara",
+   "en": "C'était un vieux tuyau chez le voisin. Il l'a réparé.",
+   "ar": "كان أنبوباً قديماً عند الجار. وقد أصلحه.",
+   "start": 646.863,
+   "end": 650.864
+  },
+  {
+   "n": 131,
+   "speaker": "Nadia",
+   "en": "Et ton mur ? Il est encore humide ?",
+   "ar": "وجدارك؟ هل ما زال رطباً؟",
+   "start": 651.767,
+   "end": 654.64
+  },
+  {
+   "n": 132,
+   "speaker": "Sara",
+   "en": "Presque sec. Il reste une tache, mais elle est claire.",
+   "ar": "جفّ تقريباً. بقيت بقعة، لكنها فاتحة.",
+   "start": 655.55,
+   "end": 659.86
+  },
+  {
+   "n": 133,
+   "speaker": "Nadia",
+   "en": "Tu as eu de la chance. Ma sœur a eu une fuite en hiver.",
+   "ar": "كان حظك جيداً. أختي كان عندها تسرّب في الشتاء.",
+   "start": 660.763,
+   "end": 664.92
+  },
+  {
+   "n": 134,
+   "speaker": "Sara",
+   "en": "Et qu'est-ce qu'elle a fait ?",
+   "ar": "وماذا فعلت؟",
+   "start": 665.825,
+   "end": 667.51
+  },
+  {
+   "n": 135,
+   "speaker": "Nadia",
+   "en": "Elle a appelé le propriétaire le jour même, et il a envoyé quelqu'un.",
+   "ar": "اتّصلت بصاحب البيت في اليوم نفسه، فأرسل أحداً.",
+   "start": 668.404,
+   "end": 673.72
+  },
+  {
+   "n": 136,
+   "speaker": "Sara",
+   "en": "Moi aussi, j'ai appelé le jour même. Et j'ai envoyé des photos.",
+   "ar": "أنا أيضاً اتّصلت في اليوم نفسه. وأرسلت صوراً.",
+   "start": 674.623,
+   "end": 679.18
+  },
+  {
+   "n": 137,
+   "speaker": "Nadia",
+   "en": "Les photos, c'est important. Sans photos, on ne peut rien prouver.",
+   "ar": "الصور مهمة. بلا صور لا نستطيع إثبات شيء.",
+   "start": 680.084,
+   "end": 685.275
+  },
+  {
+   "n": 138,
+   "speaker": "Sara",
+   "en": "Mon propriétaire les a vues en dix minutes. Il a répondu vite.",
+   "ar": "صاحب البيت رآها في عشر دقائق. ردّ بسرعة.",
+   "start": 686.181,
+   "end": 690.931
+  },
+  {
+   "n": 139,
+   "speaker": "Nadia",
+   "en": "C'est un bon propriétaire, alors. Garde son numéro dans ton téléphone.",
+   "ar": "إذن هو صاحب بيت جيد. احفظي رقمه في هاتفك.",
+   "start": 691.844,
+   "end": 696.235
+  },
+  {
+   "n": 140,
+   "speaker": "Sara",
+   "en": "Je l'ai enregistré sous « propriétaire appartement ».",
+   "ar": "حفظته باسم «صاحب البيت - الشقة».",
+   "start": 697.142,
+   "end": 700.772
+  },
+  {
+   "n": 141,
+   "speaker": "Nadia",
+   "en": "Et le loyer, tu as payé ?",
+   "ar": "والإيجار، هل دفعتِ؟",
+   "start": 701.685,
+   "end": 704.32
+  },
+  {
+   "n": 142,
+   "speaker": "Sara",
+   "en": "Oui, hier. Et j'ai mis de l'argent de côté pour la caution.",
+   "ar": "نعم، أمس. ووضعت مالاً جانباً للتأمين.",
+   "start": 705.223,
+   "end": 709.215
+  },
+  {
+   "n": 143,
+   "speaker": "Nadia",
+   "en": "Tu es plus organisée que moi. Je paie toujours le dernier jour.",
+   "ar": "أنت منظّمة أكثر مني. أنا أدفع دائماً في اليوم الأخير.",
+   "start": 710.123,
+   "end": 714.76
+  },
+  {
+   "n": 144,
+   "speaker": "Omar",
+   "en": "Tu vois ? Ce n'était pas si compliqué, avec les bons mots.",
+   "ar": "أترى؟ لم يكن الأمر معقّداً، مع الكلمات الصحيحة.",
+   "start": 715.665,
+   "end": 719.536
+  },
+  {
+   "n": 145,
+   "speaker": "Sara",
+   "en": "Mon ancien propriétaire était strict. Il m'a appris à payer tôt.",
+   "ar": "صاحب البيت القديم كان صارماً. علّمني أن أدفع مبكراً.",
+   "start": 720.444,
+   "end": 725.32
+  },
+  {
+   "n": 146,
+   "speaker": "Nadia",
+   "en": "Strict mais juste, alors.",
+   "ar": "صارم لكن منصف، إذن.",
+   "start": 726.224,
+   "end": 728.9
+  },
+  {
+   "n": 147,
+   "speaker": "Sara",
+   "en": "Exactement. Et le gâteau, on le mange maintenant ?",
+   "ar": "بالضبط. والكعكة، هل نأكلها الآن؟",
+   "start": 729.805,
+   "end": 734.04
+  },
+  {
+   "n": 148,
+   "speaker": "Nadia",
+   "en": "Maintenant. Tu as des assiettes ?",
+   "ar": "الآن. هل لديك أطباق؟",
+   "start": 734.95,
+   "end": 737.54
+  },
+  {
+   "n": 149,
+   "speaker": "Sara",
+   "en": "Bien sûr. Elles sont dans le carton numéro trois.",
+   "ar": "بالطبع. إنها في الصندوق رقم ثلاثة.",
+   "start": 738.445,
+   "end": 742.432
+  },
+  {
+   "n": 150,
+   "speaker": "Omar",
+   "en": "Je m'en occupe. Et je fais du thé pour trois.",
+   "ar": "سأتولّى ذلك. وأُعدّ الشاي لثلاثة.",
+   "start": 743.345,
+   "end": 746.501
+  },
+  {
+   "n": 151,
+   "speaker": "Nadia",
+   "en": "Parfait. Alors, raconte-moi l'appartement du premier étage.",
+   "ar": "ممتاز. إذن احكي لي عن شقة الطابق الأول.",
+   "start": 747.403,
+   "end": 752.4
+  },
+  {
+   "n": 152,
+   "speaker": "Sara",
+   "en": "Elle était plus grande, mais plus sombre et plus chère.",
+   "ar": "كانت أكبر، لكنها أكثر ظلمة وأغلى.",
+   "start": 753.313,
+   "end": 757.736
+  },
+  {
+   "n": 153,
+   "speaker": "Nadia",
+   "en": "Tu as bien choisi, alors.",
+   "ar": "إذن اخترتِ جيداً.",
+   "start": 758.64,
+   "end": 760.875
+  },
+  {
+   "n": 154,
+   "speaker": "Sara",
+   "en": "Je pense aussi. Surtout après la fuite d'eau.",
+   "ar": "أظنّ ذلك أيضاً. خصوصاً بعد تسرّب الماء.",
+   "start": 761.782,
+   "end": 765.51
+  },
+  {
+   "n": 155,
+   "speaker": "Sara",
+   "en": "Le soir, Omar et moi, nous sommes montés chez le voisin, qui habite au troisième.",
+   "ar": "في المساء، صعدت أنا وعمر إلى الجار، الذي يسكن في الطابق الثالث.",
+   "start": 766.404,
+   "end": 772.316
+  },
+  {
+   "n": 156,
+   "speaker": "Omar",
+   "en": "Bonsoir monsieur.",
+   "ar": "مساء الخير يا سيدي.",
+   "start": 773.224,
+   "end": 774.86
+  },
+  {
+   "n": 157,
+   "speaker": "Omar",
+   "en": "Excusez-nous, nous habitons au deuxième étage, juste en dessous.",
+   "ar": "اعذرنا، نحن نسكن في الطابق الثاني، تحتكم مباشرة.",
+   "start": 775.763,
+   "end": 780.8
+  },
+  {
+   "n": 158,
+   "speaker": "Voisin",
+   "en": "Bonsoir. Vous êtes la dame qui a eu la fuite d'eau hier matin ?",
+   "ar": "مساء الخير. أنتم السيدة التي حدث عندها تسرّب الماء صباح أمس؟",
+   "start": 781.704,
+   "end": 786.296
+  },
+  {
+   "n": 159,
+   "speaker": "Sara",
+   "en": "Oui, c'est moi, et l'eau venait de votre salle de bain, pas de la mienne.",
+   "ar": "نعم، أنا، وكان الماء يأتي من حمامكم، لا من حمامي.",
+   "start": 787.202,
+   "end": 792.04
+  },
+  {
+   "n": 160,
+   "speaker": "Voisin",
+   "en": "Je sais. Le plombier m'a téléphoné cet après-midi pour m'expliquer.",
+   "ar": "أعرف. السبّاك هاتفني بعد ظهر اليوم ليشرح لي.",
+   "start": 792.945,
+   "end": 797.693
+  },
+  {
+   "n": 161,
+   "speaker": "Sara",
+   "en": "Il a trouvé le problème chez vous, ou il cherche encore d'où ça vient ?",
+   "ar": "هل وجد المشكلة عندكم، أم ما زال يبحث من أين تأتي؟",
+   "start": 798.604,
+   "end": 802.92
+  },
+  {
+   "n": 162,
+   "speaker": "Voisin",
+   "en": "Il a trouvé un vieux tuyau cassé sous le carrelage, et il l'a changé.",
+   "ar": "وجد أنبوباً قديماً مكسوراً تحت البلاط، وقد غيّره.",
+   "start": 803.822,
+   "end": 809.02
+  },
+  {
+   "n": 163,
+   "speaker": "Omar",
+   "en": "Il a fini le travail aujourd'hui, ou il revient encore demain matin ?",
+   "ar": "هل أنهى العمل اليوم، أم يعود صباح غد؟",
+   "start": 809.922,
+   "end": 814.16
+  },
+  {
+   "n": 164,
+   "speaker": "Voisin",
+   "en": "Il a fini à six heures, et il a changé deux mètres de tuyau sous la douche.",
+   "ar": "أنهى في السادسة، وغيّر مترين من الأنبوب تحت الدشّ.",
+   "start": 815.063,
+   "end": 820.736
+  },
+  {
+   "n": 165,
+   "speaker": "Sara",
+   "en": "Alors l'eau ne tombera plus chez moi, et je peux laver le sol bientôt ?",
+   "ar": "إذن لن ينزل الماء عندي بعد الآن، وأستطيع غسل الأرض قريباً؟",
+   "start": 821.64,
+   "end": 826.56
+  },
+  {
+   "n": 166,
+   "speaker": "Voisin",
+   "en": "Non, elle ne tombera plus. Mais votre mur doit sécher tranquillement.",
+   "ar": "لا، لن ينزل بعد الآن. لكن جداركم يجب أن يجفّ بهدوء.",
+   "start": 827.463,
+   "end": 832.82
+  },
+  {
+   "n": 167,
+   "speaker": "Sara",
+   "en": "Le plombier a mis un produit ce matin, et il revient jeudi pour vérifier.",
+   "ar": "السبّاك وضع مادة هذا الصباح، ويعود يوم الخميس للتحقّق.",
+   "start": 833.725,
+   "end": 839.392
+  },
+  {
+   "n": 168,
+   "speaker": "Voisin",
+   "en": "C'est bien.",
+   "ar": "هذا جيد.",
+   "start": 840.304,
+   "end": 841.38
+  },
+  {
+   "n": 169,
+   "speaker": "Voisin",
+   "en": "Moi, j'ai payé le plombier et le carrelage de ma salle de bain.",
+   "ar": "أنا دفعت للسبّاك وبلاط حمامي.",
+   "start": 842.284,
+   "end": 847.08
+  },
+  {
+   "n": 170,
+   "speaker": "Omar",
+   "en": "Votre assurance a payé une partie, ou vous avez tout payé vous-même ?",
+   "ar": "هل دفع تأمينكم جزءاً، أم دفعتم كل شيء بأنفسكم؟",
+   "start": 847.984,
+   "end": 852.34
+  },
+  {
+   "n": 171,
+   "speaker": "Voisin",
+   "en": "Elle a payé la moitié, et j'ai payé l'autre moitié sans discuter.",
+   "ar": "دفع النصف، ودفعت النصف الآخر دون جدال.",
+   "start": 853.245,
+   "end": 858.12
+  },
+  {
+   "n": 172,
+   "speaker": "Sara",
+   "en": "Je suis désolée pour le dérangement, et merci de ne pas m'en vouloir.",
+   "ar": "أنا آسفة على الإزعاج، وشكراً لأنكم لا تلومونني.",
+   "start": 859.022,
+   "end": 863.98
+  },
+  {
+   "n": 173,
+   "speaker": "Voisin",
+   "en": "Ce n'est pas votre faute, le tuyau avait vingt ans et il était fatigué.",
+   "ar": "هذا ليس خطأكم، الأنبوب عمره عشرون سنة وكان متعباً.",
+   "start": 864.891,
+   "end": 869.96
+  },
+  {
+   "n": 174,
+   "speaker": "Omar",
+   "en": "Vingt ans ? Le propriétaire doit changer toute la plomberie de l'immeuble.",
+   "ar": "عشرون سنة؟ يجب على صاحب البيت أن يغيّر سباكة المبنى كله.",
+   "start": 870.861,
+   "end": 876.58
+  },
+  {
+   "n": 175,
+   "speaker": "Voisin",
+   "en": "Je lui ai dit la même chose la semaine dernière, mais il n'a rien répondu.",
+   "ar": "قلت له الشيء نفسه الأسبوع الماضي، لكنه لم يجب بشيء.",
+   "start": 877.486,
+   "end": 883.0
+  },
+  {
+   "n": 176,
+   "speaker": "Sara",
+   "en": "S'il ne répond pas, on peut écrire une lettre ensemble, tous les voisins.",
+   "ar": "إذا لم يجب، نستطيع أن نكتب رسالة معاً، كل الجيران.",
+   "start": 883.903,
+   "end": 888.9
+  },
+  {
+   "n": 177,
+   "speaker": "Omar",
+   "en": "C'est une bonne idée, et comme ça il devra répondre quelque chose.",
+   "ar": "فكرة جيدة، وهكذا سيكون عليه أن يجيب بشيء.",
+   "start": 889.802,
+   "end": 894.443
+  },
+  {
+   "n": 178,
+   "speaker": "Voisin",
+   "en": "Peut-être. Mais l'immeuble est ancien, et tout le monde le sait déjà.",
+   "ar": "ربما. لكن المبنى قديم، والجميع يعرف ذلك بالفعل.",
+   "start": 895.342,
+   "end": 900.386
+  },
+  {
+   "n": 179,
+   "speaker": "Sara",
+   "en": "Si un autre tuyau casse, je vous préviens tout de suite, promis.",
+   "ar": "إذا انكسر أنبوب آخر، سأخبركم فوراً، أعدكم.",
+   "start": 901.283,
+   "end": 905.518
+  },
+  {
+   "n": 180,
+   "speaker": "Voisin",
+   "en": "Merci. Et si vous voyez de l'humidité, appelez-moi le soir, je suis là.",
+   "ar": "شكراً. وإذا رأيتم رطوبة، اتّصلوا بي مساءً، أنا موجود.",
+   "start": 906.424,
+   "end": 911.617
+  },
+  {
+   "n": 181,
+   "speaker": "Sara",
+   "en": "Bonne soirée monsieur Adel, et merci encore pour votre aide.",
+   "ar": "مساء الخير يا سيد عادل، وشكراً مرة أخرى على مساعدتكم.",
+   "start": 912.523,
+   "end": 916.515
+  },
+  {
+   "n": 182,
+   "speaker": "Voisin",
+   "en": "Bonne soirée, et bienvenue dans l'immeuble, même avec la fuite.",
+   "ar": "مساء الخير، وأهلاً بكم في المبنى، حتى مع التسرّب.",
+   "start": 917.423,
+   "end": 922.46
+  },
+  {
+   "n": 183,
+   "speaker": "Sara",
+   "en": "Il était huit heures, et je préparais le café.",
+   "ar": "كانت الساعة الثامنة، وكنت أُعدّ القهوة.",
+   "start": 923.364,
+   "end": 927.6
+  },
+  {
+   "n": 184,
+   "speaker": "Sara",
+   "en": "J'ai entendu un bruit, et j'ai ouvert la porte.",
+   "ar": "سمعت صوتاً، وفتحت الباب.",
+   "start": 928.505,
+   "end": 932.455
+  },
+  {
+   "n": 185,
+   "speaker": "Sara",
+   "en": "Le plafond était mouillé.",
+   "ar": "كان السقف مبلّلاً.",
+   "start": 933.362,
+   "end": 935.56
+  },
+  {
+   "n": 186,
+   "speaker": "Sara",
+   "en": "J'ai fermé le robinet principal.",
+   "ar": "أغلقت الصنبور الرئيسي.",
+   "start": 936.462,
+   "end": 939.495
+  },
+  {
+   "n": 187,
+   "speaker": "Sara",
+   "en": "Le voisin avait remarqué de l'humidité.",
+   "ar": "كان الجار قد لاحظ رطوبة.",
+   "start": 940.403,
+   "end": 943.752
+  },
+  {
+   "n": 188,
+   "speaker": "Sara",
+   "en": "Le propriétaire a vu les photos.",
+   "ar": "رأى صاحب البيت الصور.",
+   "start": 944.663,
+   "end": 947.695
+  },
+  {
+   "n": 189,
+   "speaker": "Sara",
+   "en": "Le plombier est venu le lendemain à neuf heures.",
+   "ar": "جاء السبّاك في اليوم التالي في التاسعة.",
+   "start": 948.602,
+   "end": 952.555
+  },
+  {
+   "n": 190,
+   "speaker": "Sara",
+   "en": "Le tuyau était bon chez moi.",
+   "ar": "كان الأنبوب جيداً في شقتي.",
+   "start": 953.465,
+   "end": 955.812
+  },
+  {
+   "n": 191,
+   "speaker": "Sara",
+   "en": "Je dois attendre demain pour laver le sol.",
+   "ar": "يجب أن أنتظر إلى الغد لأغسل الأرض.",
+   "start": 956.73,
+   "end": 960.24
+  },
+  {
+   "n": 192,
+   "speaker": "Sara",
+   "en": "Ce n'était pas si compliqué.",
+   "ar": "لم يكن الأمر معقّداً إلى هذا الحد.",
+   "start": 961.146,
+   "end": 963.378
+  },
+  {
+   "n": 193,
+   "speaker": "Sara",
+   "en": "Aujourd'hui, vous avez raconté au passé : le passé composé pour les actions, l'imparfait pour la situation.",
+   "ar": "اليوم حكيتم في الماضي: الماضي المركّب للأحداث، والماضي الناقص للحال.",
+   "start": 964.29,
+   "end": 973.48
+  },
+  {
+   "n": 194,
+   "speaker": "Sara",
+   "en": "Dans le prochain épisode, Omar a un entretien d'embauche, et il est un peu stressé.",
+   "ar": "في الحلقة القادمة، لدى عمر مقابلة عمل، وهو متوتر قليلاً.",
+   "start": 974.385,
+   "end": 981.38
+  },
+  {
+   "n": 195,
+   "speaker": "Sara",
+   "en": "Ce podcast fait partie de votre voyage en français avec vos vidéos quotidiennes.",
+   "ar": "هذا البودكاست جزء من رحلتكم في تعلّم الفرنسية مع فيديوهاتكم اليومية.",
+   "start": 982.284,
+   "end": 987.86
+  },
+  {
+   "n": 196,
+   "speaker": "Sara",
+   "en": "Regardez votre vidéo chaque jour, enregistrez vos phrases et écoutez le podcast.",
+   "ar": "شاهدوا فيديوكم كل يوم، واحفظوا جملكم، واستمعوا إلى البودكاست.",
+   "start": 988.784,
+   "end": 995.856
+  },
+  {
+   "n": 197,
+   "speaker": "Sara",
+   "en": "Petit à petit, jour après jour, vous allez parler français.",
+   "ar": "شيئاً فشيئاً، ويوماً بعد يوم، ستتحدثون الفرنسية.",
+   "start": 996.763,
+   "end": 1001.72
+  },
+  {
+   "n": 198,
+   "speaker": "Sara",
+   "en": "Merci d'avoir écouté Français Facile, niveau A2.",
+   "ar": "شكراً لاستماعكم إلى «فرنسي فاسيل»، المستوى المبتدئ الثاني.",
+   "start": 1002.621,
+   "end": 1007.372
+  },
+  {
+   "n": 199,
+   "speaker": "Sara",
+   "en": "Continuez à pratiquer, continuez à sourire, et à très bientôt.",
+   "ar": "واصلوا التدريب، وواصلوا الابتسام، وإلى لقاء قريب.",
+   "start": 1008.284,
+   "end": 1013.756
+  },
+  {
+   "n": 200,
+   "speaker": "Sara",
+   "en": "Une dernière fois, notre devise : écouter, répéter, mémoriser.",
+   "ar": "مرة أخيرة، شعارنا: استمعوا، كرّروا، احفظوا.",
+   "start": 1014.665,
+   "end": 1020.475
+  },
+  {
+   "n": 201,
+   "speaker": "Sara",
+   "en": "Écouter. Répéter. Mémoriser.",
+   "ar": "استمعوا. كرّروا. احفظوا.",
+   "start": 1021.404,
+   "end": 1025.955
+  },
+  {
+   "n": 202,
+   "speaker": "Sara",
+   "en": "À la prochaine sur Français Facile.",
+   "ar": "إلى الحلقة القادمة على «فرنسي فاسيل».",
+   "start": 1026.87,
+   "end": 1030.44
+  }
+ ],
+ "lineAudio": {
+  "base": "https://raw.githubusercontent.com/ahmedelzeaky85/french-podcasts-a2/main/ep02/lines/",
+  "ext": "mp3",
+  "count": 202,
+  "ver": "2d2b3107",
+  "prefix": "fr-a2-ep02",
+  "bytes": 6930498
+ }
+}

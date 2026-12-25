@@ -1,0 +1,1593 @@
+{
+ "id": "fr-a2-ep14",
+ "kind": "podcast",
+ "level": "A2",
+ "order": 14,
+ "titleEn": "Comment j'apprends le français",
+ "titleAr": "إزاي بتعلم الفرنساوي",
+ "productionStatus": "ready",
+ "voiceRevision": "fr-aoede-charon-1",
+ "producerReleaseHold": false,
+ "releaseStatus": "preview_ready",
+ "holdReasons": [],
+ "durationSeconds": 1083.7,
+ "renditions": [
+  {
+   "quality": "720p",
+   "url": "https://raw.githubusercontent.com/ahmedelzeaky85/french-podcasts-a2/main/ep14/720.mp4",
+   "bytes": 32313542,
+   "producerVerified": false,
+   "sha256": "b88d9ddb005a728c4881a9e27e88f8be4155a617943cea355a51c3dd9c46d325"
+  },
+  {
+   "quality": "480p",
+   "url": "https://raw.githubusercontent.com/ahmedelzeaky85/french-podcasts-a2/main/ep14/480.mp4",
+   "bytes": 22617997,
+   "producerVerified": false,
+   "sha256": "0c0f0b9caf83c4fc50613a4c573bae7d6f09aa019f1a97d5d923dcb1fe175d23"
+  },
+  {
+   "quality": "240p",
+   "url": "https://raw.githubusercontent.com/ahmedelzeaky85/french-podcasts-a2/main/ep14/240.mp4",
+   "bytes": 16497365,
+   "producerVerified": false,
+   "sha256": "026a5d345de0d3cea60f4d56fd788b0903e183d1910e45ae3cbb220d42ad2ca3"
+  }
+ ],
+ "missing": [
+  "quizzes"
+ ],
+ "sentences": [],
+ "quiz": [],
+ "quizAvailable": false,
+ "arVtt": "ep14.ar.vtt",
+ "mediaNeedsReverify": false,
+ "contentMissing": false,
+ "format": "solo",
+ "transcript": [
+  {
+   "n": 1,
+   "speaker": "Omar",
+   "en": "Bonjour et bienvenue dans Français Facile, le podcast pour apprendre le français pas à pas.",
+   "ar": "أهلاً بكم في «فرنسي فاسيل»، البودكاست لتعلّم الفرنسية خطوة بخطوة.",
+   "start": 0.0,
+   "end": 7.08
+  },
+  {
+   "n": 2,
+   "speaker": "Omar",
+   "en": "C'est le niveau A2, épisode quatorze.",
+   "ar": "هذا المستوى المبتدئ الثاني، الحلقة الرابعة عشرة.",
+   "start": 7.98,
+   "end": 12.14
+  },
+  {
+   "n": 3,
+   "speaker": "Omar",
+   "en": "Aujourd'hui, je suis seul avec vous, et je vous parle de ma méthode.",
+   "ar": "اليوم أنا وحدي معكم، وأحدّثكم عن طريقتي.",
+   "start": 13.04,
+   "end": 17.32
+  },
+  {
+   "n": 4,
+   "speaker": "Omar",
+   "en": "Je vais vous expliquer comment j'apprends le français, honnêtement.",
+   "ar": "سأشرح لكم كيف أتعلّم الفرنسية، بصراحة.",
+   "start": 18.22,
+   "end": 22.5
+  },
+  {
+   "n": 5,
+   "speaker": "Omar",
+   "en": "Dans cet épisode, nous allons écouter beaucoup d'adverbes en -ment.",
+   "ar": "في هذه الحلقة، سنستمع إلى كثير من الأحوال المنتهية بـ«-ment».",
+   "start": 23.4,
+   "end": 28.04
+  },
+  {
+   "n": 6,
+   "speaker": "Omar",
+   "en": "Nous allons aussi entendre le gérondif : en écoutant, en répétant, en écrivant.",
+   "ar": "وسنستمع أيضاً إلى صيغة «en + اسم الفاعل»: بالاستماع، بالتكرار، بالكتابة.",
+   "start": 28.94,
+   "end": 36.62
+  },
+  {
+   "n": 7,
+   "speaker": "Omar",
+   "en": "Et nous allons utiliser depuis avec une durée : depuis deux ans, depuis six mois.",
+   "ar": "وسنستخدم «depuis» مع المدّة: منذ سنتين، منذ ستة أشهر.",
+   "start": 37.52,
+   "end": 45.2
+  },
+  {
+   "n": 8,
+   "speaker": "Omar",
+   "en": "Je parlerai aussi de la fréquence : souvent, rarement, tous les jours, jamais.",
+   "ar": "وسأتحدّث أيضاً عن التكرار: غالباً، نادراً، كل يوم، أبداً.",
+   "start": 46.1,
+   "end": 53.62
+  },
+  {
+   "n": 9,
+   "speaker": "Omar",
+   "en": "Je ne vais pas vous donner une méthode parfaite, parce que je n'en ai pas.",
+   "ar": "لن أعطيكم طريقة مثالية، لأنني لا أملكها.",
+   "start": 54.52,
+   "end": 59.64
+  },
+  {
+   "n": 10,
+   "speaker": "Omar",
+   "en": "Je vais vous raconter ce qui marche pour moi, et ce qui ne marche pas du tout.",
+   "ar": "سأحكي لكم ما ينجح معي، وما لا ينجح على الإطلاق.",
+   "start": 60.54,
+   "end": 65.38
+  },
+  {
+   "n": 11,
+   "speaker": "Omar",
+   "en": "Prenez un papier et un crayon, et notez les phrases qui vous intéressent.",
+   "ar": "خذوا ورقة وقلماً، ودوّنوا الجمل التي تهمّكم.",
+   "start": 66.28,
+   "end": 72.12
+  },
+  {
+   "n": 12,
+   "speaker": "Omar",
+   "en": "On commence par le matin, parce que tout commence le matin.",
+   "ar": "نبدأ بالصباح، لأن كل شيء يبدأ في الصباح.",
+   "start": 73.02,
+   "end": 77.5
+  },
+  {
+   "n": 13,
+   "speaker": "Omar",
+   "en": "Je me lève à six heures et demie, et je prends mon café tranquillement.",
+   "ar": "أستيقظ في السادسة والنصف، وأشرب قهوتي بهدوء.",
+   "start": 78.4,
+   "end": 83.8
+  },
+  {
+   "n": 14,
+   "speaker": "Omar",
+   "en": "Pendant le café, j'écoute les nouvelles en français, pendant dix minutes.",
+   "ar": "أثناء القهوة، أستمع إلى الأخبار بالفرنسية عشر دقائق.",
+   "start": 84.7,
+   "end": 89.78
+  },
+  {
+   "n": 15,
+   "speaker": "Omar",
+   "en": "Je ne comprends pas tout, et ce n'est pas grave du tout.",
+   "ar": "لا أفهم كل شيء، وذلك لا يهمّ على الإطلاق.",
+   "start": 90.68,
+   "end": 94.52
+  },
+  {
+   "n": 16,
+   "speaker": "Omar",
+   "en": "J'écoute en regardant par la fenêtre, et je laisse les mots entrer.",
+   "ar": "أستمع وأنا أنظر من النافذة، وأدع الكلمات تدخل.",
+   "start": 95.42,
+   "end": 100.7
+  },
+  {
+   "n": 17,
+   "speaker": "Omar",
+   "en": "Ensuite, je conduis jusqu'au travail.",
+   "ar": "بعد ذلك، أقود السيارة إلى العمل.",
+   "start": 101.6,
+   "end": 104.92
+  },
+  {
+   "n": 18,
+   "speaker": "Omar",
+   "en": "Et le trajet dure vingt-cinq minutes.",
+   "ar": "والطريق يستغرق خمساً وعشرين دقيقة.",
+   "start": 105.82,
+   "end": 108.58
+  },
+  {
+   "n": 19,
+   "speaker": "Omar",
+   "en": "Dans la voiture, j'écoute le podcast, et je répète à voix haute.",
+   "ar": "في السيارة، أستمع إلى البودكاست، وأكرّر بصوت عالٍ.",
+   "start": 109.48,
+   "end": 114.24
+  },
+  {
+   "n": 20,
+   "speaker": "Omar",
+   "en": "Je répète lentement, puis plus rapidement, et personne ne m'entend.",
+   "ar": "أكرّر ببطء، ثم بسرعة أكبر، ولا يسمعني أحد.",
+   "start": 115.14,
+   "end": 122.3
+  },
+  {
+   "n": 21,
+   "speaker": "Omar",
+   "en": "En répétant chaque matin, ma bouche apprend les sons du français.",
+   "ar": "بتكرار ذلك كل صباح، يتعلّم فمي أصوات الفرنسية.",
+   "start": 123.2,
+   "end": 128.08
+  },
+  {
+   "n": 22,
+   "speaker": "Omar",
+   "en": "C'est bizarre, mais la bouche apprend avant la tête.",
+   "ar": "الأمر غريب، لكن الفم يتعلّم قبل الرأس.",
+   "start": 128.98,
+   "end": 133.3
+  },
+  {
+   "n": 23,
+   "speaker": "Omar",
+   "en": "Depuis deux ans, je fais ça presque tous les jours, sans exception.",
+   "ar": "منذ سنتين، أفعل ذلك كل يوم تقريباً، دون استثناء.",
+   "start": 134.2,
+   "end": 139.16
+  },
+  {
+   "n": 24,
+   "speaker": "Omar",
+   "en": "Depuis deux ans, j'ai écouté peut-être mille heures de français.",
+   "ar": "منذ سنتين، استمعت ربما إلى ألف ساعة من الفرنسية.",
+   "start": 140.06,
+   "end": 145.14
+  },
+  {
+   "n": 25,
+   "speaker": "Omar",
+   "en": "Mille heures, c'est beaucoup, et pourtant je fais encore des erreurs.",
+   "ar": "ألف ساعة كثيرة، ومع ذلك ما زلت أرتكب أخطاء.",
+   "start": 146.04,
+   "end": 151.16
+  },
+  {
+   "n": 26,
+   "speaker": "Omar",
+   "en": "Le matin, je suis plus patient qu'après le travail, c'est certain.",
+   "ar": "في الصباح، أكون أكثر صبراً من بعد العمل، هذا مؤكد.",
+   "start": 152.06,
+   "end": 156.3
+  },
+  {
+   "n": 27,
+   "speaker": "Omar",
+   "en": "Le soir, je suis fatigué, et j'apprends difficilement.",
+   "ar": "في المساء، أكون متعباً، وأتعلّم بصعوبة.",
+   "start": 157.2,
+   "end": 161.88
+  },
+  {
+   "n": 28,
+   "speaker": "Omar",
+   "en": "Alors je garde les exercices difficiles pour le matin, tranquillement.",
+   "ar": "لذلك أحفظ التمارين الصعبة للصباح، بهدوء.",
+   "start": 162.78,
+   "end": 168.38
+  },
+  {
+   "n": 29,
+   "speaker": "Omar",
+   "en": "Le soir, je regarde une vidéo courte, et je ne fais rien d'autre.",
+   "ar": "في المساء، أشاهد فيديو قصيراً، ولا أفعل شيئاً آخر.",
+   "start": 169.28,
+   "end": 174.08
+  },
+  {
+   "n": 30,
+   "speaker": "Omar",
+   "en": "Regarder une vidéo, c'est facile, et c'est déjà du français.",
+   "ar": "مشاهدة فيديو أمر سهل، وهو بالفعل فرنسية.",
+   "start": 174.98,
+   "end": 179.74
+  },
+  {
+   "n": 31,
+   "speaker": "Omar",
+   "en": "En regardant les vidéos, j'apprends les expressions de tous les jours.",
+   "ar": "بمشاهدة الفيديوهات، أتعلّم تعبيرات الحياة اليومية.",
+   "start": 180.64,
+   "end": 186.08
+  },
+  {
+   "n": 32,
+   "speaker": "Omar",
+   "en": "J'apprends sérieusement, mais pas tristement, parce que la tristesse arrête tout.",
+   "ar": "أتعلّم بجدية، لكن دون حزن، لأن الحزن يوقف كل شيء.",
+   "start": 186.98,
+   "end": 193.86
+  },
+  {
+   "n": 33,
+   "speaker": "Omar",
+   "en": "Une langue, ça s'apprend en s'amusant un peu, sinon on arrête vite.",
+   "ar": "اللغة تُتعلَّم بشيء من المتعة، وإلا توقّفنا سريعاً.",
+   "start": 194.76,
+   "end": 200.04
+  },
+  {
+   "n": 34,
+   "speaker": "Omar",
+   "en": "Je note les mots nouveaux dans un petit carnet, et je le relis le soir.",
+   "ar": "أدوّن الكلمات الجديدة في دفتر صغير، وأعيد قراءته مساءً.",
+   "start": 200.94,
+   "end": 206.9
+  },
+  {
+   "n": 35,
+   "speaker": "Omar",
+   "en": "Le carnet est petit, et il entre facilement dans ma poche.",
+   "ar": "الدفتر صغير، ويدخل في جيبي بسهولة.",
+   "start": 207.8,
+   "end": 212.28
+  },
+  {
+   "n": 36,
+   "speaker": "Omar",
+   "en": "Quand j'attends le bus, je lis trois ou quatre mots, rapidement.",
+   "ar": "عندما أنتظر الحافلة، أقرأ ثلاث أو أربع كلمات، بسرعة.",
+   "start": 213.18,
+   "end": 218.22
+  },
+  {
+   "n": 37,
+   "speaker": "Omar",
+   "en": "Rapidement, mais régulièrement : c'est ma règle numéro un.",
+   "ar": "بسرعة، لكن بانتظام: هذه قاعدتي الأولى.",
+   "start": 219.12,
+   "end": 223.48
+  },
+  {
+   "n": 38,
+   "speaker": "Omar",
+   "en": "Je ne travaille pas beaucoup chaque jour.",
+   "ar": "لا أعمل كثيراً كل يوم.",
+   "start": 224.38,
+   "end": 227.18
+  },
+  {
+   "n": 39,
+   "speaker": "Omar",
+   "en": "Mais je travaille chaque jour.",
+   "ar": "لكنني أعمل كل يوم.",
+   "start": 228.08,
+   "end": 231.16
+  },
+  {
+   "n": 40,
+   "speaker": "Omar",
+   "en": "C'est exactement ça, ma méthode : un peu, mais souvent.",
+   "ar": "هذه بالضبط طريقتي: قليلاً، لكن غالباً.",
+   "start": 232.06,
+   "end": 236.58
+  },
+  {
+   "n": 41,
+   "speaker": "Omar",
+   "en": "Le matin, je suis calme, et j'apprends vraiment mieux.",
+   "ar": "في الصباح، أكون هادئاً، وأتعلّم فعلاً بشكل أفضل.",
+   "start": 237.48,
+   "end": 242.04
+  },
+  {
+   "n": 42,
+   "speaker": "Omar",
+   "en": "Le soir, je révise seulement, et je ne cherche pas de nouvelles règles.",
+   "ar": "في المساء، أراجع فقط، ولا أبحث عن قواعد جديدة.",
+   "start": 242.94,
+   "end": 248.54
+  },
+  {
+   "n": 43,
+   "speaker": "Omar",
+   "en": "En révisant le soir, je garde les mots plus longtemps.",
+   "ar": "بالمراجعة مساءً، أحفظ الكلمات وقتاً أطول.",
+   "start": 249.44,
+   "end": 254.0
+  },
+  {
+   "n": 44,
+   "speaker": "Omar",
+   "en": "Le français est difficile, mais il est logique, heureusement.",
+   "ar": "الفرنسية صعبة، لكنها منطقية، لحسن الحظ.",
+   "start": 254.9,
+   "end": 259.78
+  },
+  {
+   "n": 45,
+   "speaker": "Omar",
+   "en": "Quand je ne comprends pas une phrase, je l'écoute deux fois, patiemment.",
+   "ar": "عندما لا أفهم جملة، أستمع إليها مرتين، بصبر.",
+   "start": 260.68,
+   "end": 265.84
+  },
+  {
+   "n": 46,
+   "speaker": "Omar",
+   "en": "En écoutant deux fois, je comprends souvent la deuxième fois.",
+   "ar": "بالاستماع مرتين، أفهم غالباً في المرة الثانية.",
+   "start": 266.74,
+   "end": 271.58
+  },
+  {
+   "n": 47,
+   "speaker": "Omar",
+   "en": "C'est comme un puzzle : les morceaux arrivent lentement.",
+   "ar": "الأمر مثل أحجية: القطع تصل ببطء.",
+   "start": 272.48,
+   "end": 275.92
+  },
+  {
+   "n": 48,
+   "speaker": "Omar",
+   "en": "Je fais des erreurs tout le temps, et je les note aussi, sérieusement.",
+   "ar": "أرتكب أخطاء طوال الوقت، وأدوّنها أيضاً، بجدية.",
+   "start": 276.82,
+   "end": 281.22
+  },
+  {
+   "n": 49,
+   "speaker": "Omar",
+   "en": "J'écris la phrase fausse, et j'écris la phrase correcte à côté.",
+   "ar": "أكتب الجملة الخاطئة، وأكتب الجملة الصحيحة إلى جانبها.",
+   "start": 282.12,
+   "end": 287.4
+  },
+  {
+   "n": 50,
+   "speaker": "Omar",
+   "en": "En écrivant les deux phrases, je vois la différence clairement.",
+   "ar": "بكتابة الجملتين، أرى الفرق بوضوح.",
+   "start": 288.3,
+   "end": 292.42
+  },
+  {
+   "n": 51,
+   "speaker": "Omar",
+   "en": "Par exemple, je disais « je suis allé à le marché », et c'était faux.",
+   "ar": "مثلاً، كنت أقول «je suis allé à le marché»، وكان ذلك خطأً.",
+   "start": 293.32,
+   "end": 298.56
+  },
+  {
+   "n": 52,
+   "speaker": "Omar",
+   "en": "Maintenant je dis « je suis allé au marché », et c'est correct.",
+   "ar": "الآن أقول «je suis allé au marché»، وهذا صحيح.",
+   "start": 299.46,
+   "end": 304.98
+  },
+  {
+   "n": 53,
+   "speaker": "Omar",
+   "en": "Cette erreur, je l'ai faite pendant des mois, vraiment.",
+   "ar": "هذا الخطأ، ارتكبته شهوراً، حقاً.",
+   "start": 305.88,
+   "end": 309.88
+  },
+  {
+   "n": 54,
+   "speaker": "Omar",
+   "en": "Mon professeur ne m'a jamais grondé, et ça m'a beaucoup aidé.",
+   "ar": "لم يوبّخني أستاذي أبداً، وقد ساعدني ذلك كثيراً.",
+   "start": 310.78,
+   "end": 315.9
+  },
+  {
+   "n": 55,
+   "speaker": "Omar",
+   "en": "Il corrige calmement, et il explique la règle après la correction.",
+   "ar": "يصحّح بهدوء، ويشرح القاعدة بعد التصحيح.",
+   "start": 316.8,
+   "end": 321.8
+  },
+  {
+   "n": 56,
+   "speaker": "Omar",
+   "en": "Les erreurs ne sont pas des fautes, ce sont des informations.",
+   "ar": "الأخطاء ليست ذنوباً، بل معلومات.",
+   "start": 322.7,
+   "end": 326.98
+  },
+  {
+   "n": 57,
+   "speaker": "Omar",
+   "en": "C'est une phrase de mon professeur, et je la répète souvent.",
+   "ar": "هذه جملة قالها أستاذي، وأكرّرها كثيراً.",
+   "start": 327.88,
+   "end": 332.4
+  },
+  {
+   "n": 58,
+   "speaker": "Omar",
+   "en": "Je relis mon carnet deux fois par semaine, rarement plus.",
+   "ar": "أعيد قراءة دفتري مرتين في الأسبوع، ونادراً أكثر.",
+   "start": 333.3,
+   "end": 338.5
+  },
+  {
+   "n": 59,
+   "speaker": "Omar",
+   "en": "Le lundi et le jeudi, je relis les erreurs de la semaine.",
+   "ar": "يوم الاثنين ويوم الخميس، أعيد قراءة أخطاء الأسبوع.",
+   "start": 339.4,
+   "end": 344.48
+  },
+  {
+   "n": 60,
+   "speaker": "Omar",
+   "en": "Je ne relis pas tout : je choisis dix erreurs, et je les travaille.",
+   "ar": "لا أعيد قراءة كل شيء: أختار عشرة أخطاء، وأعمل عليها.",
+   "start": 345.38,
+   "end": 350.74
+  },
+  {
+   "n": 61,
+   "speaker": "Omar",
+   "en": "Dix erreurs bien travaillées valent mieux que cent erreurs lues.",
+   "ar": "عشرة أخطاء معمول عليها أفضل من مئة خطأ مقروء.",
+   "start": 351.64,
+   "end": 356.72
+  },
+  {
+   "n": 62,
+   "speaker": "Omar",
+   "en": "Souvent, je remarque que je répète exactement la même erreur.",
+   "ar": "غالباً ألاحظ أنني أكرّر الخطأ نفسه تماماً.",
+   "start": 357.62,
+   "end": 362.74
+  },
+  {
+   "n": 63,
+   "speaker": "Omar",
+   "en": "Alors je fais un exercice spécialement pour celle-là, le lendemain.",
+   "ar": "فأصنع تمريناً خاصاً لذلك الخطأ، في اليوم التالي.",
+   "start": 363.64,
+   "end": 369.2
+  },
+  {
+   "n": 64,
+   "speaker": "Omar",
+   "en": "En faisant l'exercice, je comprends enfin la règle.",
+   "ar": "بعمل التمرين، أفهم القاعدة أخيراً.",
+   "start": 370.1,
+   "end": 374.82
+  },
+  {
+   "n": 65,
+   "speaker": "Omar",
+   "en": "Il y a des erreurs qui partent vite, et d'autres qui restent.",
+   "ar": "هناك أخطاء تذهب سريعاً، وأخرى تبقى.",
+   "start": 375.72,
+   "end": 379.52
+  },
+  {
+   "n": 66,
+   "speaker": "Omar",
+   "en": "Les erreurs de prononciation restent longtemps, malheureusement.",
+   "ar": "أخطاء النطق تبقى طويلاً، للأسف.",
+   "start": 380.42,
+   "end": 384.9
+  },
+  {
+   "n": 67,
+   "speaker": "Omar",
+   "en": "Les erreurs de grammaire partent plus facilement, avec un peu de travail.",
+   "ar": "أخطاء القواعد تذهب أسهل، مع قليل من العمل.",
+   "start": 385.8,
+   "end": 390.76
+  },
+  {
+   "n": 68,
+   "speaker": "Omar",
+   "en": "Le « r » français, par exemple, je le travaille encore.",
+   "ar": "حرف «r» الفرنسي، مثلاً، ما زلت أعمل عليه.",
+   "start": 391.66,
+   "end": 395.78
+  },
+  {
+   "n": 69,
+   "speaker": "Omar",
+   "en": "Je le travaille en chantant, et mes enfants rient beaucoup.",
+   "ar": "أعمل عليه بالغناء، ويضحك أطفالي كثيراً.",
+   "start": 396.68,
+   "end": 400.96
+  },
+  {
+   "n": 70,
+   "speaker": "Omar",
+   "en": "En chantant, on oublie la peur, et la prononciation devient meilleure.",
+   "ar": "بالغناء، ننسى الخوف، ويصبح النطق أفضل.",
+   "start": 401.86,
+   "end": 408.14
+  },
+  {
+   "n": 71,
+   "speaker": "Omar",
+   "en": "Franchement, chanter m'a aidé plus que les livres de grammaire.",
+   "ar": "بصراحة، ساعدني الغناء أكثر من كتب القواعد.",
+   "start": 409.04,
+   "end": 413.4
+  },
+  {
+   "n": 72,
+   "speaker": "Omar",
+   "en": "Je ne chante pas bien, mais je chante fort, et personne ne se plaint.",
+   "ar": "لا أغنّي جيداً، لكنني أغنّي بصوت عالٍ، ولا يشتكي أحد.",
+   "start": 414.3,
+   "end": 419.78
+  },
+  {
+   "n": 73,
+   "speaker": "Omar",
+   "en": "Je parle français avec un collègue deux fois par semaine, quelquefois trois.",
+   "ar": "أتحدّث الفرنسية مع زميل مرتين في الأسبوع، وأحياناً ثلاثاً.",
+   "start": 420.68,
+   "end": 426.2
+  },
+  {
+   "n": 74,
+   "speaker": "Omar",
+   "en": "Nous parlons dix minutes, et nous parlons lentement, sans stress.",
+   "ar": "نتحدّث عشر دقائق، ونتحدّث ببطء، دون توتر.",
+   "start": 427.1,
+   "end": 432.54
+  },
+  {
+   "n": 75,
+   "speaker": "Omar",
+   "en": "Il corrige mes phrases gentiment, et je corrige son arabe.",
+   "ar": "يصحّح جملي بلطف، وأنا أصحّح عربيته.",
+   "start": 433.44,
+   "end": 438.08
+  },
+  {
+   "n": 76,
+   "speaker": "Omar",
+   "en": "C'est un échange, et c'est gratuit, et nous rions beaucoup.",
+   "ar": "إنه تبادل، وهو مجاني، ونضحك كثيراً.",
+   "start": 438.98,
+   "end": 443.1
+  },
+  {
+   "n": 77,
+   "speaker": "Omar",
+   "en": "Rarement, je parle avec un client français au téléphone.",
+   "ar": "نادراً ما أتحدّث مع عميل فرنسي في الهاتف.",
+   "start": 444.0,
+   "end": 448.32
+  },
+  {
+   "n": 78,
+   "speaker": "Omar",
+   "en": "Là, je suis nerveux, et je parle trop vite, malheureusement.",
+   "ar": "في تلك الحالة أكون متوتراً، وأتحدّث بسرعة أكثر من اللازم، للأسف.",
+   "start": 449.22,
+   "end": 453.14
+  },
+  {
+   "n": 79,
+   "speaker": "Omar",
+   "en": "Mais je parle, et le client comprend : c'est déjà une victoire.",
+   "ar": "لكنني أتحدّث، والعميل يفهم: هذا نصر بالفعل.",
+   "start": 454.04,
+   "end": 458.56
+  },
+  {
+   "n": 80,
+   "speaker": "Omar",
+   "en": "Jamais je ne raccroche sans avoir dit une phrase entière.",
+   "ar": "لا أنهي مكالمة أبداً دون أن أقول جملة كاملة.",
+   "start": 459.46,
+   "end": 464.82
+  },
+  {
+   "n": 81,
+   "speaker": "Omar",
+   "en": "J'utilise aussi des cartes, avec une application.",
+   "ar": "أستخدم أيضاً بطاقات، مع تطبيق.",
+   "start": 465.72,
+   "end": 469.72
+  },
+  {
+   "n": 82,
+   "speaker": "Omar",
+   "en": "Et je révise en marchant, chaque matin.",
+   "ar": "وأراجع وأنا أمشي، كل صباح.",
+   "start": 470.62,
+   "end": 473.98
+  },
+  {
+   "n": 83,
+   "speaker": "Omar",
+   "en": "En marchant dans la rue, je révise dix cartes, tranquillement.",
+   "ar": "بالمشي في الشارع، أراجع عشر بطاقات، بهدوء.",
+   "start": 474.88,
+   "end": 479.72
+  },
+  {
+   "n": 84,
+   "speaker": "Omar",
+   "en": "Ces cartes reviennent automatiquement, et je ne choisis pas les mots.",
+   "ar": "هذه البطاقات تعود تلقائياً، وأنا لا أختار الكلمات.",
+   "start": 480.62,
+   "end": 485.22
+  },
+  {
+   "n": 85,
+   "speaker": "Omar",
+   "en": "C'est pratique, parce que je révise sans décider quoi réviser.",
+   "ar": "هذا عملي، لأنني أراجع دون أن أقرّر ماذا أراجع.",
+   "start": 486.12,
+   "end": 490.36
+  },
+  {
+   "n": 86,
+   "speaker": "Omar",
+   "en": "Je m'enregistre en lisant un texte, et je m'écoute après.",
+   "ar": "أسجّل صوتي وأنا أقرأ نصاً، ثم أستمع إلى نفسي.",
+   "start": 491.26,
+   "end": 495.38
+  },
+  {
+   "n": 87,
+   "speaker": "Omar",
+   "en": "En m'écoutant, j'entends mes erreurs clairement, et c'est utile.",
+   "ar": "بالاستماع إلى نفسي، أسمع أخطائي بوضوح، وهذا مفيد.",
+   "start": 496.28,
+   "end": 501.52
+  },
+  {
+   "n": 88,
+   "speaker": "Omar",
+   "en": "La première fois, j'étais gêné, et maintenant je ris.",
+   "ar": "في المرة الأولى، شعرت بالحرج، والآن أضحك.",
+   "start": 502.42,
+   "end": 507.14
+  },
+  {
+   "n": 89,
+   "speaker": "Omar",
+   "en": "Mon dictionnaire est sur mon téléphone, et je l'ouvre rarement.",
+   "ar": "قاموسي على هاتفي، وأفتحه نادراً.",
+   "start": 508.04,
+   "end": 513.04
+  },
+  {
+   "n": 90,
+   "speaker": "Omar",
+   "en": "En cherchant chaque mot, je perds le fil de l'histoire.",
+   "ar": "بالبحث عن كل كلمة، أفقد خيط القصة.",
+   "start": 513.94,
+   "end": 518.62
+  },
+  {
+   "n": 91,
+   "speaker": "Omar",
+   "en": "Alors je devine le sens, et je vérifie après la lecture.",
+   "ar": "لذلك أُخمّن المعنى، وأتحقّق بعد القراءة.",
+   "start": 519.52,
+   "end": 524.56
+  },
+  {
+   "n": 92,
+   "speaker": "Omar",
+   "en": "Maintenant, je vais vous dire ce qui ne marche pas pour moi.",
+   "ar": "الآن سأخبركم بما لا ينجح معي.",
+   "start": 525.46,
+   "end": 529.3
+  },
+  {
+   "n": 93,
+   "speaker": "Omar",
+   "en": "Premièrement, lire une grammaire sans parler ne marche pas.",
+   "ar": "أولاً، قراءة كتاب قواعد دون تحدّث لا تنجح.",
+   "start": 530.2,
+   "end": 535.08
+  },
+  {
+   "n": 94,
+   "speaker": "Omar",
+   "en": "Je peux lire une règle dix fois.",
+   "ar": "أستطيع قراءة قاعدة عشر مرات.",
+   "start": 535.98,
+   "end": 538.74
+  },
+  {
+   "n": 95,
+   "speaker": "Omar",
+   "en": "Et je l'oublie complètement le lendemain.",
+   "ar": "وأنساها تماماً في اليوم التالي.",
+   "start": 539.64,
+   "end": 542.36
+  },
+  {
+   "n": 96,
+   "speaker": "Omar",
+   "en": "Deuxièmement, traduire mot à mot ne marche pas du tout.",
+   "ar": "ثانياً، الترجمة كلمة بكلمة لا تنجح على الإطلاق.",
+   "start": 543.26,
+   "end": 547.7
+  },
+  {
+   "n": 97,
+   "speaker": "Omar",
+   "en": "En traduisant chaque mot, je perds le sens de la phrase.",
+   "ar": "بترجمة كل كلمة، أفقد معنى الجملة.",
+   "start": 548.6,
+   "end": 553.36
+  },
+  {
+   "n": 98,
+   "speaker": "Omar",
+   "en": "Et je parle lentement, parce que je traduis dans ma tête.",
+   "ar": "وأتحدّث ببطء، لأنني أترجم في رأسي.",
+   "start": 554.26,
+   "end": 558.98
+  },
+  {
+   "n": 99,
+   "speaker": "Omar",
+   "en": "Troisièmement, apprendre cinquante mots en un jour ne marche pas.",
+   "ar": "ثالثاً، تعلّم خمسين كلمة في يوم لا ينجح.",
+   "start": 559.88,
+   "end": 564.68
+  },
+  {
+   "n": 100,
+   "speaker": "Omar",
+   "en": "Je les oublie complètement le surlendemain, à chaque fois.",
+   "ar": "أنساها تماماً بعد يومين، في كل مرة.",
+   "start": 565.58,
+   "end": 569.9
+  },
+  {
+   "n": 101,
+   "speaker": "Omar",
+   "en": "Le cerveau garde ce qu'il voit souvent, pas ce qu'il voit une fois.",
+   "ar": "الدماغ يحفظ ما يراه كثيراً، لا ما يراه مرة واحدة.",
+   "start": 570.8,
+   "end": 575.68
+  },
+  {
+   "n": 102,
+   "speaker": "Omar",
+   "en": "Quatrièmement, regarder une série sans répéter ne marche pas beaucoup.",
+   "ar": "رابعاً، مشاهدة مسلسل دون تكرار لا تنجح كثيراً.",
+   "start": 576.58,
+   "end": 582.3
+  },
+  {
+   "n": 103,
+   "speaker": "Omar",
+   "en": "C'est agréable, bien sûr, mais ce n'est pas un cours.",
+   "ar": "الأمر ممتع، بالطبع، لكنه ليس درساً.",
+   "start": 583.2,
+   "end": 587.32
+  },
+  {
+   "n": 104,
+   "speaker": "Omar",
+   "en": "Je regarde, je souris, et je n'apprends presque rien.",
+   "ar": "أشاهد، وأبتسم، ولا أتعلّم شيئاً تقريباً.",
+   "start": 588.22,
+   "end": 592.9
+  },
+  {
+   "n": 105,
+   "speaker": "Omar",
+   "en": "Il faut répéter, même si c'est ennuyeux, même si c'est lent.",
+   "ar": "يجب التكرار، حتى لو كان مملاً، وحتى لو كان بطيئاً.",
+   "start": 593.8,
+   "end": 599.92
+  },
+  {
+   "n": 106,
+   "speaker": "Omar",
+   "en": "Cinquièmement, attendre le bon moment ne marche pas non plus.",
+   "ar": "خامساً، انتظار الوقت المناسب لا ينجح أيضاً.",
+   "start": 600.82,
+   "end": 605.42
+  },
+  {
+   "n": 107,
+   "speaker": "Omar",
+   "en": "Le bon moment n'existe pas, et l'année passe très vite.",
+   "ar": "الوقت المناسب لا يوجد، والسنة تمرّ بسرعة كبيرة.",
+   "start": 606.32,
+   "end": 610.96
+  },
+  {
+   "n": 108,
+   "speaker": "Omar",
+   "en": "J'ai perdu six mois comme ça, il y a trois ans.",
+   "ar": "خسرت ستة أشهر هكذا، قبل ثلاث سنوات.",
+   "start": 611.86,
+   "end": 615.66
+  },
+  {
+   "n": 109,
+   "speaker": "Omar",
+   "en": "Je disais : « je commencerai quand j'aurai du temps ».",
+   "ar": "كنت أقول: «سأبدأ عندما يكون لديّ وقت».",
+   "start": 616.56,
+   "end": 620.6
+  },
+  {
+   "n": 110,
+   "speaker": "Omar",
+   "en": "Je n'ai jamais eu de temps, et j'ai commencé quand même.",
+   "ar": "لم يكن لديّ وقت أبداً، وقد بدأت رغم ذلك.",
+   "start": 621.5,
+   "end": 625.86
+  },
+  {
+   "n": 111,
+   "speaker": "Omar",
+   "en": "En commençant mal, on apprend mieux qu'en attendant.",
+   "ar": "بالبدء بشكل سيئ، نتعلّم أفضل من الانتظار.",
+   "start": 626.76,
+   "end": 630.72
+  },
+  {
+   "n": 112,
+   "speaker": "Omar",
+   "en": "Ce n'est pas une phrase élégante, mais elle est vraie.",
+   "ar": "هذه ليست جملة أنيقة، لكنها صحيحة.",
+   "start": 631.62,
+   "end": 635.18
+  },
+  {
+   "n": 113,
+   "speaker": "Omar",
+   "en": "Il y a une dernière chose qui ne marche pas : étudier seul tout le temps.",
+   "ar": "هناك شيء أخير لا ينجح: الدراسة وحدك طوال الوقت.",
+   "start": 636.08,
+   "end": 641.28
+  },
+  {
+   "n": 114,
+   "speaker": "Omar",
+   "en": "Quand j'étudie seul, je prononce mal, et personne ne me corrige.",
+   "ar": "عندما أدرس وحدي، أنطق بشكل خاطئ، ولا يصحّح لي أحد.",
+   "start": 642.18,
+   "end": 648.1
+  },
+  {
+   "n": 115,
+   "speaker": "Omar",
+   "en": "En étudiant seul, je répète mes erreurs pendant des années.",
+   "ar": "بالدراسة وحدي، أكرّر أخطائي سنوات.",
+   "start": 649.0,
+   "end": 654.44
+  },
+  {
+   "n": 116,
+   "speaker": "Omar",
+   "en": "Un professeur, ou un ami, change tout, vraiment.",
+   "ar": "أستاذ، أو صديق، يغيّر كل شيء، حقاً.",
+   "start": 655.34,
+   "end": 659.46
+  },
+  {
+   "n": 117,
+   "speaker": "Omar",
+   "en": "Donc je paie un cours, et je ne regrette pas cet argent.",
+   "ar": "لذلك أدفع ثمن درس، ولا أندم على هذا المال.",
+   "start": 660.36,
+   "end": 664.32
+  },
+  {
+   "n": 118,
+   "speaker": "Omar",
+   "en": "Sixièmement, écouter la radio en travaillant ne marche pas pour moi.",
+   "ar": "سادساً، الاستماع إلى الراديو أثناء العمل لا ينجح معي.",
+   "start": 665.22,
+   "end": 670.9
+  },
+  {
+   "n": 119,
+   "speaker": "Omar",
+   "en": "Je perds la moitié des mots, et je ne comprends pas la fin.",
+   "ar": "أفقد نصف الكلمات، ولا أفهم النهاية.",
+   "start": 671.8,
+   "end": 676.64
+  },
+  {
+   "n": 120,
+   "speaker": "Omar",
+   "en": "En écoutant distraitement, on apprend très peu, honnêtement.",
+   "ar": "بالاستماع دون تركيز، نتعلّم قليلاً جداً، بصراحة.",
+   "start": 677.54,
+   "end": 682.18
+  },
+  {
+   "n": 121,
+   "speaker": "Omar",
+   "en": "Il faut écouter attentivement, même dix minutes seulement.",
+   "ar": "يجب الاستماع بانتباه، ولو عشر دقائق فقط.",
+   "start": 683.08,
+   "end": 687.84
+  },
+  {
+   "n": 122,
+   "speaker": "Omar",
+   "en": "Septièmement, acheter beaucoup de livres ne marche pas.",
+   "ar": "سابعاً، شراء كتب كثيرة لا ينجح.",
+   "start": 688.74,
+   "end": 692.94
+  },
+  {
+   "n": 123,
+   "speaker": "Omar",
+   "en": "J'ai dix livres chez moi, et j'en ai ouvert deux.",
+   "ar": "لديّ عشرة كتب في البيت، وفتحت اثنين منها.",
+   "start": 693.84,
+   "end": 697.92
+  },
+  {
+   "n": 124,
+   "speaker": "Omar",
+   "en": "Les livres sont bien rangés, et ils ne m'apprennent rien seuls.",
+   "ar": "الكتب مرتّبة جيداً، وهي لا تعلّمني شيئاً وحدها.",
+   "start": 698.82,
+   "end": 703.62
+  },
+  {
+   "n": 125,
+   "speaker": "Omar",
+   "en": "En achetant un livre, je crois que je travaille, mais ce n'est pas vrai.",
+   "ar": "بشراء كتاب، أظنّ أنني أعمل، لكن ذلك غير صحيح.",
+   "start": 704.52,
+   "end": 710.04
+  },
+  {
+   "n": 126,
+   "speaker": "Omar",
+   "en": "Voici ce qui marche vraiment pour moi, aujourd'hui, après deux ans.",
+   "ar": "هذا ما ينجح معي فعلاً، اليوم، بعد سنتين.",
+   "start": 710.94,
+   "end": 715.98
+  },
+  {
+   "n": 127,
+   "speaker": "Omar",
+   "en": "Je travaille vingt minutes le matin, et dix minutes le soir.",
+   "ar": "أعمل عشرين دقيقة في الصباح، وعشر دقائق في المساء.",
+   "start": 716.88,
+   "end": 722.24
+  },
+  {
+   "n": 128,
+   "speaker": "Omar",
+   "en": "Vingt minutes, c'est court.",
+   "ar": "عشرون دقيقة وقت قصير.",
+   "start": 723.14,
+   "end": 725.46
+  },
+  {
+   "n": 129,
+   "speaker": "Omar",
+   "en": "Et je ne peux pas dire que je n'ai pas le temps.",
+   "ar": "ولا أستطيع أن أقول إنني لا أملك وقتاً.",
+   "start": 726.36,
+   "end": 729.6
+  },
+  {
+   "n": 130,
+   "speaker": "Omar",
+   "en": "Je mesure mes progrès honnêtement, une fois par mois.",
+   "ar": "أقيس تقدّمي بصدق، مرة في الشهر.",
+   "start": 730.5,
+   "end": 734.5
+  },
+  {
+   "n": 131,
+   "speaker": "Omar",
+   "en": "Je compte les mots que je comprends dans une vidéo de dix minutes.",
+   "ar": "أحصي الكلمات التي أفهمها في فيديو من عشر دقائق.",
+   "start": 735.4,
+   "end": 740.48
+  },
+  {
+   "n": 132,
+   "speaker": "Omar",
+   "en": "Le mois dernier, j'ai compris peut-être soixante pour cent.",
+   "ar": "الشهر الماضي، فهمت ربما ستين بالمئة.",
+   "start": 741.38,
+   "end": 746.3
+  },
+  {
+   "n": 133,
+   "speaker": "Omar",
+   "en": "Ce mois-ci, j'ai compris soixante-cinq pour cent, et j'étais content.",
+   "ar": "هذا الشهر، فهمت خمساً وستين بالمئة، وكنت سعيداً.",
+   "start": 747.2,
+   "end": 752.68
+  },
+  {
+   "n": 134,
+   "speaker": "Omar",
+   "en": "Cinq pour cent, ce n'est pas beaucoup, mais c'est réel.",
+   "ar": "خمسة بالمئة ليست كثيرة، لكنها حقيقية.",
+   "start": 753.58,
+   "end": 757.66
+  },
+  {
+   "n": 135,
+   "speaker": "Omar",
+   "en": "En mesurant, je vois que je progresse, et je continue.",
+   "ar": "بالقياس، أرى أنني أتقدّم، فأكمل.",
+   "start": 758.56,
+   "end": 762.84
+  },
+  {
+   "n": 136,
+   "speaker": "Omar",
+   "en": "Sans mesure, on croit qu'on n'avance pas, et on arrête.",
+   "ar": "دون قياس، نظنّ أننا لا نتقدّم، ونتوقّف.",
+   "start": 763.74,
+   "end": 768.3
+  },
+  {
+   "n": 137,
+   "speaker": "Omar",
+   "en": "Depuis six mois, je prends des cours deux fois par semaine.",
+   "ar": "منذ ستة أشهر، آخذ دروساً مرتين في الأسبوع.",
+   "start": 769.2,
+   "end": 772.8
+  },
+  {
+   "n": 138,
+   "speaker": "Omar",
+   "en": "Le cours coûte cher, mais c'est un investissement sérieux.",
+   "ar": "الدرس غالٍ، لكنه استثمار جدي.",
+   "start": 773.7,
+   "end": 778.54
+  },
+  {
+   "n": 139,
+   "speaker": "Omar",
+   "en": "Mon professeur est patient, et il parle lentement, toujours.",
+   "ar": "أستاذي صبور، ويتحدّث ببطء دائماً.",
+   "start": 779.44,
+   "end": 785.04
+  },
+  {
+   "n": 140,
+   "speaker": "Omar",
+   "en": "En parlant avec lui, je perds la peur de parler.",
+   "ar": "بالتحدّث معه، أفقد الخوف من الكلام.",
+   "start": 785.94,
+   "end": 789.98
+  },
+  {
+   "n": 141,
+   "speaker": "Omar",
+   "en": "La peur, c'est le vrai problème, plus que la grammaire.",
+   "ar": "الخوف هو المشكلة الحقيقية، أكثر من القواعد.",
+   "start": 790.88,
+   "end": 794.92
+  },
+  {
+   "n": 142,
+   "speaker": "Omar",
+   "en": "Je parle français avec ma fille, quelquefois, à table.",
+   "ar": "أتحدّث الفرنسية مع ابنتي أحياناً، على المائدة.",
+   "start": 795.82,
+   "end": 799.9
+  },
+  {
+   "n": 143,
+   "speaker": "Omar",
+   "en": "Elle rit, mais elle répond, et la conversation continue.",
+   "ar": "تضحك، لكنها تجيب، وتستمرّ المحادثة.",
+   "start": 800.8,
+   "end": 805.28
+  },
+  {
+   "n": 144,
+   "speaker": "Omar",
+   "en": "Nous parlons de l'école, des devoirs, et du dîner.",
+   "ar": "نتحدّث عن المدرسة، والواجبات، والعشاء.",
+   "start": 806.18,
+   "end": 811.22
+  },
+  {
+   "n": 145,
+   "speaker": "Omar",
+   "en": "Ce sont des phrases simples, mais elles sont utiles chaque jour.",
+   "ar": "هذه جمل بسيطة، لكنها مفيدة كل يوم.",
+   "start": 812.12,
+   "end": 816.68
+  },
+  {
+   "n": 146,
+   "speaker": "Omar",
+   "en": "En répétant ces phrases chaque jour, elles deviennent naturelles.",
+   "ar": "بتكرار هذه الجمل كل يوم، تصبح طبيعية.",
+   "start": 817.58,
+   "end": 822.3
+  },
+  {
+   "n": 147,
+   "speaker": "Omar",
+   "en": "Un jour, elles sortiront toutes seules, sans effort.",
+   "ar": "يوماً ما، ستخرج وحدها، بلا جهد.",
+   "start": 823.2,
+   "end": 827.48
+  },
+  {
+   "n": 148,
+   "speaker": "Omar",
+   "en": "C'est ça, le but : parler sans traduire, et sans avoir peur.",
+   "ar": "هذا هو الهدف: أن أتحدّث دون ترجمة، ودون خوف.",
+   "start": 828.38,
+   "end": 834.34
+  },
+  {
+   "n": 149,
+   "speaker": "Omar",
+   "en": "Je suis encore loin, mais je suis sur le chemin, doucement.",
+   "ar": "ما زلت بعيداً، لكنني على الطريق، بهدوء.",
+   "start": 835.24,
+   "end": 839.56
+  },
+  {
+   "n": 150,
+   "speaker": "Omar",
+   "en": "Depuis un an, je tiens un petit journal en français.",
+   "ar": "منذ سنة، أكتب مذكرات صغيرة بالفرنسية.",
+   "start": 840.46,
+   "end": 844.42
+  },
+  {
+   "n": 151,
+   "speaker": "Omar",
+   "en": "J'écris trois lignes chaque soir, doucement, sans dictionnaire.",
+   "ar": "أكتب ثلاثة أسطر كل مساء، بهدوء، دون قاموس.",
+   "start": 845.32,
+   "end": 850.92
+  },
+  {
+   "n": 152,
+   "speaker": "Omar",
+   "en": "Mes phrases sont simples, et parfois fausses, mais elles sont à moi.",
+   "ar": "جملي بسيطة، وأحياناً خاطئة، لكنها جملي.",
+   "start": 851.82,
+   "end": 857.34
+  },
+  {
+   "n": 153,
+   "speaker": "Omar",
+   "en": "Personne ne les corrige, c'est mon endroit tranquille.",
+   "ar": "لا يصحّحها أحد، هذا مكاني الهادئ.",
+   "start": 858.24,
+   "end": 862.6
+  },
+  {
+   "n": 154,
+   "speaker": "Omar",
+   "en": "En écrivant, je vois les mots que je ne connais pas.",
+   "ar": "بالكتابة، أرى الكلمات التي لا أعرفها.",
+   "start": 863.5,
+   "end": 866.94
+  },
+  {
+   "n": 155,
+   "speaker": "Omar",
+   "en": "Le lendemain, je cherche ces mots, et je les note dans le carnet.",
+   "ar": "في اليوم التالي، أبحث عن هذه الكلمات، وأدوّنها في الدفتر.",
+   "start": 867.84,
+   "end": 873.28
+  },
+  {
+   "n": 156,
+   "speaker": "Omar",
+   "en": "Voilà ma méthode, en une phrase : écouter, répéter, écrire, et mesurer.",
+   "ar": "هذه طريقتي في جملة واحدة: استمع، كرّر، اكتب، وقِس.",
+   "start": 874.18,
+   "end": 882.3
+  },
+  {
+   "n": 157,
+   "speaker": "Omar",
+   "en": "Ce n'est pas une méthode magique, et je ne suis pas doué.",
+   "ar": "ليست طريقة سحرية، وأنا لست موهوباً.",
+   "start": 883.2,
+   "end": 887.0
+  },
+  {
+   "n": 158,
+   "speaker": "Omar",
+   "en": "Je suis seulement régulier, et la régularité gagne à la fin.",
+   "ar": "أنا فقط منتظم، والانتظام يفوز في النهاية.",
+   "start": 887.9,
+   "end": 892.94
+  },
+  {
+   "n": 159,
+   "speaker": "Omar",
+   "en": "Si vous faites la même chose, vous progresserez aussi, lentement.",
+   "ar": "إذا فعلتم الشيء نفسه، ستتقدّمون أنتم أيضاً، ببطء.",
+   "start": 893.84,
+   "end": 898.52
+  },
+  {
+   "n": 160,
+   "speaker": "Omar",
+   "en": "Vingt minutes aujourd'hui valent mieux qu'une heure la semaine prochaine.",
+   "ar": "عشرون دقيقة اليوم أفضل من ساعة الأسبوع القادم.",
+   "start": 899.42,
+   "end": 903.82
+  },
+  {
+   "n": 161,
+   "speaker": "Omar",
+   "en": "Le dimanche soir, je prépare mon programme de la semaine, calmement.",
+   "ar": "مساء الأحد، أُعدّ برنامج أسبوعي بهدوء.",
+   "start": 904.72,
+   "end": 910.0
+  },
+  {
+   "n": 162,
+   "speaker": "Omar",
+   "en": "J'écris trois objectifs sur une feuille, et je les mets sur la porte.",
+   "ar": "أكتب ثلاثة أهداف على ورقة، وأضعها على الباب.",
+   "start": 910.9,
+   "end": 916.22
+  },
+  {
+   "n": 163,
+   "speaker": "Omar",
+   "en": "Trois objectifs, c'est assez, et je ne mets jamais plus.",
+   "ar": "ثلاثة أهداف كافية، ولا أضع أكثر أبداً.",
+   "start": 917.12,
+   "end": 921.96
+  },
+  {
+   "n": 164,
+   "speaker": "Omar",
+   "en": "En écrivant les objectifs, je les vois chaque matin en sortant.",
+   "ar": "بكتابة الأهداف، أراها كل صباح عند الخروج.",
+   "start": 922.86,
+   "end": 927.66
+  },
+  {
+   "n": 165,
+   "speaker": "Omar",
+   "en": "Mon collègue apprend l'anglais, et nous parlons de nos méthodes.",
+   "ar": "زميلي يتعلّم الإنجليزية، ونتحدّث عن طرقنا.",
+   "start": 928.56,
+   "end": 933.32
+  },
+  {
+   "n": 166,
+   "speaker": "Omar",
+   "en": "Il travaille une heure le samedi, et il progresse rapidement.",
+   "ar": "يعمل ساعة يوم السبت، ويتقدّم بسرعة.",
+   "start": 934.22,
+   "end": 939.54
+  },
+  {
+   "n": 167,
+   "speaker": "Omar",
+   "en": "Chacun sa méthode, mais nous sommes d'accord sur une chose.",
+   "ar": "لكل واحد طريقته، لكننا نتفق على شيء واحد.",
+   "start": 940.44,
+   "end": 944.28
+  },
+  {
+   "n": 168,
+   "speaker": "Omar",
+   "en": "La régularité est plus importante que la durée, vraiment.",
+   "ar": "الانتظام أهم من المدة، حقاً.",
+   "start": 945.18,
+   "end": 949.58
+  },
+  {
+   "n": 169,
+   "speaker": "Omar",
+   "en": "Une heure le samedi vaut moins que dix minutes chaque jour.",
+   "ar": "ساعة يوم السبت أقل قيمة من عشر دقائق كل يوم.",
+   "start": 950.48,
+   "end": 955.32
+  },
+  {
+   "n": 170,
+   "speaker": "Omar",
+   "en": "Depuis un mois, je note aussi les minutes de français dans un tableau.",
+   "ar": "منذ شهر، أسجّل أيضاً دقائق الفرنسية في جدول.",
+   "start": 956.22,
+   "end": 961.42
+  },
+  {
+   "n": 171,
+   "speaker": "Omar",
+   "en": "Le mois dernier, j'ai fait six cent vingt minutes, et j'étais fier.",
+   "ar": "الشهر الماضي، سجّلت ستمئة وعشرين دقيقة، وكنت فخوراً.",
+   "start": 962.32,
+   "end": 967.72
+  },
+  {
+   "n": 172,
+   "speaker": "Omar",
+   "en": "Six cent vingt minutes, c'est dix heures, et ça se voit.",
+   "ar": "ستمئة وعشرون دقيقة تعني عشر ساعات، وهذا يظهر.",
+   "start": 968.62,
+   "end": 972.78
+  },
+  {
+   "n": 173,
+   "speaker": "Omar",
+   "en": "J'apprends le français depuis deux ans, régulièrement.",
+   "ar": "أتعلّم الفرنسية منذ سنتين، بانتظام.",
+   "start": 973.68,
+   "end": 977.4
+  },
+  {
+   "n": 174,
+   "speaker": "Omar",
+   "en": "Je répète à voix haute en écoutant le podcast.",
+   "ar": "أكرّر بصوت عالٍ وأنا أستمع إلى البودكاست.",
+   "start": 978.3,
+   "end": 982.58
+  },
+  {
+   "n": 175,
+   "speaker": "Omar",
+   "en": "J'écris les mots nouveaux dans un petit carnet.",
+   "ar": "أكتب الكلمات الجديدة في دفتر صغير.",
+   "start": 983.48,
+   "end": 987.36
+  },
+  {
+   "n": 176,
+   "speaker": "Omar",
+   "en": "En écoutant chaque matin, j'apprends les sons.",
+   "ar": "بالاستماع كل صباح، أتعلّم الأصوات.",
+   "start": 988.26,
+   "end": 992.26
+  },
+  {
+   "n": 177,
+   "speaker": "Omar",
+   "en": "Je travaille vingt minutes, mais tous les jours.",
+   "ar": "أعمل عشرين دقيقة، لكن كل يوم.",
+   "start": 993.16,
+   "end": 997.24
+  },
+  {
+   "n": 178,
+   "speaker": "Omar",
+   "en": "Je relis mes erreurs deux fois par semaine.",
+   "ar": "أعيد قراءة أخطائي مرتين في الأسبوع.",
+   "start": 998.14,
+   "end": 1001.7
+  },
+  {
+   "n": 179,
+   "speaker": "Omar",
+   "en": "Franchement, chanter m'aide beaucoup.",
+   "ar": "بصراحة، الغناء يساعدني كثيراً.",
+   "start": 1002.6,
+   "end": 1005.48
+  },
+  {
+   "n": 180,
+   "speaker": "Omar",
+   "en": "Je parle lentement, et le client comprend.",
+   "ar": "أتحدّث ببطء، والعميل يفهم.",
+   "start": 1006.38,
+   "end": 1010.38
+  },
+  {
+   "n": 181,
+   "speaker": "Omar",
+   "en": "En mesurant mes progrès, je continue.",
+   "ar": "بقياس تقدّمي، أكمل.",
+   "start": 1011.28,
+   "end": 1014.96
+  },
+  {
+   "n": 182,
+   "speaker": "Omar",
+   "en": "Voilà ma méthode : écouter, répéter, écrire, mesurer.",
+   "ar": "هذه طريقتي: استمع، كرّر، اكتب، قِس.",
+   "start": 1015.86,
+   "end": 1022.3
+  },
+  {
+   "n": 183,
+   "speaker": "Omar",
+   "en": "Aujourd'hui, je vous ai parlé de ma méthode, avec les adverbes en -ment et le gérondif.",
+   "ar": "اليوم حدّثتكم عن طريقتي، مع الأحوال المنتهية بـ«-ment» وصيغة «en + اسم الفاعل».",
+   "start": 1023.2,
+   "end": 1029.48
+  },
+  {
+   "n": 184,
+   "speaker": "Omar",
+   "en": "Dans le prochain épisode, Sara vous raconte un repas qu'elle n'oubliera jamais.",
+   "ar": "في الحلقة القادمة، تحكي لكم سارة عن وجبة لن تنساها أبداً.",
+   "start": 1030.38,
+   "end": 1035.34
+  },
+  {
+   "n": 185,
+   "speaker": "Omar",
+   "en": "Ce podcast fait partie de votre voyage en français avec vos vidéos quotidiennes.",
+   "ar": "هذا البودكاست جزء من رحلتكم في تعلّم الفرنسية مع فيديوهاتكم اليومية.",
+   "start": 1036.24,
+   "end": 1042.28
+  },
+  {
+   "n": 186,
+   "speaker": "Omar",
+   "en": "Regardez votre vidéo chaque jour, enregistrez vos phrases et écoutez le podcast.",
+   "ar": "شاهدوا فيديوكم كل يوم، واحفظوا جملكم، واستمعوا إلى البودكاست.",
+   "start": 1043.18,
+   "end": 1050.62
+  },
+  {
+   "n": 187,
+   "speaker": "Omar",
+   "en": "Petit à petit, jour après jour, vous allez parler français.",
+   "ar": "شيئاً فشيئاً، ويوماً بعد يوم، ستتحدثون الفرنسية.",
+   "start": 1051.52,
+   "end": 1056.76
+  },
+  {
+   "n": 188,
+   "speaker": "Omar",
+   "en": "Merci d'avoir écouté Français Facile, niveau A2.",
+   "ar": "شكراً لاستماعكم إلى «فرنسي فاسيل»، المستوى المبتدئ الثاني.",
+   "start": 1057.66,
+   "end": 1062.06
+  },
+  {
+   "n": 189,
+   "speaker": "Omar",
+   "en": "Continuez à pratiquer, continuez à sourire, et à très bientôt.",
+   "ar": "واصلوا التدريب، وواصلوا الابتسام، وإلى لقاء قريب.",
+   "start": 1062.96,
+   "end": 1068.24
+  },
+  {
+   "n": 190,
+   "speaker": "Omar",
+   "en": "Une dernière fois, notre devise : écouter, répéter, mémoriser.",
+   "ar": "مرة أخيرة، شعارنا: استمعوا، كرّروا، احفظوا.",
+   "start": 1069.14,
+   "end": 1075.22
+  },
+  {
+   "n": 191,
+   "speaker": "Omar",
+   "en": "Écouter. Répéter. Mémoriser.",
+   "ar": "استمعوا. كرّروا. احفظوا.",
+   "start": 1076.12,
+   "end": 1080.12
+  },
+  {
+   "n": 192,
+   "speaker": "Omar",
+   "en": "À la prochaine sur Français Facile.",
+   "ar": "إلى الحلقة القادمة على «فرنسي فاسيل».",
+   "start": 1081.02,
+   "end": 1083.7
+  }
+ ],
+ "lineAudio": {
+  "base": "https://raw.githubusercontent.com/ahmedelzeaky85/french-podcasts-a2/main/ep14/lines/",
+  "ext": "mp3",
+  "count": 192,
+  "ver": "1905e26a",
+  "prefix": "fr-a2-ep14",
+  "bytes": 7426752
+ }
+}

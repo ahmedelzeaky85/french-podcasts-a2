@@ -1,0 +1,42 @@
+{
+ "id": "fr-a2-ep04",
+ "order": 4,
+ "level": "A2",
+ "language": "fr",
+ "titleFr": "À la pharmacie, puis aux urgences",
+ "titleAr": "في الصيدلية وبعدها الطوارئ",
+ "durationSeconds": 1053.3,
+ "renditions": {
+  "720p": {
+   "file": "720.mp4",
+   "bytes": 24621757,
+   "sha256": "47cb927e38ad6d66f365b03d593aa5241a5149587fbd6283e47319487a6b16b8"
+  },
+  "480p": {
+   "file": "480.mp4",
+   "bytes": 19471449,
+   "sha256": "246dcaa306763f3d64414c0443b3b9686515885a62583c31d3ae99e0768e0e0c"
+  },
+  "240p": {
+   "file": "240.mp4",
+   "bytes": 15138425,
+   "sha256": "2285c6f57acc18331db1638f362e5c04b4a68eca83d37579dfb1b0cc02d8d98b"
+  }
+ },
+ "width": 720,
+ "height": 1280,
+ "fps": 15,
+ "lines": 204,
+ "lineAudio": {
+  "base": "https://raw.githubusercontent.com/ahmedelzeaky85/french-podcasts-a2/main/ep04/lines/",
+  "ext": "mp3",
+  "count": 204,
+  "ver": "0960989e",
+  "prefix": "fr-a2-ep04",
+  "bytes": 7111068
+ },
+ "arVtt": "ep04.ar.vtt",
+ "arVttBytes": 21777,
+ "arVttSha256": "72b75056ce8ff79ed8c34040cb9532e2daede801a4876b659c608f5472da4604",
+ "arabicLatinLines": []
+}

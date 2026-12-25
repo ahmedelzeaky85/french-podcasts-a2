@@ -1,0 +1,1715 @@
+{
+ "id": "fr-a2-ep15",
+ "kind": "podcast",
+ "level": "A2",
+ "order": 15,
+ "titleEn": "Un repas que je n'oublierai jamais",
+ "titleAr": "أكلة مش هنساها",
+ "productionStatus": "ready",
+ "voiceRevision": "fr-aoede-charon-1",
+ "producerReleaseHold": false,
+ "releaseStatus": "preview_ready",
+ "holdReasons": [],
+ "durationSeconds": 1121.9,
+ "renditions": [],
+ "missing": [
+  "quizzes"
+ ],
+ "sentences": [],
+ "quiz": [],
+ "quizAvailable": false,
+ "arVtt": null,
+ "mediaNeedsReverify": false,
+ "contentMissing": false,
+ "format": "solo",
+ "transcript": [
+  {
+   "n": 1,
+   "speaker": "Sara",
+   "en": "Bonjour et bienvenue dans Français Facile, le podcast pour apprendre le français pas à pas.",
+   "ar": "أهلاً بكم في «فرنسي فاسيل»، البودكاست لتعلّم الفرنسية خطوة بخطوة.",
+   "start": 0.0,
+   "end": 7.28
+  },
+  {
+   "n": 2,
+   "speaker": "Sara",
+   "en": "C'est le niveau A2, épisode quinze.",
+   "ar": "هذا المستوى المبتدئ الثاني، الحلقة الخامسة عشرة.",
+   "start": 8.18,
+   "end": 11.62
+  },
+  {
+   "n": 3,
+   "speaker": "Sara",
+   "en": "Aujourd'hui, je suis seule avec vous, et je vais vous raconter un repas.",
+   "ar": "اليوم أنا وحدي معكم، وسأحكي لكم عن وجبة.",
+   "start": 12.52,
+   "end": 17.32
+  },
+  {
+   "n": 4,
+   "speaker": "Sara",
+   "en": "C'est un repas que je n'oublierai jamais, et je vais vous dire pourquoi.",
+   "ar": "إنها وجبة لن أنساها أبداً، وسأقول لكم لماذا.",
+   "start": 18.22,
+   "end": 23.02
+  },
+  {
+   "n": 5,
+   "speaker": "Sara",
+   "en": "Dans cet épisode, nous allons mélanger les temps du passé, comme dans une histoire.",
+   "ar": "في هذه الحلقة، سنمزج أزمنة الماضي، كما في القصة.",
+   "start": 23.92,
+   "end": 29.52
+  },
+  {
+   "n": 6,
+   "speaker": "Sara",
+   "en": "Nous allons entendre l'imparfait pour le décor, et le passé composé pour les actions.",
+   "ar": "سنستمع إلى الماضي الناقص للخلفية، والماضي المركّب للأحداث.",
+   "start": 30.42,
+   "end": 36.82
+  },
+  {
+   "n": 7,
+   "speaker": "Sara",
+   "en": "Nous allons aussi utiliser les superlatifs : le meilleur, la plus grande, le plus simple.",
+   "ar": "وسنستخدم أيضاً صيغ التفضيل: الأفضل، والأكبر، والأبسط.",
+   "start": 37.72,
+   "end": 44.68
+  },
+  {
+   "n": 8,
+   "speaker": "Sara",
+   "en": "Et nous allons entendre les pronoms relatifs qui et que, plusieurs fois.",
+   "ar": "وسنستمع إلى ضميري الوصل «qui» و«que» عدة مرات.",
+   "start": 45.58,
+   "end": 51.5
+  },
+  {
+   "n": 9,
+   "speaker": "Sara",
+   "en": "L'histoire se passe dans un village, chez ma grand-mère.",
+   "ar": "تدور القصة في قرية، عند جدّتي.",
+   "start": 52.4,
+   "end": 56.64
+  },
+  {
+   "n": 10,
+   "speaker": "Sara",
+   "en": "Ce village, c'est celui de toute la famille, pas seulement le sien.",
+   "ar": "هذه القرية هي قرية العائلة كلها، لا قريتها وحدها.",
+   "start": 57.54,
+   "end": 62.58
+  },
+  {
+   "n": 11,
+   "speaker": "Sara",
+   "en": "Écoutez d'abord l'histoire, et les phrases importantes viendront après.",
+   "ar": "استمعوا أولاً إلى القصة، وستأتي الجمل المهمة بعدها.",
+   "start": 63.48,
+   "end": 68.4
+  },
+  {
+   "n": 12,
+   "speaker": "Sara",
+   "en": "Installez-vous bien, et fermez les yeux si vous voulez.",
+   "ar": "اجلسوا مرتاحين، وأغمضوا أعينكم إن أردتم.",
+   "start": 69.3,
+   "end": 73.34
+  },
+  {
+   "n": 13,
+   "speaker": "Sara",
+   "en": "On commence il y a huit ans, en septembre.",
+   "ar": "نبدأ قبل ثماني سنوات، في سبتمبر.",
+   "start": 74.24,
+   "end": 77.56
+  },
+  {
+   "n": 14,
+   "speaker": "Sara",
+   "en": "Il y a des repas qu'on oublie tout de suite, et d'autres qu'on n'oublie jamais.",
+   "ar": "هناك وجبات ننساها فوراً، وأخرى لا ننساها أبداً.",
+   "start": 78.46,
+   "end": 83.34
+  },
+  {
+   "n": 15,
+   "speaker": "Sara",
+   "en": "Le repas dont je vais vous parler, c'était le dernier dîner chez ma grand-mère.",
+   "ar": "الوجبة التي سأحكي لكم عنها كانت العشاء الأخير عند جدّتي.",
+   "start": 84.24,
+   "end": 89.04
+  },
+  {
+   "n": 16,
+   "speaker": "Sara",
+   "en": "C'était en septembre, la veille de mon départ pour Le Caire.",
+   "ar": "كان ذلك في سبتمبر، عشية سفري إلى القاهرة.",
+   "start": 89.94,
+   "end": 94.14
+  },
+  {
+   "n": 17,
+   "speaker": "Sara",
+   "en": "J'avais dix-huit ans, et je n'avais jamais quitté le village.",
+   "ar": "كان عمري ثمانية عشر عاماً، ولم أكن قد تركت القرية قطّ.",
+   "start": 95.04,
+   "end": 99.32
+  },
+  {
+   "n": 18,
+   "speaker": "Sara",
+   "en": "Sa maison était petite, et la cuisine était la plus petite pièce.",
+   "ar": "كان بيتها صغيراً، وكان المطبخ أصغر غرفة فيه.",
+   "start": 100.22,
+   "end": 105.82
+  },
+  {
+   "n": 19,
+   "speaker": "Sara",
+   "en": "Pourtant, c'était la pièce la plus chaude de la maison.",
+   "ar": "ومع ذلك، كان أدفأ غرفة في البيت.",
+   "start": 106.72,
+   "end": 110.48
+  },
+  {
+   "n": 20,
+   "speaker": "Sara",
+   "en": "Il y avait toujours quelque chose sur le feu, même en été.",
+   "ar": "كان هناك دائماً شيء على النار، حتى في الصيف.",
+   "start": 111.38,
+   "end": 115.46
+  },
+  {
+   "n": 21,
+   "speaker": "Sara",
+   "en": "Ce soir-là, il y avait une grande marmite de molokhia.",
+   "ar": "في تلك الليلة، كان هناك قدر كبير من الملوخية.",
+   "start": 116.36,
+   "end": 120.84
+  },
+  {
+   "n": 22,
+   "speaker": "Sara",
+   "en": "L'odeur de l'ail remplissait la cour, et les voisins la sentaient.",
+   "ar": "كانت رائحة الثوم تملأ الفناء، وكان الجيران يشمّونها.",
+   "start": 121.74,
+   "end": 126.66
+  },
+  {
+   "n": 23,
+   "speaker": "Sara",
+   "en": "Ma grand-mère cuisinait lentement, comme toujours.",
+   "ar": "كانت جدّتي تطبخ ببطء، كما دائماً.",
+   "start": 127.56,
+   "end": 131.64
+  },
+  {
+   "n": 24,
+   "speaker": "Sara",
+   "en": "Et elle ne mesurait rien.",
+   "ar": "ولم تكن تقيس شيئاً.",
+   "start": 132.54,
+   "end": 134.82
+  },
+  {
+   "n": 25,
+   "speaker": "Sara",
+   "en": "Elle disait que la main connaissait la quantité mieux que les cuillères.",
+   "ar": "كانت تقول إن اليد تعرف المقدار أفضل من الملاعق.",
+   "start": 135.72,
+   "end": 140.32
+  },
+  {
+   "n": 26,
+   "speaker": "Sara",
+   "en": "Moi, j'étais assise sur un tabouret, et je regardais ses mains.",
+   "ar": "أما أنا، فكنت جالسة على مقعد صغير، أنظر إلى يديها.",
+   "start": 141.22,
+   "end": 145.62
+  },
+  {
+   "n": 27,
+   "speaker": "Sara",
+   "en": "Ses mains étaient vieilles et fortes.",
+   "ar": "كانت يداها قديمتين وقويتين.",
+   "start": 146.52,
+   "end": 149.68
+  },
+  {
+   "n": 28,
+   "speaker": "Sara",
+   "en": "Et elles bougeaient sans hésiter.",
+   "ar": "وكانتا تتحرّكان دون تردّد.",
+   "start": 150.58,
+   "end": 153.18
+  },
+  {
+   "n": 29,
+   "speaker": "Sara",
+   "en": "Ce soir-là, elle m'a expliqué la recette pour la première fois.",
+   "ar": "في تلك الليلة، شرحت لي الوصفة لأول مرة.",
+   "start": 154.08,
+   "end": 158.24
+  },
+  {
+   "n": 30,
+   "speaker": "Sara",
+   "en": "Avant, elle disait toujours : « plus tard, plus tard ».",
+   "ar": "قبل ذلك، كانت تقول دائماً: «لاحقاً، لاحقاً».",
+   "start": 159.14,
+   "end": 163.3
+  },
+  {
+   "n": 31,
+   "speaker": "Sara",
+   "en": "Ce soir-là, elle a compris que « plus tard » était arrivé.",
+   "ar": "في تلك الليلة، فهمت أن «لاحقاً» قد وصل.",
+   "start": 164.2,
+   "end": 168.84
+  },
+  {
+   "n": 32,
+   "speaker": "Sara",
+   "en": "Elle m'a montré comment couper l'ail, et comment le faire revenir.",
+   "ar": "أرتني كيف أقطّع الثوم، وكيف أحمّره.",
+   "start": 169.74,
+   "end": 173.82
+  },
+  {
+   "n": 33,
+   "speaker": "Sara",
+   "en": "Ensuite, elle a ajouté le bouillon, doucement, sans se presser.",
+   "ar": "ثم أضافت المرق، بهدوء، دون استعجال.",
+   "start": 174.72,
+   "end": 180.04
+  },
+  {
+   "n": 34,
+   "speaker": "Sara",
+   "en": "La cuisine était sombre.",
+   "ar": "كان المطبخ مظلماً.",
+   "start": 180.94,
+   "end": 183.34
+  },
+  {
+   "n": 35,
+   "speaker": "Sara",
+   "en": "Et la lampe au-dessus de la table était jaune.",
+   "ar": "وكان المصباح فوق الطاولة أصفر.",
+   "start": 184.24,
+   "end": 188.04
+  },
+  {
+   "n": 36,
+   "speaker": "Sara",
+   "en": "Ma mère est arrivée avec des assiettes.",
+   "ar": "وصلت أمي بأطباق.",
+   "start": 188.94,
+   "end": 192.38
+  },
+  {
+   "n": 37,
+   "speaker": "Sara",
+   "en": "Et ma tante est arrivée après.",
+   "ar": "ووصلت خالتي بعدها.",
+   "start": 193.28,
+   "end": 195.76
+  },
+  {
+   "n": 38,
+   "speaker": "Sara",
+   "en": "Les enfants couraient dans la cour, et ils criaient comme toujours.",
+   "ar": "كان الأطفال يركضون في الفناء، ويصرخون كما دائماً.",
+   "start": 196.66,
+   "end": 201.46
+  },
+  {
+   "n": 39,
+   "speaker": "Sara",
+   "en": "Mon oncle a apporté du pain chaud, et il l'a posé sur la table.",
+   "ar": "أحضر عمّي خبزاً ساخناً، ووضعه على الطاولة.",
+   "start": 202.36,
+   "end": 207.8
+  },
+  {
+   "n": 40,
+   "speaker": "Sara",
+   "en": "Le pain était encore chaud, et l'odeur se mélangeait avec celle de l'ail.",
+   "ar": "كان الخبز ما زال ساخناً، وكانت رائحته تختلط برائحة الثوم.",
+   "start": 208.7,
+   "end": 214.02
+  },
+  {
+   "n": 41,
+   "speaker": "Sara",
+   "en": "Ma grand-mère a mis la marmite au milieu de la table.",
+   "ar": "وضعت جدّتي القدر في وسط الطاولة.",
+   "start": 214.92,
+   "end": 220.04
+  },
+  {
+   "n": 42,
+   "speaker": "Sara",
+   "en": "La table était la plus grande de la maison, et elle était pleine.",
+   "ar": "كانت الطاولة أكبر طاولة في البيت، وكانت ممتلئة.",
+   "start": 220.94,
+   "end": 225.86
+  },
+  {
+   "n": 43,
+   "speaker": "Sara",
+   "en": "Il y avait du riz, du poulet, des légumes farcis, et la molokhia.",
+   "ar": "كان هناك أرزّ، ودجاج، وخضار محشية، والملوخية.",
+   "start": 226.76,
+   "end": 233.44
+  },
+  {
+   "n": 44,
+   "speaker": "Sara",
+   "en": "Il y avait aussi une salade verte avec beaucoup de citron.",
+   "ar": "وكان هناك أيضاً سلطة خضراء بكثير من الليمون.",
+   "start": 234.34,
+   "end": 239.38
+  },
+  {
+   "n": 45,
+   "speaker": "Sara",
+   "en": "Tout était simple, et tout était bon, et je n'exagère pas.",
+   "ar": "كان كل شيء بسيطاً، وكل شيء لذيذاً، وأنا لا أبالغ.",
+   "start": 240.28,
+   "end": 244.84
+  },
+  {
+   "n": 46,
+   "speaker": "Sara",
+   "en": "Nous étions douze autour de la table.",
+   "ar": "كنّا اثني عشر حول الطاولة.",
+   "start": 245.74,
+   "end": 248.74
+  },
+  {
+   "n": 47,
+   "speaker": "Sara",
+   "en": "Et nous parlions tous ensemble.",
+   "ar": "وكنّا نتحدّث كلنا معاً.",
+   "start": 249.64,
+   "end": 252.16
+  },
+  {
+   "n": 48,
+   "speaker": "Sara",
+   "en": "Ma grand-mère ne parlait pas beaucoup, mais elle écoutait tout.",
+   "ar": "لم تكن جدّتي تتحدّث كثيراً، لكنها كانت تسمع كل شيء.",
+   "start": 253.06,
+   "end": 258.02
+  },
+  {
+   "n": 49,
+   "speaker": "Sara",
+   "en": "Elle remplissait les assiettes, et elle ne mangeait presque rien.",
+   "ar": "كانت تملأ الأطباق، ولم تكن تأكل شيئاً تقريباً.",
+   "start": 258.92,
+   "end": 263.24
+  },
+  {
+   "n": 50,
+   "speaker": "Sara",
+   "en": "Quand je lui ai demandé pourquoi, elle a souri et elle a répondu.",
+   "ar": "عندما سألتها لماذا، ابتسمت وأجابت.",
+   "start": 264.14,
+   "end": 269.22
+  },
+  {
+   "n": 51,
+   "speaker": "Sara",
+   "en": "Le soleil était tombé derrière les palmiers.",
+   "ar": "كانت الشمس قد غربت خلف النخيل.",
+   "start": 270.12,
+   "end": 273.72
+  },
+  {
+   "n": 52,
+   "speaker": "Sara",
+   "en": "Et la cour était fraîche.",
+   "ar": "وكان الفناء منعشاً.",
+   "start": 274.62,
+   "end": 277.14
+  },
+  {
+   "n": 53,
+   "speaker": "Sara",
+   "en": "Ma grand-mère avait allumé la lampe du porche.",
+   "ar": "كانت جدّتي قد أشعلت مصباح الشرفة.",
+   "start": 278.04,
+   "end": 282.08
+  },
+  {
+   "n": 54,
+   "speaker": "Sara",
+   "en": "Et les insectes tournaient autour.",
+   "ar": "وكانت الحشرات تدور حوله.",
+   "start": 282.98,
+   "end": 286.02
+  },
+  {
+   "n": 55,
+   "speaker": "Sara",
+   "en": "Elle avait mis son vieux tablier bleu, celui qu'elle portait toujours.",
+   "ar": "كانت قد وضعت مريولها الأزرق القديم، الذي كانت تلبسه دائماً.",
+   "start": 286.92,
+   "end": 291.64
+  },
+  {
+   "n": 56,
+   "speaker": "Sara",
+   "en": "Elle lavait le riz trois fois.",
+   "ar": "كانت تغسل الأرزّ ثلاث مرات.",
+   "start": 292.54,
+   "end": 295.62
+  },
+  {
+   "n": 57,
+   "speaker": "Sara",
+   "en": "Et elle comptait les verres à voix haute.",
+   "ar": "وكانت تعدّ الكؤوس بصوت عالٍ.",
+   "start": 296.52,
+   "end": 299.32
+  },
+  {
+   "n": 58,
+   "speaker": "Sara",
+   "en": "Moi, je coupais la coriandre, et mes yeux pleuraient un peu.",
+   "ar": "أما أنا، فكنت أقطّع الكزبرة، وكانت عيناي تدمعان قليلاً.",
+   "start": 300.22,
+   "end": 304.7
+  },
+  {
+   "n": 59,
+   "speaker": "Sara",
+   "en": "Ma grand-mère riait de moi.",
+   "ar": "كانت جدّتي تضحك عليّ.",
+   "start": 305.6,
+   "end": 308.16
+  },
+  {
+   "n": 60,
+   "speaker": "Sara",
+   "en": "Et elle disait que j'étais trop sensible.",
+   "ar": "وكانت تقول إنني حساسة أكثر من اللازم.",
+   "start": 309.06,
+   "end": 311.98
+  },
+  {
+   "n": 61,
+   "speaker": "Sara",
+   "en": "Les voisines sont passées avant le dîner, comme toujours au village.",
+   "ar": "مرّت الجارات قبل العشاء، كما دائماً في القرية.",
+   "start": 312.88,
+   "end": 317.44
+  },
+  {
+   "n": 62,
+   "speaker": "Sara",
+   "en": "Elles ont goûté la molokhia avec une cuillère, et elles ont approuvé.",
+   "ar": "تذوّقن الملوخية بملعقة، ووافقن عليها.",
+   "start": 318.34,
+   "end": 323.74
+  },
+  {
+   "n": 63,
+   "speaker": "Sara",
+   "en": "Une voisine a dit que ma grand-mère avait la meilleure main du village.",
+   "ar": "قالت إحدى الجارات إن جدّتي لها أفضل يد في القرية.",
+   "start": 324.64,
+   "end": 330.32
+  },
+  {
+   "n": 64,
+   "speaker": "Sara",
+   "en": "Ma grand-mère a répondu que c'était seulement l'habitude.",
+   "ar": "أجابت جدّتي أن الأمر مجرد عادة.",
+   "start": 331.22,
+   "end": 335.46
+  },
+  {
+   "n": 65,
+   "speaker": "Sara",
+   "en": "Et elle a souri.",
+   "ar": "وابتسمت.",
+   "start": 336.36,
+   "end": 338.0
+  },
+  {
+   "n": 66,
+   "speaker": "Sara",
+   "en": "Elle a aussi dit qu'un jour je cuisinerais comme elle.",
+   "ar": "وقالت أيضاً إنني سأطبخ مثلها يوماً.",
+   "start": 338.9,
+   "end": 342.66
+  },
+  {
+   "n": 67,
+   "speaker": "Sara",
+   "en": "Et je n'ai rien dit.",
+   "ar": "ولم أقل شيئاً.",
+   "start": 343.56,
+   "end": 345.08
+  },
+  {
+   "n": 68,
+   "speaker": "Sara",
+   "en": "Elle a répondu : « parce que le meilleur plat, c'est celui que les autres mangent ».",
+   "ar": "فأجابت: «لأن أفضل طبق هو الذي يأكله الآخرون».",
+   "start": 345.98,
+   "end": 351.26
+  },
+  {
+   "n": 69,
+   "speaker": "Sara",
+   "en": "Cette phrase, je ne l'ai pas oubliée.",
+   "ar": "هذه الجملة، لم أنسها.",
+   "start": 352.16,
+   "end": 355.08
+  },
+  {
+   "n": 70,
+   "speaker": "Sara",
+   "en": "Et je la dis encore aujourd'hui.",
+   "ar": "وما زلت أقولها حتى اليوم.",
+   "start": 355.98,
+   "end": 358.66
+  },
+  {
+   "n": 71,
+   "speaker": "Sara",
+   "en": "Ce soir-là, la molokhia était la meilleure de ma vie.",
+   "ar": "في تلك الليلة، كانت الملوخية أفضل ملوخية في حياتي.",
+   "start": 359.56,
+   "end": 364.32
+  },
+  {
+   "n": 72,
+   "speaker": "Sara",
+   "en": "Elle était verte et épaisse.",
+   "ar": "كانت خضراء وسميكة.",
+   "start": 365.22,
+   "end": 367.94
+  },
+  {
+   "n": 73,
+   "speaker": "Sara",
+   "en": "Et elle avait un goût d'ail et de coriandre.",
+   "ar": "وكان طعمها طعم الثوم والكزبرة.",
+   "start": 368.84,
+   "end": 372.84
+  },
+  {
+   "n": 74,
+   "speaker": "Sara",
+   "en": "On la mange avec du riz, et on ajoute du poulet au milieu.",
+   "ar": "نأكلها مع الأرزّ، ونضيف الدجاج في الوسط.",
+   "start": 373.74,
+   "end": 378.18
+  },
+  {
+   "n": 75,
+   "speaker": "Sara",
+   "en": "J'ai mangé deux assiettes, et ma tante a ri de moi.",
+   "ar": "أكلت طبقين، وضحكت خالتي عليّ.",
+   "start": 379.08,
+   "end": 383.44
+  },
+  {
+   "n": 76,
+   "speaker": "Sara",
+   "en": "Ma tante est la personne la plus bavarde de la famille.",
+   "ar": "خالتي هي أكثر فرد في العائلة كلاماً.",
+   "start": 384.34,
+   "end": 389.14
+  },
+  {
+   "n": 77,
+   "speaker": "Sara",
+   "en": "Elle a raconté une histoire que tout le monde connaissait déjà.",
+   "ar": "حكت قصة كان الجميع يعرفها بالفعل.",
+   "start": 390.04,
+   "end": 394.44
+  },
+  {
+   "n": 78,
+   "speaker": "Sara",
+   "en": "Tout le monde l'a écoutée quand même, et tout le monde a ri.",
+   "ar": "ومع ذلك استمع الجميع إليها، وضحك الجميع.",
+   "start": 395.34,
+   "end": 399.34
+  },
+  {
+   "n": 79,
+   "speaker": "Sara",
+   "en": "Mon grand-père, qui était assis au bout de la table, ne disait rien.",
+   "ar": "جدّي، الذي كان جالساً في طرف الطاولة، لم يكن يقول شيئاً.",
+   "start": 400.24,
+   "end": 405.2
+  },
+  {
+   "n": 80,
+   "speaker": "Sara",
+   "en": "Il mangeait lentement, et il regardait sa femme avec fierté.",
+   "ar": "كان يأكل ببطء، وكان ينظر إلى زوجته بفخر.",
+   "start": 406.1,
+   "end": 411.58
+  },
+  {
+   "n": 81,
+   "speaker": "Sara",
+   "en": "Il y avait une radio dans la pièce voisine, et elle jouait doucement.",
+   "ar": "كان هناك مذياع في الغرفة المجاورة، وكان يعزف بهدوء.",
+   "start": 412.48,
+   "end": 417.88
+  },
+  {
+   "n": 82,
+   "speaker": "Sara",
+   "en": "Personne ne l'a éteinte, et personne ne l'a écoutée vraiment.",
+   "ar": "لم يطفئه أحد، ولم يستمع إليه أحد حقاً.",
+   "start": 418.78,
+   "end": 423.78
+  },
+  {
+   "n": 83,
+   "speaker": "Sara",
+   "en": "À la fin du repas, ma grand-mère a apporté le thé.",
+   "ar": "في نهاية الطعام، أحضرت جدّتي الشاي.",
+   "start": 424.68,
+   "end": 428.68
+  },
+  {
+   "n": 84,
+   "speaker": "Sara",
+   "en": "Elle l'a apporté dans de petits verres, avec beaucoup de sucre.",
+   "ar": "أحضرته في كؤوس صغيرة، مع كثير من السكر.",
+   "start": 429.58,
+   "end": 434.34
+  },
+  {
+   "n": 85,
+   "speaker": "Sara",
+   "en": "Le thé était très fort, et c'était exactement ce qu'il fallait.",
+   "ar": "كان الشاي قوياً جداً، وكان ذلك بالضبط ما نحتاجه.",
+   "start": 435.24,
+   "end": 440.0
+  },
+  {
+   "n": 86,
+   "speaker": "Sara",
+   "en": "Nous sommes restés à table pendant une heure encore.",
+   "ar": "بقينا على الطاولة ساعة أخرى.",
+   "start": 440.9,
+   "end": 445.1
+  },
+  {
+   "n": 87,
+   "speaker": "Sara",
+   "en": "Les enfants se sont endormis sur les tapis, un par un.",
+   "ar": "نام الأطفال على السجّاد، واحداً بعد الآخر.",
+   "start": 446.0,
+   "end": 450.16
+  },
+  {
+   "n": 88,
+   "speaker": "Sara",
+   "en": "Ma mère a commencé à ranger, et ma grand-mère l'a arrêtée.",
+   "ar": "بدأت أمي ترتّب، فأوقفتها جدّتي.",
+   "start": 451.06,
+   "end": 456.46
+  },
+  {
+   "n": 89,
+   "speaker": "Sara",
+   "en": "Elle a dit : « ce soir, tu ne ranges pas, ce soir tu es une invitée ».",
+   "ar": "قالت: «الليلة لا ترتّبين، الليلة أنتِ ضيفة».",
+   "start": 457.36,
+   "end": 463.28
+  },
+  {
+   "n": 90,
+   "speaker": "Sara",
+   "en": "Ma mère a ri, et elle s'est assise de nouveau.",
+   "ar": "ضحكت أمي، وجلست مرة أخرى.",
+   "start": 464.18,
+   "end": 468.1
+  },
+  {
+   "n": 91,
+   "speaker": "Sara",
+   "en": "C'était la première fois que je voyais ma mère obéir à quelqu'un.",
+   "ar": "كانت المرة الأولى التي أرى فيها أمي تطيع أحداً.",
+   "start": 469.0,
+   "end": 473.64
+  },
+  {
+   "n": 92,
+   "speaker": "Sara",
+   "en": "Cette nuit-là, je n'ai pas dormi beaucoup.",
+   "ar": "في تلك الليلة، لم أنم كثيراً.",
+   "start": 474.54,
+   "end": 477.94
+  },
+  {
+   "n": 93,
+   "speaker": "Sara",
+   "en": "J'ai regardé le plafond, et j'ai pensé au Caire, qui m'attendait.",
+   "ar": "نظرت إلى السقف، وفكّرت في القاهرة التي كانت تنتظرني.",
+   "start": 478.84,
+   "end": 484.04
+  },
+  {
+   "n": 94,
+   "speaker": "Sara",
+   "en": "J'avais peur, et en même temps j'étais contente.",
+   "ar": "كنت خائفة، وفي الوقت نفسه كنت سعيدة.",
+   "start": 484.94,
+   "end": 488.86
+  },
+  {
+   "n": 95,
+   "speaker": "Sara",
+   "en": "La peur et la joie peuvent habiter ensemble, je l'ai appris ce soir-là.",
+   "ar": "الخوف والفرح يمكن أن يسكنا معاً، تعلّمت ذلك في تلك الليلة.",
+   "start": 489.76,
+   "end": 495.2
+  },
+  {
+   "n": 96,
+   "speaker": "Sara",
+   "en": "Il y avait aussi des aubergines farcies, que mon oncle adorait.",
+   "ar": "كانت هناك أيضاً باذنجانات محشية، كان عمّي يعشقها.",
+   "start": 496.1,
+   "end": 501.14
+  },
+  {
+   "n": 97,
+   "speaker": "Sara",
+   "en": "Il en a mangé quatre, et ma mère lui a dit d'arrêter.",
+   "ar": "أكل أربعاً منها، فقالت له أمي أن يتوقّف.",
+   "start": 502.04,
+   "end": 506.68
+  },
+  {
+   "n": 98,
+   "speaker": "Sara",
+   "en": "Il a répondu qu'il arrêterait demain, et tout le monde a ri.",
+   "ar": "فأجاب أنه سيتوقّف غداً، وضحك الجميع.",
+   "start": 507.58,
+   "end": 512.26
+  },
+  {
+   "n": 99,
+   "speaker": "Sara",
+   "en": "Mon cousin est arrivé en retard, avec un gâteau qu'il avait acheté.",
+   "ar": "وصل ابن عمّي متأخراً، ومعه كعكة كان قد اشتراها.",
+   "start": 513.16,
+   "end": 517.84
+  },
+  {
+   "n": 100,
+   "speaker": "Sara",
+   "en": "Ma grand-mère a dit qu'on n'avait pas besoin de gâteau.",
+   "ar": "قالت جدّتي إننا لا نحتاج إلى كعكة.",
+   "start": 518.74,
+   "end": 521.98
+  },
+  {
+   "n": 101,
+   "speaker": "Sara",
+   "en": "Mais elle l'a remercié.",
+   "ar": "لكنها شكرته.",
+   "start": 522.88,
+   "end": 524.88
+  },
+  {
+   "n": 102,
+   "speaker": "Sara",
+   "en": "Elle a coupé le gâteau en petits morceaux.",
+   "ar": "قطّعت الكعكة إلى قطع صغيرة.",
+   "start": 525.78,
+   "end": 528.78
+  },
+  {
+   "n": 103,
+   "speaker": "Sara",
+   "en": "Et elle l'a posé sur la table.",
+   "ar": "ووضعتها على الطاولة.",
+   "start": 529.68,
+   "end": 532.56
+  },
+  {
+   "n": 104,
+   "speaker": "Sara",
+   "en": "La radio a joué une vieille chanson, et ma tante a chanté avec.",
+   "ar": "شغّل المذياع أغنية قديمة، وغنّت خالتي معها.",
+   "start": 533.46,
+   "end": 538.54
+  },
+  {
+   "n": 105,
+   "speaker": "Sara",
+   "en": "Mon grand-père a battu le rythme sur la table, doucement, avec deux doigts.",
+   "ar": "دقّ جدّي الإيقاع على الطاولة، بهدوء، بإصبعين.",
+   "start": 539.44,
+   "end": 545.36
+  },
+  {
+   "n": 106,
+   "speaker": "Sara",
+   "en": "C'est le seul moment où je l'ai vu sourire complètement.",
+   "ar": "هذه المرة الوحيدة التي رأيته فيها يبتسم تماماً.",
+   "start": 546.26,
+   "end": 550.1
+  },
+  {
+   "n": 107,
+   "speaker": "Sara",
+   "en": "La chanson parlait d'un train, et je ne comprenais pas tous les mots.",
+   "ar": "كانت الأغنية تتحدّث عن قطار، ولم أفهم كل الكلمات.",
+   "start": 551.0,
+   "end": 556.4
+  },
+  {
+   "n": 108,
+   "speaker": "Sara",
+   "en": "Ma grand-mère m'a expliqué les paroles, lentement, en arabe d'abord.",
+   "ar": "شرحت لي جدّتي الكلمات، ببطء، بالعربية أولاً.",
+   "start": 557.3,
+   "end": 563.1
+  },
+  {
+   "n": 109,
+   "speaker": "Sara",
+   "en": "Puis elle a répété la chanson en français, pour m'apprendre.",
+   "ar": "ثم كرّرت الأغنية بالفرنسية، لتعلّمني.",
+   "start": 564.0,
+   "end": 568.6
+  },
+  {
+   "n": 110,
+   "speaker": "Sara",
+   "en": "Je ne savais pas qu'elle avait appris le français à l'école, il y a longtemps.",
+   "ar": "لم أكن أعرف أنها تعلّمت الفرنسية في المدرسة، منذ زمن طويل.",
+   "start": 569.5,
+   "end": 573.74
+  },
+  {
+   "n": 111,
+   "speaker": "Sara",
+   "en": "Le lendemain matin, ma grand-mère s'est levée avant tout le monde.",
+   "ar": "في صباح اليوم التالي، استيقظت جدّتي قبل الجميع.",
+   "start": 574.64,
+   "end": 580.6
+  },
+  {
+   "n": 112,
+   "speaker": "Sara",
+   "en": "Elle a préparé un petit sac avec du pain, du fromage et des dattes.",
+   "ar": "أعدّت كيساً صغيراً فيه خبز وجبن وتمر.",
+   "start": 581.5,
+   "end": 587.86
+  },
+  {
+   "n": 113,
+   "speaker": "Sara",
+   "en": "Elle l'a mis dans mon sac sans rien dire.",
+   "ar": "وضعته في حقيبتي دون أن تقول شيئاً.",
+   "start": 588.76,
+   "end": 591.84
+  },
+  {
+   "n": 114,
+   "speaker": "Sara",
+   "en": "Et je l'ai trouvé plus tard.",
+   "ar": "ووجدته بعد ذلك.",
+   "start": 592.74,
+   "end": 595.14
+  },
+  {
+   "n": 115,
+   "speaker": "Sara",
+   "en": "Dans le bus, j'ai pleuré un peu, mais pas longtemps.",
+   "ar": "في الحافلة، بكيت قليلاً، لكن ليس طويلاً.",
+   "start": 596.04,
+   "end": 600.56
+  },
+  {
+   "n": 116,
+   "speaker": "Sara",
+   "en": "Pendant les premiers mois au Caire, j'ai téléphoné chaque semaine.",
+   "ar": "في الأشهر الأولى في القاهرة، كنت أهاتف كل أسبوع.",
+   "start": 601.46,
+   "end": 606.42
+  },
+  {
+   "n": 117,
+   "speaker": "Sara",
+   "en": "Elle me demandait toujours si je mangeais bien.",
+   "ar": "كانت تسألني دائماً إن كنت آكل جيداً.",
+   "start": 607.32,
+   "end": 610.24
+  },
+  {
+   "n": 118,
+   "speaker": "Sara",
+   "en": "Et elle ne demandait jamais si je gagnais de l'argent.",
+   "ar": "ولم تكن تسأل أبداً إن كنت أكسب مالاً.",
+   "start": 611.14,
+   "end": 614.86
+  },
+  {
+   "n": 119,
+   "speaker": "Sara",
+   "en": "Elle est morte deux ans plus tard, en hiver, un mardi.",
+   "ar": "ماتت بعد سنتين، في الشتاء، يوم ثلاثاء.",
+   "start": 615.76,
+   "end": 619.96
+  },
+  {
+   "n": 120,
+   "speaker": "Sara",
+   "en": "Je n'étais pas là, et je ne l'ai pas vue partir.",
+   "ar": "لم أكن هناك، ولم أرها ترحل.",
+   "start": 620.86,
+   "end": 624.1
+  },
+  {
+   "n": 121,
+   "speaker": "Sara",
+   "en": "C'est la chose la plus difficile que je vais vous dire aujourd'hui.",
+   "ar": "هذا أصعب شيء سأقوله لكم اليوم.",
+   "start": 625.0,
+   "end": 629.36
+  },
+  {
+   "n": 122,
+   "speaker": "Sara",
+   "en": "Mais le repas, lui, est resté, et il est resté entier.",
+   "ar": "أما الوجبة، فقد بقيت، وبقيت كاملة.",
+   "start": 630.26,
+   "end": 635.26
+  },
+  {
+   "n": 123,
+   "speaker": "Sara",
+   "en": "Je me souviens de tout : la lampe jaune, l'odeur de l'ail, la marmite.",
+   "ar": "أتذكّر كل شيء: المصباح الأصفر، ورائحة الثوم، والقدر.",
+   "start": 636.16,
+   "end": 643.16
+  },
+  {
+   "n": 124,
+   "speaker": "Sara",
+   "en": "Je me souviens de la voix de ma tante, qui racontait toujours la même histoire.",
+   "ar": "أتذكّر صوت خالتي، التي كانت تحكي القصة نفسها دائماً.",
+   "start": 644.06,
+   "end": 650.14
+  },
+  {
+   "n": 125,
+   "speaker": "Sara",
+   "en": "Je me souviens du silence de mon grand-père, qui était un silence heureux.",
+   "ar": "أتذكّر صمت جدّي، الذي كان صمتاً سعيداً.",
+   "start": 651.04,
+   "end": 656.76
+  },
+  {
+   "n": 126,
+   "speaker": "Sara",
+   "en": "Quand je cuisine la molokhia aujourd'hui, je fais comme elle.",
+   "ar": "عندما أطبخ الملوخية اليوم، أفعل مثلها.",
+   "start": 657.66,
+   "end": 661.86
+  },
+  {
+   "n": 127,
+   "speaker": "Sara",
+   "en": "Je ne mesure pas, et je goûte beaucoup, et je laisse le temps faire.",
+   "ar": "لا أقيس، وأتذوّق كثيراً، وأترك الوقت يفعل.",
+   "start": 662.76,
+   "end": 669.0
+  },
+  {
+   "n": 128,
+   "speaker": "Sara",
+   "en": "Ma molokhia n'est jamais aussi bonne que la sienne.",
+   "ar": "ملوخيتي ليست جيدة مثل ملوخيتها أبداً.",
+   "start": 669.9,
+   "end": 673.82
+  },
+  {
+   "n": 129,
+   "speaker": "Sara",
+   "en": "Et ce n'est pas grave.",
+   "ar": "وذلك لا يهمّ.",
+   "start": 674.72,
+   "end": 676.16
+  },
+  {
+   "n": 130,
+   "speaker": "Sara",
+   "en": "Ma fille dit que c'est la meilleure du monde, et elle le pense.",
+   "ar": "تقول ابنتي إنها الأفضل في العالم، وهي تعني ذلك.",
+   "start": 677.06,
+   "end": 681.38
+  },
+  {
+   "n": 131,
+   "speaker": "Sara",
+   "en": "Les enfants ont toujours faim.",
+   "ar": "الأطفال جائعون دائماً.",
+   "start": 682.28,
+   "end": 684.8
+  },
+  {
+   "n": 132,
+   "speaker": "Sara",
+   "en": "Et les grands-mères ont toujours raison.",
+   "ar": "والجدّات على حقّ دائماً.",
+   "start": 685.7,
+   "end": 688.62
+  },
+  {
+   "n": 133,
+   "speaker": "Sara",
+   "en": "Quand je mets la marmite au milieu de la table, je pense à elle.",
+   "ar": "عندما أضع القدر في وسط الطاولة، أفكّر فيها.",
+   "start": 689.52,
+   "end": 694.52
+  },
+  {
+   "n": 134,
+   "speaker": "Sara",
+   "en": "Je pense à la phrase qu'elle a dite, et qui est devenue ma phrase.",
+   "ar": "أفكّر في الجملة التي قالتها، والتي أصبحت جملتي.",
+   "start": 695.42,
+   "end": 699.46
+  },
+  {
+   "n": 135,
+   "speaker": "Sara",
+   "en": "Un repas, ce n'est pas seulement de la nourriture, c'est une présence.",
+   "ar": "الوجبة ليست طعاماً فقط، بل حضور.",
+   "start": 700.36,
+   "end": 705.16
+  },
+  {
+   "n": 136,
+   "speaker": "Sara",
+   "en": "C'est quelqu'un qui se lève tôt pour vous.",
+   "ar": "إنها شخص يستيقظ مبكراً من أجلك.",
+   "start": 706.06,
+   "end": 708.54
+  },
+  {
+   "n": 137,
+   "speaker": "Sara",
+   "en": "Et quelqu'un qui attend que vous mangiez.",
+   "ar": "وشخص ينتظر أن تأكل.",
+   "start": 709.44,
+   "end": 712.32
+  },
+  {
+   "n": 138,
+   "speaker": "Sara",
+   "en": "C'est pour ça que ce repas est le plus important de ma vie.",
+   "ar": "لهذا هذه الوجبة هي الأهم في حياتي.",
+   "start": 713.22,
+   "end": 717.06
+  },
+  {
+   "n": 139,
+   "speaker": "Sara",
+   "en": "Elle m'a raconté qu'elle avait travaillé dans une école, avant son mariage.",
+   "ar": "حكت لي أنها عملت في مدرسة، قبل زواجها.",
+   "start": 717.96,
+   "end": 722.8
+  },
+  {
+   "n": 140,
+   "speaker": "Sara",
+   "en": "Elle aimait les enfants, et elle aimait les livres, et elle a tout arrêté.",
+   "ar": "كانت تحبّ الأطفال، وكانت تحبّ الكتب، وقد أوقفت كل شيء.",
+   "start": 723.7,
+   "end": 729.22
+  },
+  {
+   "n": 141,
+   "speaker": "Sara",
+   "en": "Elle n'a jamais dit qu'elle regrettait.",
+   "ar": "لم تقل قطّ إنها نادمة.",
+   "start": 730.12,
+   "end": 732.8
+  },
+  {
+   "n": 142,
+   "speaker": "Sara",
+   "en": "Mais je crois qu'elle regrettait un peu.",
+   "ar": "لكنني أظنّ أنها كانت نادمة قليلاً.",
+   "start": 733.7,
+   "end": 736.66
+  },
+  {
+   "n": 143,
+   "speaker": "Sara",
+   "en": "Cette nuit-là, elle m'a dit de continuer, quoi qu'il arrive.",
+   "ar": "في تلك الليلة، قالت لي أن أكمل، مهما حدث.",
+   "start": 737.56,
+   "end": 741.76
+  },
+  {
+   "n": 144,
+   "speaker": "Sara",
+   "en": "Elle a dit : « les études, c'est la seule chose que personne ne peut te prendre ».",
+   "ar": "قالت: «الدراسة هي الشيء الوحيد الذي لا يستطيع أحد أن يأخذه منك».",
+   "start": 742.66,
+   "end": 747.86
+  },
+  {
+   "n": 145,
+   "speaker": "Sara",
+   "en": "Je n'ai pas compris cette phrase tout de suite.",
+   "ar": "لم أفهم هذه الجملة فوراً.",
+   "start": 748.76,
+   "end": 751.76
+  },
+  {
+   "n": 146,
+   "speaker": "Sara",
+   "en": "Mais je l'ai comprise plus tard.",
+   "ar": "لكنني فهمتها لاحقاً.",
+   "start": 752.66,
+   "end": 755.14
+  },
+  {
+   "n": 147,
+   "speaker": "Sara",
+   "en": "Au Caire, les premières semaines ont été très dures.",
+   "ar": "في القاهرة، كانت الأسابيع الأولى صعبة جداً.",
+   "start": 756.04,
+   "end": 760.2
+  },
+  {
+   "n": 148,
+   "speaker": "Sara",
+   "en": "La ville était grande, bruyante, et je ne connaissais personne.",
+   "ar": "كانت المدينة كبيرة وصاخبة، ولم أكن أعرف أحداً.",
+   "start": 761.1,
+   "end": 766.74
+  },
+  {
+   "n": 149,
+   "speaker": "Sara",
+   "en": "Je pensais à la cuisine de ma grand-mère, et à la lampe jaune.",
+   "ar": "كنت أفكّر في مطبخ جدّتي، وفي المصباح الأصفر.",
+   "start": 767.64,
+   "end": 771.88
+  },
+  {
+   "n": 150,
+   "speaker": "Sara",
+   "en": "Alors je cuisinais la molokhia dans ma petite cuisine.",
+   "ar": "فكنت أطبخ الملوخية في مطبخي الصغير.",
+   "start": 772.78,
+   "end": 776.58
+  },
+  {
+   "n": 151,
+   "speaker": "Sara",
+   "en": "Et je l'appelais.",
+   "ar": "وكنت أهاتفها.",
+   "start": 777.48,
+   "end": 778.92
+  },
+  {
+   "n": 152,
+   "speaker": "Sara",
+   "en": "Elle me demandait toujours la même chose : est-ce que le bouillon était bon ?",
+   "ar": "كانت تسألني دائماً الشيء نفسه: هل كان المرق جيداً؟",
+   "start": 779.82,
+   "end": 785.06
+  },
+  {
+   "n": 153,
+   "speaker": "Sara",
+   "en": "Je mentais un peu, et elle le savait, et elle ne le disait pas.",
+   "ar": "كنت أكذب قليلاً، وكانت تعرف، ولم تكن تقول ذلك.",
+   "start": 785.96,
+   "end": 790.48
+  },
+  {
+   "n": 154,
+   "speaker": "Sara",
+   "en": "Maintenant, je vais vous donner quelques phrases utiles de cette histoire.",
+   "ar": "الآن، سأعطيكم بعض الجمل المفيدة من هذه القصة.",
+   "start": 791.38,
+   "end": 796.06
+  },
+  {
+   "n": 155,
+   "speaker": "Sara",
+   "en": "D'abord, le décor : c'était en septembre, il y avait une grande marmite.",
+   "ar": "أولاً، الخلفية: كان ذلك في سبتمبر، وكان هناك قدر كبير.",
+   "start": 796.96,
+   "end": 803.6
+  },
+  {
+   "n": 156,
+   "speaker": "Sara",
+   "en": "L'imparfait décrit, et il ne raconte pas les actions.",
+   "ar": "الماضي الناقص يصف، ولا يحكي الأحداث.",
+   "start": 804.5,
+   "end": 808.74
+  },
+  {
+   "n": 157,
+   "speaker": "Sara",
+   "en": "Ensuite, les actions : elle a coupé l'ail, elle a ajouté le bouillon.",
+   "ar": "ثم الأحداث: قطّعت الثوم، وأضافت المرق.",
+   "start": 809.64,
+   "end": 816.32
+  },
+  {
+   "n": 158,
+   "speaker": "Sara",
+   "en": "Le passé composé avance dans l'histoire, action après action.",
+   "ar": "الماضي المركّب يتقدّم في القصة، حدثاً بعد حدث.",
+   "start": 817.22,
+   "end": 822.98
+  },
+  {
+   "n": 159,
+   "speaker": "Sara",
+   "en": "Quand vous racontez un souvenir, mélangez les deux.",
+   "ar": "عندما تحكون ذكرى، امزجوا الاثنين.",
+   "start": 823.88,
+   "end": 827.6
+  },
+  {
+   "n": 160,
+   "speaker": "Sara",
+   "en": "Et ce sera vivant.",
+   "ar": "وسيكون الحكي حياً.",
+   "start": 828.5,
+   "end": 830.46
+  },
+  {
+   "n": 161,
+   "speaker": "Sara",
+   "en": "Les superlatifs servent à dire ce qui est unique dans le souvenir.",
+   "ar": "صيغ التفضيل تُستخدم لقول ما هو فريد في الذكرى.",
+   "start": 831.36,
+   "end": 836.4
+  },
+  {
+   "n": 162,
+   "speaker": "Sara",
+   "en": "La meilleure, la plus grande, le plus simple : trois exemples de cette histoire.",
+   "ar": "الأفضل، والأكبر، والأبسط: ثلاثة أمثلة من هذه القصة.",
+   "start": 837.3,
+   "end": 844.14
+  },
+  {
+   "n": 163,
+   "speaker": "Sara",
+   "en": "Attention : le meilleur est irrégulier, et il ne prend pas « plus ».",
+   "ar": "انتبهوا: «le meilleur» شاذّ، ولا يأخذ «plus».",
+   "start": 845.04,
+   "end": 851.0
+  },
+  {
+   "n": 164,
+   "speaker": "Sara",
+   "en": "On dit le meilleur repas, et jamais le plus bon repas.",
+   "ar": "نقول «le meilleur repas»، ولا نقول أبداً «le plus bon repas».",
+   "start": 851.9,
+   "end": 856.7
+  },
+  {
+   "n": 165,
+   "speaker": "Sara",
+   "en": "Les relatifs qui et que reviennent tout le temps dans un souvenir.",
+   "ar": "ضميرا الوصل «qui» و«que» يعودان طوال الوقت في الذكرى.",
+   "start": 857.6,
+   "end": 862.68
+  },
+  {
+   "n": 166,
+   "speaker": "Sara",
+   "en": "« Qui » est le sujet : la marmite qui est sur le feu.",
+   "ar": "«qui» فاعل: القدر الذي على النار.",
+   "start": 863.58,
+   "end": 868.42
+  },
+  {
+   "n": 167,
+   "speaker": "Sara",
+   "en": "« Que » est l'objet : la recette que ma grand-mère m'a donnée.",
+   "ar": "«que» مفعول: الوصفة التي أعطتني إياها جدّتي.",
+   "start": 869.32,
+   "end": 874.4
+  },
+  {
+   "n": 168,
+   "speaker": "Sara",
+   "en": "Un truc simple : après « qui », il y a un verbe, après « que », un sujet.",
+   "ar": "طريقة بسيطة: بعد «qui» يأتي فعل، وبعد «que» يأتي فاعل.",
+   "start": 875.3,
+   "end": 882.26
+  },
+  {
+   "n": 169,
+   "speaker": "Sara",
+   "en": "Relisez vos souvenirs avec cette règle, et vous verrez la différence.",
+   "ar": "أعيدوا قراءة ذكرياتكم بهذه القاعدة، وسترون الفرق.",
+   "start": 883.16,
+   "end": 888.2
+  },
+  {
+   "n": 170,
+   "speaker": "Sara",
+   "en": "Et maintenant, à vous : quel repas est-ce que vous n'oubliez pas ?",
+   "ar": "والآن دوركم: أي وجبة لا تنسونها؟",
+   "start": 889.1,
+   "end": 893.86
+  },
+  {
+   "n": 171,
+   "speaker": "Sara",
+   "en": "Prenez trente secondes, et dites trois phrases seulement.",
+   "ar": "خذوا ثلاثين ثانية، وقولوا ثلاث جمل فقط.",
+   "start": 894.76,
+   "end": 899.2
+  },
+  {
+   "n": 172,
+   "speaker": "Sara",
+   "en": "La première phrase : c'était où, et avec qui ?",
+   "ar": "الجملة الأولى: أين كان ذلك، ومع من؟",
+   "start": 900.1,
+   "end": 904.5
+  },
+  {
+   "n": 173,
+   "speaker": "Sara",
+   "en": "La deuxième phrase : qu'est-ce que vous avez mangé ?",
+   "ar": "الجملة الثانية: ماذا أكلتم؟",
+   "start": 905.4,
+   "end": 909.44
+  },
+  {
+   "n": 174,
+   "speaker": "Sara",
+   "en": "La troisième phrase : pourquoi est-ce que vous l'oubliez pas ?",
+   "ar": "الجملة الثالثة: لماذا لا تنسونها؟",
+   "start": 910.34,
+   "end": 914.34
+  },
+  {
+   "n": 175,
+   "speaker": "Sara",
+   "en": "Faites-le maintenant, à voix haute, même seul dans la cuisine.",
+   "ar": "افعلوا ذلك الآن، بصوت عالٍ، ولو وحدكم في المطبخ.",
+   "start": 915.24,
+   "end": 919.68
+  },
+  {
+   "n": 176,
+   "speaker": "Sara",
+   "en": "Si vous ne trouvez pas de mots, utilisez ceux de cette histoire.",
+   "ar": "إذا لم تجدوا كلمات، استخدموا كلمات هذه القصة.",
+   "start": 920.58,
+   "end": 924.86
+  },
+  {
+   "n": 177,
+   "speaker": "Sara",
+   "en": "Personne ne vous écoute, et personne ne vous corrige ici.",
+   "ar": "لا أحد يسمعكم، ولا أحد يصحّح لكم هنا.",
+   "start": 925.76,
+   "end": 930.36
+  },
+  {
+   "n": 178,
+   "speaker": "Sara",
+   "en": "Le plus important, c'est de parler, même mal, même lentement.",
+   "ar": "الأهم هو أن تتحدّثوا، ولو بشكل سيئ، ولو ببطء.",
+   "start": 931.26,
+   "end": 936.62
+  },
+  {
+   "n": 179,
+   "speaker": "Sara",
+   "en": "Un dernier conseil pour raconter un souvenir en français.",
+   "ar": "نصيحة أخيرة لحكي ذكرى بالفرنسية.",
+   "start": 937.52,
+   "end": 941.48
+  },
+  {
+   "n": 180,
+   "speaker": "Sara",
+   "en": "Commencez par le lieu et la date, avec l'imparfait.",
+   "ar": "ابدأوا بالمكان والتاريخ، بالماضي الناقص.",
+   "start": 942.38,
+   "end": 947.06
+  },
+  {
+   "n": 181,
+   "speaker": "Sara",
+   "en": "Continuez avec les actions, au passé composé, une par une.",
+   "ar": "واصلوا بالأحداث، بالماضي المركّب، واحداً واحداً.",
+   "start": 947.96,
+   "end": 953.28
+  },
+  {
+   "n": 182,
+   "speaker": "Sara",
+   "en": "Mettez un superlatif quelque part : le meilleur, le plus beau, le pire.",
+   "ar": "ضعوا صيغة تفضيل في مكان ما: الأفضل، والأجمل، والأسوأ.",
+   "start": 954.18,
+   "end": 961.74
+  },
+  {
+   "n": 183,
+   "speaker": "Sara",
+   "en": "Ajoutez une phrase relative avec qui ou avec que.",
+   "ar": "أضيفوا جملة وصل بـ«qui» أو بـ«que».",
+   "start": 962.64,
+   "end": 967.28
+  },
+  {
+   "n": 184,
+   "speaker": "Sara",
+   "en": "Et terminez par une phrase au futur : je n'oublierai jamais.",
+   "ar": "واختموا بجملة في المستقبل: لن أنسى أبداً.",
+   "start": 968.18,
+   "end": 973.1
+  },
+  {
+   "n": 185,
+   "speaker": "Sara",
+   "en": "C'est exactement la structure de l'histoire que vous venez d'écouter.",
+   "ar": "هذه بالضبط بنية القصة التي سمعتموها الآن.",
+   "start": 974.0,
+   "end": 978.68
+  },
+  {
+   "n": 186,
+   "speaker": "Sara",
+   "en": "Vous avez donc un modèle, et vous pouvez l'utiliser ce soir.",
+   "ar": "لديكم إذن نموذج، ويمكنكم استخدامه هذه الليلة.",
+   "start": 979.58,
+   "end": 983.54
+  },
+  {
+   "n": 187,
+   "speaker": "Sara",
+   "en": "Écrivez cinq lignes, et lisez-les à voix haute avant de dormir.",
+   "ar": "اكتبوا خمسة أسطر، واقرأوها بصوت عالٍ قبل النوم.",
+   "start": 984.44,
+   "end": 989.96
+  },
+  {
+   "n": 188,
+   "speaker": "Sara",
+   "en": "Demain, vous ajouterez deux lignes, et ce sera plus facile.",
+   "ar": "غداً، ستضيفون سطرين، وسيكون الأمر أسهل.",
+   "start": 990.86,
+   "end": 995.54
+  },
+  {
+   "n": 189,
+   "speaker": "Sara",
+   "en": "La mémoire aime les histoires, et les histoires aiment les détails.",
+   "ar": "الذاكرة تحبّ القصص، والقصص تحبّ التفاصيل.",
+   "start": 996.44,
+   "end": 1002.12
+  },
+  {
+   "n": 190,
+   "speaker": "Sara",
+   "en": "Un détail vrai vaut mieux que dix phrases générales.",
+   "ar": "تفصيل واحد صادق أفضل من عشر جمل عامة.",
+   "start": 1003.02,
+   "end": 1007.18
+  },
+  {
+   "n": 191,
+   "speaker": "Sara",
+   "en": "C'était en septembre, la veille de mon départ.",
+   "ar": "كان ذلك في سبتمبر، عشية سفري.",
+   "start": 1008.08,
+   "end": 1012.08
+  },
+  {
+   "n": 192,
+   "speaker": "Sara",
+   "en": "Il y avait une grande marmite de molokhia sur le feu.",
+   "ar": "كان على النار قدر كبير من الملوخية.",
+   "start": 1012.98,
+   "end": 1017.58
+  },
+  {
+   "n": 193,
+   "speaker": "Sara",
+   "en": "Elle a coupé l'ail et elle a ajouté le bouillon.",
+   "ar": "قطّعت الثوم وأضافت المرق.",
+   "start": 1018.48,
+   "end": 1022.32
+  },
+  {
+   "n": 194,
+   "speaker": "Sara",
+   "en": "La table était la plus grande de la maison.",
+   "ar": "كانت الطاولة أكبر طاولة في البيت.",
+   "start": 1023.22,
+   "end": 1026.9
+  },
+  {
+   "n": 195,
+   "speaker": "Sara",
+   "en": "Ce repas était le meilleur de ma vie.",
+   "ar": "كانت هذه الوجبة الأفضل في حياتي.",
+   "start": 1027.8,
+   "end": 1031.36
+  },
+  {
+   "n": 196,
+   "speaker": "Sara",
+   "en": "Elle m'a expliqué la recette qu'elle n'avait jamais donnée.",
+   "ar": "شرحت لي الوصفة التي لم تعطها أبداً.",
+   "start": 1032.26,
+   "end": 1036.18
+  },
+  {
+   "n": 197,
+   "speaker": "Sara",
+   "en": "Mon grand-père, qui ne disait rien, regardait sa femme.",
+   "ar": "جدّي، الذي لم يكن يقول شيئاً، كان ينظر إلى زوجته.",
+   "start": 1037.08,
+   "end": 1041.24
+  },
+  {
+   "n": 198,
+   "speaker": "Sara",
+   "en": "Je cuisine comme elle, sans mesurer et en goûtant.",
+   "ar": "أطبخ مثلها، دون قياس ومع التذوّق.",
+   "start": 1042.14,
+   "end": 1046.74
+  },
+  {
+   "n": 199,
+   "speaker": "Sara",
+   "en": "Un repas, c'est une présence, pas seulement de la nourriture.",
+   "ar": "الوجبة حضور، لا طعام فقط.",
+   "start": 1047.64,
+   "end": 1052.2
+  },
+  {
+   "n": 200,
+   "speaker": "Sara",
+   "en": "C'est le repas que je n'oublierai jamais.",
+   "ar": "إنها الوجبة التي لن أنساها أبداً.",
+   "start": 1053.1,
+   "end": 1056.3
+  },
+  {
+   "n": 201,
+   "speaker": "Sara",
+   "en": "Aujourd'hui, je vous ai raconté un repas, avec l'imparfait, le passé composé et les superlatifs.",
+   "ar": "اليوم حكيت لكم عن وجبة، بالماضي الناقص والماضي المركّب وصيغ التفضيل.",
+   "start": 1057.2,
+   "end": 1066.72
+  },
+  {
+   "n": 202,
+   "speaker": "Sara",
+   "en": "Dans le prochain épisode, Omar vous parle du métier qu'il veut vraiment.",
+   "ar": "في الحلقة القادمة، يحدّثكم عمر عن المهنة التي يريدها حقاً.",
+   "start": 1067.62,
+   "end": 1072.82
+  },
+  {
+   "n": 203,
+   "speaker": "Sara",
+   "en": "Ce podcast fait partie de votre voyage en français avec vos vidéos quotidiennes.",
+   "ar": "هذا البودكاست جزء من رحلتكم في تعلّم الفرنسية مع فيديوهاتكم اليومية.",
+   "start": 1073.72,
+   "end": 1079.24
+  },
+  {
+   "n": 204,
+   "speaker": "Sara",
+   "en": "Regardez votre vidéo chaque jour, enregistrez vos phrases et écoutez le podcast.",
+   "ar": "شاهدوا فيديوكم كل يوم، واحفظوا جملكم، واستمعوا إلى البودكاست.",
+   "start": 1080.14,
+   "end": 1087.7
+  },
+  {
+   "n": 205,
+   "speaker": "Sara",
+   "en": "Petit à petit, jour après jour, vous allez parler français.",
+   "ar": "شيئاً فشيئاً، ويوماً بعد يوم، ستتحدثون الفرنسية.",
+   "start": 1088.6,
+   "end": 1093.56
+  },
+  {
+   "n": 206,
+   "speaker": "Sara",
+   "en": "Merci d'avoir écouté Français Facile, niveau A2.",
+   "ar": "شكراً لاستماعكم إلى «فرنسي فاسيل»، المستوى المبتدئ الثاني.",
+   "start": 1094.46,
+   "end": 1098.78
+  },
+  {
+   "n": 207,
+   "speaker": "Sara",
+   "en": "Continuez à pratiquer, continuez à sourire, et à très bientôt.",
+   "ar": "واصلوا التدريب، وواصلوا الابتسام، وإلى لقاء قريب.",
+   "start": 1099.68,
+   "end": 1105.92
+  },
+  {
+   "n": 208,
+   "speaker": "Sara",
+   "en": "Une dernière fois, notre devise : écouter, répéter, mémoriser.",
+   "ar": "مرة أخيرة، شعارنا: استمعوا، كرّروا، احفظوا.",
+   "start": 1106.82,
+   "end": 1112.7
+  },
+  {
+   "n": 209,
+   "speaker": "Sara",
+   "en": "Écouter. Répéter. Mémoriser.",
+   "ar": "استمعوا. كرّروا. احفظوا.",
+   "start": 1113.6,
+   "end": 1118.24
+  },
+  {
+   "n": 210,
+   "speaker": "Sara",
+   "en": "À la prochaine sur Français Facile.",
+   "ar": "إلى الحلقة القادمة على «فرنسي فاسيل».",
+   "start": 1119.14,
+   "end": 1121.9
+  }
+ ],
+ "lineAudio": {
+  "base": "https://raw.githubusercontent.com/ahmedelzeaky85/french-podcasts-a2/main/ep15/lines/",
+  "ext": "mp3",
+  "count": 210,
+  "ver": "3d1e9bee",
+  "prefix": "fr-a2-ep15",
+  "bytes": 7613226
+ }
+}

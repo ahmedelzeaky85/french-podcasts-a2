@@ -1,0 +1,42 @@
+{
+ "id": "fr-a2-ep08",
+ "order": 8,
+ "level": "A2",
+ "language": "fr",
+ "titleFr": "Un désaccord au travail",
+ "titleAr": "خلاف في الشغل",
+ "durationSeconds": 1010.62,
+ "renditions": {
+  "720p": {
+   "file": "720.mp4",
+   "bytes": 22510302,
+   "sha256": "395da128ec394ead0b2afc982ed1dec7a5dba09a60527948bf9756f3a0ffb84c"
+  },
+  "480p": {
+   "file": "480.mp4",
+   "bytes": 17875679,
+   "sha256": "7516156720bccfb4554e5720d0c76b8c808ec29b1c4d026dbe125c7f39c86f48"
+  },
+  "240p": {
+   "file": "240.mp4",
+   "bytes": 14107978,
+   "sha256": "ca82b98c5f0b4d3fc590a373219aca9db19e103819951740f8802c7c64b49c12"
+  }
+ },
+ "width": 720,
+ "height": 1280,
+ "fps": 15,
+ "lines": 194,
+ "lineAudio": {
+  "base": "https://raw.githubusercontent.com/ahmedelzeaky85/french-podcasts-a2/main/ep08/lines/",
+  "ext": "mp3",
+  "count": 194,
+  "ver": "2ab63867",
+  "prefix": "fr-a2-ep08",
+  "bytes": 6827994
+ },
+ "arVtt": "ep08.ar.vtt",
+ "arVttBytes": 21242,
+ "arVttSha256": "452e41c79702f8f82c6927cb99a5ba01f7a76f99556d23fa15a5e55be63867bc",
+ "arabicLatinLines": []
+}

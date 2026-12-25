@@ -1,0 +1,42 @@
+{
+ "id": "fr-a2-ep09",
+ "order": 9,
+ "level": "A2",
+ "language": "fr",
+ "titleFr": "Chez le coiffeur",
+ "titleAr": "عند الكوافير",
+ "durationSeconds": 1014.26,
+ "renditions": {
+  "720p": {
+   "file": "720.mp4",
+   "bytes": 18478596,
+   "sha256": "bf7e7176e241eccc244917b4e2809160c38e616ff312ce6efc5e2444ca1e0191"
+  },
+  "480p": {
+   "file": "480.mp4",
+   "bytes": 15654480,
+   "sha256": "c9b5df405720523d22fa3f250fb98d23ab98ba883ab467d3e9757121619b6488"
+  },
+  "240p": {
+   "file": "240.mp4",
+   "bytes": 13132939,
+   "sha256": "99c1d849697565f7dec8d94a296de34e85adcdfa356a4dd4d277629727c91e76"
+  }
+ },
+ "width": 720,
+ "height": 1280,
+ "fps": 15,
+ "lines": 204,
+ "lineAudio": {
+  "base": "https://raw.githubusercontent.com/ahmedelzeaky85/french-podcasts-a2/main/ep09/lines/",
+  "ext": "mp3",
+  "count": 204,
+  "ver": "5fd453a1",
+  "prefix": "fr-a2-ep09",
+  "bytes": 6792540
+ },
+ "arVtt": "ep09.ar.vtt",
+ "arVttBytes": 21545,
+ "arVttSha256": "0910b1dc189f73ad49a032eb69b167e6905c080b8b72c7330dc84614a7c15bdf",
+ "arabicLatinLines": []
+}

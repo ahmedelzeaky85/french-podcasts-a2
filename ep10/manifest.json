@@ -1,0 +1,42 @@
+{
+ "id": "fr-a2-ep10",
+ "order": 10,
+ "level": "A2",
+ "language": "fr",
+ "titleFr": "Organiser une soirée",
+ "titleAr": "تنظيم سهرة",
+ "durationSeconds": 975.08,
+ "renditions": {
+  "720p": {
+   "file": "720.mp4",
+   "bytes": 21605952,
+   "sha256": "1f0bf1e4967881c87026f2751654ccdec82578b364e94c457b50841572bf28ca"
+  },
+  "480p": {
+   "file": "480.mp4",
+   "bytes": 17319623,
+   "sha256": "8b4160ab64c18422aa09506e7c4b6e4f383c2dbe7e845d41018b147663600ba5"
+  },
+  "240p": {
+   "file": "240.mp4",
+   "bytes": 13829269,
+   "sha256": "a692db41f56e336f31b938ebd0e408961b9b2f92fa1241a646bab2358f5db195"
+  }
+ },
+ "width": 720,
+ "height": 1280,
+ "fps": 15,
+ "lines": 191,
+ "lineAudio": {
+  "base": "https://raw.githubusercontent.com/ahmedelzeaky85/french-podcasts-a2/main/ep10/lines/",
+  "ext": "mp3",
+  "count": 191,
+  "ver": "10b1a6de",
+  "prefix": "fr-a2-ep10",
+  "bytes": 6561939
+ },
+ "arVtt": "ep10.ar.vtt",
+ "arVttBytes": 20608,
+ "arVttSha256": "c3dec4c72e02133e005658750d7edc879c4f5410bfe372309c3ef58143a66171",
+ "arabicLatinLines": []
+}

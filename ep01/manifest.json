@@ -1,0 +1,42 @@
+{
+ "id": "fr-a2-ep01",
+ "order": 1,
+ "level": "A2",
+ "language": "fr",
+ "titleFr": "Un appartement à louer",
+ "titleAr": "شقة للإيجار",
+ "durationSeconds": 1055.72,
+ "renditions": {
+  "720p": {
+   "file": "720.mp4",
+   "bytes": 24021136,
+   "sha256": "4d8a3aeee82e37af8ce4651c2827d83e3c44168896549f512de4b769a9870357"
+  },
+  "480p": {
+   "file": "480.mp4",
+   "bytes": 19131393,
+   "sha256": "6999a1103f3a3f48f1f5c3829c01ab0ecbd7d312625fa0df949f0e423be23119"
+  },
+  "240p": {
+   "file": "240.mp4",
+   "bytes": 15061515,
+   "sha256": "a6a23cfae044abf5caafb9b20e6c6348a4ca01ee0a5d76fa59da99357615dda9"
+  }
+ },
+ "width": 720,
+ "height": 1280,
+ "fps": 15,
+ "lines": 207,
+ "lineAudio": {
+  "base": "https://raw.githubusercontent.com/ahmedelzeaky85/french-podcasts-a2/main/ep01/lines/",
+  "ext": "mp3",
+  "count": 207,
+  "ver": "f091badf",
+  "prefix": "fr-a2-ep01",
+  "bytes": 7099491
+ },
+ "arVtt": "ep01.ar.vtt",
+ "arVttBytes": 21769,
+ "arVttSha256": "a03b52f9af072353db75caf330f4dd97814c433bbef85490125e2f4fb2f5c105",
+ "arabicLatinLines": []
+}
