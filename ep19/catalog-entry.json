@@ -1,0 +1,1697 @@
+{
+ "id": "fr-a2-ep19",
+ "kind": "podcast",
+ "level": "A2",
+ "order": 19,
+ "titleEn": "Une lettre à mon amie française",
+ "titleAr": "خطاب لصاحبتي الفرنساوية",
+ "productionStatus": "ready",
+ "voiceRevision": "fr-aoede-charon-1",
+ "producerReleaseHold": false,
+ "releaseStatus": "preview_ready",
+ "holdReasons": [],
+ "durationSeconds": 1127.24,
+ "renditions": [
+  {
+   "quality": "720p",
+   "url": "https://raw.githubusercontent.com/ahmedelzeaky85/french-podcasts-a2/main/ep19/720.mp4",
+   "bytes": 24906148,
+   "producerVerified": false,
+   "sha256": "6da1cca54906c1fc102109bb6c4964a066036c80ae85bb3ebf52443130a8197c"
+  },
+  {
+   "quality": "480p",
+   "url": "https://raw.githubusercontent.com/ahmedelzeaky85/french-podcasts-a2/main/ep19/480.mp4",
+   "bytes": 19540300,
+   "producerVerified": false,
+   "sha256": "d8350bcca1ab29cc6399575df63dfafe6d6c2db59d33fdd15b1b45cb25cb5a4e"
+  },
+  {
+   "quality": "240p",
+   "url": "https://raw.githubusercontent.com/ahmedelzeaky85/french-podcasts-a2/main/ep19/240.mp4",
+   "bytes": 11475145,
+   "producerVerified": false,
+   "sha256": "4f2f6ce6f239c4f547042fbf3fbd6fdbc935b1dfa19ca1e8fe03fce4a51c40e3"
+  }
+ ],
+ "missing": [
+  "quizzes"
+ ],
+ "sentences": [],
+ "quiz": [],
+ "quizAvailable": false,
+ "arVtt": "ep19.ar.vtt",
+ "mediaNeedsReverify": false,
+ "contentMissing": false,
+ "format": "solo",
+ "transcript": [
+  {
+   "n": 1,
+   "speaker": "Sara",
+   "en": "Bonjour et bienvenue dans Français Facile, le podcast pour apprendre le français pas à pas.",
+   "ar": "أهلاً بيكم في «فرنسي فاسيل»، البودكاست لتعلّم الفرنسية خطوة بخطوة.",
+   "start": 0.0,
+   "end": 7.72
+  },
+  {
+   "n": 2,
+   "speaker": "Sara",
+   "en": "C'est le niveau A2, épisode dix-neuf.",
+   "ar": "ده المستوى A2، الحلقة التسعتاشر.",
+   "start": 8.62,
+   "end": 12.38
+  },
+  {
+   "n": 3,
+   "speaker": "Sara",
+   "en": "Aujourd'hui, je suis seule avec vous, et j'écris une lettre.",
+   "ar": "النهارده أنا لوحدي معاكم، وبكتب خطاب.",
+   "start": 13.28,
+   "end": 17.32
+  },
+  {
+   "n": 4,
+   "speaker": "Sara",
+   "en": "Une lettre à mon amie française, Camille, qui habite à Lyon.",
+   "ar": "خطاب لصاحبتي الفرنساوية، كاميل، اللي ساكنة في ليون.",
+   "start": 18.22,
+   "end": 23.26
+  },
+  {
+   "n": 5,
+   "speaker": "Sara",
+   "en": "Dans cette lettre, je raconte le passé et je prépare le futur.",
+   "ar": "في الخطاب ده، بحكي عن اللي فات، وبحضّر للي جاي.",
+   "start": 24.16,
+   "end": 29.36
+  },
+  {
+   "n": 6,
+   "speaker": "Sara",
+   "en": "Nous allons donc utiliser les deux temps dans le même texte.",
+   "ar": "فإحنا هنستخدم الزمنين في نفس النص.",
+   "start": 30.26,
+   "end": 34.78
+  },
+  {
+   "n": 7,
+   "speaker": "Sara",
+   "en": "Nous allons aussi apprendre les formules d'une lettre.",
+   "ar": "وهنعرف كمان صيغ الخطاب، من الأول للتوقيع.",
+   "start": 35.68,
+   "end": 39.44
+  },
+  {
+   "n": 8,
+   "speaker": "Sara",
+   "en": "Et nous allons utiliser le mot « où », très fréquent.",
+   "ar": "وهنستخدم كلمة «où»، اللي بتيجي كتير وإحنا بنحكي.",
+   "start": 40.34,
+   "end": 44.58
+  },
+  {
+   "n": 9,
+   "speaker": "Sara",
+   "en": "Par exemple : la ville où elle habite, le marché où nous irons.",
+   "ar": "مثلاً: «المدينة اللي هي ساكنة فيها»، «السوق اللي هنروحه».",
+   "start": 45.48,
+   "end": 50.84
+  },
+  {
+   "n": 10,
+   "speaker": "Sara",
+   "en": "Une lettre, c'est plus lent qu'un message, et c'est beau.",
+   "ar": "الخطاب أبطأ من الرسالة السريعة، وعشان كده هو حلو.",
+   "start": 51.74,
+   "end": 55.82
+  },
+  {
+   "n": 11,
+   "speaker": "Sara",
+   "en": "Écoutez, puis écoutez encore, et répétez à voix haute.",
+   "ar": "اسمعوا، وبعدين اسمعوا تاني، وكرّروا بصوت عالي.",
+   "start": 56.72,
+   "end": 61.48
+  },
+  {
+   "n": 12,
+   "speaker": "Sara",
+   "en": "Commençons par le début de la lettre.",
+   "ar": "نبدأ بأول الخطاب.",
+   "start": 62.38,
+   "end": 65.18
+  },
+  {
+   "n": 13,
+   "speaker": "Sara",
+   "en": "Aujourd'hui, je vais écrire une lettre, une vraie lettre, sur du papier.",
+   "ar": "النهارده هكتب خطاب، خطاب حقيقي، على ورق.",
+   "start": 66.08,
+   "end": 71.52
+  },
+  {
+   "n": 14,
+   "speaker": "Sara",
+   "en": "Je l'écris à mon amie française, Camille, qui habite à Lyon.",
+   "ar": "بكتبه لصاحبتي الفرنساوية، كاميل، اللي ساكنة في ليون.",
+   "start": 72.42,
+   "end": 77.62
+  },
+  {
+   "n": 15,
+   "speaker": "Sara",
+   "en": "Nous nous sommes connues en ligne, il y a deux ans.",
+   "ar": "اتعرفنا على النت من سنتين.",
+   "start": 78.52,
+   "end": 81.88
+  },
+  {
+   "n": 16,
+   "speaker": "Sara",
+   "en": "Elle m'a invitée l'année dernière, et j'ai dit oui tout de suite.",
+   "ar": "هي عزمتني عندها السنة اللي فاتت، وأنا قلت آه على طول.",
+   "start": 82.78,
+   "end": 87.34
+  },
+  {
+   "n": 17,
+   "speaker": "Sara",
+   "en": "Maintenant, je dois lui écrire, parce qu'une invitation, ça se remercie.",
+   "ar": "دلوقتي لازم أكتبلها، لأن العزومة بتتشكر.",
+   "start": 88.24,
+   "end": 93.56
+  },
+  {
+   "n": 18,
+   "speaker": "Sara",
+   "en": "Une lettre, ce n'est pas un message. On prend le temps.",
+   "ar": "الخطاب مش رسالة سريعة. إحنا بناخد وقتنا.",
+   "start": 94.46,
+   "end": 98.74
+  },
+  {
+   "n": 19,
+   "speaker": "Sara",
+   "en": "Alors, on commence par le papier, un stylo, et du calme.",
+   "ar": "فبنبدأ بالورق، وقلم، وشويّة هدوء.",
+   "start": 99.64,
+   "end": 105.36
+  },
+  {
+   "n": 20,
+   "speaker": "Sara",
+   "en": "D'abord, la date, en haut à droite. C'est la règle.",
+   "ar": "الأول، التاريخ، فوق على اليمين. دي القاعدة.",
+   "start": 106.26,
+   "end": 110.42
+  },
+  {
+   "n": 21,
+   "speaker": "Sara",
+   "en": "Le Caire, le dix-huit janvier.",
+   "ar": "القاهرة، تمنتاشر يناير.",
+   "start": 111.32,
+   "end": 113.88
+  },
+  {
+   "n": 22,
+   "speaker": "Sara",
+   "en": "Ensuite, on salue. « Chère Camille » est plus formel.",
+   "ar": "بعد كده بنسلّم. «Chère Camille» أكثر رسمية.",
+   "start": 114.78,
+   "end": 119.7
+  },
+  {
+   "n": 23,
+   "speaker": "Sara",
+   "en": "« Salut Camille » est plus simple, et nous sommes amies.",
+   "ar": "«Salut Camille» أبسط، وإحنا صحاب.",
+   "start": 120.6,
+   "end": 124.6
+  },
+  {
+   "n": 24,
+   "speaker": "Sara",
+   "en": "Je choisis « Chère Camille », parce que la lettre est spéciale.",
+   "ar": "أنا بختار «Chère Camille»، لأن الخطاب ده مخصوص شويّة.",
+   "start": 125.5,
+   "end": 130.1
+  },
+  {
+   "n": 25,
+   "speaker": "Sara",
+   "en": "Après le nom, on demande des nouvelles. « Comment vas-tu ? »",
+   "ar": "بعد الاسم، بنسأل عن الأخبار. «Comment vas-tu?»",
+   "start": 131.0,
+   "end": 135.88
+  },
+  {
+   "n": 26,
+   "speaker": "Sara",
+   "en": "On peut ajouter : et ta famille ? et ton travail ?",
+   "ar": "ونقدر نزيد: و«عيليتك»؟ و«شغلك»؟",
+   "start": 136.78,
+   "end": 141.46
+  },
+  {
+   "n": 27,
+   "speaker": "Sara",
+   "en": "Et on dit pourquoi on écrit : « Je t'écris pour te remercier ».",
+   "ar": "وبنقول إحنا بنكتب ليه: «بكتبلك عشان أشكرك».",
+   "start": 142.36,
+   "end": 148.04
+  },
+  {
+   "n": 28,
+   "speaker": "Sara",
+   "en": "Cette phrase est la clé de la lettre. Elle dit le but.",
+   "ar": "الجملة دي مفتاح الخطاب. هي اللي بتقول الهدف.",
+   "start": 148.94,
+   "end": 153.34
+  },
+  {
+   "n": 29,
+   "speaker": "Sara",
+   "en": "Sans elle, la lettre est un texte. Avec elle, c'est une lettre.",
+   "ar": "من غيرها، الخطاب يبقى نص. ومعاها، يبقى خطاب.",
+   "start": 154.24,
+   "end": 159.32
+  },
+  {
+   "n": 30,
+   "speaker": "Sara",
+   "en": "Puis on remercie précisément, pas seulement « merci ».",
+   "ar": "وبعدين بنشكر بالتحديد، مش «شكراً» وخلاص.",
+   "start": 160.22,
+   "end": 164.86
+  },
+  {
+   "n": 31,
+   "speaker": "Sara",
+   "en": "« Merci pour ton invitation, et merci pour ta patience. »",
+   "ar": "«شكراً على عزومتك، وشكراً على صبرك».",
+   "start": 165.76,
+   "end": 170.08
+  },
+  {
+   "n": 32,
+   "speaker": "Sara",
+   "en": "« Je sais que je réponds lentement, mais je réponds. »",
+   "ar": "«أنا عارفة إني بردّ ببطء، بس بردّ».",
+   "start": 170.98,
+   "end": 174.74
+  },
+  {
+   "n": 33,
+   "speaker": "Sara",
+   "en": "Voilà la première partie : la date, le nom, la question, le merci.",
+   "ar": "كده الجزء الأول: التاريخ، الاسم، السؤال، والشكر.",
+   "start": 175.64,
+   "end": 182.8
+  },
+  {
+   "n": 34,
+   "speaker": "Sara",
+   "en": "Quatre petits morceaux, et la lettre a déjà une forme.",
+   "ar": "أربع حتت صغيرة، والخطاب بقى له شكل.",
+   "start": 183.7,
+   "end": 187.94
+  },
+  {
+   "n": 35,
+   "speaker": "Sara",
+   "en": "On continue avec les nouvelles. Mais avant, un mot sur le papier.",
+   "ar": "هنكمل بالأخبار. بس قبل كده، كلمة عن الورق.",
+   "start": 188.84,
+   "end": 193.8
+  },
+  {
+   "n": 36,
+   "speaker": "Sara",
+   "en": "Une lettre sur du papier, ça se garde. Un message, non.",
+   "ar": "الخطاب على ورق بيتحفظ. الرسالة السريعة لأ.",
+   "start": 194.7,
+   "end": 199.86
+  },
+  {
+   "n": 37,
+   "speaker": "Sara",
+   "en": "Camille m'a écrit à la main, avec une petite photo.",
+   "ar": "كاميل كتبتلي خطاب بإيدها، ومعاه صورة صغيرة.",
+   "start": 200.76,
+   "end": 204.44
+  },
+  {
+   "n": 38,
+   "speaker": "Sara",
+   "en": "La photo montre sa cuisine, et la fenêtre avec des plantes.",
+   "ar": "الصورة بتوضّح مطبخها، والشباك اللي فيه زرع.",
+   "start": 205.34,
+   "end": 211.3
+  },
+  {
+   "n": 39,
+   "speaker": "Sara",
+   "en": "Je l'ai lue trois fois, et je l'ai gardée dans un tiroir.",
+   "ar": "قريته تلات مرات، وحفظته في درج.",
+   "start": 212.2,
+   "end": 216.6
+  },
+  {
+   "n": 40,
+   "speaker": "Sara",
+   "en": "C'est la première lettre française que je garde.",
+   "ar": "ده أول خطاب فرنساوي بحفظه.",
+   "start": 217.5,
+   "end": 220.74
+  },
+  {
+   "n": 41,
+   "speaker": "Sara",
+   "en": "Alors aujourd'hui, je réponds sur du papier, moi aussi.",
+   "ar": "فالنهارده، بردّ على ورق أنا كمان.",
+   "start": 221.64,
+   "end": 225.88
+  },
+  {
+   "n": 42,
+   "speaker": "Sara",
+   "en": "Je vais écrire lentement, et probablement faire des fautes.",
+   "ar": "هكتب بهدوء، والأغلب هعمل غلطات.",
+   "start": 226.78,
+   "end": 231.3
+  },
+  {
+   "n": 43,
+   "speaker": "Sara",
+   "en": "Ce n'est pas grave. Une faute, ça se corrige ; le silence, non.",
+   "ar": "مش مشكلة. الغلطة بتتصحّح، أما السكوت لأ.",
+   "start": 232.2,
+   "end": 237.48
+  },
+  {
+   "n": 44,
+   "speaker": "Sara",
+   "en": "Quand on écrit une lettre, on peut préparer ses phrases.",
+   "ar": "لما بنكتب خطاب، نقدر نحضّر جملنا.",
+   "start": 238.38,
+   "end": 242.34
+  },
+  {
+   "n": 45,
+   "speaker": "Sara",
+   "en": "C'est plus facile que de parler, parce qu'on a le temps.",
+   "ar": "ده أسهل من الكلام، لأن عندنا وقت.",
+   "start": 243.24,
+   "end": 247.16
+  },
+  {
+   "n": 46,
+   "speaker": "Sara",
+   "en": "Une lettre, c'est un bon exercice pour nous aussi.",
+   "ar": "فالخطاب تمرين كويس لينا إحنا كمان.",
+   "start": 248.06,
+   "end": 251.46
+  },
+  {
+   "n": 47,
+   "speaker": "Sara",
+   "en": "Écrivez la date. Écrivez le nom. Écrivez la question. Écrivez le merci.",
+   "ar": "اكتبوا التاريخ. اكتبوا الاسم. اكتبوا السؤال. اكتبوا الشكر.",
+   "start": 252.36,
+   "end": 260.08
+  },
+  {
+   "n": 48,
+   "speaker": "Sara",
+   "en": "Quatre lignes, et vous avez déjà commencé votre lettre.",
+   "ar": "أربع سطور، وإنتوا بدأتوا خطابكم.",
+   "start": 260.98,
+   "end": 265.3
+  },
+  {
+   "n": 49,
+   "speaker": "Sara",
+   "en": "Maintenant, le contenu. Qu'est-ce que je raconte à Camille ?",
+   "ar": "دلوقتي المحتوى. أحكي لكاميل إيه؟",
+   "start": 266.2,
+   "end": 270.36
+  },
+  {
+   "n": 50,
+   "speaker": "Sara",
+   "en": "Je raconte ce qui s'est passé depuis sa lettre.",
+   "ar": "بحكي اللي حصل من ساعة خطابها.",
+   "start": 271.26,
+   "end": 275.46
+  },
+  {
+   "n": 51,
+   "speaker": "Sara",
+   "en": "C'est le passé, et nous allons utiliser le passé composé.",
+   "ar": "ده الماضي، وهنستخدم «passé composé».",
+   "start": 276.36,
+   "end": 281.44
+  },
+  {
+   "n": 52,
+   "speaker": "Sara",
+   "en": "Puis je raconte ce qui va se passer. C'est le futur.",
+   "ar": "وبعدين بحكي اللي هيحصل. ده المستقبل.",
+   "start": 282.34,
+   "end": 286.62
+  },
+  {
+   "n": 53,
+   "speaker": "Sara",
+   "en": "Une lettre, c'est souvent deux temps : hier et demain.",
+   "ar": "الخطاب غالباً زمنين: إمبارح وبكره.",
+   "start": 287.52,
+   "end": 292.32
+  },
+  {
+   "n": 54,
+   "speaker": "Sara",
+   "en": "Et entre les deux, il y a aujourd'hui, et un café.",
+   "ar": "وبين الاتنين، فيه النهارده، وكوباية قهوة.",
+   "start": 293.22,
+   "end": 297.58
+  },
+  {
+   "n": 55,
+   "speaker": "Sara",
+   "en": "C'est exactement ce que je suis en train de faire.",
+   "ar": "وده بالظبط اللي بعمله دلوقتي.",
+   "start": 298.48,
+   "end": 302.16
+  },
+  {
+   "n": 56,
+   "speaker": "Sara",
+   "en": "Alors, passons aux nouvelles. Je commence par la famille.",
+   "ar": "فيلا نروح للأخبار. هبدأ بالعيلة.",
+   "start": 303.06,
+   "end": 307.78
+  },
+  {
+   "n": 57,
+   "speaker": "Sara",
+   "en": "D'abord la famille, parce que Camille demande toujours des nouvelles.",
+   "ar": "الأول العيلة، لأن كاميل دايماً بتسأل عن الولاد.",
+   "start": 308.68,
+   "end": 313.52
+  },
+  {
+   "n": 58,
+   "speaker": "Sara",
+   "en": "Les enfants vont bien, et ils grandissent vite, trop vite.",
+   "ar": "الولاد بخير، وبيكبروا بسرعة، بسرعة أوي.",
+   "start": 314.42,
+   "end": 319.14
+  },
+  {
+   "n": 59,
+   "speaker": "Sara",
+   "en": "Ma fille a commencé une nouvelle classe en septembre.",
+   "ar": "بنتي بدأت فصل جديد في سبتمبر.",
+   "start": 320.04,
+   "end": 324.16
+  },
+  {
+   "n": 60,
+   "speaker": "Sara",
+   "en": "Le premier jour, elle a pleuré, et le deuxième jour, elle a ri.",
+   "ar": "أول يوم عيّطت، وتاني يوم ضحكت.",
+   "start": 325.06,
+   "end": 331.02
+  },
+  {
+   "n": 61,
+   "speaker": "Sara",
+   "en": "Mon fils, lui, a appris à faire du vélo cet été.",
+   "ar": "ابني بقى، اتعلم يركب عجلة الصيف اللي فات.",
+   "start": 331.92,
+   "end": 335.6
+  },
+  {
+   "n": 62,
+   "speaker": "Sara",
+   "en": "Il est tombé deux fois, et il s'est relevé deux fois.",
+   "ar": "وقع مرتين، وقام مرتين.",
+   "start": 336.5,
+   "end": 340.78
+  },
+  {
+   "n": 63,
+   "speaker": "Sara",
+   "en": "Maintenant, il roule dans la rue, et je cours derrière lui.",
+   "ar": "دلوقتي بيركب في الشارع، وأنا بجري وراه.",
+   "start": 341.68,
+   "end": 345.84
+  },
+  {
+   "n": 64,
+   "speaker": "Sara",
+   "en": "Omar travaille toujours dans la même entreprise, depuis cinq ans.",
+   "ar": "عمر لسه في نفس الشركة، من خمس سنين.",
+   "start": 346.74,
+   "end": 351.5
+  },
+  {
+   "n": 65,
+   "speaker": "Sara",
+   "en": "Il a suivi une formation en octobre, et il a beaucoup aimé.",
+   "ar": "عمل تدريب في أكتوبر، وعجبه أوي.",
+   "start": 352.4,
+   "end": 357.0
+  },
+  {
+   "n": 66,
+   "speaker": "Sara",
+   "en": "Il étudie le français vingt minutes le matin, avant les autres.",
+   "ar": "بيدرس الفرنساوي عشرين دقيقة الصبح، قبل الكل.",
+   "start": 357.9,
+   "end": 363.02
+  },
+  {
+   "n": 67,
+   "speaker": "Sara",
+   "en": "Moi, j'ai changé de service au travail en novembre.",
+   "ar": "أنا بقى، غيّرت قسم في الشغل في نوفمبر.",
+   "start": 363.92,
+   "end": 367.88
+  },
+  {
+   "n": 68,
+   "speaker": "Sara",
+   "en": "Ce n'est pas un nouveau travail, c'est un nouveau bureau.",
+   "ar": "ده مش شغل جديد، ده مكتب جديد.",
+   "start": 368.78,
+   "end": 372.86
+  },
+  {
+   "n": 69,
+   "speaker": "Sara",
+   "en": "Le bureau est plus petit, mais la fenêtre est plus grande.",
+   "ar": "المكتب أصغر، بس الشباك أكبر.",
+   "start": 373.76,
+   "end": 378.4
+  },
+  {
+   "n": 70,
+   "speaker": "Sara",
+   "en": "J'ai aussi commencé à marcher le soir, après le dîner.",
+   "ar": "وكمان بدأت أمشي بالليل، عشرين دقيقة، بعد العشا.",
+   "start": 379.3,
+   "end": 383.3
+  },
+  {
+   "n": 71,
+   "speaker": "Sara",
+   "en": "Je ne marche pas vite, mais je marche tous les jours.",
+   "ar": "مش بمشي بسرعة، بس بمشي كل يوم.",
+   "start": 384.2,
+   "end": 388.32
+  },
+  {
+   "n": 72,
+   "speaker": "Sara",
+   "en": "Le médecin m'a dit que c'était bien, alors je continue.",
+   "ar": "الدكتور قالي إن ده كويس، فأنا بكمّل.",
+   "start": 389.22,
+   "end": 392.94
+  },
+  {
+   "n": 73,
+   "speaker": "Sara",
+   "en": "Et le français ? Le français avance lentement, mais il avance.",
+   "ar": "والفرنساوي؟ الفرنساوي بيتقدم بهدوء، بس بيتقدم.",
+   "start": 393.84,
+   "end": 399.32
+  },
+  {
+   "n": 74,
+   "speaker": "Sara",
+   "en": "J'ai regardé une vidéo chaque jour, et j'ai répété les phrases.",
+   "ar": "اتفرجت على فيديو كل يوم، وكرّرت الجمل.",
+   "start": 400.22,
+   "end": 405.58
+  },
+  {
+   "n": 75,
+   "speaker": "Sara",
+   "en": "Certaines phrases sont restées, et d'autres sont parties.",
+   "ar": "في جمل فضلت، وفي جمل طارت.",
+   "start": 406.48,
+   "end": 410.96
+  },
+  {
+   "n": 76,
+   "speaker": "Sara",
+   "en": "C'est normal. Une langue, ça se perd un peu chaque semaine.",
+   "ar": "ده طبيعي. اللغة بتضيع شويّة كل أسبوع.",
+   "start": 411.86,
+   "end": 416.1
+  },
+  {
+   "n": 77,
+   "speaker": "Sara",
+   "en": "Alors je révise le dimanche, avec un cahier et un stylo.",
+   "ar": "فبراجع يوم الحد، بدفتر وقلم.",
+   "start": 417.0,
+   "end": 422.24
+  },
+  {
+   "n": 78,
+   "speaker": "Sara",
+   "en": "Camille m'a demandé comment j'apprenais. Voilà ma réponse.",
+   "ar": "كاميل سألتني بتعلم إزاي. دي إجابتي.",
+   "start": 423.14,
+   "end": 427.54
+  },
+  {
+   "n": 79,
+   "speaker": "Sara",
+   "en": "Nous avons eu un problème d'eau en février, dans la cuisine.",
+   "ar": "كان عندنا مشكلة مياه في فبراير، في المطبخ.",
+   "start": 428.44,
+   "end": 432.36
+  },
+  {
+   "n": 80,
+   "speaker": "Sara",
+   "en": "Le plombier est venu deux fois, et la deuxième fois, il a trouvé.",
+   "ar": "السباك جه مرتين، وتاني مرة لقيها.",
+   "start": 433.26,
+   "end": 438.82
+  },
+  {
+   "n": 81,
+   "speaker": "Sara",
+   "en": "Am Ahmed, du rez-de-chaussée, a aidé Omar ce jour-là.",
+   "ar": "عم أحمد، من الدور الأرضي، ساعد عمر اليوم ده.",
+   "start": 439.72,
+   "end": 444.04
+  },
+  {
+   "n": 82,
+   "speaker": "Sara",
+   "en": "Il a trente ans dans l'immeuble, et il connaît tout le monde.",
+   "ar": "عنده تلاتين سنة في العمارة، ويعرف كل الناس.",
+   "start": 444.94,
+   "end": 448.9
+  },
+  {
+   "n": 83,
+   "speaker": "Sara",
+   "en": "Nadia, ma voisine, a eu un bébé en mars.",
+   "ar": "نادية، جارتي، خلفت بيبي في مارس.",
+   "start": 449.8,
+   "end": 454.12
+  },
+  {
+   "n": 84,
+   "speaker": "Sara",
+   "en": "Alors le quartier a changé un peu, avec une poussette dans l'escalier.",
+   "ar": "فالحي اتغيّر شويّة، مع عربية بيبي في السلم.",
+   "start": 455.02,
+   "end": 459.58
+  },
+  {
+   "n": 85,
+   "speaker": "Sara",
+   "en": "Nous avons fêté son retour à la maison avec un gâteau.",
+   "ar": "احتفلنا برجوعها البيت بتورتة.",
+   "start": 460.48,
+   "end": 464.68
+  },
+  {
+   "n": 86,
+   "speaker": "Sara",
+   "en": "C'était simple, c'était le soir, et tout le monde était fatigué.",
+   "ar": "كان بسيط، وكان بالليل، وكل الناس كانت تعبانة.",
+   "start": 465.58,
+   "end": 471.06
+  },
+  {
+   "n": 87,
+   "speaker": "Sara",
+   "en": "Voilà les nouvelles. Ce n'est pas une grande vie, mais elle est pleine.",
+   "ar": "كده الأخبار. دي مش حياة كبيرة، بس مليانة.",
+   "start": 471.96,
+   "end": 477.28
+  },
+  {
+   "n": 88,
+   "speaker": "Sara",
+   "en": "Camille a écrit que sa ville était calme en hiver.",
+   "ar": "كاميل كتبت إن مدينتها هادية في الشتا.",
+   "start": 478.18,
+   "end": 482.38
+  },
+  {
+   "n": 89,
+   "speaker": "Sara",
+   "en": "Elle a écrit qu'elle travaillait dans une petite librairie.",
+   "ar": "كتبت إنها بتشتغل في مكتبة صغيرة.",
+   "start": 483.28,
+   "end": 487.52
+  },
+  {
+   "n": 90,
+   "speaker": "Sara",
+   "en": "Elle a écrit qu'elle avait un chat gris qui dormait partout.",
+   "ar": "كتبت إن عندها قطة رمادية، والقطة بتنم في أي حتة.",
+   "start": 488.42,
+   "end": 492.9
+  },
+  {
+   "n": 91,
+   "speaker": "Sara",
+   "en": "Le discours indirect, c'est ça : « elle a écrit que… »",
+   "ar": "الكلام غير المباشر هو ده: «هي كتبت إن…».",
+   "start": 493.8,
+   "end": 497.8
+  },
+  {
+   "n": 92,
+   "speaker": "Sara",
+   "en": "On ne répète pas ses mots, on rapporte son idée.",
+   "ar": "إحنا مش بنكرّر كلامها، إحنا بننقل فكرتها.",
+   "start": 498.7,
+   "end": 502.82
+  },
+  {
+   "n": 93,
+   "speaker": "Sara",
+   "en": "Quand on rapporte, le temps change : elle écrit « je travaille »,",
+   "ar": "لما بننقل، الزمن بيتغيّر كتير: هي بتكتب «je travaille»،",
+   "start": 503.72,
+   "end": 509.76
+  },
+  {
+   "n": 94,
+   "speaker": "Sara",
+   "en": "et moi j'écris « elle a écrit qu'elle travaillait ».",
+   "ar": "وأنا بكتب «elle a écrit qu'elle travaillait».",
+   "start": 510.66,
+   "end": 514.42
+  },
+  {
+   "n": 95,
+   "speaker": "Sara",
+   "en": "Ce n'est pas facile, mais c'est très utile dans une lettre.",
+   "ar": "ده مش سهل، بس مفيد جداً في الخطاب.",
+   "start": 515.32,
+   "end": 519.36
+  },
+  {
+   "n": 96,
+   "speaker": "Sara",
+   "en": "Avec le discours indirect, on peut raconter une autre personne.",
+   "ar": "بالكلام غير المباشر، نقدر نحكي عن حد تاني.",
+   "start": 520.26,
+   "end": 525.42
+  },
+  {
+   "n": 97,
+   "speaker": "Sara",
+   "en": "Et une lettre, c'est souvent l'histoire de deux personnes.",
+   "ar": "والخطاب غالباً حكاية شخصين.",
+   "start": 526.32,
+   "end": 530.68
+  },
+  {
+   "n": 98,
+   "speaker": "Sara",
+   "en": "Maintenant, le futur. Parce qu'une lettre sans futur est un rapport.",
+   "ar": "دلوقتي المستقبل. لأن الخطاب من غير مستقبل يبقى تقرير.",
+   "start": 531.58,
+   "end": 536.82
+  },
+  {
+   "n": 99,
+   "speaker": "Sara",
+   "en": "Le futur, ici, c'est le voyage. Et le voyage, c'est Lyon.",
+   "ar": "المستقبل هنا هو السفر. والسفر هو ليون.",
+   "start": 537.72,
+   "end": 542.76
+  },
+  {
+   "n": 100,
+   "speaker": "Sara",
+   "en": "Je vais vous raconter ce que je vais écrire.",
+   "ar": "هحكيلكم هكتب إيه.",
+   "start": 543.66,
+   "end": 546.74
+  },
+  {
+   "n": 101,
+   "speaker": "Sara",
+   "en": "Je vais partir au printemps, quand il fera moins chaud ici.",
+   "ar": "هسافر في الربيع، لما الحر يقل هنا.",
+   "start": 547.64,
+   "end": 552.36
+  },
+  {
+   "n": 102,
+   "speaker": "Sara",
+   "en": "J'irai à Lyon en avion, parce que le train est trop long.",
+   "ar": "هروح ليون بالطيارة، لأن القطر طويل أوي.",
+   "start": 553.26,
+   "end": 557.54
+  },
+  {
+   "n": 103,
+   "speaker": "Sara",
+   "en": "Je resterai deux semaines chez Camille, dans son appartement.",
+   "ar": "هقعد أسبوعين عند كاميل، في شقتها.",
+   "start": 558.44,
+   "end": 562.88
+  },
+  {
+   "n": 104,
+   "speaker": "Sara",
+   "en": "Son appartement est petit, mais il est près du marché.",
+   "ar": "شقتها صغيرة، بس قريبة من السوق.",
+   "start": 563.78,
+   "end": 568.22
+  },
+  {
+   "n": 105,
+   "speaker": "Sara",
+   "en": "Le marché du samedi matin, c'est là où nous irons d'abord.",
+   "ar": "سوق صبيحة السبت، هو أول حتة هنروحها.",
+   "start": 569.12,
+   "end": 573.64
+  },
+  {
+   "n": 106,
+   "speaker": "Sara",
+   "en": "Camille dit qu'on y mangera le meilleur fromage de la région.",
+   "ar": "كاميل بتقول إننا هناك هنكل أحسن جبنة في المنطقة.",
+   "start": 574.54,
+   "end": 578.98
+  },
+  {
+   "n": 107,
+   "speaker": "Sara",
+   "en": "J'ai déjà goûté le fromage français, mais jamais celui-là.",
+   "ar": "أنا دقت جبنة فرنساوي قبل كده، بس عمرها ما كانت دي.",
+   "start": 579.88,
+   "end": 583.88
+  },
+  {
+   "n": 108,
+   "speaker": "Sara",
+   "en": "Nous marcherons, et elle me montrera les vieilles rues.",
+   "ar": "هنمشي في البلد، وهي هتوريني الشوارع القديمة.",
+   "start": 584.78,
+   "end": 589.26
+  },
+  {
+   "n": 109,
+   "speaker": "Sara",
+   "en": "Lyon est une ville où deux rivières se rencontrent.",
+   "ar": "ليون مدينة نهرين بيتقابلوا فيها.",
+   "start": 590.16,
+   "end": 594.48
+  },
+  {
+   "n": 110,
+   "speaker": "Sara",
+   "en": "C'est une ville où il y a beaucoup d'escaliers.",
+   "ar": "دي مدينة فيها سلالم كتير وميادين صغيرة.",
+   "start": 595.38,
+   "end": 598.94
+  },
+  {
+   "n": 111,
+   "speaker": "Sara",
+   "en": "Nous monterons sur la colline, et nous regarderons d'en haut.",
+   "ar": "هنطلع للتل، وهنبص على البلد من فوق.",
+   "start": 599.84,
+   "end": 604.44
+  },
+  {
+   "n": 112,
+   "speaker": "Sara",
+   "en": "Je prendrai des photos, et j'enverrai une carte à ma mère.",
+   "ar": "هاخد صور، وأبعت كارت لأمي.",
+   "start": 605.34,
+   "end": 609.78
+  },
+  {
+   "n": 113,
+   "speaker": "Sara",
+   "en": "Ma mère garde tout, mes papiers d'école dans une boîte.",
+   "ar": "أمي بتحفظ كل حاجة. بتحفظ أوراق مدرستي في علبة.",
+   "start": 610.68,
+   "end": 614.8
+  },
+  {
+   "n": 114,
+   "speaker": "Sara",
+   "en": "Alors une carte de Lyon finira dans la boîte.",
+   "ar": "فكارت من ليون هيخلص في العلبة، مع الباقي.",
+   "start": 615.7,
+   "end": 619.38
+  },
+  {
+   "n": 115,
+   "speaker": "Sara",
+   "en": "Je visiterai aussi une librairie, celle où Camille travaille.",
+   "ar": "هزور كمان مكتبة، اللي كاميل بتشتغل فيها.",
+   "start": 620.28,
+   "end": 625.04
+  },
+  {
+   "n": 116,
+   "speaker": "Sara",
+   "en": "Elle m'a dit qu'elle me montrerait les livres d'enfants.",
+   "ar": "هي قالتلي إنها هتوريني كتب الولاد.",
+   "start": 625.94,
+   "end": 629.18
+  },
+  {
+   "n": 117,
+   "speaker": "Sara",
+   "en": "J'achèterai deux livres, un pour chaque enfant, en français.",
+   "ar": "هشتري كتابين، واحد لكل ولد، بالفرنساوي.",
+   "start": 630.08,
+   "end": 634.8
+  },
+  {
+   "n": 118,
+   "speaker": "Sara",
+   "en": "Ils ne comprendront pas tout, et ce n'est pas grave.",
+   "ar": "مش هيفهموا كل حاجة، وده مش مشكلة.",
+   "start": 635.7,
+   "end": 639.1
+  },
+  {
+   "n": 119,
+   "speaker": "Sara",
+   "en": "Un livre qu'on ne comprend pas encore, ça donne envie d'apprendre.",
+   "ar": "كتاب لسه مش فاهمه، بيخليك عايز تتعلم.",
+   "start": 640.0,
+   "end": 644.72
+  },
+  {
+   "n": 120,
+   "speaker": "Sara",
+   "en": "Nous parlerons français tout le temps, même mal, même lentement.",
+   "ar": "هنتكلم فرنساوي طول الوقت، ولو غلط، ولو بهدوء.",
+   "start": 645.62,
+   "end": 650.78
+  },
+  {
+   "n": 121,
+   "speaker": "Sara",
+   "en": "Le soir, nous mangerons ensemble, et nous parlerons.",
+   "ar": "بالليل، هتاكلوا مع بعض، وهنتكلم عن يومنا.",
+   "start": 651.68,
+   "end": 656.44
+  },
+  {
+   "n": 122,
+   "speaker": "Sara",
+   "en": "Je serai fatiguée, et je serai contente. Les deux ensemble.",
+   "ar": "هكون تعبانة، وهكون مبسوطة. الاتنين مع بعض.",
+   "start": 657.34,
+   "end": 662.42
+  },
+  {
+   "n": 123,
+   "speaker": "Sara",
+   "en": "Le retour sera plus difficile que l'aller, comme toujours.",
+   "ar": "الرجوع هيبقى أصعب من الرواح، زي دايماً.",
+   "start": 663.32,
+   "end": 667.72
+  },
+  {
+   "n": 124,
+   "speaker": "Sara",
+   "en": "Mais je reviendrai avec des mots nouveaux, et avec du fromage.",
+   "ar": "بس هرجع بكلمات جديدة، وبجبنة.",
+   "start": 668.62,
+   "end": 672.98
+  },
+  {
+   "n": 125,
+   "speaker": "Sara",
+   "en": "Le futur simple se forme avec un r, et puis des terminaisons.",
+   "ar": "كده المستقبل. المستقبل بيتكوّن بحرف «r»، وبعده نهايات.",
+   "start": 673.88,
+   "end": 679.0
+  },
+  {
+   "n": 126,
+   "speaker": "Sara",
+   "en": "Je marcherai, tu marcheras, elle marchera, nous marcherons.",
+   "ar": "«je marcherai»، «tu marcheras»، «elle marchera»، «nous marcherons».",
+   "start": 679.9,
+   "end": 686.1
+  },
+  {
+   "n": 127,
+   "speaker": "Sara",
+   "en": "Je partirai, tu partiras, elle partira, nous partirons.",
+   "ar": "«je partirai»، «tu partiras»، «elle partira»، «nous partirons».",
+   "start": 687.0,
+   "end": 693.8
+  },
+  {
+   "n": 128,
+   "speaker": "Sara",
+   "en": "Je verrai, tu verras, elle verra, nous verrons.",
+   "ar": "«je verrai»، «tu verras»، «elle verra»، «nous verrons».",
+   "start": 694.7,
+   "end": 700.18
+  },
+  {
+   "n": 129,
+   "speaker": "Sara",
+   "en": "Les verbes irréguliers sont les plus utiles, et les plus difficiles.",
+   "ar": "الأفعال الشاذة هي الأنفع، وهي الأصعب.",
+   "start": 701.08,
+   "end": 706.8
+  },
+  {
+   "n": 130,
+   "speaker": "Sara",
+   "en": "Alors apprenez-les dans une phrase, pas dans une liste.",
+   "ar": "فاتعلموها في جملة، مش في لستة.",
+   "start": 707.7,
+   "end": 711.86
+  },
+  {
+   "n": 131,
+   "speaker": "Sara",
+   "en": "Une phrase se retient ; une liste se perd.",
+   "ar": "الجملة بتتحفظ؛ اللستة بتضيع.",
+   "start": 712.76,
+   "end": 716.92
+  },
+  {
+   "n": 132,
+   "speaker": "Sara",
+   "en": "« J'irai à Lyon au printemps. » Voilà une phrase qui reste.",
+   "ar": "«هروح ليون في الربيع». دي جملة بتفضل.",
+   "start": 717.82,
+   "end": 722.94
+  },
+  {
+   "n": 133,
+   "speaker": "Sara",
+   "en": "« Je resterai deux semaines. » Celle-là aussi.",
+   "ar": "«هقعد أسبوعين». دي كمان.",
+   "start": 723.84,
+   "end": 727.52
+  },
+  {
+   "n": 134,
+   "speaker": "Sara",
+   "en": "Maintenant, un exercice pour vous, à voix haute.",
+   "ar": "دلوقتي، تمرين ليكم، بصوت عالي.",
+   "start": 728.42,
+   "end": 732.02
+  },
+  {
+   "n": 135,
+   "speaker": "Sara",
+   "en": "Dites trois choses que vous ferez cet été.",
+   "ar": "قولوا تلات حاجات هتعملوها الصيف ده.",
+   "start": 732.92,
+   "end": 736.2
+  },
+  {
+   "n": 136,
+   "speaker": "Sara",
+   "en": "Avec le futur simple, pas avec le futur proche.",
+   "ar": "بالمستقبل البسيط، مش بالمستقبل القريب.",
+   "start": 737.1,
+   "end": 741.38
+  },
+  {
+   "n": 137,
+   "speaker": "Sara",
+   "en": "Par exemple : je visiterai, je marcherai, je verrai.",
+   "ar": "مثلاً: «je visiterai»، «je marcherai»، «je verrai».",
+   "start": 742.28,
+   "end": 747.72
+  },
+  {
+   "n": 138,
+   "speaker": "Sara",
+   "en": "Ensuite, dites une ville où vous voulez aller.",
+   "ar": "وبعدين قولوا مدينة عايزين تروحوها.",
+   "start": 748.62,
+   "end": 751.9
+  },
+  {
+   "n": 139,
+   "speaker": "Sara",
+   "en": "Avec où : la ville où je veux aller, c'est…",
+   "ar": "بـ«où»: «la ville où je veux aller, c'est…».",
+   "start": 752.8,
+   "end": 757.4
+  },
+  {
+   "n": 140,
+   "speaker": "Sara",
+   "en": "Et une chose que vous ne ferez jamais.",
+   "ar": "وحاجة عمركم ما هتعملوها.",
+   "start": 758.3,
+   "end": 761.3
+  },
+  {
+   "n": 141,
+   "speaker": "Sara",
+   "en": "Moi, je ne mangerai jamais de fromage trop fort. Enfin, peut-être.",
+   "ar": "أنا، عمري ما هكل جبنة حريفة أوي. بس يمكن.",
+   "start": 762.2,
+   "end": 767.96
+  },
+  {
+   "n": 142,
+   "speaker": "Sara",
+   "en": "Faites les trois phrases lentement, et répétez-les demain.",
+   "ar": "اعملوا التلات جمل بهدوء، وكرّروهم بكره.",
+   "start": 768.86,
+   "end": 773.58
+  },
+  {
+   "n": 143,
+   "speaker": "Sara",
+   "en": "Une phrase par jour vaut mieux que dix phrases le dimanche.",
+   "ar": "جملة كل يوم أحسن من عشر جمل يوم الحد.",
+   "start": 774.48,
+   "end": 779.64
+  },
+  {
+   "n": 144,
+   "speaker": "Sara",
+   "en": "Maintenant, la partie la plus difficile : mélanger les deux temps.",
+   "ar": "دلوقتي، أصعب جزء: نخلط الزمنين.",
+   "start": 780.54,
+   "end": 785.74
+  },
+  {
+   "n": 145,
+   "speaker": "Sara",
+   "en": "Une vraie lettre n'a pas une partie au passé et une au futur.",
+   "ar": "الخطاب الحقيقي مش جزء ماضي وجزء مستقبل.",
+   "start": 786.64,
+   "end": 792.4
+  },
+  {
+   "n": 146,
+   "speaker": "Sara",
+   "en": "Elle mélange tout, parce que la vie mélange tout.",
+   "ar": "هو بيخلط كل حاجة، لأن الحياة بتخلط كل حاجة.",
+   "start": 793.3,
+   "end": 797.18
+  },
+  {
+   "n": 147,
+   "speaker": "Sara",
+   "en": "Alors je vais écrire un paragraphe, et vous verrez le mélange.",
+   "ar": "فأنا هكتب فقرة، وإنتوا هتشوفوا الخلط.",
+   "start": 798.08,
+   "end": 802.48
+  },
+  {
+   "n": 148,
+   "speaker": "Sara",
+   "en": "« Depuis ta lettre, les enfants ont grandi, et ils grandiront encore. »",
+   "ar": "«من ساعة خطابك، الولاد كبروا، وهيكبروا كمان».",
+   "start": 803.38,
+   "end": 808.94
+  },
+  {
+   "n": 149,
+   "speaker": "Sara",
+   "en": "« J'ai commencé à marcher le soir, et je marcherai tout l'été. »",
+   "ar": "«بدأت أمشي بالليل، وهفضل أمشي الصيف كله».",
+   "start": 809.84,
+   "end": 814.8
+  },
+  {
+   "n": 150,
+   "speaker": "Sara",
+   "en": "« Nous avons eu un problème d'eau, et nous aurons un robinet neuf. »",
+   "ar": "«كان عندنا مشكلة مياه، وقريب هيبقى عندنا حنفية جديدة».",
+   "start": 815.7,
+   "end": 820.82
+  },
+  {
+   "n": 151,
+   "speaker": "Sara",
+   "en": "Dans chaque phrase, il y a hier et demain, c'est naturel.",
+   "ar": "في كل جملة فيه إمبارح وبكره، وده طبيعي جداً.",
+   "start": 821.72,
+   "end": 827.48
+  },
+  {
+   "n": 152,
+   "speaker": "Sara",
+   "en": "On commence par le passé, parce que c'est arrivé.",
+   "ar": "بنبدأ بالماضي، لأنه اللي حصل.",
+   "start": 828.38,
+   "end": 831.86
+  },
+  {
+   "n": 153,
+   "speaker": "Sara",
+   "en": "On continue avec le futur, parce que c'est intéressant.",
+   "ar": "وبنكمل بالمستقبل، لأنه اللي يهمنا.",
+   "start": 832.76,
+   "end": 836.96
+  },
+  {
+   "n": 154,
+   "speaker": "Sara",
+   "en": "Et on termine par le présent, parce que c'est là où on est.",
+   "ar": "وبنختم بالحاضر، لأن ده مكانّا.",
+   "start": 837.86,
+   "end": 841.86
+  },
+  {
+   "n": 155,
+   "speaker": "Sara",
+   "en": "Voilà une règle simple pour une lettre : hier, demain, aujourd'hui.",
+   "ar": "دي قاعدة بسيطة للخطاب: إمبارح، بكره، النهارده.",
+   "start": 842.76,
+   "end": 849.4
+  },
+  {
+   "n": 156,
+   "speaker": "Sara",
+   "en": "Après les nouvelles et les projets, il faut fermer la lettre.",
+   "ar": "بعد الأخبار والخطط، لازم نقفل الخطاب.",
+   "start": 850.3,
+   "end": 854.9
+  },
+  {
+   "n": 157,
+   "speaker": "Sara",
+   "en": "La fermeture a aussi ses formules, et elles sont courtes.",
+   "ar": "القفلة كمان ليها صيغ، وهي قصيرة.",
+   "start": 855.8,
+   "end": 860.44
+  },
+  {
+   "n": 158,
+   "speaker": "Sara",
+   "en": "« J'espère que tu vas bien, et que nous nous verrons bientôt. »",
+   "ar": "«أتمنى تكون كويس، وأشوفك قريب».",
+   "start": 861.34,
+   "end": 864.98
+  },
+  {
+   "n": 159,
+   "speaker": "Sara",
+   "en": "« Merci encore pour ton invitation. Je serai là au printemps. »",
+   "ar": "«شكراً تاني على عزومتك. هكون هناك في الربيع».",
+   "start": 865.88,
+   "end": 870.56
+  },
+  {
+   "n": 160,
+   "speaker": "Sara",
+   "en": "« Écris-moi quand tu veux, même deux lignes. »",
+   "ar": "«اكتبيلي وقت ما تحبي، ولو سطرين».",
+   "start": 871.46,
+   "end": 875.42
+  },
+  {
+   "n": 161,
+   "speaker": "Sara",
+   "en": "Puis la formule finale. « Bises » est simple et amical.",
+   "ar": "وبعدين الخاتمة. «Bises» بسيطة وودودة.",
+   "start": 876.32,
+   "end": 881.28
+  },
+  {
+   "n": 162,
+   "speaker": "Sara",
+   "en": "« Je t'embrasse » est plus chaleureux, et très courant.",
+   "ar": "«Je t'embrasse» أدفأ، وشائعة جداً في فرنسا.",
+   "start": 882.18,
+   "end": 886.02
+  },
+  {
+   "n": 163,
+   "speaker": "Sara",
+   "en": "« Amicalement » est plus formel, et un peu froid entre amies.",
+   "ar": "«Amicalement» أكثر رسمية، وباردة شويّة بين الصحاب.",
+   "start": 886.92,
+   "end": 891.72
+  },
+  {
+   "n": 164,
+   "speaker": "Sara",
+   "en": "Alors j'écris « Bises », et je signe : Sara.",
+   "ar": "فأنا بكتب «Bises»، وبوقّع: سارة.",
+   "start": 892.62,
+   "end": 897.7
+  },
+  {
+   "n": 165,
+   "speaker": "Sara",
+   "en": "La signature, c'est la fin. Après, on ne dit plus rien.",
+   "ar": "التوقيع هو النهاية. بعده مش بنقول حاجة.",
+   "start": 898.6,
+   "end": 903.12
+  },
+  {
+   "n": 166,
+   "speaker": "Sara",
+   "en": "On plie la lettre, on met l'adresse, on met un timbre.",
+   "ar": "بنطبق الخطاب، بنكتب العنوان، بنحط طابع.",
+   "start": 904.02,
+   "end": 909.62
+  },
+  {
+   "n": 167,
+   "speaker": "Sara",
+   "en": "L'adresse, en France, s'écrit avec le numéro avant la rue.",
+   "ar": "العنوان في فرنسا بيتكتب بالرقم قبل الشارع.",
+   "start": 910.52,
+   "end": 915.6
+  },
+  {
+   "n": 168,
+   "speaker": "Sara",
+   "en": "Et le code postal a cinq chiffres, pas comme ici.",
+   "ar": "والكود البريدي خمس أرقام، مش زي هنا.",
+   "start": 916.5,
+   "end": 920.18
+  },
+  {
+   "n": 169,
+   "speaker": "Sara",
+   "en": "Camille m'a expliqué tout ça dans sa lettre, lentement.",
+   "ar": "كاميل شرحتلي ده كله في خطابها، بهدوء.",
+   "start": 921.08,
+   "end": 925.72
+  },
+  {
+   "n": 170,
+   "speaker": "Sara",
+   "en": "Elle a écrit que le facteur passait le matin.",
+   "ar": "كتبت إن البوسطجي بيعدّي الصبح، وعمره ما بيعدّي بعد الضهر.",
+   "start": 926.62,
+   "end": 930.34
+  },
+  {
+   "n": 171,
+   "speaker": "Sara",
+   "en": "Alors la lettre partira demain matin, avant le travail.",
+   "ar": "فالخطاب هيمشي بكره الصبح، قبل الشغل.",
+   "start": 931.24,
+   "end": 935.68
+  },
+  {
+   "n": 172,
+   "speaker": "Sara",
+   "en": "Et elle arrivera à Lyon dans une semaine, peut-être deux.",
+   "ar": "وهيوصل ليون في أسبوع، يمكن أسبوعين.",
+   "start": 936.58,
+   "end": 941.02
+  },
+  {
+   "n": 173,
+   "speaker": "Sara",
+   "en": "Deux semaines sans nouvelles, c'est long, mais c'est une lettre.",
+   "ar": "أسبوعين من غير أخبار كتير، بس ده خطاب.",
+   "start": 941.92,
+   "end": 946.72
+  },
+  {
+   "n": 174,
+   "speaker": "Sara",
+   "en": "Une lettre, ça prend du temps, et c'est pour ça qu'elle compte.",
+   "ar": "الخطاب بياخد وقت، وعشان كده له قيمة.",
+   "start": 947.62,
+   "end": 952.86
+  },
+  {
+   "n": 175,
+   "speaker": "Sara",
+   "en": "Maintenant, trois exercices, à voix haute, comme toujours.",
+   "ar": "دلوقتي، تلات تمارين، بصوت عالي، زي دايماً.",
+   "start": 953.76,
+   "end": 958.44
+  },
+  {
+   "n": 176,
+   "speaker": "Sara",
+   "en": "Premier exercice : écrivez la date et le nom, en français.",
+   "ar": "التمرين الأول: اكتبوا التاريخ والاسم، بالفرنساوي.",
+   "start": 959.34,
+   "end": 964.54
+  },
+  {
+   "n": 177,
+   "speaker": "Sara",
+   "en": "Deuxième exercice : une phrase au passé, une phrase au futur.",
+   "ar": "التمرين التاني: جملة ماضي، وجملة مستقبل.",
+   "start": 965.44,
+   "end": 970.6
+  },
+  {
+   "n": 178,
+   "speaker": "Sara",
+   "en": "Troisième exercice : fermez la lettre avec une formule et votre nom.",
+   "ar": "التمرين التالت: اقفلوا الخطاب بصيغة واسمكم.",
+   "start": 971.5,
+   "end": 977.62
+  },
+  {
+   "n": 179,
+   "speaker": "Sara",
+   "en": "Si vous faites les trois, vous avez une lettre complète.",
+   "ar": "لو عملتوا التلاتة، يبقى عندكم خطاب كامل.",
+   "start": 978.52,
+   "end": 982.6
+  },
+  {
+   "n": 180,
+   "speaker": "Sara",
+   "en": "Elle sera courte, et elle sera vraie. C'est le principal.",
+   "ar": "هيبقى قصير، وهيبقى صادق. ده الأهم.",
+   "start": 983.5,
+   "end": 988.06
+  },
+  {
+   "n": 181,
+   "speaker": "Sara",
+   "en": "Une lettre courte qu'on envoie vaut mieux qu'une lettre parfaite qu'on n'envoie pas.",
+   "ar": "خطاب قصير بنبعته أحسن من خطاب كامل مش بنبعته.",
+   "start": 988.96,
+   "end": 994.44
+  },
+  {
+   "n": 182,
+   "speaker": "Sara",
+   "en": "C'est vrai pour les lettres, et c'est vrai pour les langues.",
+   "ar": "ده صح للخطابات، وصح للغات.",
+   "start": 995.34,
+   "end": 998.7
+  },
+  {
+   "n": 183,
+   "speaker": "Sara",
+   "en": "Alors écrivez, même mal, même lentement, même avec des fautes.",
+   "ar": "فاكتبوا، ولو غلط، ولو بهدوء، ولو بغلطات.",
+   "start": 999.6,
+   "end": 1006.36
+  },
+  {
+   "n": 184,
+   "speaker": "Sara",
+   "en": "La personne qui reçoit votre lettre ne compte pas les fautes.",
+   "ar": "اللي بياخد خطابكم مش بيعدّ الغلطات.",
+   "start": 1007.26,
+   "end": 1010.94
+  },
+  {
+   "n": 185,
+   "speaker": "Sara",
+   "en": "Elle compte le fait que vous avez écrit.",
+   "ar": "هو بيحسب إنكم كتبتوا.",
+   "start": 1011.84,
+   "end": 1015.12
+  },
+  {
+   "n": 186,
+   "speaker": "Sara",
+   "en": "Chère Camille, je t'écris pour te remercier de ton invitation.",
+   "ar": "«عزيزتي كاميل، بكتبلك عشان أشكرك على عزومتك».",
+   "start": 1016.02,
+   "end": 1021.22
+  },
+  {
+   "n": 187,
+   "speaker": "Sara",
+   "en": "Comment vas-tu ? Et ta famille ? Et ton travail ?",
+   "ar": "«إزيك؟ وعيلتك؟ وشغلك؟».",
+   "start": 1022.12,
+   "end": 1027.36
+  },
+  {
+   "n": 188,
+   "speaker": "Sara",
+   "en": "Les enfants ont grandi, et ils grandiront encore cette année.",
+   "ar": "«الولاد كبروا، وهيكبروا كمان السنة دي».",
+   "start": 1028.26,
+   "end": 1032.7
+  },
+  {
+   "n": 189,
+   "speaker": "Sara",
+   "en": "J'ai commencé à marcher le soir, et je marcherai tout l'été.",
+   "ar": "«بدأت أمشي بالليل، وهفضل أمشي الصيف كله».",
+   "start": 1033.6,
+   "end": 1038.52
+  },
+  {
+   "n": 190,
+   "speaker": "Sara",
+   "en": "Je resterai deux semaines chez toi, au printemps.",
+   "ar": "«هقعد أسبوعين عندك، في الربيع».",
+   "start": 1039.42,
+   "end": 1042.94
+  },
+  {
+   "n": 191,
+   "speaker": "Sara",
+   "en": "Le marché du samedi, c'est là où nous irons d'abord.",
+   "ar": "«سوق السبت، هو أول حتة هنروحها».",
+   "start": 1043.84,
+   "end": 1047.96
+  },
+  {
+   "n": 192,
+   "speaker": "Sara",
+   "en": "Camille m'a écrit qu'elle travaillait dans une librairie.",
+   "ar": "«كاميل كتبتلي إنها بتشتغل في مكتبة».",
+   "start": 1048.86,
+   "end": 1052.7
+  },
+  {
+   "n": 193,
+   "speaker": "Sara",
+   "en": "J'espère que nous nous verrons bientôt, et que tu vas bien.",
+   "ar": "«أتمنى نشوف بعض قريب، وتكوني كويسة».",
+   "start": 1053.6,
+   "end": 1057.72
+  },
+  {
+   "n": 194,
+   "speaker": "Sara",
+   "en": "Bises, et à très bientôt. Sara.",
+   "ar": "«Bises»، وأشوفك قريب. سارة.",
+   "start": 1058.62,
+   "end": 1061.78
+  },
+  {
+   "n": 195,
+   "speaker": "Sara",
+   "en": "Hier, demain, aujourd'hui : c'est toute une lettre.",
+   "ar": "إمبارح، بكره، النهارده: ده الخطاب كله.",
+   "start": 1062.68,
+   "end": 1067.32
+  },
+  {
+   "n": 196,
+   "speaker": "Sara",
+   "en": "Aujourd'hui, je vous ai lu ma lettre à Camille, à Lyon.",
+   "ar": "النهارده قريتلكم الخطاب اللي بكتبه لكاميل، في ليون.",
+   "start": 1068.22,
+   "end": 1072.82
+  },
+  {
+   "n": 197,
+   "speaker": "Sara",
+   "en": "Dans le prochain épisode, Omar révise tout le niveau A2.",
+   "ar": "في الحلقة الجاية، عمر بيعمل مراجعة للمستوى A2 كله.",
+   "start": 1073.72,
+   "end": 1078.72
+  },
+  {
+   "n": 198,
+   "speaker": "Sara",
+   "en": "Ce podcast fait partie de votre voyage en français avec vos vidéos quotidiennes.",
+   "ar": "البودكاست ده جزء من رحلتكم في الفرنساوي مع فيديوهاتكم اليومية.",
+   "start": 1079.62,
+   "end": 1085.62
+  },
+  {
+   "n": 199,
+   "speaker": "Sara",
+   "en": "Regardez votre vidéo chaque jour, enregistrez vos phrases et écoutez le podcast.",
+   "ar": "اتفرجوا على الفيديو كل يوم، احفظوا جملكم، واسمعوا البودكاست.",
+   "start": 1086.52,
+   "end": 1094.0
+  },
+  {
+   "n": 200,
+   "speaker": "Sara",
+   "en": "Petit à petit, jour après jour, vous allez parler français.",
+   "ar": "شويّة شويّة، يوم بعد يوم، هتتكلموا فرنساوي.",
+   "start": 1094.9,
+   "end": 1100.1
+  },
+  {
+   "n": 201,
+   "speaker": "Sara",
+   "en": "Merci d'avoir écouté Français Facile, niveau A2.",
+   "ar": "شكراً إنكم سمعتوا «فرنسي فاسيل»، المستوى A2.",
+   "start": 1101.0,
+   "end": 1105.4
+  },
+  {
+   "n": 202,
+   "speaker": "Sara",
+   "en": "Continuez à pratiquer, continuez à sourire, et à très bientôt.",
+   "ar": "كمّلوا تمرين، وكمّلوا ابتسامة، وأشوفكم قريب.",
+   "start": 1106.3,
+   "end": 1111.42
+  },
+  {
+   "n": 203,
+   "speaker": "Sara",
+   "en": "Une dernière fois, notre devise : écouter, répéter, mémoriser.",
+   "ar": "آخر مرة، شعارنا: اسمع، كرّر، احفظ.",
+   "start": 1112.32,
+   "end": 1118.12
+  },
+  {
+   "n": 204,
+   "speaker": "Sara",
+   "en": "Écouter. Répéter. Mémoriser.",
+   "ar": "اسمع. كرّر. احفظ.",
+   "start": 1119.02,
+   "end": 1123.38
+  },
+  {
+   "n": 205,
+   "speaker": "Sara",
+   "en": "À la prochaine sur Français Facile.",
+   "ar": "لحد الحلقة الجاية على «فرنسي فاسيل».",
+   "start": 1124.28,
+   "end": 1127.24
+  }
+ ],
+ "lineAudio": {
+  "base": "https://raw.githubusercontent.com/ahmedelzeaky85/french-podcasts-a2/main/ep19/lines/",
+  "ext": "mp3",
+  "count": 205,
+  "ver": "871afe07",
+  "prefix": "fr-a2-ep19",
+  "bytes": 7690185
+ }
+}

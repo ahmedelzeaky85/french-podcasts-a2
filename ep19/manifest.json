@@ -1,0 +1,42 @@
+{
+ "id": "fr-a2-ep19",
+ "order": 19,
+ "level": "A2",
+ "language": "fr",
+ "titleFr": "Une lettre à mon amie française",
+ "titleAr": "خطاب لصاحبتي الفرنساوية",
+ "durationSeconds": 1127.24,
+ "renditions": {
+  "720p": {
+   "file": "720.mp4",
+   "bytes": 24906148,
+   "sha256": "6da1cca54906c1fc102109bb6c4964a066036c80ae85bb3ebf52443130a8197c"
+  },
+  "480p": {
+   "file": "480.mp4",
+   "bytes": 19540300,
+   "sha256": "d8350bcca1ab29cc6399575df63dfafe6d6c2db59d33fdd15b1b45cb25cb5a4e"
+  },
+  "240p": {
+   "file": "240.mp4",
+   "bytes": 11475145,
+   "sha256": "4f2f6ce6f239c4f547042fbf3fbd6fdbc935b1dfa19ca1e8fe03fce4a51c40e3"
+  }
+ },
+ "width": 720,
+ "height": 1280,
+ "fps": 15,
+ "lines": 205,
+ "lineAudio": {
+  "base": "https://raw.githubusercontent.com/ahmedelzeaky85/french-podcasts-a2/main/ep19/lines/",
+  "ext": "mp3",
+  "count": 205,
+  "ver": "871afe07",
+  "prefix": "fr-a2-ep19",
+  "bytes": 7690185
+ },
+ "arVtt": "ep19.ar.vtt",
+ "arVttBytes": 21394,
+ "arVttSha256": "d0bcaf3dc01914638af1ea5066babeb218b9f90b385612100af62c778ed59b10",
+ "arabicLatinLines": []
+}
