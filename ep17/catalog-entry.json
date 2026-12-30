@@ -1,0 +1,1697 @@
+{
+ "id": "fr-a2-ep17",
+ "kind": "podcast",
+ "level": "A2",
+ "order": 17,
+ "titleEn": "Voyager seul ou en famille ?",
+ "titleAr": "أسافر لوحدي ولا مع العيلة؟",
+ "productionStatus": "ready",
+ "voiceRevision": "fr-aoede-charon-1",
+ "producerReleaseHold": false,
+ "releaseStatus": "preview_ready",
+ "holdReasons": [],
+ "durationSeconds": 1103.84,
+ "renditions": [
+  {
+   "quality": "720p",
+   "url": "https://raw.githubusercontent.com/ahmedelzeaky85/french-podcasts-a2/main/ep17/720.mp4",
+   "bytes": 24514278,
+   "producerVerified": false,
+   "sha256": "cc19383c0ad54a4fd6f8a4a973dfa92e4af9443d62b3462dcc04bcd70aba8bed"
+  },
+  {
+   "quality": "480p",
+   "url": "https://raw.githubusercontent.com/ahmedelzeaky85/french-podcasts-a2/main/ep17/480.mp4",
+   "bytes": 19140524,
+   "producerVerified": false,
+   "sha256": "479c5311de02f86249c01ef38ade569c25e718633b0ac9641ec7077d6471034e"
+  },
+  {
+   "quality": "240p",
+   "url": "https://raw.githubusercontent.com/ahmedelzeaky85/french-podcasts-a2/main/ep17/240.mp4",
+   "bytes": 11199377,
+   "producerVerified": false,
+   "sha256": "49e42f5a9e6681951988d548cdc82c5de74925bedf54fe0aca8b40d54fb0a9bf"
+  }
+ ],
+ "missing": [
+  "quizzes"
+ ],
+ "sentences": [],
+ "quiz": [],
+ "quizAvailable": false,
+ "arVtt": "ep17.ar.vtt",
+ "mediaNeedsReverify": false,
+ "contentMissing": false,
+ "format": "solo",
+ "transcript": [
+  {
+   "n": 1,
+   "speaker": "Sara",
+   "en": "Bonjour et bienvenue dans Français Facile, le podcast pour apprendre le français pas à pas.",
+   "ar": "أهلاً بيكم في «فرنسي فاسيل»، البودكاست لتعلّم الفرنسية خطوة بخطوة.",
+   "start": 0.0,
+   "end": 6.88
+  },
+  {
+   "n": 2,
+   "speaker": "Sara",
+   "en": "C'est le niveau A2, épisode dix-sept.",
+   "ar": "ده المستوى A2، الحلقة السبعتاشر.",
+   "start": 7.78,
+   "end": 11.7
+  },
+  {
+   "n": 3,
+   "speaker": "Sara",
+   "en": "Aujourd'hui, je suis seule avec vous, et j'ai une question pour vous.",
+   "ar": "النهارده أنا لوحدي معاكم، وعندي سؤال ليكم.",
+   "start": 12.6,
+   "end": 16.88
+  },
+  {
+   "n": 4,
+   "speaker": "Sara",
+   "en": "La question est simple : voyager seul, ou voyager en famille ?",
+   "ar": "السؤال بسيط: نسافر لوحدنا، ولا مع العيلة؟",
+   "start": 17.78,
+   "end": 22.62
+  },
+  {
+   "n": 5,
+   "speaker": "Sara",
+   "en": "Dans cet épisode, nous allons comparer les deux, calmement.",
+   "ar": "في الحلقة دي، هنقارن الاتنين، بهدوء.",
+   "start": 23.52,
+   "end": 28.0
+  },
+  {
+   "n": 6,
+   "speaker": "Sara",
+   "en": "Nous allons utiliser les comparatifs : plus, moins, aussi, mieux.",
+   "ar": "هنستخدم المقارنة: «plus»، «moins»، «aussi»، «mieux».",
+   "start": 28.9,
+   "end": 36.66
+  },
+  {
+   "n": 7,
+   "speaker": "Sara",
+   "en": "Nous allons aussi donner notre avis : à mon avis, pour moi, je préfère.",
+   "ar": "وهنقول رأينا كمان: «à mon avis»، «pour moi»، «je préfère».",
+   "start": 37.56,
+   "end": 44.76
+  },
+  {
+   "n": 8,
+   "speaker": "Sara",
+   "en": "Et nous allons utiliser y et en, qui reviennent tout le temps avec les voyages.",
+   "ar": "وهنستخدم «y» و«en»، اللي بيرجعوا على طول مع السفر.",
+   "start": 45.66,
+   "end": 51.82
+  },
+  {
+   "n": 9,
+   "speaker": "Sara",
+   "en": "Par exemple : j'y vais en train, et j'en reviens fatiguée.",
+   "ar": "مثلاً: «j'y vais en train»، و«j'en reviens fatiguée».",
+   "start": 52.72,
+   "end": 57.76
+  },
+  {
+   "n": 10,
+   "speaker": "Sara",
+   "en": "Je ne vais pas vous donner une seule réponse, parce qu'il n'y en a pas.",
+   "ar": "مش هديكم إجابة واحدة، لأن مفيش إجابة واحدة.",
+   "start": 58.66,
+   "end": 63.18
+  },
+  {
+   "n": 11,
+   "speaker": "Sara",
+   "en": "Je vais vous raconter deux voyages, et vous déciderez après.",
+   "ar": "هحكيلكم عن سفرتين، وانتو هتقرروا بعدين.",
+   "start": 64.08,
+   "end": 68.4
+  },
+  {
+   "n": 12,
+   "speaker": "Sara",
+   "en": "Le premier voyage, c'était avec toute la famille, l'été dernier.",
+   "ar": "السفرة الأولى، كانت مع العيلة كلها، الصيف اللي فات.",
+   "start": 69.3,
+   "end": 74.22
+  },
+  {
+   "n": 13,
+   "speaker": "Sara",
+   "en": "L'été dernier, nous sommes allés à la mer, tous ensemble, pendant une semaine.",
+   "ar": "الصيف اللي فات، رحنا البحر، كلنا مع بعض، لمدة أسبوع.",
+   "start": 75.12,
+   "end": 81.48
+  },
+  {
+   "n": 14,
+   "speaker": "Sara",
+   "en": "Nous étions cinq : moi, mon mari, les deux enfants, et ma mère.",
+   "ar": "كنا خمسة: أنا، وجوزي، والعيلين، وأمي.",
+   "start": 82.38,
+   "end": 89.18
+  },
+  {
+   "n": 15,
+   "speaker": "Sara",
+   "en": "Ma mère est plus âgée que nous.",
+   "ar": "أمي أكبر مننا.",
+   "start": 90.08,
+   "end": 92.88
+  },
+  {
+   "n": 16,
+   "speaker": "Sara",
+   "en": "Et elle marche moins vite.",
+   "ar": "و بتمشي أبطأ.",
+   "start": 93.78,
+   "end": 96.02
+  },
+  {
+   "n": 17,
+   "speaker": "Sara",
+   "en": "Elle marche moins vite que nous, mais elle se plaint beaucoup moins que les enfants.",
+   "ar": "بتمشي أبطأ مننا، بس بتشتكي أقل بكتير من العيال.",
+   "start": 96.92,
+   "end": 101.52
+  },
+  {
+   "n": 18,
+   "speaker": "Sara",
+   "en": "Les enfants, eux, courent plus vite que tout le monde.",
+   "ar": "العيال، هما، بيجروا أسرع من الكل.",
+   "start": 102.42,
+   "end": 106.02
+  },
+  {
+   "n": 19,
+   "speaker": "Sara",
+   "en": "Ils courent partout, et ils oublient leurs affaires partout où nous passons.",
+   "ar": "بيجروا في كل حتة، وبينسوا حاجتهم في كل مكان بنعدي عليه.",
+   "start": 106.92,
+   "end": 111.88
+  },
+  {
+   "n": 20,
+   "speaker": "Sara",
+   "en": "Le voyage en train a duré quatre heures, et c'était plus long que prévu.",
+   "ar": "السفرة بالقطر خدت أربع ساعات، وكانت أطول من المتوقع.",
+   "start": 112.78,
+   "end": 119.42
+  },
+  {
+   "n": 21,
+   "speaker": "Sara",
+   "en": "Quatre heures, ce n'est pas très long, mais avec deux enfants c'est plus long qu'un vol.",
+   "ar": "أربع ساعات مش كتير، بس مع عيلين أطول من طيارة.",
+   "start": 120.32,
+   "end": 126.04
+  },
+  {
+   "n": 22,
+   "speaker": "Sara",
+   "en": "Nous avions six valises, deux sacs, et un sac de plage.",
+   "ar": "كان معانا ست شنط، وكيسين، وشنطة بحر.",
+   "start": 126.94,
+   "end": 131.74
+  },
+  {
+   "n": 23,
+   "speaker": "Sara",
+   "en": "Ma mère avait aussi son sac à médicaments, qui est plus lourd qu'il n'y paraît.",
+   "ar": "أمي كان معاها كمان شنطة دوا، وهي أتقل مما تبدو.",
+   "start": 132.64,
+   "end": 137.72
+  },
+  {
+   "n": 24,
+   "speaker": "Sara",
+   "en": "Elle prend plus de médicaments que nous tous, et elle en parle moins que nous tous.",
+   "ar": "بتاخد دوا أكتر مننا كلنا، وبتتكلم عنه أقل مننا كلنا.",
+   "start": 138.62,
+   "end": 144.06
+  },
+  {
+   "n": 25,
+   "speaker": "Sara",
+   "en": "Le voyage en famille coûte plus cher, parce qu'on paie cinq personnes.",
+   "ar": "السفرة مع العيلة بتكلف أكتر، لأننا بندفع لخمسة أشخاص.",
+   "start": 144.96,
+   "end": 150.44
+  },
+  {
+   "n": 26,
+   "speaker": "Sara",
+   "en": "Mais on partage tout : la chambre, la voiture, et les repas.",
+   "ar": "بس بنتقاسم كل حاجة: الأوضة، والعربية، والأكل.",
+   "start": 151.34,
+   "end": 156.22
+  },
+  {
+   "n": 27,
+   "speaker": "Sara",
+   "en": "On partage tout, et c'est ce partage qui rend le voyage moins cher.",
+   "ar": "بنتقاسم كل حاجة، والتقاسم ده هو اللي بيخلي السفرة أرخص.",
+   "start": 157.12,
+   "end": 162.2
+  },
+  {
+   "n": 28,
+   "speaker": "Sara",
+   "en": "Le soir, les enfants jouaient sur la plage.",
+   "ar": "بالليل، العيال كانوا بيلعبوا على البحر.",
+   "start": 163.1,
+   "end": 166.62
+  },
+  {
+   "n": 29,
+   "speaker": "Sara",
+   "en": "Le soir, les enfants jouaient sur la plage pendant que nous rangions la cuisine, lentement.",
+   "ar": "بالليل، العيال كانوا بيلعبوا على البحر واحنا بنرتب المطبخ، بهدوء.",
+   "start": 167.52,
+   "end": 174.48
+  },
+  {
+   "n": 30,
+   "speaker": "Sara",
+   "en": "Et ma mère les regardait.",
+   "ar": "و أمي كانت بتبص عليهم.",
+   "start": 175.38,
+   "end": 177.5
+  },
+  {
+   "n": 31,
+   "speaker": "Sara",
+   "en": "Moi, je préparais le dîner.",
+   "ar": "أنا كنت بجهز العشا.",
+   "start": 178.4,
+   "end": 180.76
+  },
+  {
+   "n": 32,
+   "speaker": "Sara",
+   "en": "Et mon mari cherchait un restaurant.",
+   "ar": "و جوزي كان بيدور على مطعم.",
+   "start": 181.66,
+   "end": 184.3
+  },
+  {
+   "n": 33,
+   "speaker": "Sara",
+   "en": "Nous n'étions jamais seuls.",
+   "ar": "عمرنا ما كنا لوحدنا.",
+   "start": 185.2,
+   "end": 187.76
+  },
+  {
+   "n": 34,
+   "speaker": "Sara",
+   "en": "Nous n'étions jamais seuls, et pendant sept jours je n'ai pas fermé une porte derrière moi.",
+   "ar": "عمرنا ما كنا لوحدنا، وسبع تيام مقفلتش باب ورايا.",
+   "start": 188.66,
+   "end": 194.78
+  },
+  {
+   "n": 35,
+   "speaker": "Sara",
+   "en": "Et quelquefois c'était fatigant.",
+   "ar": "و ساعات كان ده متعب.",
+   "start": 195.68,
+   "end": 198.64
+  },
+  {
+   "n": 36,
+   "speaker": "Sara",
+   "en": "Fatigant, oui, mais pas triste : la fatigue de la famille n'est pas la fatigue du travail.",
+   "ar": "متعب، أيوه، بس مش حزين: تعب العيلة مش تعب الشغل.",
+   "start": 199.54,
+   "end": 207.1
+  },
+  {
+   "n": 37,
+   "speaker": "Sara",
+   "en": "Quelquefois, je voulais vingt minutes de silence.",
+   "ar": "ساعات كنت عايزة عشرين دقيقة سكوت.",
+   "start": 208.0,
+   "end": 211.48
+  },
+  {
+   "n": 38,
+   "speaker": "Sara",
+   "en": "Et je n'en avais pas.",
+   "ar": "و مكانش عندي.",
+   "start": 212.38,
+   "end": 213.94
+  },
+  {
+   "n": 39,
+   "speaker": "Sara",
+   "en": "Alors je me levais plus tôt que tout le monde, et j'y trouvais vingt minutes pour moi.",
+   "ar": "فكنت بصحى بدري عن الكل، وألاقي فيها عشرين دقيقة لنفسي.",
+   "start": 214.84,
+   "end": 220.4
+  },
+  {
+   "n": 40,
+   "speaker": "Sara",
+   "en": "Mais les enfants étaient heureux, et ma mère aussi, et ça compte.",
+   "ar": "بس العيال كانوا مبسوطين، وأمي كمان، وده بيهم.",
+   "start": 221.3,
+   "end": 226.22
+  },
+  {
+   "n": 41,
+   "speaker": "Sara",
+   "en": "Ma mère a dit que c'était le plus beau voyage de sa vie.",
+   "ar": "أمي قالت إنها أحلى سفرة في حياتها.",
+   "start": 227.12,
+   "end": 231.84
+  },
+  {
+   "n": 42,
+   "speaker": "Sara",
+   "en": "Et elle le pensait.",
+   "ar": "و كانت بجد بتفكر كده.",
+   "start": 232.74,
+   "end": 234.54
+  },
+  {
+   "n": 43,
+   "speaker": "Sara",
+   "en": "Elle le pensait vraiment, et elle l'a répété devant tout le monde, sans hésiter une seconde.",
+   "ar": "كانت بجد بتفكر كده، وكرّرتها قدام الكل، من غير ما تتردد ثانية.",
+   "start": 235.44,
+   "end": 242.08
+  },
+  {
+   "n": 44,
+   "speaker": "Sara",
+   "en": "Elle a dit aussi qu'elle ne voyagerait plus, à son âge.",
+   "ar": "قالت كمان إنها مش هتسافر تاني، في سنها.",
+   "start": 242.98,
+   "end": 246.58
+  },
+  {
+   "n": 45,
+   "speaker": "Sara",
+   "en": "Cette phrase m'a rendue triste.",
+   "ar": "الجملة دي ضيّقتني.",
+   "start": 247.48,
+   "end": 250.12
+  },
+  {
+   "n": 46,
+   "speaker": "Sara",
+   "en": "Et je ne l'ai pas montré.",
+   "ar": "و مبينتش.",
+   "start": 251.02,
+   "end": 252.7
+  },
+  {
+   "n": 47,
+   "speaker": "Sara",
+   "en": "Nous sommes rentrés fatigués.",
+   "ar": "رجعنا تعبانين.",
+   "start": 253.6,
+   "end": 256.16
+  },
+  {
+   "n": 48,
+   "speaker": "Sara",
+   "en": "Nous sommes rentrés plus fatigués que nous sommes partis, et plus proches.",
+   "ar": "رجعنا أتعب مما خرجنا، وقريبين من بعض أكتر.",
+   "start": 257.06,
+   "end": 262.62
+  },
+  {
+   "n": 49,
+   "speaker": "Sara",
+   "en": "Et nous avons dormi deux jours.",
+   "ar": "و نمنا يومين.",
+   "start": 263.52,
+   "end": 266.2
+  },
+  {
+   "n": 50,
+   "speaker": "Sara",
+   "en": "Voilà le voyage en famille : plus de bruit, plus de fatigue, plus de souvenirs.",
+   "ar": "دي السفرة مع العيلة: دوشة أكتر، تعب أكتر، وذكريات أكتر.",
+   "start": 267.1,
+   "end": 273.62
+  },
+  {
+   "n": 51,
+   "speaker": "Sara",
+   "en": "Et plus d'organisation aussi.",
+   "ar": "وتنظيم أكتر كمان.",
+   "start": 274.52,
+   "end": 276.8
+  },
+  {
+   "n": 52,
+   "speaker": "Sara",
+   "en": "Parce que tout le monde a une idée.",
+   "ar": "لأن كل واحد عنده فكرة.",
+   "start": 277.7,
+   "end": 280.34
+  },
+  {
+   "n": 53,
+   "speaker": "Sara",
+   "en": "Le coût total, honnêtement, était moins élevé que je ne pensais.",
+   "ar": "التكلفة الكلية، بصراحة، كانت أقل مما كنت فاكرة.",
+   "start": 281.24,
+   "end": 285.84
+  },
+  {
+   "n": 54,
+   "speaker": "Sara",
+   "en": "À mon avis, le coût n'est pas le vrai problème : le vrai problème, c'est l'organisation.",
+   "ar": "في رأيي، التكلفة مش المشكلة الحقيقية: المشكلة الحقيقية هي التنظيم.",
+   "start": 286.74,
+   "end": 293.3
+  },
+  {
+   "n": 55,
+   "speaker": "Sara",
+   "en": "Nous avons payé moins cher que dans un hôtel.",
+   "ar": "دفعنا أرخص من الفندق.",
+   "start": 294.2,
+   "end": 297.92
+  },
+  {
+   "n": 56,
+   "speaker": "Sara",
+   "en": "Parce que nous avons loué un appartement.",
+   "ar": "لأن نا أجرنا شقة.",
+   "start": 298.82,
+   "end": 301.62
+  },
+  {
+   "n": 57,
+   "speaker": "Sara",
+   "en": "Un appartement est plus pratique qu'une chambre, avec des enfants.",
+   "ar": "الشقة أعملي من أوضة، مع عيال.",
+   "start": 302.52,
+   "end": 307.24
+  },
+  {
+   "n": 58,
+   "speaker": "Sara",
+   "en": "Un appartement est plus pratique qu'une chambre avec des enfants, et moins cher qu'un hôtel.",
+   "ar": "الشقة أعملي من أوضة مع عيال، وأرخص من فندق.",
+   "start": 308.14,
+   "end": 313.82
+  },
+  {
+   "n": 59,
+   "speaker": "Sara",
+   "en": "On y fait la cuisine, on y lave le linge, et on y range les affaires.",
+   "ar": "فيها بنطبخ، وفيها بنغسل الهدوم، وفيها بنرتب الحاجات.",
+   "start": 314.72,
+   "end": 320.8
+  },
+  {
+   "n": 60,
+   "speaker": "Sara",
+   "en": "C'est moins romantique, bien sûr, mais c'est plus tranquille.",
+   "ar": "ده أقل رومانسية، طبعاً، بس أهدى.",
+   "start": 321.7,
+   "end": 325.94
+  },
+  {
+   "n": 61,
+   "speaker": "Sara",
+   "en": "Et le matin, on y prend le café sans se presser, ce qui est un luxe.",
+   "ar": "والصبح بنشرب القهوة فيها من غير استعجال، ودي رفاهية.",
+   "start": 326.84,
+   "end": 332.72
+  },
+  {
+   "n": 62,
+   "speaker": "Sara",
+   "en": "On y prend le café lentement, et personne ne regarde l'heure.",
+   "ar": "بنشرب القهوة فيها بهدوء، ومحدش بيبص على الساعة.",
+   "start": 333.62,
+   "end": 337.98
+  },
+  {
+   "n": 63,
+   "speaker": "Sara",
+   "en": "Le deuxième voyage, c'était toute seule, il y a deux ans.",
+   "ar": "السفرة التانية، كانت لوحدي، من سنتين.",
+   "start": 338.88,
+   "end": 342.8
+  },
+  {
+   "n": 64,
+   "speaker": "Sara",
+   "en": "Je suis allée à Alexandrie pour deux jours, en train, en semaine.",
+   "ar": "رحت اسكندرية ليومين، بالقطر، في وسط الأسبوع.",
+   "start": 343.7,
+   "end": 349.3
+  },
+  {
+   "n": 65,
+   "speaker": "Sara",
+   "en": "J'y suis allée parce que j'avais besoin de silence, et j'en avais vraiment besoin.",
+   "ar": "رحت هناك لأني كنت محتاجة سكوت، وكنت محتاجاه بجد.",
+   "start": 350.2,
+   "end": 356.08
+  },
+  {
+   "n": 66,
+   "speaker": "Sara",
+   "en": "J'en avais besoin, et je ne l'avais pas dit à ma famille.",
+   "ar": "كنت محتاجاها، ومقولتهاش لأهل بيتي.",
+   "start": 356.98,
+   "end": 360.86
+  },
+  {
+   "n": 67,
+   "speaker": "Sara",
+   "en": "J'avais un petit sac, un livre, et un carnet.",
+   "ar": "كان معايا شنطة صغيرة، وكتاب، وكشكول.",
+   "start": 361.76,
+   "end": 366.36
+  },
+  {
+   "n": 68,
+   "speaker": "Sara",
+   "en": "Un petit sac, c'est plus léger qu'une valise, et on marche plus longtemps sans être fatigué.",
+   "ar": "شنطة صغيرة أخف من شنطة سفر، وتمشي وقت أطول من غير تعب.",
+   "start": 367.26,
+   "end": 374.1
+  },
+  {
+   "n": 69,
+   "speaker": "Sara",
+   "en": "Je n'avais pas de programme, et c'était la meilleure partie.",
+   "ar": "مكانش عندي برنامج، وده كان أحلى حاجة.",
+   "start": 375.0,
+   "end": 379.56
+  },
+  {
+   "n": 70,
+   "speaker": "Sara",
+   "en": "Sans programme, on décide facilement, et on change d'avis sans expliquer pourquoi.",
+   "ar": "من غير برنامج، بتقرر بسهولة، وبتغيّر رأيك من غير ما تشرح ليه.",
+   "start": 380.46,
+   "end": 387.1
+  },
+  {
+   "n": 71,
+   "speaker": "Sara",
+   "en": "Le matin, je marchais le long de la mer, lentement, sans but.",
+   "ar": "الصبح كنت بمشي على البحر، بالراحة، من غير هدف.",
+   "start": 388.0,
+   "end": 394.08
+  },
+  {
+   "n": 72,
+   "speaker": "Sara",
+   "en": "Je marchais lentement, et je regardais les gens qui couraient, et je me disais : pas aujourd'hui.",
+   "ar": "كنت بمشي بهدوء، وببص على الناس اللي بتجري، وأقول لنفسي: مش النهارده.",
+   "start": 394.98,
+   "end": 401.74
+  },
+  {
+   "n": 73,
+   "speaker": "Sara",
+   "en": "J'ai pris un café dans un petit endroit, et j'y suis restée une heure.",
+   "ar": "شربت قهوة في مكان صغير، وقعدت فيه ساعة.",
+   "start": 402.64,
+   "end": 407.52
+  },
+  {
+   "n": 74,
+   "speaker": "Sara",
+   "en": "Personne ne m'a appelée.",
+   "ar": "محدش كلمني.",
+   "start": 408.42,
+   "end": 410.38
+  },
+  {
+   "n": 75,
+   "speaker": "Sara",
+   "en": "Personne ne m'a appelée, et pendant deux jours je n'ai répondu à personne.",
+   "ar": "محدش كلمني، وليومين مردّتش على حد.",
+   "start": 411.28,
+   "end": 417.44
+  },
+  {
+   "n": 76,
+   "speaker": "Sara",
+   "en": "Et personne ne m'a demandé quoi que ce soit.",
+   "ar": "و محدش طلب مني أي حاجة.",
+   "start": 418.34,
+   "end": 421.58
+  },
+  {
+   "n": 77,
+   "speaker": "Sara",
+   "en": "C'était plus calme que tout ce que j'avais connu cette année-là.",
+   "ar": "كان أهدى من أي حاجة عشتها السنة دي.",
+   "start": 422.48,
+   "end": 426.44
+  },
+  {
+   "n": 78,
+   "speaker": "Sara",
+   "en": "Plus calme que la maison, plus calme que le bureau, et plus calme que ma propre tête.",
+   "ar": "أهدى من البيت، وأهدى من المكتب، وأهدى من دماغي أنا كمان.",
+   "start": 427.34,
+   "end": 433.98
+  },
+  {
+   "n": 79,
+   "speaker": "Sara",
+   "en": "J'ai écrit trois pages dans mon carnet, et j'en ai relu la moitié.",
+   "ar": "كتبت تلات صفحات في كشكولي، وقريت نصهم تاني.",
+   "start": 434.88,
+   "end": 440.28
+  },
+  {
+   "n": 80,
+   "speaker": "Sara",
+   "en": "J'ai écrit trois pages, j'en ai relu la moitié, et j'ai déchiré le reste sans regret.",
+   "ar": "كتبت تلات صفحات، وقريت نصهم تاني، وقطعت الباقي من غير ندم.",
+   "start": 441.18,
+   "end": 447.78
+  },
+  {
+   "n": 81,
+   "speaker": "Sara",
+   "en": "Le soir, j'ai mangé du poisson dans un restaurant simple, et j'en garde un bon souvenir.",
+   "ar": "بالليل أكلت سمك في مطعم بسيط، ومعايا ذكرى حلوة منه.",
+   "start": 448.68,
+   "end": 456.4
+  },
+  {
+   "n": 82,
+   "speaker": "Sara",
+   "en": "Le voyage seul coûte moins cher, évidemment : une personne, une chambre.",
+   "ar": "السفرة لوحدك بتكلف أقل، طبعاً: شخص واحد، وأوضة واحدة.",
+   "start": 457.3,
+   "end": 462.82
+  },
+  {
+   "n": 83,
+   "speaker": "Sara",
+   "en": "Mais on paie parfois plus cher, parce qu'on ne partage pas.",
+   "ar": "بس ساعات بتدفع أكتر، لأنك مش بتتقاسم.",
+   "start": 463.72,
+   "end": 468.04
+  },
+  {
+   "n": 84,
+   "speaker": "Sara",
+   "en": "On paie plus cher la chambre, et on paie aussi la solitude, mais pas avec de l'argent.",
+   "ar": "بتدفع أكتر للأوضة، وبتدفع كمان الوحدة، بس مش بالفلوس.",
+   "start": 468.94,
+   "end": 474.7
+  },
+  {
+   "n": 85,
+   "speaker": "Sara",
+   "en": "Une chambre simple est moins chère qu'une chambre double.",
+   "ar": "الأوضة الفردي أرخص من الدوبل.",
+   "start": 475.6,
+   "end": 479.52
+  },
+  {
+   "n": 86,
+   "speaker": "Sara",
+   "en": "Mais pas deux fois moins.",
+   "ar": "بس مش نص السعر.",
+   "start": 480.42,
+   "end": 482.9
+  },
+  {
+   "n": 87,
+   "speaker": "Sara",
+   "en": "Et on mange moins, donc on dépense moins au restaurant.",
+   "ar": "وبناكل أقل، فبندفع أقل في المطعم.",
+   "start": 483.8,
+   "end": 487.96
+  },
+  {
+   "n": 88,
+   "speaker": "Sara",
+   "en": "Le vrai avantage, c'est la liberté.",
+   "ar": "الميزة الحقيقية هي الحرية.",
+   "start": 488.86,
+   "end": 492.14
+  },
+  {
+   "n": 89,
+   "speaker": "Sara",
+   "en": "Et elle est difficile à mesurer.",
+   "ar": "و صعب نقيسها.",
+   "start": 493.04,
+   "end": 495.44
+  },
+  {
+   "n": 90,
+   "speaker": "Sara",
+   "en": "On change d'avis facilement, on reste plus longtemps, on part plus tôt.",
+   "ar": "بتغير رأيك بسهولة، بتقعد أكتر، وتمشي بدري أكتر.",
+   "start": 496.34,
+   "end": 502.22
+  },
+  {
+   "n": 91,
+   "speaker": "Sara",
+   "en": "On ne demande l'avis de personne, et c'est très reposant.",
+   "ar": "مش بتاخد رأي حد، وده مريح جداً.",
+   "start": 503.12,
+   "end": 507.32
+  },
+  {
+   "n": 92,
+   "speaker": "Sara",
+   "en": "On ne demande l'avis de personne, et c'est plus reposant qu'un week-end.",
+   "ar": "مش بتاخد رأي حد، وده أريح من ويك إند.",
+   "start": 508.22,
+   "end": 512.9
+  },
+  {
+   "n": 93,
+   "speaker": "Sara",
+   "en": "Le vrai inconvénient, c'est la solitude.",
+   "ar": "العيب الحقيقي هو الوحدة.",
+   "start": 513.8,
+   "end": 517.24
+  },
+  {
+   "n": 94,
+   "speaker": "Sara",
+   "en": "Et elle arrive le soir.",
+   "ar": "و بتيجي بالليل.",
+   "start": 518.14,
+   "end": 521.06
+  },
+  {
+   "n": 95,
+   "speaker": "Sara",
+   "en": "Le soir, on regarde son téléphone plus que nécessaire.",
+   "ar": "بالليل بتبص على تليفونك أكتر من اللازم.",
+   "start": 521.96,
+   "end": 526.4
+  },
+  {
+   "n": 96,
+   "speaker": "Sara",
+   "en": "Et on le sait.",
+   "ar": "و انت عارف كده.",
+   "start": 527.3,
+   "end": 528.62
+  },
+  {
+   "n": 97,
+   "speaker": "Sara",
+   "en": "On voudrait raconter sa journée.",
+   "ar": "بتعوز تحكي يومك.",
+   "start": 529.52,
+   "end": 532.16
+  },
+  {
+   "n": 98,
+   "speaker": "Sara",
+   "en": "Et il n'y a personne à côté.",
+   "ar": "و مفيش حد جنبك.",
+   "start": 533.06,
+   "end": 535.5
+  },
+  {
+   "n": 99,
+   "speaker": "Sara",
+   "en": "Il n'y a personne à côté, et le silence devient plus lourd que la journée entière.",
+   "ar": "مفيش حد جنبك، والسكوت بيبقى أتقل من اليوم كله.",
+   "start": 536.4,
+   "end": 543.44
+  },
+  {
+   "n": 100,
+   "speaker": "Sara",
+   "en": "J'ai appelé les enfants deux fois par jour, et j'en ai un peu honte.",
+   "ar": "كلمت العيال مرتين في اليوم، وأنا متكسفة شويّة من ده.",
+   "start": 544.34,
+   "end": 549.94
+  },
+  {
+   "n": 101,
+   "speaker": "Sara",
+   "en": "Mais je le referais, honnêtement, et sans hésiter.",
+   "ar": "بس هعملها تاني، بصراحة، ومن غير تردد.",
+   "start": 550.84,
+   "end": 555.04
+  },
+  {
+   "n": 102,
+   "speaker": "Sara",
+   "en": "Deux jours, ce n'est pas une trahison, c'est une respiration.",
+   "ar": "يومين مش خيانة، دي نفس عميق.",
+   "start": 555.94,
+   "end": 560.46
+  },
+  {
+   "n": 103,
+   "speaker": "Sara",
+   "en": "Une respiration, oui, et j'en ai besoin une fois par an.",
+   "ar": "نفس عميق، أيوه، ومحتاجاها مرة في السنة.",
+   "start": 561.36,
+   "end": 566.24
+  },
+  {
+   "n": 104,
+   "speaker": "Sara",
+   "en": "En revenant, j'étais plus patiente avec tout le monde, vraiment.",
+   "ar": "وأنا راجعة، كنت أصبر مع كل الناس، بجد.",
+   "start": 567.14,
+   "end": 571.18
+  },
+  {
+   "n": 105,
+   "speaker": "Sara",
+   "en": "En revenant, j'étais plus patiente avec tout le monde, et les enfants l'ont remarqué tout de suite.",
+   "ar": "وأنا راجعة، كنت أصبر مع الكل، والعيال لاحظوا ده على طول.",
+   "start": 572.08,
+   "end": 577.88
+  },
+  {
+   "n": 106,
+   "speaker": "Sara",
+   "en": "Maintenant, comparons les deux, sans émotion, comme un exercice.",
+   "ar": "دلوقتي نقارن الاتنين، من غير عاطفة، كتمرين.",
+   "start": 578.78,
+   "end": 583.98
+  },
+  {
+   "n": 107,
+   "speaker": "Sara",
+   "en": "Pour l'argent, la famille coûte plus cher au total.",
+   "ar": "للفلوس، العيلة بتكلف أكتر في الإجمالي.",
+   "start": 584.88,
+   "end": 588.92
+  },
+  {
+   "n": 108,
+   "speaker": "Sara",
+   "en": "Mais moins par personne.",
+   "ar": "بس أقل للفرد.",
+   "start": 589.82,
+   "end": 591.82
+  },
+  {
+   "n": 109,
+   "speaker": "Sara",
+   "en": "Moins par personne, parce qu'une chambre et une voiture se partagent facilement entre cinq.",
+   "ar": "أقل للفرد، لأن الأوضة والعربية بيتقاسموا بسهولة بين خمسة.",
+   "start": 592.72,
+   "end": 598.2
+  },
+  {
+   "n": 110,
+   "speaker": "Sara",
+   "en": "Pour le temps, le voyage seul est plus simple, parce qu'il n'y a pas d'horaires.",
+   "ar": "للوقت، السفرة لوحدك أبسط، لأن مفيش مواعيد.",
+   "start": 599.1,
+   "end": 604.98
+  },
+  {
+   "n": 111,
+   "speaker": "Sara",
+   "en": "Pour le repos, le voyage seul est meilleur.",
+   "ar": "للراحة، السفرة لوحدك أحسن.",
+   "start": 605.88,
+   "end": 610.16
+  },
+  {
+   "n": 112,
+   "speaker": "Sara",
+   "en": "Le repos, à mon avis, est plus important que le nombre de photos que vous rapportez.",
+   "ar": "الراحة، في رأيي، أهم من عدد الصور اللي بترجعوا بيها.",
+   "start": 611.06,
+   "end": 617.22
+  },
+  {
+   "n": 113,
+   "speaker": "Sara",
+   "en": "Et ce n'est pas discutable.",
+   "ar": "و ده مش محل نقاش.",
+   "start": 618.12,
+   "end": 620.16
+  },
+  {
+   "n": 114,
+   "speaker": "Sara",
+   "en": "Pour les souvenirs, la famille gagne, et de loin.",
+   "ar": "للذكريات، العيلة بتكسب، وبفرق كبير.",
+   "start": 621.06,
+   "end": 624.9
+  },
+  {
+   "n": 115,
+   "speaker": "Sara",
+   "en": "La famille gagne, et de loin : les enfants se souviennent de tout.",
+   "ar": "العيلة تكسب، وبفرق كبير: العيال بيفتكروا كل حاجة.",
+   "start": 625.8,
+   "end": 630.96
+  },
+  {
+   "n": 116,
+   "speaker": "Sara",
+   "en": "Pour le risque, la famille est plus sûre, surtout avec des enfants.",
+   "ar": "للمخاطر، العيلة أأمن، خصوصاً مع عيال.",
+   "start": 631.86,
+   "end": 636.22
+  },
+  {
+   "n": 117,
+   "speaker": "Sara",
+   "en": "Pour le risque, la famille est plus sûre, et c'est important.",
+   "ar": "من ناحية المجازفة، العيلة أأمن، وده مهم.",
+   "start": 637.12,
+   "end": 641.28
+  },
+  {
+   "n": 118,
+   "speaker": "Sara",
+   "en": "À mon avis, ce n'est pas une question de bien ou de mal.",
+   "ar": "من رأيي، دي مش مسألة صح أو غلط.",
+   "start": 642.18,
+   "end": 646.82
+  },
+  {
+   "n": 119,
+   "speaker": "Sara",
+   "en": "C'est une question de moment.",
+   "ar": "دي مسألة وقت.",
+   "start": 647.72,
+   "end": 649.76
+  },
+  {
+   "n": 120,
+   "speaker": "Sara",
+   "en": "Et chaque moment a sa réponse.",
+   "ar": "و كل وقت ليه إجابته.",
+   "start": 650.66,
+   "end": 653.62
+  },
+  {
+   "n": 121,
+   "speaker": "Sara",
+   "en": "Pour moi, une femme mariée avec des enfants a besoin des deux.",
+   "ar": "بالنسبة ليّا، الست المتجوزة اللي عندها عيال محتاجة الاتنين.",
+   "start": 654.52,
+   "end": 659.64
+  },
+  {
+   "n": 122,
+   "speaker": "Sara",
+   "en": "Un long voyage avec la famille.",
+   "ar": "سفرة طويلة مع العيلة.",
+   "start": 660.54,
+   "end": 663.62
+  },
+  {
+   "n": 123,
+   "speaker": "Sara",
+   "en": "Et deux jours seule de temps en temps.",
+   "ar": "و يومين لوحدها من وقت للتاني.",
+   "start": 664.52,
+   "end": 667.48
+  },
+  {
+   "n": 124,
+   "speaker": "Sara",
+   "en": "Deux jours seule, ce n'est pas beaucoup, et pourtant ça change toute l'année, vraiment.",
+   "ar": "يومين لوحدي مش كتير، ومع كده بيغيّروا السنة كلها، بجد.",
+   "start": 668.38,
+   "end": 674.62
+  },
+  {
+   "n": 125,
+   "speaker": "Sara",
+   "en": "Je préfère un petit voyage seule chaque année.",
+   "ar": "أنا بفضّل سفرة صغيرة لوحدي كل سنة.",
+   "start": 675.52,
+   "end": 678.92
+  },
+  {
+   "n": 126,
+   "speaker": "Sara",
+   "en": "Je préfère un petit voyage seule chaque année, et un grand avec eux.",
+   "ar": "أنا بفضّل سفرة صغيرة لوحدي كل سنة، وسفرة كبيرة معاهم.",
+   "start": 679.82,
+   "end": 685.14
+  },
+  {
+   "n": 127,
+   "speaker": "Sara",
+   "en": "Et un grand avec eux.",
+   "ar": "و كبيرة معاهم.",
+   "start": 686.04,
+   "end": 688.12
+  },
+  {
+   "n": 128,
+   "speaker": "Sara",
+   "en": "Ce n'est pas un luxe, c'est de l'entretien, comme une révision.",
+   "ar": "دي مش رفاهية، دي صيانة، زي المراجعة.",
+   "start": 689.02,
+   "end": 692.86
+  },
+  {
+   "n": 129,
+   "speaker": "Sara",
+   "en": "Ma mère n'est pas d'accord.",
+   "ar": "أمي مش موافقة.",
+   "start": 693.76,
+   "end": 696.2
+  },
+  {
+   "n": 130,
+   "speaker": "Sara",
+   "en": "Et je te le dis franchement.",
+   "ar": "و أنا بقولك ده بصراحة.",
+   "start": 697.1,
+   "end": 699.34
+  },
+  {
+   "n": 131,
+   "speaker": "Sara",
+   "en": "Elle pense qu'une femme ne voyage pas seule.",
+   "ar": "هي فاكرة إن الست مش بتسافر لوحدها.",
+   "start": 700.24,
+   "end": 703.88
+  },
+  {
+   "n": 132,
+   "speaker": "Sara",
+   "en": "Elle pense ça, et elle me l'a dit clairement, mais elle ne me l'a jamais interdit.",
+   "ar": "هي بتفكر كده، وقالتهالي بوضوح، بس عمرها ما منعتهالي.",
+   "start": 704.78,
+   "end": 709.82
+  },
+  {
+   "n": 133,
+   "speaker": "Sara",
+   "en": "Et elle me l'a dit deux fois.",
+   "ar": "و قالتلي كده مرتين.",
+   "start": 710.72,
+   "end": 712.8
+  },
+  {
+   "n": 134,
+   "speaker": "Sara",
+   "en": "Je lui ai répondu calmement.",
+   "ar": "رديت عليها بهدوء.",
+   "start": 713.7,
+   "end": 716.06
+  },
+  {
+   "n": 135,
+   "speaker": "Sara",
+   "en": "Et je lui en ai parlé longtemps.",
+   "ar": "و اتكلمت معاها في الموضوع كتير.",
+   "start": 716.96,
+   "end": 719.52
+  },
+  {
+   "n": 136,
+   "speaker": "Sara",
+   "en": "Je ne lui ai pas menti.",
+   "ar": "مش كذبت عليها.",
+   "start": 720.42,
+   "end": 722.38
+  },
+  {
+   "n": 137,
+   "speaker": "Sara",
+   "en": "Et je ne lui ai pas demandé la permission.",
+   "ar": "و مش طلبت منها إذن.",
+   "start": 723.28,
+   "end": 726.08
+  },
+  {
+   "n": 138,
+   "speaker": "Sara",
+   "en": "Mon mari, lui, comprend, parce qu'il connaît mes journées.",
+   "ar": "جوزي، هو، فاهم، لأنه عارف أيامي.",
+   "start": 726.98,
+   "end": 731.14
+  },
+  {
+   "n": 139,
+   "speaker": "Sara",
+   "en": "Il m'a dit : « vas-y, on se débrouille deux jours ».",
+   "ar": "قاللي: «روحي، هنعرف نتصرف يومين».",
+   "start": 732.04,
+   "end": 735.4
+  },
+  {
+   "n": 140,
+   "speaker": "Sara",
+   "en": "Il me l'a dit simplement, et c'est pour ça que je l'aime.",
+   "ar": "قاللي كده ببساطة، وعشان كده بحبه.",
+   "start": 736.3,
+   "end": 740.34
+  },
+  {
+   "n": 141,
+   "speaker": "Sara",
+   "en": "Les enfants ont demandé des cadeaux.",
+   "ar": "العيال طلبوا هدايا.",
+   "start": 741.24,
+   "end": 744.2
+  },
+  {
+   "n": 142,
+   "speaker": "Sara",
+   "en": "Et je leur en ai rapporté.",
+   "ar": "و جبتلهم.",
+   "start": 745.1,
+   "end": 747.22
+  },
+  {
+   "n": 143,
+   "speaker": "Sara",
+   "en": "Un petit coquillage pour chacun.",
+   "ar": "صدفة صغيرة لكل واحد.",
+   "start": 748.12,
+   "end": 750.96
+  },
+  {
+   "n": 144,
+   "speaker": "Sara",
+   "en": "Un petit coquillage pour chacun, et un pour moi aussi, parce que j'en avais envie.",
+   "ar": "صدفة صغيرة لكل واحد، وواحدة ليّا كمان، لأني كنت عايزة.",
+   "start": 751.86,
+   "end": 758.06
+  },
+  {
+   "n": 145,
+   "speaker": "Sara",
+   "en": "Et ils étaient contents.",
+   "ar": "و كانوا مبسوطين.",
+   "start": 758.96,
+   "end": 761.04
+  },
+  {
+   "n": 146,
+   "speaker": "Sara",
+   "en": "Ils étaient contents, et le coquillage leur a plu plus qu'un jouet, et plus longtemps.",
+   "ar": "كانوا مبسوطين، والصدفة عجبتهم أكتر من لعبة، ولمدة أطول.",
+   "start": 761.94,
+   "end": 768.66
+  },
+  {
+   "n": 147,
+   "speaker": "Sara",
+   "en": "Le coquillage coûte moins qu'un jouet.",
+   "ar": "الصدفة بتكلف أقل من اللعبة.",
+   "start": 769.56,
+   "end": 772.76
+  },
+  {
+   "n": 148,
+   "speaker": "Sara",
+   "en": "Le coquillage coûte moins qu'un jouet, et il dure plus longtemps dans un tiroir.",
+   "ar": "الصدفة بتكلف أقل من لعبة، وبتعيش وقت أطول في الدرج.",
+   "start": 773.66,
+   "end": 779.34
+  },
+  {
+   "n": 149,
+   "speaker": "Sara",
+   "en": "Et il dure plus longtemps.",
+   "ar": "و بتفضل مدة أطول.",
+   "start": 780.24,
+   "end": 782.24
+  },
+  {
+   "n": 150,
+   "speaker": "Sara",
+   "en": "Voilà comment je décide.",
+   "ar": "كده أنا بقرر.",
+   "start": 783.14,
+   "end": 785.42
+  },
+  {
+   "n": 151,
+   "speaker": "Sara",
+   "en": "Et vous pouvez décider autrement.",
+   "ar": "و انتو تقدروا تقرروا بطريقة تانية.",
+   "start": 786.32,
+   "end": 788.96
+  },
+  {
+   "n": 152,
+   "speaker": "Sara",
+   "en": "Vous pouvez décider autrement, et personne ici ne va vous juger, ni aujourd'hui ni demain.",
+   "ar": "ممكن تقرروا غير كده، ومحدش هنا هيحكم عليكم، لا النهارده ولا بكره.",
+   "start": 789.86,
+   "end": 796.7
+  },
+  {
+   "n": 153,
+   "speaker": "Sara",
+   "en": "Il n'y a pas de bonne réponse pour tout le monde, il y a la vôtre.",
+   "ar": "مفيش إجابة صح للكل، في إجابتكم انتو.",
+   "start": 797.6,
+   "end": 802.32
+  },
+  {
+   "n": 154,
+   "speaker": "Sara",
+   "en": "Maintenant, la grammaire, avec des phrases simples et utiles.",
+   "ar": "دلوقتي النحو، بجمل بسيطة ومفيدة.",
+   "start": 803.22,
+   "end": 808.18
+  },
+  {
+   "n": 155,
+   "speaker": "Sara",
+   "en": "Pour comparer, on utilise plus que, moins que, aussi que.",
+   "ar": "للمقارنة بنستخدم «plus que»، «moins que»، «aussi que».",
+   "start": 809.08,
+   "end": 816.44
+  },
+  {
+   "n": 156,
+   "speaker": "Sara",
+   "en": "On utilise plus que, moins que, aussi que, et on met un adjectif entre les deux.",
+   "ar": "بنستخدم «أكتر من»، و«أقل من»، و«زي»، وبنحط صفة في النص.",
+   "start": 817.34,
+   "end": 825.06
+  },
+  {
+   "n": 157,
+   "speaker": "Sara",
+   "en": "Le train est plus lent que l'avion.",
+   "ar": "القطر أبطأ من الطيارة.",
+   "start": 825.96,
+   "end": 829.0
+  },
+  {
+   "n": 158,
+   "speaker": "Sara",
+   "en": "Mais il est moins cher.",
+   "ar": "بس أرخص.",
+   "start": 829.9,
+   "end": 832.38
+  },
+  {
+   "n": 159,
+   "speaker": "Sara",
+   "en": "Ma mère marche aussi vite que moi, quand elle veut.",
+   "ar": "أمي بتمشي زيي بالظبط، لما تحب.",
+   "start": 833.28,
+   "end": 837.4
+  },
+  {
+   "n": 160,
+   "speaker": "Sara",
+   "en": "Attention : avec un adjectif, on dit meilleur, et non plus bon.",
+   "ar": "خدوا بالكم: مع الصفة بنقول «meilleur»، مش «plus bon».",
+   "start": 838.3,
+   "end": 844.42
+  },
+  {
+   "n": 161,
+   "speaker": "Sara",
+   "en": "Ce restaurant est meilleur que l'autre.",
+   "ar": "المطعم ده أحسن من التاني.",
+   "start": 845.32,
+   "end": 848.28
+  },
+  {
+   "n": 162,
+   "speaker": "Sara",
+   "en": "Ce restaurant est meilleur que l'autre, et il est aussi plus tranquille le soir.",
+   "ar": "المطعم ده أحسن من التاني، وهو كمان أهدى بالليل.",
+   "start": 849.18,
+   "end": 855.02
+  },
+  {
+   "n": 163,
+   "speaker": "Sara",
+   "en": "Et moins cher en plus.",
+   "ar": "و أرخص كمان.",
+   "start": 855.92,
+   "end": 858.04
+  },
+  {
+   "n": 164,
+   "speaker": "Sara",
+   "en": "Pour donner son avis, on dit : à mon avis, pour moi, je pense que.",
+   "ar": "لإبداء الرأي بنقول: «à mon avis»، «pour moi»، «je pense que».",
+   "start": 858.94,
+   "end": 865.98
+  },
+  {
+   "n": 165,
+   "speaker": "Sara",
+   "en": "Et pour insister, on dit : franchement, honnêtement, vraiment.",
+   "ar": "وللتأكيد بنقول: «franchement»، «honnêtement»، «vraiment».",
+   "start": 866.88,
+   "end": 873.76
+  },
+  {
+   "n": 166,
+   "speaker": "Sara",
+   "en": "Le petit mot y remplace un lieu : je vais à la mer, j'y vais.",
+   "ar": "كلمة «y» بتعوض عن مكان: «je vais à la mer»، «j'y vais».",
+   "start": 874.66,
+   "end": 881.22
+  },
+  {
+   "n": 167,
+   "speaker": "Sara",
+   "en": "Le petit mot en remplace une quantité : des cadeaux, j'en ai rapporté.",
+   "ar": "وكلمة «en» بتعوض عن كمية: «des cadeaux»، «j'en ai rapporté».",
+   "start": 882.12,
+   "end": 888.68
+  },
+  {
+   "n": 168,
+   "speaker": "Sara",
+   "en": "On y va demain, et on en revient lundi : deux phrases, deux mots.",
+   "ar": "«on y va demain»، و«on en revient lundi»: جملتين، وكلمتين.",
+   "start": 889.58,
+   "end": 895.26
+  },
+  {
+   "n": 169,
+   "speaker": "Sara",
+   "en": "J'en ai rapporté, et je leur en ai donné un chacun, et ils étaient contents.",
+   "ar": "جبت منهم، واديت لكل واحد واحد، وكانوا مبسوطين.",
+   "start": 896.16,
+   "end": 901.48
+  },
+  {
+   "n": 170,
+   "speaker": "Sara",
+   "en": "Avec deux pronoms, l'ordre est fixe : il me l'a dit, je le lui ai donné.",
+   "ar": "مع ضميرين، الترتيب ثابت: «il me l'a dit»، «je le lui ai donné».",
+   "start": 902.38,
+   "end": 909.22
+  },
+  {
+   "n": 171,
+   "speaker": "Sara",
+   "en": "Je te le dis franchement : ce n'est pas difficile, il faut juste écouter.",
+   "ar": "بقولك بصراحة: ده مش صعب، محتاج تسمع بس.",
+   "start": 910.12,
+   "end": 915.08
+  },
+  {
+   "n": 172,
+   "speaker": "Sara",
+   "en": "Il me l'a dit, je le lui ai donné : l'ordre ne change jamais.",
+   "ar": "قاللي، وأنا ادّيتهوله: الترتيب ما بيتغيّرش.",
+   "start": 915.98,
+   "end": 921.5
+  },
+  {
+   "n": 173,
+   "speaker": "Sara",
+   "en": "Et maintenant, à vous : seul ou en famille ?",
+   "ar": "ودلوقتي دوركم: لوحدكم ولا مع العيلة؟",
+   "start": 922.4,
+   "end": 926.32
+  },
+  {
+   "n": 174,
+   "speaker": "Sara",
+   "en": "Dites trois phrases, avec un comparatif dans chacune.",
+   "ar": "قولوا تلات جمل، في كل واحدة مقارنة.",
+   "start": 927.22,
+   "end": 931.58
+  },
+  {
+   "n": 175,
+   "speaker": "Sara",
+   "en": "La première : pour moi, voyager seul est plus…",
+   "ar": "الأولى: «pour moi, voyager seul est plus…»",
+   "start": 932.48,
+   "end": 937.96
+  },
+  {
+   "n": 176,
+   "speaker": "Sara",
+   "en": "La deuxième : en famille, c'est moins… mais c'est plus…",
+   "ar": "التانية: «en famille, c'est moins… mais c'est plus…»",
+   "start": 938.86,
+   "end": 944.62
+  },
+  {
+   "n": 177,
+   "speaker": "Sara",
+   "en": "La troisième : je préfère… parce que…",
+   "ar": "التالتة: «je préfère… parce que…»",
+   "start": 945.52,
+   "end": 949.84
+  },
+  {
+   "n": 178,
+   "speaker": "Sara",
+   "en": "Faites-le à voix haute, lentement.",
+   "ar": "اعملوها بصوت عالي، بالراحة.",
+   "start": 950.74,
+   "end": 954.3
+  },
+  {
+   "n": 179,
+   "speaker": "Sara",
+   "en": "Faites-le à voix haute, lentement, et écoutez votre propre voix, vraiment.",
+   "ar": "اعملوها بصوت عالي، بهدوء، واسمعوا صوتكم انتو، بجد.",
+   "start": 955.2,
+   "end": 961.8
+  },
+  {
+   "n": 180,
+   "speaker": "Sara",
+   "en": "Et corrigez-vous après.",
+   "ar": "و صححوا نفسكم بعدين.",
+   "start": 962.7,
+   "end": 965.14
+  },
+  {
+   "n": 181,
+   "speaker": "Sara",
+   "en": "Et corrigez-vous après, calmement, sans vous fâcher contre vous-mêmes.",
+   "ar": "وصححوا لنفسكم بعدها، بهدوء، من غير ما تزعلوا من نفسكم.",
+   "start": 966.04,
+   "end": 971.48
+  },
+  {
+   "n": 182,
+   "speaker": "Sara",
+   "en": "Personne ne vous juge ici, et personne ne vous écoute.",
+   "ar": "محدش بيحكم عليكم هنا، ومحدش سامعكم.",
+   "start": 972.38,
+   "end": 976.58
+  },
+  {
+   "n": 183,
+   "speaker": "Sara",
+   "en": "Les mots difficiles viendront avec le temps, comme toujours.",
+   "ar": "الكلمات الصعبة هتيجي مع الوقت، زي دايماً.",
+   "start": 977.48,
+   "end": 982.04
+  },
+  {
+   "n": 184,
+   "speaker": "Sara",
+   "en": "Une langue s'apprend en parlant, et pas en regardant.",
+   "ar": "اللغة بتتعلم بالكلام، مش بالتفرج.",
+   "start": 982.94,
+   "end": 987.06
+  },
+  {
+   "n": 185,
+   "speaker": "Sara",
+   "en": "Une langue s'apprend en parlant, et pas en regardant, et vous le savez déjà.",
+   "ar": "اللغة بتتعلم بالكلام، مش بالتفرج، وانتو عارفين ده خلاص.",
+   "start": 987.96,
+   "end": 993.52
+  },
+  {
+   "n": 186,
+   "speaker": "Sara",
+   "en": "Le train est plus lent que l'avion, et moins cher.",
+   "ar": "القطر أبطأ من الطيارة، وأرخص.",
+   "start": 994.42,
+   "end": 998.94
+  },
+  {
+   "n": 187,
+   "speaker": "Sara",
+   "en": "Ce voyage était meilleur que l'autre, vraiment.",
+   "ar": "السفرة دي كانت أحسن من التانية، بجد.",
+   "start": 999.84,
+   "end": 1003.12
+  },
+  {
+   "n": 188,
+   "speaker": "Sara",
+   "en": "À mon avis, les deux voyages sont utiles.",
+   "ar": "من رأيي، السفرتين مفيدين.",
+   "start": 1004.02,
+   "end": 1007.3
+  },
+  {
+   "n": 189,
+   "speaker": "Sara",
+   "en": "Pour moi, deux jours seule chaque année, c'est nécessaire.",
+   "ar": "بالنسبة ليّا، يومين لوحدي كل سنة ضروريين.",
+   "start": 1008.2,
+   "end": 1012.6
+  },
+  {
+   "n": 190,
+   "speaker": "Sara",
+   "en": "J'y vais en train, et j'en reviens reposée.",
+   "ar": "بروح بالقطر، وبرجع مرتاحة.",
+   "start": 1013.5,
+   "end": 1016.9
+  },
+  {
+   "n": 191,
+   "speaker": "Sara",
+   "en": "Il y en a pour cinq personnes, et c'est moins cher.",
+   "ar": "في حاجة لخمسة أشخاص، وده أرخص.",
+   "start": 1017.8,
+   "end": 1021.4
+  },
+  {
+   "n": 192,
+   "speaker": "Sara",
+   "en": "Je lui en ai parlé, et elle n'était pas d'accord.",
+   "ar": "اتكلمت معاها في الموضوع، ومكانتش موافقة.",
+   "start": 1022.3,
+   "end": 1025.74
+  },
+  {
+   "n": 193,
+   "speaker": "Sara",
+   "en": "Il me l'a dit simplement, et je l'ai remercié.",
+   "ar": "قاللي كده ببساطة، وشكرته.",
+   "start": 1026.64,
+   "end": 1030.52
+  },
+  {
+   "n": 194,
+   "speaker": "Sara",
+   "en": "En famille, on partage tout, et c'est plus fatigant.",
+   "ar": "مع العيلة بنتقاسم كل حاجة، وده متعب أكتر.",
+   "start": 1031.42,
+   "end": 1035.58
+  },
+  {
+   "n": 195,
+   "speaker": "Sara",
+   "en": "Il n'y a pas de bonne réponse, il y a votre réponse.",
+   "ar": "مفيش إجابة صح، في إجابتكم انتو.",
+   "start": 1036.48,
+   "end": 1041.08
+  },
+  {
+   "n": 196,
+   "speaker": "Sara",
+   "en": "Aujourd'hui, je vous ai proposé une comparaison : seul ou en famille, avec y et en.",
+   "ar": "النهارده قدمتلكم مقارنة: لوحدكم ولا مع العيلة، مع «y» و«en».",
+   "start": 1041.98,
+   "end": 1049.38
+  },
+  {
+   "n": 197,
+   "speaker": "Sara",
+   "en": "Dans le prochain épisode, Omar vous parle de sa santé et de ses résolutions.",
+   "ar": "في الحلقة الجاية، عمر هيتكلم عن صحته وقراراته.",
+   "start": 1050.28,
+   "end": 1055.96
+  },
+  {
+   "n": 198,
+   "speaker": "Sara",
+   "en": "Ce podcast fait partie de votre voyage en français avec vos vidéos quotidiennes.",
+   "ar": "البودكاست ده جزء من رحلتكم في الفرنساوي مع فيديوهاتكم اليومية.",
+   "start": 1056.86,
+   "end": 1062.86
+  },
+  {
+   "n": 199,
+   "speaker": "Sara",
+   "en": "Regardez votre vidéo chaque jour, enregistrez vos phrases et écoutez le podcast.",
+   "ar": "اتفرجوا على الفيديو كل يوم، احفظوا جملكم، واسمعوا البودكاست.",
+   "start": 1063.76,
+   "end": 1070.72
+  },
+  {
+   "n": 200,
+   "speaker": "Sara",
+   "en": "Petit à petit, jour après jour, vous allez parler français.",
+   "ar": "شويّة شويّة، يوم بعد يوم، هتتكلموا فرنساوي.",
+   "start": 1071.62,
+   "end": 1077.02
+  },
+  {
+   "n": 201,
+   "speaker": "Sara",
+   "en": "Merci d'avoir écouté Français Facile, niveau A2.",
+   "ar": "شكراً إنكم سمعتوا «فرنسي فاسيل»، المستوى A2.",
+   "start": 1077.92,
+   "end": 1082.52
+  },
+  {
+   "n": 202,
+   "speaker": "Sara",
+   "en": "Continuez à pratiquer, continuez à sourire, et à très bientôt.",
+   "ar": "كمّلوا تمرين، وكمّلوا ابتسامة، وأشوفكم قريب.",
+   "start": 1083.42,
+   "end": 1088.62
+  },
+  {
+   "n": 203,
+   "speaker": "Sara",
+   "en": "Une dernière fois, notre devise : écouter, répéter, mémoriser.",
+   "ar": "آخر مرة، شعارنا: اسمع، كرّر، احفظ.",
+   "start": 1089.52,
+   "end": 1095.08
+  },
+  {
+   "n": 204,
+   "speaker": "Sara",
+   "en": "Écouter. Répéter. Mémoriser.",
+   "ar": "اسمع. كرّر. احفظ.",
+   "start": 1095.98,
+   "end": 1100.3
+  },
+  {
+   "n": 205,
+   "speaker": "Sara",
+   "en": "À la prochaine sur Français Facile.",
+   "ar": "لحد الحلقة الجاية على «فرنسي فاسيل».",
+   "start": 1101.2,
+   "end": 1103.84
+  }
+ ],
+ "lineAudio": {
+  "base": "https://raw.githubusercontent.com/ahmedelzeaky85/french-podcasts-a2/main/ep17/lines/",
+  "ext": "mp3",
+  "count": 205,
+  "ver": "f4ba8fc4",
+  "prefix": "fr-a2-ep17",
+  "bytes": 7502025
+ }
+}

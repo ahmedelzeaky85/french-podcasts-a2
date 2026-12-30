@@ -1,0 +1,42 @@
+{
+ "id": "fr-a2-ep17",
+ "order": 17,
+ "level": "A2",
+ "language": "fr",
+ "titleFr": "Voyager seul ou en famille ?",
+ "titleAr": "أسافر لوحدي ولا مع العيلة؟",
+ "durationSeconds": 1103.84,
+ "renditions": {
+  "720p": {
+   "file": "720.mp4",
+   "bytes": 24514278,
+   "sha256": "cc19383c0ad54a4fd6f8a4a973dfa92e4af9443d62b3462dcc04bcd70aba8bed"
+  },
+  "480p": {
+   "file": "480.mp4",
+   "bytes": 19140524,
+   "sha256": "479c5311de02f86249c01ef38ade569c25e718633b0ac9641ec7077d6471034e"
+  },
+  "240p": {
+   "file": "240.mp4",
+   "bytes": 11199377,
+   "sha256": "49e42f5a9e6681951988d548cdc82c5de74925bedf54fe0aca8b40d54fb0a9bf"
+  }
+ },
+ "width": 720,
+ "height": 1280,
+ "fps": 15,
+ "lines": 205,
+ "lineAudio": {
+  "base": "https://raw.githubusercontent.com/ahmedelzeaky85/french-podcasts-a2/<COMMIT>/ep17/lines/",
+  "ext": "mp3",
+  "count": 205,
+  "ver": "f4ba8fc4",
+  "prefix": "fr-a2-ep17",
+  "bytes": 7502025
+ },
+ "arVtt": "ep17.ar.vtt",
+ "arVttBytes": 20854,
+ "arVttSha256": "5f9de20fc950adbd4be76b175c02330107fe27ce53a5a14cece06eece7bf0d00",
+ "arabicLatinLines": []
+}
