@@ -1,0 +1,1657 @@
+{
+ "id": "fr-a2-ep20",
+ "kind": "podcast",
+ "level": "A2",
+ "order": 20,
+ "titleEn": "Révision A2 : ce que j'ai appris",
+ "titleAr": "مراجعة A2: اللي اتعلمته",
+ "productionStatus": "ready",
+ "voiceRevision": "fr-aoede-charon-1",
+ "producerReleaseHold": false,
+ "releaseStatus": "preview_ready",
+ "holdReasons": [],
+ "durationSeconds": 1181.14,
+ "renditions": [
+  {
+   "quality": "720p",
+   "url": "https://raw.githubusercontent.com/ahmedelzeaky85/french-podcasts-a2/main/ep20/720.mp4",
+   "bytes": 34254865,
+   "producerVerified": false,
+   "sha256": "7c3634a50630b55ac53525852b8aac14910cd4f3b40f775b580fc4214a0fdaae"
+  },
+  {
+   "quality": "480p",
+   "url": "https://raw.githubusercontent.com/ahmedelzeaky85/french-podcasts-a2/main/ep20/480.mp4",
+   "bytes": 24119799,
+   "producerVerified": false,
+   "sha256": "8eb949f4a2493dfb48197660ae1e7a4b142803e170d4dab45b89410bf442aa49"
+  },
+  {
+   "quality": "240p",
+   "url": "https://raw.githubusercontent.com/ahmedelzeaky85/french-podcasts-a2/main/ep20/240.mp4",
+   "bytes": 13333857,
+   "producerVerified": false,
+   "sha256": "4a510eccc4f00c19254155e9222e5d94d1f50dbb2dc3bf3c3b053a5d0a0a5893"
+  }
+ ],
+ "missing": [
+  "quizzes"
+ ],
+ "sentences": [],
+ "quiz": [],
+ "quizAvailable": false,
+ "arVtt": "ep20.ar.vtt",
+ "mediaNeedsReverify": false,
+ "contentMissing": false,
+ "format": "solo",
+ "transcript": [
+  {
+   "n": 1,
+   "speaker": "Omar",
+   "en": "Bonjour et bienvenue dans Français Facile, le podcast pour apprendre le français pas à pas.",
+   "ar": "أهلاً بيكم في «فرنسي فاسيل»، البودكاست لتعلّم الفرنسية خطوة بخطوة.",
+   "start": 0.0,
+   "end": 7.76
+  },
+  {
+   "n": 2,
+   "speaker": "Omar",
+   "en": "C'est le niveau A2, épisode vingt, et le dernier.",
+   "ar": "ده المستوى A2، الحلقة العشرين.",
+   "start": 8.66,
+   "end": 12.86
+  },
+  {
+   "n": 3,
+   "speaker": "Omar",
+   "en": "Aujourd'hui, je suis seul avec vous, et c'est le dernier épisode du niveau.",
+   "ar": "النهارده أنا لوحدي معاكم، ودي آخر حلقة في المستوى.",
+   "start": 13.76,
+   "end": 18.68
+  },
+  {
+   "n": 4,
+   "speaker": "Omar",
+   "en": "Nous allons faire la révision du niveau, ensemble, calmement.",
+   "ar": "هنعمل المراجعة، مع بعض، بهدوء.",
+   "start": 19.58,
+   "end": 24.06
+  },
+  {
+   "n": 5,
+   "speaker": "Omar",
+   "en": "Nous allons reprendre une structure de chaque épisode, de un à dix-neuf.",
+   "ar": "هنرجع ناخد قاعدة من كل حلقة، من واحد لتسعتاشر.",
+   "start": 24.96,
+   "end": 31.28
+  },
+  {
+   "n": 6,
+   "speaker": "Omar",
+   "en": "Et nous allons reprendre un domaine de vocabulaire de chaque épisode.",
+   "ar": "وهنرجع ناخد مجال كلمات من كل حلقة.",
+   "start": 32.18,
+   "end": 36.62
+  },
+  {
+   "n": 7,
+   "speaker": "Omar",
+   "en": "Ce n'est pas un examen. C'est un miroir, et un miroir ne juge pas, il montre.",
+   "ar": "ده مش امتحان. ده مراية.",
+   "start": 37.52,
+   "end": 44.08
+  },
+  {
+   "n": 8,
+   "speaker": "Omar",
+   "en": "Si vous ne savez pas encore quelque chose, c'est normal.",
+   "ar": "لو لسه مش عارفين حاجة، ده طبيعي.",
+   "start": 44.98,
+   "end": 49.1
+  },
+  {
+   "n": 9,
+   "speaker": "Omar",
+   "en": "Une révision, c'est fait pour retrouver, pas pour juger.",
+   "ar": "المراجعة معمولة عشان نلاقي، مش عشان نحكم.",
+   "start": 50.0,
+   "end": 54.4
+  },
+  {
+   "n": 10,
+   "speaker": "Omar",
+   "en": "Nous allons aussi travailler les connecteurs : d'abord, ensuite, pourtant, enfin.",
+   "ar": "وهنشتغل كمان على أدوات الربط: «d'abord»، «ensuite»، «pourtant»، «enfin».",
+   "start": 55.3,
+   "end": 63.26
+  },
+  {
+   "n": 11,
+   "speaker": "Omar",
+   "en": "Écoutez, puis répétez à voix haute. C'est la seule règle.",
+   "ar": "اسمعوا، وبعدين كرّروا بصوت عالي. دي القاعدة الوحيدة.",
+   "start": 64.16,
+   "end": 69.6
+  },
+  {
+   "n": 12,
+   "speaker": "Omar",
+   "en": "Commençons par le début : le logement et les réparations.",
+   "ar": "نبدأ من الأول: السكن والتصليحات.",
+   "start": 70.5,
+   "end": 74.66
+  },
+  {
+   "n": 13,
+   "speaker": "Omar",
+   "en": "Au début du niveau, nous avons cherché un appartement, et nous avons comparé.",
+   "ar": "في أول المستوى، دورنا على شقة، وقارنّا.",
+   "start": 75.56,
+   "end": 81.88
+  },
+  {
+   "n": 14,
+   "speaker": "Omar",
+   "en": "Le loyer était plus cher que l'ancien, et les charges étaient moins élevées.",
+   "ar": "الإيجار كان أغلى من القديم، والمصاريف كانت أقل.",
+   "start": 82.78,
+   "end": 88.42
+  },
+  {
+   "n": 15,
+   "speaker": "Omar",
+   "en": "Un appartement plus grand, mais plus loin : c'était le choix.",
+   "ar": "شقة أكبر، بس أبعد: ده كان الاختيار.",
+   "start": 89.32,
+   "end": 94.04
+  },
+  {
+   "n": 16,
+   "speaker": "Omar",
+   "en": "Nous avons choisi celui qui était près du métro.",
+   "ar": "اخترنا اللي كان قريب من المترو.",
+   "start": 94.94,
+   "end": 99.02
+  },
+  {
+   "n": 17,
+   "speaker": "Omar",
+   "en": "Et nous avons appris à dire : j'y vais, j'en reviens.",
+   "ar": "واتعلمنا نقول: «j'y vais»، «j'en reviens».",
+   "start": 99.92,
+   "end": 104.4
+  },
+  {
+   "n": 18,
+   "speaker": "Omar",
+   "en": "Un mot pour la maison : le bail, la caution, le loyer.",
+   "ar": "كلمة عن البيت: «le bail»، «la caution»، «le loyer».",
+   "start": 105.3,
+   "end": 111.66
+  },
+  {
+   "n": 19,
+   "speaker": "Omar",
+   "en": "Le deuxième épisode, c'est la fuite d'eau, dans la cuisine.",
+   "ar": "الحلقة التانية، تسريب المياه في المطبخ.",
+   "start": 112.56,
+   "end": 118.04
+  },
+  {
+   "n": 20,
+   "speaker": "Omar",
+   "en": "Le plombier est arrivé pendant que nous cherchions le robinet.",
+   "ar": "السباك جه وإحنا بندور على الحنفية.",
+   "start": 118.94,
+   "end": 124.38
+  },
+  {
+   "n": 21,
+   "speaker": "Omar",
+   "en": "L'imparfait décrit, le passé composé raconte. C'est la différence.",
+   "ar": "الماضي الناقص بيوصف، والماضي المركّب بيحكي. ده الفرق.",
+   "start": 125.28,
+   "end": 131.64
+  },
+  {
+   "n": 22,
+   "speaker": "Omar",
+   "en": "Il pleuvait, et le téléphone a sonné deux fois.",
+   "ar": "كانت بتمطر، والتليفون رن مرتين.",
+   "start": 132.54,
+   "end": 136.9
+  },
+  {
+   "n": 23,
+   "speaker": "Omar",
+   "en": "Le troisième épisode, c'est l'entretien d'embauche, et le futur simple.",
+   "ar": "الحلقة التالتة، مقابلة الشغل.",
+   "start": 137.8,
+   "end": 143.6
+  },
+  {
+   "n": 24,
+   "speaker": "Omar",
+   "en": "J'ai dit : je travaillerai, j'apprendrai, et je serai là.",
+   "ar": "قلت: «هشتغل»، «هتعلم»، «وهكون موجود».",
+   "start": 144.5,
+   "end": 150.06
+  },
+  {
+   "n": 25,
+   "speaker": "Omar",
+   "en": "Le futur simple, avec un r, et les terminaisons.",
+   "ar": "المستقبل البسيط، بحرف «r»، والنهايات.",
+   "start": 150.96,
+   "end": 155.68
+  },
+  {
+   "n": 26,
+   "speaker": "Omar",
+   "en": "Le poste qui me plaît, le poste que je veux : deux relatives.",
+   "ar": "«الوظيفة اللي بتعجبني»، «الوظيفة اللي عايزها»: وصلتين.",
+   "start": 156.58,
+   "end": 162.7
+  },
+  {
+   "n": 27,
+   "speaker": "Omar",
+   "en": "Qui remplace le sujet, et que remplace l'objet direct.",
+   "ar": "«qui» بتحل محل الفاعل، و«que» بتحل محل المفعول.",
+   "start": 163.6,
+   "end": 169.48
+  },
+  {
+   "n": 28,
+   "speaker": "Omar",
+   "en": "Le quatrième épisode, c'est la pharmacie, puis les urgences.",
+   "ar": "الحلقة الرابعة، الصيدلية وبعدها الطوارئ.",
+   "start": 170.38,
+   "end": 174.9
+  },
+  {
+   "n": 29,
+   "speaker": "Omar",
+   "en": "Prenez-le, prenez-en deux, ne le prenez pas : l'impératif avec un pronom.",
+   "ar": "«خده»، «خد اتنين»، «متخدهوش»: الأمر مع الضمير.",
+   "start": 175.8,
+   "end": 183.76
+  },
+  {
+   "n": 30,
+   "speaker": "Omar",
+   "en": "Il faut que vous vous reposiez : le subjonctif commence ici.",
+   "ar": "«لازم تستريحوا»: الصيغة الشرطية بتبدأ هنا.",
+   "start": 184.66,
+   "end": 189.62
+  },
+  {
+   "n": 31,
+   "speaker": "Omar",
+   "en": "Le cinquième épisode, c'est le train de nuit pour Assouan.",
+   "ar": "الحلقة الخامسة، القطر لأسوان.",
+   "start": 190.52,
+   "end": 195.16
+  },
+  {
+   "n": 32,
+   "speaker": "Omar",
+   "en": "Nous avons comparé les prix, et nous avons choisi la couchette.",
+   "ar": "قارنّا الأسعار، واخترنا السرير.",
+   "start": 196.06,
+   "end": 201.42
+  },
+  {
+   "n": 33,
+   "speaker": "Omar",
+   "en": "J'y vais en train, j'en reviens dans deux jours.",
+   "ar": "«بروح بالقصد قطر»، «برجع بعد يومين».",
+   "start": 202.32,
+   "end": 206.16
+  },
+  {
+   "n": 34,
+   "speaker": "Omar",
+   "en": "Y remplace un lieu, et en remplace une quantité, avec un verbe.",
+   "ar": "«y» بتحل محل مكان، و«en» بتحل محل كمية.",
+   "start": 207.06,
+   "end": 214.5
+  },
+  {
+   "n": 35,
+   "speaker": "Omar",
+   "en": "Un billet, un quai, un retard : trois mots du voyage.",
+   "ar": "تذكرة، رصيف، تأخير: تلات كلمات للسفر.",
+   "start": 215.4,
+   "end": 221.68
+  },
+  {
+   "n": 36,
+   "speaker": "Omar",
+   "en": "Voilà cinq épisodes, et cinq structures. Une par épisode, pas plus.",
+   "ar": "كده خمس حلقات، وخمس قواعد. مش أكتر.",
+   "start": 222.58,
+   "end": 229.5
+  },
+  {
+   "n": 37,
+   "speaker": "Omar",
+   "en": "Une par épisode, et une seule, pour que ça reste.",
+   "ar": "واحدة كل حلقة، وواحدة بس، عشان تفضل.",
+   "start": 230.4,
+   "end": 234.2
+  },
+  {
+   "n": 38,
+   "speaker": "Omar",
+   "en": "Si vous ne retenez qu'une chose de ces cinq épisodes, retenez celle-là.",
+   "ar": "لو هتحفظوا حاجة واحدة، احفظوا دي.",
+   "start": 235.1,
+   "end": 240.38
+  },
+  {
+   "n": 39,
+   "speaker": "Omar",
+   "en": "Les structures reviennent, les mots restent, et la phrase grandit.",
+   "ar": "القواعد بترجع، والكلمات بتفضل، والجملة بتكبر.",
+   "start": 241.28,
+   "end": 247.24
+  },
+  {
+   "n": 40,
+   "speaker": "Omar",
+   "en": "Au début du niveau, je parlais avec des phrases très courtes.",
+   "ar": "في الأول، كنت بتكلم بجمل قصيرة.",
+   "start": 248.14,
+   "end": 253.42
+  },
+  {
+   "n": 41,
+   "speaker": "Omar",
+   "en": "Maintenant, je peux faire une phrase avec deux idées.",
+   "ar": "دلوقتي، أقدر أعمل جملة بفكرتين.",
+   "start": 254.32,
+   "end": 258.52
+  },
+  {
+   "n": 42,
+   "speaker": "Omar",
+   "en": "Et deux idées dans une phrase, c'est déjà une opinion, déjà un avis.",
+   "ar": "وفكرتين، دي خلاص رأي.",
+   "start": 259.42,
+   "end": 265.1
+  },
+  {
+   "n": 43,
+   "speaker": "Omar",
+   "en": "Il y a un an, je ne savais pas dire « pourtant ».",
+   "ar": "من سنة، مكنتش عارف أقول «pourtant».",
+   "start": 266.0,
+   "end": 269.44
+  },
+  {
+   "n": 44,
+   "speaker": "Omar",
+   "en": "Aujourd'hui, je le dis, et je sais ce que ça veut dire.",
+   "ar": "النهارده بقولها، وعارف هي معناها إيه.",
+   "start": 270.34,
+   "end": 274.34
+  },
+  {
+   "n": 45,
+   "speaker": "Omar",
+   "en": "La révision n'est pas une répétition. C'est un classement.",
+   "ar": "المراجعة مش تكرار. دي ترتيب.",
+   "start": 275.24,
+   "end": 280.28
+  },
+  {
+   "n": 46,
+   "speaker": "Omar",
+   "en": "On range ce qu'on sait, et on voit ce qui manque.",
+   "ar": "بنرتّب اللي عارفينه، ونشوف اللي ناقص.",
+   "start": 281.18,
+   "end": 285.14
+  },
+  {
+   "n": 47,
+   "speaker": "Omar",
+   "en": "Et ce qui manque, d'habitude, c'est le milieu de la phrase.",
+   "ar": "واللي ناقص عادةً هو وسط الجملة.",
+   "start": 286.04,
+   "end": 290.56
+  },
+  {
+   "n": 48,
+   "speaker": "Omar",
+   "en": "Le début, on le connaît. La fin, on l'imagine.",
+   "ar": "البداية عارفينها. والنهاية بنتخيلها.",
+   "start": 291.46,
+   "end": 296.26
+  },
+  {
+   "n": 49,
+   "speaker": "Omar",
+   "en": "Le milieu de la phrase, c'est là où on se perd, et où on abandonne.",
+   "ar": "الوسط، هو اللي بنتوه فيه.",
+   "start": 297.16,
+   "end": 302.32
+  },
+  {
+   "n": 50,
+   "speaker": "Omar",
+   "en": "Alors les connecteurs servent à ça : tenir le milieu.",
+   "ar": "فأدوات الربط معمولة لكده: تمسك الوسط.",
+   "start": 303.22,
+   "end": 308.62
+  },
+  {
+   "n": 51,
+   "speaker": "Omar",
+   "en": "D'abord, ensuite, puis, enfin : quatre pas pour une histoire simple.",
+   "ar": "«d'abord»، «ensuite»، «puis»، «enfin»: أربع خطوات.",
+   "start": 309.52,
+   "end": 316.48
+  },
+  {
+   "n": 52,
+   "speaker": "Omar",
+   "en": "Parce que, donc, pourtant : trois liens entre les idées.",
+   "ar": "«parce que»، «donc»، «pourtant»: تلات روابط.",
+   "start": 317.38,
+   "end": 323.38
+  },
+  {
+   "n": 53,
+   "speaker": "Omar",
+   "en": "En fait, au début, je ne comprenais pas « en fait ».",
+   "ar": "في الحقيقة، في الأول مكنتش فاهم «en fait».",
+   "start": 324.28,
+   "end": 328.84
+  },
+  {
+   "n": 54,
+   "speaker": "Omar",
+   "en": "Maintenant, je l'utilise tous les jours, et je le dis lentement.",
+   "ar": "دلوقتي بستخدمها، وبقولها بهدوء.",
+   "start": 329.74,
+   "end": 335.3
+  },
+  {
+   "n": 55,
+   "speaker": "Omar",
+   "en": "Passons maintenant aux épisodes six à dix.",
+   "ar": "نروح للحلقات من ستة لعشرة.",
+   "start": 336.2,
+   "end": 339.88
+  },
+  {
+   "n": 56,
+   "speaker": "Omar",
+   "en": "Le sixième épisode, c'est le mariage à la campagne.",
+   "ar": "الحلقة السادسة، الفرح في الريف.",
+   "start": 340.78,
+   "end": 345.5
+  },
+  {
+   "n": 57,
+   "speaker": "Omar",
+   "en": "La salle où nous avons dansé était pleine, et la musique était forte.",
+   "ar": "القاعة اللي رقصنا فيها كانت مليانة، والمزيكا كانت عالية.",
+   "start": 346.4,
+   "end": 351.76
+  },
+  {
+   "n": 58,
+   "speaker": "Omar",
+   "en": "Les invités qui sont arrivés tard ont mangé quand même.",
+   "ar": "المعزومين اللي جم متأخر أكلوا برضه.",
+   "start": 352.66,
+   "end": 357.06
+  },
+  {
+   "n": 59,
+   "speaker": "Omar",
+   "en": "Le cadeau que nous avons apporté était trop grand pour la voiture.",
+   "ar": "الهدية اللي جبناها كانت كبيرة على العربية.",
+   "start": 357.96,
+   "end": 363.24
+  },
+  {
+   "n": 60,
+   "speaker": "Omar",
+   "en": "Où, c'est un lieu ; que, c'est un objet ; qui, c'est une personne.",
+   "ar": "«où» للمكان؛ «que» للحاجة؛ «qui» للشخص.",
+   "start": 364.14,
+   "end": 370.7
+  },
+  {
+   "n": 61,
+   "speaker": "Omar",
+   "en": "Le septième épisode, c'est la valise perdue à l'aéroport.",
+   "ar": "الحلقة السابعة، الشنطة الضايعة.",
+   "start": 371.6,
+   "end": 376.56
+  },
+  {
+   "n": 62,
+   "speaker": "Omar",
+   "en": "L'employée a dit que la valise arriverait le lendemain.",
+   "ar": "الموظفة قالت إن الشنطة هتوصل تاني يوم.",
+   "start": 377.46,
+   "end": 381.9
+  },
+  {
+   "n": 63,
+   "speaker": "Omar",
+   "en": "Elle a dit qu'elle arriverait demain, et j'ai attendu.",
+   "ar": "قالت إنها هتوصل بكره، وأنا استنيت.",
+   "start": 382.8,
+   "end": 386.56
+  },
+  {
+   "n": 64,
+   "speaker": "Omar",
+   "en": "Le discours indirect change le temps, et c'est normal.",
+   "ar": "الكلام غير المباشر بيغيّر الزمن، وده طبيعي.",
+   "start": 387.46,
+   "end": 391.62
+  },
+  {
+   "n": 65,
+   "speaker": "Omar",
+   "en": "À l'aéroport, on dit : un vol, un tapis, une déclaration.",
+   "ar": "في المطار بنقول: رحلة، سير، إقرار.",
+   "start": 392.52,
+   "end": 398.2
+  },
+  {
+   "n": 66,
+   "speaker": "Omar",
+   "en": "Le huitième épisode, c'est le désaccord au travail, avec une date limite.",
+   "ar": "الحلقة التامنة، الخلاف في الشغل.",
+   "start": 399.1,
+   "end": 404.78
+  },
+  {
+   "n": 67,
+   "speaker": "Omar",
+   "en": "Si le délai est court, nous travaillerons le week-end.",
+   "ar": "لو المدة قصيرة، هنشتغل في الأسبوع.",
+   "start": 405.68,
+   "end": 409.44
+  },
+  {
+   "n": 68,
+   "speaker": "Omar",
+   "en": "Si tu m'aides, je finirai plus tôt.",
+   "ar": "لو تساعدني، هخلص أسرع.",
+   "start": 410.34,
+   "end": 413.02
+  },
+  {
+   "n": 69,
+   "speaker": "Omar",
+   "en": "Si + présent, futur simple. C'est la règle, et elle ne change pas.",
+   "ar": "«si» مع الحاضر، والمستقبل البسيط. دي القاعدة، ومش بتتغير.",
+   "start": 413.92,
+   "end": 420.16
+  },
+  {
+   "n": 70,
+   "speaker": "Omar",
+   "en": "Le neuvième épisode, c'est le coiffeur, puis l'échange au magasin.",
+   "ar": "الحلقة التاسعة، الكوافير، والاستبدال.",
+   "start": 421.06,
+   "end": 426.94
+  },
+  {
+   "n": 71,
+   "speaker": "Omar",
+   "en": "Je te le dis, je vous en parle : les doubles pronoms.",
+   "ar": "«بقولك إياه»، «بتكلمكم فيه»: الضمائر المزدوجة.",
+   "start": 427.84,
+   "end": 432.0
+  },
+  {
+   "n": 72,
+   "speaker": "Omar",
+   "en": "Il me l'a dit hier, et je ne l'ai pas répété.",
+   "ar": "هو قاليها إمبارح، وأنا مكررتهاش.",
+   "start": 432.9,
+   "end": 436.5
+  },
+  {
+   "n": 73,
+   "speaker": "Omar",
+   "en": "Cette coupe est plus courte que l'autre, et moins chère.",
+   "ar": "القصة دي أقصر من التانية، وأرخص.",
+   "start": 437.4,
+   "end": 441.36
+  },
+  {
+   "n": 74,
+   "speaker": "Omar",
+   "en": "Le dixième épisode, c'est la soirée que nous organisons ensemble.",
+   "ar": "الحلقة العاشرة، السهرة اللي بننظمها.",
+   "start": 442.26,
+   "end": 447.78
+  },
+  {
+   "n": 75,
+   "speaker": "Omar",
+   "en": "Qui apporte quoi ? Qui invite qui ? Qui paie ?",
+   "ar": "مين هيجيب إيه؟ مين هيعزم مين؟ مين هيدفع؟",
+   "start": 448.68,
+   "end": 453.44
+  },
+  {
+   "n": 76,
+   "speaker": "Omar",
+   "en": "Je te le dirai demain, quand je saurai ce qu'ils décident.",
+   "ar": "هقولك بكره، لما أعرف.",
+   "start": 454.34,
+   "end": 458.22
+  },
+  {
+   "n": 77,
+   "speaker": "Omar",
+   "en": "Le futur simple, encore, et toujours avec un r.",
+   "ar": "المستقبل البسيط تاني، ودايماً بحرف «r».",
+   "start": 459.12,
+   "end": 464.96
+  },
+  {
+   "n": 78,
+   "speaker": "Omar",
+   "en": "Nous serons douze, et nous mangerons dehors, dans le jardin.",
+   "ar": "هنكون اتناشر، وهناكل برّه.",
+   "start": 465.86,
+   "end": 470.5
+  },
+  {
+   "n": 79,
+   "speaker": "Omar",
+   "en": "Voilà cinq autres épisodes, et cinq autres structures à retenir.",
+   "ar": "كده خمس حلقات كمان، وخمس قواعد كمان.",
+   "start": 471.4,
+   "end": 475.92
+  },
+  {
+   "n": 80,
+   "speaker": "Omar",
+   "en": "Les relatives, le discours indirect, l'hypothèse, et les doubles pronoms.",
+   "ar": "الوصلات، والكلام غير المباشر، والافتراض، والضمائر.",
+   "start": 476.82,
+   "end": 484.9
+  },
+  {
+   "n": 81,
+   "speaker": "Omar",
+   "en": "Chaque structure a sa forme, et chaque forme a sa place.",
+   "ar": "كل قاعدة ليها شكلها، وكل شكل له مكانه.",
+   "start": 485.8,
+   "end": 490.48
+  },
+  {
+   "n": 82,
+   "speaker": "Omar",
+   "en": "On ne mélange pas « si » et « serai » dans la même partie.",
+   "ar": "مش بنخلط «si» و«serai» في نفس الجزء.",
+   "start": 491.38,
+   "end": 496.3
+  },
+  {
+   "n": 83,
+   "speaker": "Omar",
+   "en": "Si je serai là, c'est faux. Si je suis là, c'est vrai.",
+   "ar": "«Si je serai là» غلط. «Si je suis là» صح.",
+   "start": 497.2,
+   "end": 502.96
+  },
+  {
+   "n": 84,
+   "speaker": "Omar",
+   "en": "Cette faute, je l'ai faite dix fois avant de l'entendre.",
+   "ar": "الغلطة دي عملتها عشر مرات.",
+   "start": 503.86,
+   "end": 507.9
+  },
+  {
+   "n": 85,
+   "speaker": "Omar",
+   "en": "Maintenant, je l'entends tout de suite quand je la fais.",
+   "ar": "دلوقتي بسمعها وأنا بعملها.",
+   "start": 508.8,
+   "end": 513.08
+  },
+  {
+   "n": 86,
+   "speaker": "Omar",
+   "en": "Et quand on l'entend, on peut la corriger sans professeur.",
+   "ar": "ولما بنسمعها، نقدر نصحّحها.",
+   "start": 513.98,
+   "end": 518.06
+  },
+  {
+   "n": 87,
+   "speaker": "Omar",
+   "en": "Le vocabulaire du travail revient dans presque chaque épisode.",
+   "ar": "كلمات الشغل بترجع كل مرة.",
+   "start": 518.96,
+   "end": 524.2
+  },
+  {
+   "n": 88,
+   "speaker": "Omar",
+   "en": "Une réunion, un délai, un collègue, et une responsabilité.",
+   "ar": "اجتماع، مدة، زميل، مسؤولية.",
+   "start": 525.1,
+   "end": 532.74
+  },
+  {
+   "n": 89,
+   "speaker": "Omar",
+   "en": "Ce sont des mots qu'on utilise le lundi matin.",
+   "ar": "دي كلمات بنستخدمها صبيحة الاتنين.",
+   "start": 533.64,
+   "end": 537.48
+  },
+  {
+   "n": 90,
+   "speaker": "Omar",
+   "en": "Et le lundi matin, on n'a pas le temps de chercher.",
+   "ar": "وصبيحة الاتنين، مفيش وقت ندور.",
+   "start": 538.38,
+   "end": 541.78
+  },
+  {
+   "n": 91,
+   "speaker": "Omar",
+   "en": "Alors il faut les savoir avant, et pas pendant.",
+   "ar": "فلازم نعرفهم قبل.",
+   "start": 542.68,
+   "end": 546.56
+  },
+  {
+   "n": 92,
+   "speaker": "Omar",
+   "en": "Le vocabulaire du voyage aussi revient, et il est plus facile.",
+   "ar": "كلمات السفر كمان بترجع.",
+   "start": 547.46,
+   "end": 552.18
+  },
+  {
+   "n": 93,
+   "speaker": "Omar",
+   "en": "Un vol, un billet, une couchette, un quai, et une valise.",
+   "ar": "رحلة، تذكرة، سرير، رصيف.",
+   "start": 553.08,
+   "end": 561.12
+  },
+  {
+   "n": 94,
+   "speaker": "Omar",
+   "en": "Cinq mots, et on peut voyager sans paniquer du tout, même seul.",
+   "ar": "أربع كلمات، وتقدر تسافر من غير رعب.",
+   "start": 562.02,
+   "end": 567.46
+  },
+  {
+   "n": 95,
+   "speaker": "Omar",
+   "en": "La panique, c'est le vrai problème, pas la langue.",
+   "ar": "الرعب هو المشكلة الحقيقية، مش اللغة.",
+   "start": 568.36,
+   "end": 572.0
+  },
+  {
+   "n": 96,
+   "speaker": "Omar",
+   "en": "Quand on a les mots, on n'a plus peur de la question.",
+   "ar": "لما تكون الكلمات معانا، مبنخافش من السؤال.",
+   "start": 572.9,
+   "end": 576.46
+  },
+  {
+   "n": 97,
+   "speaker": "Omar",
+   "en": "Alors on répond, même avec une faute, et on continue.",
+   "ar": "فبنجاوب، ولو بغلطة، وبنكمّل.",
+   "start": 577.36,
+   "end": 581.88
+  },
+  {
+   "n": 98,
+   "speaker": "Omar",
+   "en": "Passons maintenant aux épisodes onze à quinze.",
+   "ar": "نروح للحلقات من حداشر لخمستاشر.",
+   "start": 582.78,
+   "end": 586.26
+  },
+  {
+   "n": 99,
+   "speaker": "Omar",
+   "en": "Le onzième épisode, c'est le jour du déménagement, raconté au passé.",
+   "ar": "الحلقة الحداشر، يوم النقلة.",
+   "start": 587.16,
+   "end": 593.12
+  },
+  {
+   "n": 100,
+   "speaker": "Omar",
+   "en": "D'abord les cartons, ensuite le camion, enfin les clés.",
+   "ar": "الأول الكراتين، بعدها العربية، وأخيراً المفاتيح.",
+   "start": 594.02,
+   "end": 600.26
+  },
+  {
+   "n": 101,
+   "speaker": "Omar",
+   "en": "Pendant que le camion arrivait, je portais les livres.",
+   "ar": "والعربية بتوصل، كنت بشيل الكتب.",
+   "start": 601.16,
+   "end": 604.88
+  },
+  {
+   "n": 102,
+   "speaker": "Omar",
+   "en": "Le passé composé pour les actions, l'imparfait pour le décor.",
+   "ar": "الماضي المركّب للأحداث، والناقص للمنظر.",
+   "start": 605.78,
+   "end": 611.62
+  },
+  {
+   "n": 103,
+   "speaker": "Omar",
+   "en": "Le douzième épisode, c'est mon enfance dans un quartier du Caire.",
+   "ar": "الحلقة الاتناشر، طفولتي في القاهرة.",
+   "start": 612.52,
+   "end": 617.72
+  },
+  {
+   "n": 104,
+   "speaker": "Omar",
+   "en": "Quand j'étais petit, il y avait un terrain vide devant la maison.",
+   "ar": "وأنا صغير، كان فيه أرض فاضية قدام البيت.",
+   "start": 618.62,
+   "end": 623.1
+  },
+  {
+   "n": 105,
+   "speaker": "Omar",
+   "en": "Ma mère disait que je rentrais toujours trop tard.",
+   "ar": "أمي كانت بتقول إني برجع متأخر دايماً.",
+   "start": 624.0,
+   "end": 628.08
+  },
+  {
+   "n": 106,
+   "speaker": "Omar",
+   "en": "Elle disait aussi que j'apprenais vite, et c'était faux.",
+   "ar": "وكانت بتقول كمان إني بتعلم بسرعة، وده ما كانش صح.",
+   "start": 628.98,
+   "end": 632.98
+  },
+  {
+   "n": 107,
+   "speaker": "Omar",
+   "en": "Le treizième épisode, c'est mes projets pour l'année prochaine.",
+   "ar": "الحلقة التلتاشر، خططي للسنة الجاية.",
+   "start": 633.88,
+   "end": 639.2
+  },
+  {
+   "n": 108,
+   "speaker": "Omar",
+   "en": "J'espère que je voyagerai, et que je parlerai mieux.",
+   "ar": "بتمنى أسافر، وأتكلم أحسن.",
+   "start": 640.1,
+   "end": 644.3
+  },
+  {
+   "n": 109,
+   "speaker": "Omar",
+   "en": "Espérer que, c'est suivi du futur, pas du subjonctif.",
+   "ar": "«espérer que» بيجي بعدها مستقبل، مش شرطية.",
+   "start": 645.2,
+   "end": 649.96
+  },
+  {
+   "n": 110,
+   "speaker": "Omar",
+   "en": "Je ferai des économies, et je partirai au printemps.",
+   "ar": "هجمع فلوس، وهسافر في الربيع.",
+   "start": 650.86,
+   "end": 655.18
+  },
+  {
+   "n": 111,
+   "speaker": "Omar",
+   "en": "Le quatorzième épisode, c'est la méthode : comment j'apprends.",
+   "ar": "الحلقة الأربعتاشر، بتعلم إزاي.",
+   "start": 656.08,
+   "end": 661.0
+  },
+  {
+   "n": 112,
+   "speaker": "Omar",
+   "en": "En écoutant, en répétant, en écrivant : le gérondif.",
+   "ar": "بالسمع، والتكرار، والكتابة: صيغة «en + اسم الفاعل».",
+   "start": 661.9,
+   "end": 667.82
+  },
+  {
+   "n": 113,
+   "speaker": "Omar",
+   "en": "J'apprends lentement, vraiment lentement, mais régulièrement, tous les jours.",
+   "ar": "بتعلم بهدوء، بهدوء بجد، بس بانتظام.",
+   "start": 668.72,
+   "end": 675.16
+  },
+  {
+   "n": 114,
+   "speaker": "Omar",
+   "en": "Les adverbes en -ment disent comment on fait la chose.",
+   "ar": "الظروف اللي بتخلص بـ«-ment» بتقول بنعمل الحاجة إزاي.",
+   "start": 676.06,
+   "end": 680.62
+  },
+  {
+   "n": 115,
+   "speaker": "Omar",
+   "en": "Régulièrement est le mot le plus important de la série.",
+   "ar": "«بانتظام» أهم كلمة في السلسلة.",
+   "start": 681.52,
+   "end": 685.68
+  },
+  {
+   "n": 116,
+   "speaker": "Omar",
+   "en": "Le quinzième épisode, c'est un repas que je n'oublierai jamais.",
+   "ar": "الحلقة الخمستاشر، أكلة عمري ما هنساها.",
+   "start": 686.58,
+   "end": 691.34
+  },
+  {
+   "n": 117,
+   "speaker": "Omar",
+   "en": "C'était le meilleur plat de ma vie, et le plus simple.",
+   "ar": "كانت أحسن أكلة في حياتي، وأبسطها.",
+   "start": 692.24,
+   "end": 696.36
+  },
+  {
+   "n": 118,
+   "speaker": "Omar",
+   "en": "Ma grand-mère le préparait avec du riz et des légumes.",
+   "ar": "جدتي كانت بتعملها برز وخضار.",
+   "start": 697.26,
+   "end": 701.14
+  },
+  {
+   "n": 119,
+   "speaker": "Omar",
+   "en": "Le superlatif : le meilleur, le plus simple, le moins cher.",
+   "ar": "التفضيل: «الأحسن»، «الأبسط»، «الأرخص».",
+   "start": 702.04,
+   "end": 708.64
+  },
+  {
+   "n": 120,
+   "speaker": "Omar",
+   "en": "Voilà cinq épisodes de plus, et le passé revient partout.",
+   "ar": "كده خمس حلقات كمان، والماضي رجع في كل حتة.",
+   "start": 709.54,
+   "end": 714.5
+  },
+  {
+   "n": 121,
+   "speaker": "Omar",
+   "en": "Le passé, c'est là où la langue devient une histoire.",
+   "ar": "الماضي هو اللي اللغة فيه بتبقى حكاية.",
+   "start": 715.4,
+   "end": 719.84
+  },
+  {
+   "n": 122,
+   "speaker": "Omar",
+   "en": "Avant, je racontais avec des mots. Maintenant, je raconte avec des temps.",
+   "ar": "قبل كده كنت بحكي بكلمات. دلوقتي بحكي بأزمنة.",
+   "start": 720.74,
+   "end": 727.22
+  },
+  {
+   "n": 123,
+   "speaker": "Omar",
+   "en": "Et une histoire avec des temps, ça s'écoute jusqu'au bout.",
+   "ar": "وحكاية بأزمنة، دي بتتسمع.",
+   "start": 728.12,
+   "end": 732.4
+  },
+  {
+   "n": 124,
+   "speaker": "Omar",
+   "en": "Il y a une chose que je n'ai pas encore apprise.",
+   "ar": "فيه حاجة لسه ما اتعلمتهاش.",
+   "start": 733.3,
+   "end": 737.62
+  },
+  {
+   "n": 125,
+   "speaker": "Omar",
+   "en": "C'est de parler sans préparer chaque phrase avant de la dire.",
+   "ar": "إني أتكلم من غير ما أحضّر كل جملة.",
+   "start": 738.52,
+   "end": 742.76
+  },
+  {
+   "n": 126,
+   "speaker": "Omar",
+   "en": "Je prépare, je répète trois fois, et puis je parle.",
+   "ar": "بحضّر، وبكرّر، وبعدين بتكلم.",
+   "start": 743.66,
+   "end": 749.06
+  },
+  {
+   "n": 127,
+   "speaker": "Omar",
+   "en": "C'est lent, très lent, mais c'est comme ça que j'avance.",
+   "ar": "ده بطيء، بس كده أنا بتقدم.",
+   "start": 749.96,
+   "end": 754.72
+  },
+  {
+   "n": 128,
+   "speaker": "Omar",
+   "en": "Et vous ? Vous préparez aussi vos phrases ?",
+   "ar": "وإنتوا؟ إنتوا كمان بتحضّروا جملكم؟",
+   "start": 755.62,
+   "end": 758.86
+  },
+  {
+   "n": 129,
+   "speaker": "Omar",
+   "en": "Si oui, ce n'est pas un défaut. C'est une étape.",
+   "ar": "لو آه، دي مش عيب. دي مرحلة.",
+   "start": 759.76,
+   "end": 764.08
+  },
+  {
+   "n": 130,
+   "speaker": "Omar",
+   "en": "Tout le monde prépare, au début. Personne ne prépare après.",
+   "ar": "كل الناس بتحضّر في الأول. محدش بيحضّر بعد كده.",
+   "start": 764.98,
+   "end": 769.82
+  },
+  {
+   "n": 131,
+   "speaker": "Omar",
+   "en": "Un jour, la phrase sort sans préparation, et on est surpris.",
+   "ar": "يوم من الأيام، الجملة تطلع من غير تحضير، ونتفاجئ.",
+   "start": 770.72,
+   "end": 775.6
+  },
+  {
+   "n": 132,
+   "speaker": "Omar",
+   "en": "Ce jour-là, on ne l'oublie pas, et on en parle longtemps après.",
+   "ar": "اليوم ده، مش بننساه.",
+   "start": 776.5,
+   "end": 781.82
+  },
+  {
+   "n": 133,
+   "speaker": "Omar",
+   "en": "Ce jour-là, la langue devient un peu la vôtre.",
+   "ar": "اليوم ده، اللغة بتبقى شويّة بتاعتك.",
+   "start": 782.72,
+   "end": 786.36
+  },
+  {
+   "n": 134,
+   "speaker": "Omar",
+   "en": "Et c'est pour ce jour-là que nous travaillons.",
+   "ar": "وعشان اليوم ده إحنا بنشتغل.",
+   "start": 787.26,
+   "end": 790.18
+  },
+  {
+   "n": 135,
+   "speaker": "Omar",
+   "en": "Le vocabulaire de la famille revient aussi, avec les mêmes mots.",
+   "ar": "كلمات العيلة كمان بترجع.",
+   "start": 791.08,
+   "end": 796.16
+  },
+  {
+   "n": 136,
+   "speaker": "Omar",
+   "en": "Un cousin, une tante, un invité, et un cadeau pour la mariée.",
+   "ar": "ابن عم، خالة، معزوم، هدية.",
+   "start": 797.06,
+   "end": 804.58
+  },
+  {
+   "n": 137,
+   "speaker": "Omar",
+   "en": "Ces mots-là, on les utilise toute la vie, dans toutes les familles.",
+   "ar": "الكلمات دي بنستخدمها طول العمر.",
+   "start": 805.48,
+   "end": 810.32
+  },
+  {
+   "n": 138,
+   "speaker": "Omar",
+   "en": "Le vocabulaire de l'apprentissage, enfin, pour finir ce tour.",
+   "ar": "وكلمات التعلّم، أخيراً.",
+   "start": 811.22,
+   "end": 817.1
+  },
+  {
+   "n": 139,
+   "speaker": "Omar",
+   "en": "Une erreur, un progrès, une méthode, et une habitude.",
+   "ar": "غلطة، تقدّم، طريقة، عادة.",
+   "start": 818.0,
+   "end": 824.68
+  },
+  {
+   "n": 140,
+   "speaker": "Omar",
+   "en": "Quatre mots qui expliquent presque tout le niveau.",
+   "ar": "أربع كلمات بيشرحوا المستوى كله.",
+   "start": 825.58,
+   "end": 829.06
+  },
+  {
+   "n": 141,
+   "speaker": "Omar",
+   "en": "Passons maintenant aux quatre derniers épisodes du niveau.",
+   "ar": "نروح لأربع حلقات الأخيرة.",
+   "start": 829.96,
+   "end": 834.08
+  },
+  {
+   "n": 142,
+   "speaker": "Omar",
+   "en": "Le seizième épisode, c'est le métier que je veux vraiment.",
+   "ar": "الحلقة السطاشر، الشغل اللي أنا عايزه بجد.",
+   "start": 834.98,
+   "end": 839.98
+  },
+  {
+   "n": 143,
+   "speaker": "Omar",
+   "en": "Je voudrais un travail où je forme les autres.",
+   "ar": "كنت عايز شغل أدرّب فيه ناس تانية.",
+   "start": 840.88,
+   "end": 844.44
+  },
+  {
+   "n": 144,
+   "speaker": "Omar",
+   "en": "Ce serait plus utile, et ce serait plus difficile.",
+   "ar": "ده هيكون أنفع، وهيكون أصعب.",
+   "start": 845.34,
+   "end": 849.38
+  },
+  {
+   "n": 145,
+   "speaker": "Omar",
+   "en": "Il faut que je passe un certificat, et que je travaille plus.",
+   "ar": "لازم آخد شهادة، ولازم أشتغل أكتر.",
+   "start": 850.28,
+   "end": 854.72
+  },
+  {
+   "n": 146,
+   "speaker": "Omar",
+   "en": "Le conditionnel est poli : je voudrais, j'aimerais, ce serait.",
+   "ar": "الصيغة الشرطية مؤدبة: «كنت عايز»، «كنت أحب»، «هيكون».",
+   "start": 855.62,
+   "end": 863.02
+  },
+  {
+   "n": 147,
+   "speaker": "Omar",
+   "en": "Le dix-septième épisode, c'est voyager seul ou en famille.",
+   "ar": "الحلقة السبعتاشر، أسافر لوحدي ولا مع العيلة.",
+   "start": 863.92,
+   "end": 869.4
+  },
+  {
+   "n": 148,
+   "speaker": "Omar",
+   "en": "À mon avis, les deux sont bien, mais pas au même moment.",
+   "ar": "في رأيي، الاتنين كويسين، بس مش في نفس الوقت.",
+   "start": 870.3,
+   "end": 875.02
+  },
+  {
+   "n": 149,
+   "speaker": "Omar",
+   "en": "Voyager seul, c'est plus libre, et c'est plus cher.",
+   "ar": "السفر لوحدي أحر، وأغلى.",
+   "start": 875.92,
+   "end": 880.32
+  },
+  {
+   "n": 150,
+   "speaker": "Omar",
+   "en": "En famille, c'est moins calme, et c'est mieux pour les enfants.",
+   "ar": "مع العيلة أهدى أقل، وأحسن للولاد.",
+   "start": 881.22,
+   "end": 885.42
+  },
+  {
+   "n": 151,
+   "speaker": "Omar",
+   "en": "À mon avis, je préfère, pour moi : trois formules d'opinion.",
+   "ar": "«في رأيي»، «أنا بفضّل»، «بالنسبة لي»: تلات صيغ للرأي.",
+   "start": 886.32,
+   "end": 891.76
+  },
+  {
+   "n": 152,
+   "speaker": "Omar",
+   "en": "Le dix-huitième épisode, c'est la santé et les résolutions.",
+   "ar": "الحلقة التمنتاشر، الصحة والقرارات.",
+   "start": 892.66,
+   "end": 897.78
+  },
+  {
+   "n": 153,
+   "speaker": "Omar",
+   "en": "Je dois dormir sept heures, et il faut marcher tous les jours.",
+   "ar": "لازم أنام سبع ساعات، ولازم أمشي كل يوم.",
+   "start": 898.68,
+   "end": 903.68
+  },
+  {
+   "n": 154,
+   "speaker": "Omar",
+   "en": "En marchant le soir, je dors mieux, et je mange moins.",
+   "ar": "وأنا بمشي بالليل، بنام أحسن، وبأكل أقل.",
+   "start": 904.58,
+   "end": 909.14
+  },
+  {
+   "n": 155,
+   "speaker": "Omar",
+   "en": "Devoir, il faut, et le gérondif : trois outils pour une habitude.",
+   "ar": "«devoir»، «il faut»، والصيغة دي: تلات أدوات لعادة واحدة.",
+   "start": 910.04,
+   "end": 916.68
+  },
+  {
+   "n": 156,
+   "speaker": "Omar",
+   "en": "Le dix-neuvième épisode, c'est la lettre que j'écris à Camille.",
+   "ar": "الحلقة التسعتاشر، الخطاب لكاميل.",
+   "start": 917.58,
+   "end": 923.06
+  },
+  {
+   "n": 157,
+   "speaker": "Omar",
+   "en": "Chère Camille, je t'écris pour te remercier de ton invitation.",
+   "ar": "«عزيزتي كاميل، بكتبلك عشان أشكرك على عزومتك».",
+   "start": 923.96,
+   "end": 928.72
+  },
+  {
+   "n": 158,
+   "speaker": "Omar",
+   "en": "Le passé et le futur dans la même phrase, et c'est naturel.",
+   "ar": "الماضي والمستقبل في نفس الجملة، وده طبيعي.",
+   "start": 929.62,
+   "end": 934.3
+  },
+  {
+   "n": 159,
+   "speaker": "Omar",
+   "en": "J'ai commencé à marcher, et je marcherai tout l'été.",
+   "ar": "بدأت أمشي، وهفضل أمشي الصيف كله.",
+   "start": 935.2,
+   "end": 940.16
+  },
+  {
+   "n": 160,
+   "speaker": "Omar",
+   "en": "La ville où elle habite, le marché où nous irons : le mot où.",
+   "ar": "«المدينة اللي هي فيها»، «السوق اللي هنروحه»: كلمة «où».",
+   "start": 941.06,
+   "end": 946.94
+  },
+  {
+   "n": 161,
+   "speaker": "Omar",
+   "en": "Bises, et à très bientôt : la fin d'une lettre.",
+   "ar": "«Bises»، وأشوفك قريب: نهاية الخطاب.",
+   "start": 947.84,
+   "end": 951.72
+  },
+  {
+   "n": 162,
+   "speaker": "Omar",
+   "en": "Voilà dix-neuf épisodes, et un niveau qui se ferme.",
+   "ar": "كده تسعتاشر حلقة، ومستوى بيقفل.",
+   "start": 952.62,
+   "end": 956.78
+  },
+  {
+   "n": 163,
+   "speaker": "Omar",
+   "en": "Les connecteurs, maintenant, et c'est la dernière chose du niveau.",
+   "ar": "أدوات الربط، دلوقتي، ودي آخر حاجة.",
+   "start": 957.68,
+   "end": 961.6
+  },
+  {
+   "n": 164,
+   "speaker": "Omar",
+   "en": "D'abord, ensuite, puis, enfin : l'ordre dans le temps.",
+   "ar": "«d'abord»، «ensuite»، «puis»، «enfin»: الترتيب.",
+   "start": 962.5,
+   "end": 969.26
+  },
+  {
+   "n": 165,
+   "speaker": "Omar",
+   "en": "Parce que, donc : la cause et la conséquence.",
+   "ar": "«parce que»، «donc»: السبب والنتيجة.",
+   "start": 970.16,
+   "end": 974.84
+  },
+  {
+   "n": 166,
+   "speaker": "Omar",
+   "en": "Mais, pourtant, cependant : l'opposition entre deux idées.",
+   "ar": "«mais»، «pourtant»، «cependant»: العكس.",
+   "start": 975.74,
+   "end": 982.02
+  },
+  {
+   "n": 167,
+   "speaker": "Omar",
+   "en": "En fait, au fond, finalement : la nuance, et c'est le plus difficile.",
+   "ar": "«en fait»، «au fond»، «finalement»: الفرق البسيط.",
+   "start": 982.92,
+   "end": 991.0
+  },
+  {
+   "n": 168,
+   "speaker": "Omar",
+   "en": "Avec ces mots, une phrase devient un vrai raisonnement, avec un début et une fin.",
+   "ar": "بالكلمات دي، الجملة بتبقى كلام منطقي.",
+   "start": 991.9,
+   "end": 999.1
+  },
+  {
+   "n": 169,
+   "speaker": "Omar",
+   "en": "Et un raisonnement, c'est ce qu'on demande au niveau suivant.",
+   "ar": "والكلام المنطقي، ده اللي المطلوب في المستوى اللي بعده.",
+   "start": 1000.0,
+   "end": 1003.64
+  },
+  {
+   "n": 170,
+   "speaker": "Omar",
+   "en": "Trois exercices, à voix haute, pour finir la révision.",
+   "ar": "تلات تمارين، بصوت عالي، عشان نخلص.",
+   "start": 1004.54,
+   "end": 1008.9
+  },
+  {
+   "n": 171,
+   "speaker": "Omar",
+   "en": "Premier exercice : racontez votre semaine avec d'abord, ensuite, enfin.",
+   "ar": "التمرين الأول: احكوا أسبوعكم بـ«d'abord»، «ensuite»، «enfin».",
+   "start": 1009.8,
+   "end": 1017.16
+  },
+  {
+   "n": 172,
+   "speaker": "Omar",
+   "en": "Deuxième exercice : dites une opinion, et une comparaison.",
+   "ar": "التمرين التاني: قولوا رأي، ومقارنة.",
+   "start": 1018.06,
+   "end": 1023.86
+  },
+  {
+   "n": 173,
+   "speaker": "Omar",
+   "en": "Troisième exercice : une phrase au passé, et la même au futur.",
+   "ar": "التمرين التالت: جملة ماضي، ونفسها مستقبل.",
+   "start": 1024.76,
+   "end": 1031.0
+  },
+  {
+   "n": 174,
+   "speaker": "Omar",
+   "en": "Si vous faites les trois, vous avez fait votre propre révision.",
+   "ar": "لو عملتوا التلاتة، يبقى عملتوا مراجعتكم بنفسكم.",
+   "start": 1031.9,
+   "end": 1035.82
+  },
+  {
+   "n": 175,
+   "speaker": "Omar",
+   "en": "Une révision qu'on écrit reste ; une révision qu'on écoute s'oublie.",
+   "ar": "المراجعة اللي بنكتبها بتفضل؛ واللي بنسمعها بتتنسي.",
+   "start": 1036.72,
+   "end": 1042.44
+  },
+  {
+   "n": 176,
+   "speaker": "Omar",
+   "en": "Alors écrivez, même trois lignes, même mal, même demain.",
+   "ar": "فاكتبوا، ولو تلات سطور، ولو غلط.",
+   "start": 1043.34,
+   "end": 1050.94
+  },
+  {
+   "n": 177,
+   "speaker": "Omar",
+   "en": "Vous avez fait dix-neuf épisodes, et ce n'est pas rien.",
+   "ar": "إنتوا عملتوا تسعتاشر حلقة، وده مش حاجة صغيرة.",
+   "start": 1051.84,
+   "end": 1055.92
+  },
+  {
+   "n": 178,
+   "speaker": "Omar",
+   "en": "Moi aussi, j'ai fait dix-neuf épisodes, et je suis fatigué.",
+   "ar": "أنا كمان عملت تسعتاشر حلقة، وأنا تعبان.",
+   "start": 1056.82,
+   "end": 1061.86
+  },
+  {
+   "n": 179,
+   "speaker": "Omar",
+   "en": "Mais je suis content, parce que je vous entends déjà.",
+   "ar": "بس أنا مبسوط، لأني سامعكم خلاص.",
+   "start": 1062.76,
+   "end": 1066.08
+  },
+  {
+   "n": 180,
+   "speaker": "Omar",
+   "en": "Pas encore, en fait. Mais bientôt, j'espère.",
+   "ar": "مش لسه، في الحقيقة. بس قريب.",
+   "start": 1066.98,
+   "end": 1070.42
+  },
+  {
+   "n": 181,
+   "speaker": "Omar",
+   "en": "Le loyer était plus cher, et les charges étaient moins élevées.",
+   "ar": "«الإيجار كان أغلى، والمصاريف كانت أقل».",
+   "start": 1071.32,
+   "end": 1076.04
+  },
+  {
+   "n": 182,
+   "speaker": "Omar",
+   "en": "Il pleuvait, et le téléphone a sonné deux fois.",
+   "ar": "«كانت بتمطر، والتليفون رن مرتين».",
+   "start": 1076.94,
+   "end": 1081.06
+  },
+  {
+   "n": 183,
+   "speaker": "Omar",
+   "en": "J'y vais en train, et j'en reviens dans deux jours.",
+   "ar": "«بروح بالقصد قطر، وبرجع بعد يومين».",
+   "start": 1081.96,
+   "end": 1086.32
+  },
+  {
+   "n": 184,
+   "speaker": "Omar",
+   "en": "Prenez-le ce soir, et prenez-en deux.",
+   "ar": "«خده، وخد اتنين».",
+   "start": 1087.22,
+   "end": 1090.54
+  },
+  {
+   "n": 185,
+   "speaker": "Omar",
+   "en": "La salle où nous avons dansé était pleine à minuit.",
+   "ar": "«القاعة اللي رقصنا فيها كانت مليانة».",
+   "start": 1091.44,
+   "end": 1095.48
+  },
+  {
+   "n": 186,
+   "speaker": "Omar",
+   "en": "Si tu m'aides, je finirai plus tôt.",
+   "ar": "«لو تساعدني، هخلص أسرع».",
+   "start": 1096.38,
+   "end": 1099.3
+  },
+  {
+   "n": 187,
+   "speaker": "Omar",
+   "en": "Il me l'a dit hier, et je ne l'ai pas répété.",
+   "ar": "«هو قاليها إمبارح، وأنا مكررتهاش».",
+   "start": 1100.2,
+   "end": 1103.32
+  },
+  {
+   "n": 188,
+   "speaker": "Omar",
+   "en": "Quand j'étais petit, il y avait un terrain vide.",
+   "ar": "«وأنا صغير، كان فيه أرض فاضية».",
+   "start": 1104.22,
+   "end": 1107.86
+  },
+  {
+   "n": 189,
+   "speaker": "Omar",
+   "en": "Je voudrais un travail où je forme les autres.",
+   "ar": "«كنت عايز شغل أدرّب فيه ناس تانية».",
+   "start": 1108.76,
+   "end": 1112.72
+  },
+  {
+   "n": 190,
+   "speaker": "Omar",
+   "en": "J'ai commencé à marcher, et je marcherai tout l'été.",
+   "ar": "«بدأت أمشي، وهفضل أمشي الصيف كله».",
+   "start": 1113.62,
+   "end": 1117.66
+  },
+  {
+   "n": 191,
+   "speaker": "Omar",
+   "en": "Aujourd'hui, nous avons révisé tout le niveau A2, structure par structure.",
+   "ar": "النهارده راجعنا المستوى A2 كله، قاعدة قاعدة.",
+   "start": 1118.56,
+   "end": 1124.52
+  },
+  {
+   "n": 192,
+   "speaker": "Omar",
+   "en": "Dans le niveau suivant, B1, nous irons plus loin : raconter, expliquer, discuter.",
+   "ar": "في المستوى اللي بعده، B1، هنروح أبعد: نحكي، ونشرح، ونتناقش.",
+   "start": 1125.42,
+   "end": 1133.26
+  },
+  {
+   "n": 193,
+   "speaker": "Omar",
+   "en": "Ce podcast fait partie de votre voyage en français avec vos vidéos quotidiennes.",
+   "ar": "البودكاست ده جزء من رحلتكم في الفرنساوي مع فيديوهاتكم اليومية.",
+   "start": 1134.16,
+   "end": 1139.76
+  },
+  {
+   "n": 194,
+   "speaker": "Omar",
+   "en": "Regardez votre vidéo chaque jour, enregistrez vos phrases et écoutez le podcast.",
+   "ar": "اتفرجوا على الفيديو كل يوم، احفظوا جملكم، واسمعوا البودكاست.",
+   "start": 1140.66,
+   "end": 1148.3
+  },
+  {
+   "n": 195,
+   "speaker": "Omar",
+   "en": "Petit à petit, jour après jour, vous allez parler français.",
+   "ar": "شويّة شويّة، يوم بعد يوم، هتتكلموا فرنساوي.",
+   "start": 1149.2,
+   "end": 1154.2
+  },
+  {
+   "n": 196,
+   "speaker": "Omar",
+   "en": "Merci d'avoir écouté Français Facile, niveau A2.",
+   "ar": "شكراً إنكم سمعتوا «فرنسي فاسيل»، المستوى A2.",
+   "start": 1155.1,
+   "end": 1159.62
+  },
+  {
+   "n": 197,
+   "speaker": "Omar",
+   "en": "Continuez à pratiquer, continuez à sourire, et à très bientôt.",
+   "ar": "كمّلوا تمرين، وكمّلوا ابتسامة، وأشوفكم قريب.",
+   "start": 1160.52,
+   "end": 1165.44
+  },
+  {
+   "n": 198,
+   "speaker": "Omar",
+   "en": "Une dernière fois, notre devise : écouter, répéter, mémoriser.",
+   "ar": "آخر مرة، شعارنا: اسمع، كرّر، احفظ.",
+   "start": 1166.34,
+   "end": 1172.26
+  },
+  {
+   "n": 199,
+   "speaker": "Omar",
+   "en": "Écouter. Répéter. Mémoriser.",
+   "ar": "اسمع. كرّر. احفظ.",
+   "start": 1173.16,
+   "end": 1177.44
+  },
+  {
+   "n": 200,
+   "speaker": "Omar",
+   "en": "À la prochaine sur Français Facile.",
+   "ar": "لحد الحلقة الجاية على «فرنسي فاسيل».",
+   "start": 1178.34,
+   "end": 1181.14
+  }
+ ],
+ "lineAudio": {
+  "base": "https://raw.githubusercontent.com/ahmedelzeaky85/french-podcasts-a2/main/ep20/lines/",
+  "ext": "mp3",
+  "count": 200,
+  "ver": "2f3925ea",
+  "prefix": "fr-a2-ep20",
+  "bytes": 8153448
+ }
+}

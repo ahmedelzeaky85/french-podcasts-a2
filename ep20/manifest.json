@@ -1,0 +1,42 @@
+{
+ "id": "fr-a2-ep20",
+ "order": 20,
+ "level": "A2",
+ "language": "fr",
+ "titleFr": "Révision A2 : ce que j'ai appris",
+ "titleAr": "مراجعة A2: اللي اتعلمته",
+ "durationSeconds": 1181.14,
+ "renditions": {
+  "720p": {
+   "file": "720.mp4",
+   "bytes": 34254865,
+   "sha256": "7c3634a50630b55ac53525852b8aac14910cd4f3b40f775b580fc4214a0fdaae"
+  },
+  "480p": {
+   "file": "480.mp4",
+   "bytes": 24119799,
+   "sha256": "8eb949f4a2493dfb48197660ae1e7a4b142803e170d4dab45b89410bf442aa49"
+  },
+  "240p": {
+   "file": "240.mp4",
+   "bytes": 13333857,
+   "sha256": "4a510eccc4f00c19254155e9222e5d94d1f50dbb2dc3bf3c3b053a5d0a0a5893"
+  }
+ },
+ "width": 720,
+ "height": 1280,
+ "fps": 15,
+ "lines": 200,
+ "lineAudio": {
+  "base": "https://raw.githubusercontent.com/ahmedelzeaky85/french-podcasts-a2/main/ep20/lines/",
+  "ext": "mp3",
+  "count": 200,
+  "ver": "2f3925ea",
+  "prefix": "fr-a2-ep20",
+  "bytes": 8153448
+ },
+ "arVtt": "ep20.ar.vtt",
+ "arVttBytes": 20240,
+ "arVttSha256": "9b249a3fc3957c0c4aaa4cc016fea4a27da2ecce89b534d4f789540ab20d4af0",
+ "arabicLatinLines": []
+}
