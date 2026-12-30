@@ -1,0 +1,42 @@
+{
+ "id": "fr-a2-ep18",
+ "order": 18,
+ "level": "A2",
+ "language": "fr",
+ "titleFr": "Ma santé et mes résolutions",
+ "titleAr": "صحتي وقراراتي",
+ "durationSeconds": 1113.64,
+ "renditions": {
+  "720p": {
+   "file": "720.mp4",
+   "bytes": 31968983,
+   "sha256": "f453fa7cb2d57afc4270dd1e1690ab5fea20fa2eb9e46ad6b4d4d8993e40a333"
+  },
+  "480p": {
+   "file": "480.mp4",
+   "bytes": 22537846,
+   "sha256": "23cd1b8bae0d12474ffce49bde756f966d3dcedeeb6ed6548f82d8a4784b2fe3"
+  },
+  "240p": {
+   "file": "240.mp4",
+   "bytes": 12479709,
+   "sha256": "4ba09888add92e5c2f2d434cf7169d3d15225e8670c08372cf0650782e2f3a6b"
+  }
+ },
+ "width": 720,
+ "height": 1280,
+ "fps": 15,
+ "lines": 205,
+ "lineAudio": {
+  "base": "https://raw.githubusercontent.com/ahmedelzeaky85/french-podcasts-a2/main/ep18/lines/",
+  "ext": "mp3",
+  "count": 205,
+  "ver": "1045909d",
+  "prefix": "fr-a2-ep18",
+  "bytes": 7580553
+ },
+ "arVtt": "ep18.ar.vtt",
+ "arVttBytes": 21018,
+ "arVttSha256": "e89e6771e15e4a04a09813d4107e5cbc5f3c29208a9888d189a5ff74ccc62245",
+ "arabicLatinLines": []
+}

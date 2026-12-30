@@ -1,0 +1,1697 @@
+{
+ "id": "fr-a2-ep18",
+ "kind": "podcast",
+ "level": "A2",
+ "order": 18,
+ "titleEn": "Ma santé et mes résolutions",
+ "titleAr": "صحتي وقراراتي",
+ "productionStatus": "ready",
+ "voiceRevision": "fr-aoede-charon-1",
+ "producerReleaseHold": false,
+ "releaseStatus": "preview_ready",
+ "holdReasons": [],
+ "durationSeconds": 1113.64,
+ "renditions": [
+  {
+   "quality": "720p",
+   "url": "https://raw.githubusercontent.com/ahmedelzeaky85/french-podcasts-a2/main/ep18/720.mp4",
+   "bytes": 31968983,
+   "producerVerified": false,
+   "sha256": "f453fa7cb2d57afc4270dd1e1690ab5fea20fa2eb9e46ad6b4d4d8993e40a333"
+  },
+  {
+   "quality": "480p",
+   "url": "https://raw.githubusercontent.com/ahmedelzeaky85/french-podcasts-a2/main/ep18/480.mp4",
+   "bytes": 22537846,
+   "producerVerified": false,
+   "sha256": "23cd1b8bae0d12474ffce49bde756f966d3dcedeeb6ed6548f82d8a4784b2fe3"
+  },
+  {
+   "quality": "240p",
+   "url": "https://raw.githubusercontent.com/ahmedelzeaky85/french-podcasts-a2/main/ep18/240.mp4",
+   "bytes": 12479709,
+   "producerVerified": false,
+   "sha256": "4ba09888add92e5c2f2d434cf7169d3d15225e8670c08372cf0650782e2f3a6b"
+  }
+ ],
+ "missing": [
+  "quizzes"
+ ],
+ "sentences": [],
+ "quiz": [],
+ "quizAvailable": false,
+ "arVtt": "ep18.ar.vtt",
+ "mediaNeedsReverify": false,
+ "contentMissing": false,
+ "format": "solo",
+ "transcript": [
+  {
+   "n": 1,
+   "speaker": "Omar",
+   "en": "Bonjour et bienvenue dans Français Facile, le podcast pour apprendre le français pas à pas.",
+   "ar": "أهلاً بيكم في «فرنسي فاسيل»، البودكاست لتعلّم الفرنسية خطوة بخطوة.",
+   "start": 0.0,
+   "end": 6.88
+  },
+  {
+   "n": 2,
+   "speaker": "Omar",
+   "en": "C'est le niveau A2, épisode dix-huit.",
+   "ar": "ده المستوى A2، الحلقة التمنتاشر.",
+   "start": 7.78,
+   "end": 11.26
+  },
+  {
+   "n": 3,
+   "speaker": "Omar",
+   "en": "Aujourd'hui, je suis seul avec vous, et je vais parler de ma santé.",
+   "ar": "النهارده أنا لوحدي معاكم، وهتكلم عن صحتي.",
+   "start": 12.16,
+   "end": 17.16
+  },
+  {
+   "n": 4,
+   "speaker": "Omar",
+   "en": "Ce n'est pas un sujet très drôle, mais c'est un sujet important.",
+   "ar": "ده موضوع مش مضحك أوي، بس موضوع مهم.",
+   "start": 18.06,
+   "end": 22.02
+  },
+  {
+   "n": 5,
+   "speaker": "Omar",
+   "en": "Dans cet épisode, nous allons utiliser devoir et il faut.",
+   "ar": "في الحلقة دي، هنستخدم «devoir» و«il faut».",
+   "start": 22.92,
+   "end": 28.04
+  },
+  {
+   "n": 6,
+   "speaker": "Omar",
+   "en": "Nous allons aussi utiliser le futur, pour parler de ce que je vais changer.",
+   "ar": "وهنستخدم كمان المستقبل، عشان نتكلم عن اللي هغيّره.",
+   "start": 28.94,
+   "end": 34.5
+  },
+  {
+   "n": 7,
+   "speaker": "Omar",
+   "en": "Et nous allons utiliser le gérondif : en marchant, en dormant, en mangeant.",
+   "ar": "وهنستخدم كمان صيغة «en + اسم الفاعل»: «en marchant»، «en dormant»، «en mangeant».",
+   "start": 35.4,
+   "end": 42.92
+  },
+  {
+   "n": 8,
+   "speaker": "Omar",
+   "en": "Par exemple : je vais mieux dormir en marchant le soir.",
+   "ar": "مثلاً: «هنام أحسن عن طريق المشي بالليل».",
+   "start": 43.82,
+   "end": 48.46
+  },
+  {
+   "n": 9,
+   "speaker": "Omar",
+   "en": "Je vais être honnête : mes résolutions de l'année dernière n'ont pas marché.",
+   "ar": "هكون صريح: قرارات السنة اللي فاتت مانجحتش.",
+   "start": 49.36,
+   "end": 54.04
+  },
+  {
+   "n": 10,
+   "speaker": "Omar",
+   "en": "Presque aucune.",
+   "ar": "تقريباً ولا واحدة.",
+   "start": 54.94,
+   "end": 56.9
+  },
+  {
+   "n": 11,
+   "speaker": "Omar",
+   "en": "Alors cette fois, je vais faire des résolutions plus petites et plus réalistes.",
+   "ar": "فالمرة دي، هعمل قرارات أصغر وأقرب للواقع.",
+   "start": 57.8,
+   "end": 64.52
+  },
+  {
+   "n": 12,
+   "speaker": "Omar",
+   "en": "Commençons par ce qui ne va pas.",
+   "ar": "نبدأ باللي مش ماشي كويس.",
+   "start": 65.42,
+   "end": 67.9
+  },
+  {
+   "n": 13,
+   "speaker": "Omar",
+   "en": "Je travaille assis presque toute la journée, dans un bureau ou dans une voiture.",
+   "ar": "أنا بشتغل قاعد تقريباً اليوم كله، في مكتب أو في عربية.",
+   "start": 68.8,
+   "end": 74.48
+  },
+  {
+   "n": 14,
+   "speaker": "Omar",
+   "en": "Le matin, je bois trois cafés avant midi.",
+   "ar": "الصبح بشرب تلات قهوات قبل الظهر.",
+   "start": 75.38,
+   "end": 79.38
+  },
+  {
+   "n": 15,
+   "speaker": "Omar",
+   "en": "Et l'après-midi, je bois encore deux cafés.",
+   "ar": "وبعد الضهر بشرب كمان قهوتين.",
+   "start": 80.28,
+   "end": 83.76
+  },
+  {
+   "n": 16,
+   "speaker": "Omar",
+   "en": "Le soir, je mange tard, souvent après neuf heures.",
+   "ar": "بالليل بأكل متأخر، غالباً بعد التسعة.",
+   "start": 84.66,
+   "end": 89.26
+  },
+  {
+   "n": 17,
+   "speaker": "Omar",
+   "en": "Après le dîner, je regarde mon téléphone pendant une heure.",
+   "ar": "بعد العشا ببص على الموبايل لمدة ساعة.",
+   "start": 90.16,
+   "end": 94.4
+  },
+  {
+   "n": 18,
+   "speaker": "Omar",
+   "en": "Et je me couche à minuit, parfois plus tard.",
+   "ar": "وبنام الساعة اتناشر، وساعات بعد كده.",
+   "start": 95.3,
+   "end": 98.82
+  },
+  {
+   "n": 19,
+   "speaker": "Omar",
+   "en": "Je dors six heures, et six heures ne me suffisent pas.",
+   "ar": "بنام ست ساعات، وست ساعات مش كفاية ليّا.",
+   "start": 99.72,
+   "end": 104.6
+  },
+  {
+   "n": 20,
+   "speaker": "Omar",
+   "en": "Le matin, je suis fatigué, et je bois un café pour ça.",
+   "ar": "الصبح بكون تعبان، وبشرب قهوة عشان كده.",
+   "start": 105.5,
+   "end": 111.06
+  },
+  {
+   "n": 21,
+   "speaker": "Omar",
+   "en": "Le matin, je bois un café, et le café me fatigue encore plus le soir.",
+   "ar": "الصبح بكون تعبان، وبشرب قهوة عشان كده، والقهوة بتعبني أكتر بالليل.",
+   "start": 111.96,
+   "end": 117.64
+  },
+  {
+   "n": 22,
+   "speaker": "Omar",
+   "en": "C'est un cercle, et je le connais bien.",
+   "ar": "دي دايرة، وأنا عارفها كويس.",
+   "start": 118.54,
+   "end": 121.82
+  },
+  {
+   "n": 23,
+   "speaker": "Omar",
+   "en": "Mon dos me fait mal, surtout le samedi.",
+   "ar": "ضهري بيوجعني، خصوصاً يوم السبت.",
+   "start": 122.72,
+   "end": 126.24
+  },
+  {
+   "n": 24,
+   "speaker": "Omar",
+   "en": "Mon dos me fait mal, surtout le samedi, quand je reste assis plus longtemps que les autres jours.",
+   "ar": "ضهري بيوجعني، خصوصاً يوم السبت، لما بقعد أطول من باقي الأيام.",
+   "start": 127.14,
+   "end": 133.62
+  },
+  {
+   "n": 25,
+   "speaker": "Omar",
+   "en": "Le médecin m'a dit que c'est le dos de quelqu'un qui reste assis.",
+   "ar": "الدكتور قاللي إن ده ضهر واحد قاعد على طول.",
+   "start": 134.52,
+   "end": 138.84
+  },
+  {
+   "n": 26,
+   "speaker": "Omar",
+   "en": "Je ne fais pas de sport depuis l'école.",
+   "ar": "أنا مبعملش رياضة من أيام المدرسة.",
+   "start": 139.74,
+   "end": 142.7
+  },
+  {
+   "n": 27,
+   "speaker": "Omar",
+   "en": "Ce n'est pas une exagération, c'est la vérité.",
+   "ar": "ده مش مبالغة، دي الحقيقة.",
+   "start": 143.6,
+   "end": 147.52
+  },
+  {
+   "n": 28,
+   "speaker": "Omar",
+   "en": "Quand j'étais jeune, je jouais au football deux fois par semaine.",
+   "ar": "لما كنت صغير، كنت بلعب كورة مرتين في الأسبوع.",
+   "start": 148.42,
+   "end": 153.38
+  },
+  {
+   "n": 29,
+   "speaker": "Omar",
+   "en": "Maintenant, je monte les escaliers et je suis essoufflé.",
+   "ar": "دلوقتي بطلع السلالم وبكون مقطوع من النفس.",
+   "start": 154.28,
+   "end": 158.48
+  },
+  {
+   "n": 30,
+   "speaker": "Omar",
+   "en": "Je mange vite, debout, entre deux appels.",
+   "ar": "بأكل بسرعة، واقف، بين اتصالين.",
+   "start": 159.38,
+   "end": 162.98
+  },
+  {
+   "n": 31,
+   "speaker": "Omar",
+   "en": "Et je mange souvent dehors, parce que c'est plus rapide.",
+   "ar": "وبأكل كتير برّه، لأن ده أسرع.",
+   "start": 163.88,
+   "end": 168.12
+  },
+  {
+   "n": 32,
+   "speaker": "Omar",
+   "en": "Le soir, je mange plus que le matin.",
+   "ar": "بالليل بأكل أكتر من الصبح.",
+   "start": 169.02,
+   "end": 172.1
+  },
+  {
+   "n": 33,
+   "speaker": "Omar",
+   "en": "Le soir, je mange plus que le matin, exactement le contraire de ce qu'il faut.",
+   "ar": "بالليل بأكل أكتر من الصبح، وأنا عارف إن ده بالظبط عكس اللي لازم أعمله.",
+   "start": 173.0,
+   "end": 179.0
+  },
+  {
+   "n": 34,
+   "speaker": "Omar",
+   "en": "Et le médecin dit que ce n'est pas bien.",
+   "ar": "والدكتور بيقول إن ده مش كويس.",
+   "start": 179.9,
+   "end": 183.22
+  },
+  {
+   "n": 35,
+   "speaker": "Omar",
+   "en": "Il dit que je dois manger moins le soir, et marcher après le dîner.",
+   "ar": "بيقول إني لازم آكل أقل بالليل، وأمشي بعد العشا.",
+   "start": 184.12,
+   "end": 189.72
+  },
+  {
+   "n": 36,
+   "speaker": "Omar",
+   "en": "Il dit aussi qu'il faut dormir sept heures, pas six.",
+   "ar": "بيقول كمان إن لازم أنام سبع ساعات، مش ستة.",
+   "start": 190.62,
+   "end": 195.46
+  },
+  {
+   "n": 37,
+   "speaker": "Omar",
+   "en": "Je sais tout ça, et je ne le fais pas.",
+   "ar": "أنا عارف ده كله، ومبعملهوش.",
+   "start": 196.36,
+   "end": 199.48
+  },
+  {
+   "n": 38,
+   "speaker": "Omar",
+   "en": "Pourquoi ? Parce que je suis fatigué, et la fatigue donne de mauvaises habitudes.",
+   "ar": "ليه؟ لأني تعبان، والتعب بيجيب عادات وحشة.",
+   "start": 200.38,
+   "end": 206.34
+  },
+  {
+   "n": 39,
+   "speaker": "Omar",
+   "en": "Le café est plus facile que le sommeil.",
+   "ar": "القهوة أسهل من النوم.",
+   "start": 207.24,
+   "end": 210.76
+  },
+  {
+   "n": 40,
+   "speaker": "Omar",
+   "en": "Le café est plus facile que le sommeil, et le téléphone est plus facile que le silence.",
+   "ar": "القهوة أسهل من النوم، والموبايل أسهل من السكوت.",
+   "start": 211.66,
+   "end": 218.86
+  },
+  {
+   "n": 41,
+   "speaker": "Omar",
+   "en": "Le téléphone est plus facile que le silence.",
+   "ar": "الموبايل أسهل من السكوت.",
+   "start": 219.76,
+   "end": 223.48
+  },
+  {
+   "n": 42,
+   "speaker": "Omar",
+   "en": "Et le canapé est plus facile que la marche.",
+   "ar": "والكنبة أسهل من المشي.",
+   "start": 224.38,
+   "end": 227.82
+  },
+  {
+   "n": 43,
+   "speaker": "Omar",
+   "en": "Mais à quarante ans bientôt, on ne peut pas continuer comme à vingt.",
+   "ar": "بس وأنا قربت الأربعين، مش ممكن أكمل زي العشرين، وجسمي بيقوللي كده كل صباح.",
+   "start": 228.72,
+   "end": 233.36
+  },
+  {
+   "n": 44,
+   "speaker": "Omar",
+   "en": "Mon père a eu un problème de cœur à cinquante ans.",
+   "ar": "أبويا جاله مشكلة في القلب وهو عنده خمسين.",
+   "start": 234.26,
+   "end": 238.06
+  },
+  {
+   "n": 45,
+   "speaker": "Omar",
+   "en": "Il travaillait beaucoup, il fumait, et il ne marchait jamais.",
+   "ar": "كان بيشتغل كتير، وكان بيدخن، وعمره ما مشي.",
+   "start": 238.96,
+   "end": 244.2
+  },
+  {
+   "n": 46,
+   "speaker": "Omar",
+   "en": "Il va mieux maintenant, mais il a eu peur.",
+   "ar": "هو أحسن دلوقتي، بس خاف.",
+   "start": 245.1,
+   "end": 248.42
+  },
+  {
+   "n": 47,
+   "speaker": "Omar",
+   "en": "Et moi, j'ai peur un peu aussi.",
+   "ar": "وأنا كمان خايف شويّة.",
+   "start": 249.32,
+   "end": 252.16
+  },
+  {
+   "n": 48,
+   "speaker": "Omar",
+   "en": "Ce n'est pas la peur qui change les habitudes, c'est la décision.",
+   "ar": "مش الخوف اللي بيغيّر العادات، القرار هو اللي بيغيّرها.",
+   "start": 253.06,
+   "end": 257.78
+  },
+  {
+   "n": 49,
+   "speaker": "Omar",
+   "en": "Alors j'ai pris une décision, et elle est petite.",
+   "ar": "فأنا خدت قرار، وهو صغير.",
+   "start": 258.68,
+   "end": 263.36
+  },
+  {
+   "n": 50,
+   "speaker": "Omar",
+   "en": "Je ne vais pas courir un marathon, et je ne vais pas arrêter le café.",
+   "ar": "مش هجري ماراثون، ومش هبطّل القهوة.",
+   "start": 264.26,
+   "end": 269.7
+  },
+  {
+   "n": 51,
+   "speaker": "Omar",
+   "en": "Je vais marcher vingt minutes par jour, et dormir une heure de plus.",
+   "ar": "همشي عشرين دقيقة في اليوم، وأنام ساعة زيادة.",
+   "start": 270.6,
+   "end": 275.88
+  },
+  {
+   "n": 52,
+   "speaker": "Omar",
+   "en": "Deux choses, et rien d'autre, pour commencer.",
+   "ar": "حاجتين، ومفيش حاجة تانية، للبداية.",
+   "start": 276.78,
+   "end": 279.9
+  },
+  {
+   "n": 53,
+   "speaker": "Omar",
+   "en": "Ma femme a ri quand je lui ai dit ça.",
+   "ar": "مراتي ضحكت لما قلتلها كده.",
+   "start": 280.8,
+   "end": 284.12
+  },
+  {
+   "n": 54,
+   "speaker": "Omar",
+   "en": "Elle a dit : « vingt minutes, ce n'est pas sérieux ».",
+   "ar": "قالت: «عشرين دقيقة، ده مش جدّ»؟",
+   "start": 285.02,
+   "end": 288.7
+  },
+  {
+   "n": 55,
+   "speaker": "Omar",
+   "en": "Et j'ai répondu : « vingt minutes, c'est sérieux si je le fais tous les jours ».",
+   "ar": "فردّيت: «عشرين دقيقة جدّ لو عملتها كل يوم».",
+   "start": 289.6,
+   "end": 294.68
+  },
+  {
+   "n": 56,
+   "speaker": "Omar",
+   "en": "Elle n'a rien dit après ça.",
+   "ar": "مردّتش بعد كده.",
+   "start": 295.58,
+   "end": 297.62
+  },
+  {
+   "n": 57,
+   "speaker": "Omar",
+   "en": "D'abord, la marche. Je marcherai vingt minutes, tous les jours, après le dîner.",
+   "ar": "أول حاجة، المشي. همشي عشرين دقيقة، كل يوم، بعد العشا.",
+   "start": 298.52,
+   "end": 305.36
+  },
+  {
+   "n": 58,
+   "speaker": "Omar",
+   "en": "Pas le matin, parce que le matin je suis déjà en retard.",
+   "ar": "مش الصبح، لأني الصبح بكون متأخر خلاص.",
+   "start": 306.26,
+   "end": 310.14
+  },
+  {
+   "n": 59,
+   "speaker": "Omar",
+   "en": "Le soir, après le repas, je sortirai et je marcherai.",
+   "ar": "بالليل، بعد الأكل، هخرج وأمشي.",
+   "start": 311.04,
+   "end": 316.88
+  },
+  {
+   "n": 60,
+   "speaker": "Omar",
+   "en": "Le soir, je sortirai et je marcherai, même si je suis fatigué.",
+   "ar": "بالليل، بعد الأكل، هخرج وأمشي، ولو الحر، ولو أنا تعبان.",
+   "start": 317.78,
+   "end": 323.3
+  },
+  {
+   "n": 61,
+   "speaker": "Omar",
+   "en": "Il y a un petit parc derrière la maison, et j'y vais rarement.",
+   "ar": "في جنينة صغيرة ورا البيت، وأنا بروحها قليل.",
+   "start": 324.2,
+   "end": 328.72
+  },
+  {
+   "n": 62,
+   "speaker": "Omar",
+   "en": "À partir de demain, j'y irai chaque soir, même vingt minutes.",
+   "ar": "من بكره، هروحها كل ليلة، ولو عشرين دقيقة.",
+   "start": 329.62,
+   "end": 334.66
+  },
+  {
+   "n": 63,
+   "speaker": "Omar",
+   "en": "En marchant, je ne regarderai pas mon téléphone.",
+   "ar": "وأنا بمشي، مش هبص على الموبايل.",
+   "start": 335.56,
+   "end": 339.72
+  },
+  {
+   "n": 64,
+   "speaker": "Omar",
+   "en": "En marchant, j'écouterai la radio, ou rien du tout.",
+   "ar": "وأنا بمشي، هسمع الراديو، أو مفيش حاجة خالص.",
+   "start": 340.62,
+   "end": 345.02
+  },
+  {
+   "n": 65,
+   "speaker": "Omar",
+   "en": "En marchant, je penserai à ma journée, et ça m'aidera à dormir.",
+   "ar": "وأنا بمشي، هفكر في يومي، وده هيساعدني أنام.",
+   "start": 345.92,
+   "end": 350.92
+  },
+  {
+   "n": 66,
+   "speaker": "Omar",
+   "en": "En marchant, je penserai à ma journée, et ça m'aidera à dormir mieux qu'un comprimé.",
+   "ar": "وأنا بمشي، هفكر في يومي، وده هيساعدني أنام أحسن من أي دوا.",
+   "start": 351.82,
+   "end": 357.78
+  },
+  {
+   "n": 67,
+   "speaker": "Omar",
+   "en": "Ensuite, le sommeil. Je dormirai sept heures, et je me coucherai à onze heures.",
+   "ar": "بعد كده، النوم. هنام سبع ساعات، وهنام الساعة حداشر.",
+   "start": 358.68,
+   "end": 365.44
+  },
+  {
+   "n": 68,
+   "speaker": "Omar",
+   "en": "Je mettrai le téléphone dans la cuisine, pas dans la chambre.",
+   "ar": "هحط الموبايل في المطبخ، مش في الأوضة.",
+   "start": 366.34,
+   "end": 370.54
+  },
+  {
+   "n": 69,
+   "speaker": "Omar",
+   "en": "C'est difficile, parce que je le regarde avant de dormir.",
+   "ar": "ده صعب، لأني ببص عليه قبل ما أنام.",
+   "start": 371.44,
+   "end": 375.88
+  },
+  {
+   "n": 70,
+   "speaker": "Omar",
+   "en": "C'est difficile, parce que je le regarde avant de dormir et la nuit.",
+   "ar": "ده صعب، لأني ببص عليه قبل ما أنام، وببص عليه تاني لما أصحى بالليل.",
+   "start": 376.78,
+   "end": 381.34
+  },
+  {
+   "n": 71,
+   "speaker": "Omar",
+   "en": "Mais en dormant mieux, je serai moins fatigué le matin.",
+   "ar": "بس لما أنام أحسن، هكون أقل تعب الصبح.",
+   "start": 382.24,
+   "end": 386.4
+  },
+  {
+   "n": 72,
+   "speaker": "Omar",
+   "en": "Et en étant moins fatigué, je boirai moins de café.",
+   "ar": "ولما أكون أقل تعب، هشرب قهوة أقل.",
+   "start": 387.3,
+   "end": 391.58
+  },
+  {
+   "n": 73,
+   "speaker": "Omar",
+   "en": "Vous voyez ? Une chose entraîne l'autre.",
+   "ar": "شايفين؟ حاجة بتجرّ حاجة.",
+   "start": 392.48,
+   "end": 396.0
+  },
+  {
+   "n": 74,
+   "speaker": "Omar",
+   "en": "Troisièmement, la nourriture. Je mangerai moins le soir.",
+   "ar": "تالت حاجة، الأكل. هآكل أقل بالليل.",
+   "start": 396.9,
+   "end": 402.3
+  },
+  {
+   "n": 75,
+   "speaker": "Omar",
+   "en": "Et je mangerai lentement, assis, pas debout dans la cuisine.",
+   "ar": "وهآكل بهدوء، قاعد، مش واقف في المطبخ.",
+   "start": 403.2,
+   "end": 408.16
+  },
+  {
+   "n": 76,
+   "speaker": "Omar",
+   "en": "Je ne supprimerai pas le sucre, parce que c'est impossible pour moi.",
+   "ar": "مش هشيل السكر، لأن ده مستحيل بالنسبة ليّا.",
+   "start": 409.06,
+   "end": 413.5
+  },
+  {
+   "n": 77,
+   "speaker": "Omar",
+   "en": "Je le réduirai, simplement, un peu.",
+   "ar": "هقلّله، ببساطة، شويّة.",
+   "start": 414.4,
+   "end": 417.44
+  },
+  {
+   "n": 78,
+   "speaker": "Omar",
+   "en": "Le médecin a dit : « mangez moins, mais mangez mieux ».",
+   "ar": "الدكتور قال: «كلوا أقل، بس كلوا أحسن».",
+   "start": 418.34,
+   "end": 423.14
+  },
+  {
+   "n": 79,
+   "speaker": "Omar",
+   "en": "C'est une bonne phrase, et elle est difficile à suivre.",
+   "ar": "دي جملة حلوة، وصعب نمشي عليها.",
+   "start": 424.04,
+   "end": 428.0
+  },
+  {
+   "n": 80,
+   "speaker": "Omar",
+   "en": "Quatrièmement, les rendez-vous. Je prendrai un rendez-vous chez le médecin.",
+   "ar": "رابع حاجة، المواعيد. هاخد ميعاد عند الدكتور.",
+   "start": 428.9,
+   "end": 434.94
+  },
+  {
+   "n": 81,
+   "speaker": "Omar",
+   "en": "Pas aux urgences, un vrai rendez-vous, une fois par an.",
+   "ar": "مش في الطوارئ، ميعاد حقيقي، مرة في السنة.",
+   "start": 435.84,
+   "end": 440.72
+  },
+  {
+   "n": 82,
+   "speaker": "Omar",
+   "en": "Je ferai une prise de sang, et je connaîtrai mes chiffres.",
+   "ar": "هعمل تحليل دم، وأعرف أرقامي.",
+   "start": 441.62,
+   "end": 445.78
+  },
+  {
+   "n": 83,
+   "speaker": "Omar",
+   "en": "Parce que je ne connais pas ma tension, et ce n'est pas normal à mon âge.",
+   "ar": "لأني مش عارف ضغطي، وده مش طبيعي في سني.",
+   "start": 446.68,
+   "end": 451.36
+  },
+  {
+   "n": 84,
+   "speaker": "Omar",
+   "en": "Et j'irai chez le dentiste, parce que j'ai mal depuis deux mois.",
+   "ar": "وهروح لدكتور الأسنان، لأن عندي وجع من شهرين.",
+   "start": 452.26,
+   "end": 457.46
+  },
+  {
+   "n": 85,
+   "speaker": "Omar",
+   "en": "Je remets toujours, et je remettrai encore si je ne décide pas maintenant.",
+   "ar": "أنا بأجّل على طول، وهأجّل تاني لو مقررتش دلوقتي.",
+   "start": 458.36,
+   "end": 464.76
+  },
+  {
+   "n": 86,
+   "speaker": "Omar",
+   "en": "Alors demain matin, j'appellerai le cabinet et je prendrai le rendez-vous.",
+   "ar": "فبكره الصبح، هتصل بالعيادة وآخد الميعاد.",
+   "start": 465.66,
+   "end": 471.22
+  },
+  {
+   "n": 87,
+   "speaker": "Omar",
+   "en": "C'est une phrase simple, mais elle est importante : j'appellerai.",
+   "ar": "دي جملة بسيطة، بس مهمة: هتصل.",
+   "start": 472.12,
+   "end": 476.88
+  },
+  {
+   "n": 88,
+   "speaker": "Omar",
+   "en": "Ma femme m'a dit : « tu diras ça encore dans un mois ».",
+   "ar": "مراتي قالتلي: «هتقول كده تاني بعد شهر».",
+   "start": 477.78,
+   "end": 481.7
+  },
+  {
+   "n": 89,
+   "speaker": "Omar",
+   "en": "Elle a raison de douter, parce que je l'ai déjà dit.",
+   "ar": "معاها حق تشك، لأني قلت كده قبل كده.",
+   "start": 482.6,
+   "end": 485.64
+  },
+  {
+   "n": 90,
+   "speaker": "Omar",
+   "en": "Mais cette fois, les résolutions sont petites, et je les écrirai sur le frigo.",
+   "ar": "بس المرة دي، القرارات صغيرة، وهكتبها على التلاجة.",
+   "start": 486.54,
+   "end": 492.82
+  },
+  {
+   "n": 91,
+   "speaker": "Omar",
+   "en": "Sur le frigo, tout le monde les verra, même les enfants.",
+   "ar": "على التلاجة، الكل هيشوفها، حتى العيال.",
+   "start": 493.72,
+   "end": 498.04
+  },
+  {
+   "n": 92,
+   "speaker": "Omar",
+   "en": "Et si les enfants les voient, je ne pourrai pas les oublier.",
+   "ar": "ولو العيال شافوها، مش هقدر أنساها.",
+   "start": 498.94,
+   "end": 503.38
+  },
+  {
+   "n": 93,
+   "speaker": "Omar",
+   "en": "Mon fils m'a demandé : « et si tu ne le fais pas ? »",
+   "ar": "ابني سألني: «ولو معملتهاش؟»",
+   "start": 504.28,
+   "end": 508.12
+  },
+  {
+   "n": 94,
+   "speaker": "Omar",
+   "en": "Je lui ai répondu : « alors tu me le diras, et je te remercierai ».",
+   "ar": "ردّيت عليه: «يبقى هتقوللي، وأنا هشكرك».",
+   "start": 509.02,
+   "end": 513.86
+  },
+  {
+   "n": 95,
+   "speaker": "Omar",
+   "en": "Il a ri, et il a dit : « d'accord, je vais te surveiller ».",
+   "ar": "ضحك، وقال: «ماشي، أنا هراقبك».",
+   "start": 514.76,
+   "end": 520.12
+  },
+  {
+   "n": 96,
+   "speaker": "Omar",
+   "en": "Un enfant qui surveille son père, c'est une bonne motivation.",
+   "ar": "عيل بيراقب أبوه، ده تشجيع حلو.",
+   "start": 521.02,
+   "end": 526.18
+  },
+  {
+   "n": 97,
+   "speaker": "Omar",
+   "en": "Voilà mon plan : marcher, dormir, manger moins, et deux rendez-vous.",
+   "ar": "ده خطتي: أمشي، وأنام، وآكل أقل، وميعادين.",
+   "start": 527.08,
+   "end": 534.28
+  },
+  {
+   "n": 98,
+   "speaker": "Omar",
+   "en": "Rien de spectaculaire, et c'est pour ça que ça peut marcher.",
+   "ar": "مفيش حاجة خارقة، وعشان كده ممكن تنجح.",
+   "start": 535.18,
+   "end": 539.58
+  },
+  {
+   "n": 99,
+   "speaker": "Omar",
+   "en": "Les grandes résolutions durent une semaine.",
+   "ar": "القرارات الكبيرة بتعيش أسبوع.",
+   "start": 540.48,
+   "end": 544.04
+  },
+  {
+   "n": 100,
+   "speaker": "Omar",
+   "en": "Les petites résolutions durent une année.",
+   "ar": "القرارات الصغيرة بتعيش سنة.",
+   "start": 544.94,
+   "end": 548.18
+  },
+  {
+   "n": 101,
+   "speaker": "Omar",
+   "en": "Mardi matin, je suis allé chez le médecin.",
+   "ar": "يوم التلات الصبح، رحت للدكتور.",
+   "start": 549.08,
+   "end": 552.48
+  },
+  {
+   "n": 102,
+   "speaker": "Omar",
+   "en": "J'avais rendez-vous à neuf heures et quart.",
+   "ar": "كان معايا ميعاد الساعة تسعة وربع.",
+   "start": 553.38,
+   "end": 556.42
+  },
+  {
+   "n": 103,
+   "speaker": "Omar",
+   "en": "La salle d'attente était pleine.",
+   "ar": "غرفة الانتظار كانت مليانة.",
+   "start": 557.32,
+   "end": 560.04
+  },
+  {
+   "n": 104,
+   "speaker": "Omar",
+   "en": "J'ai attendu quarante minutes.",
+   "ar": "استنيت أربعين دقيقة.",
+   "start": 560.94,
+   "end": 563.66
+  },
+  {
+   "n": 105,
+   "speaker": "Omar",
+   "en": "Un vieux monsieur lisait le journal.",
+   "ar": "كان في راجل كبير بيقرا الجورنال.",
+   "start": 564.56,
+   "end": 567.88
+  },
+  {
+   "n": 106,
+   "speaker": "Omar",
+   "en": "Une femme parlait au téléphone, doucement.",
+   "ar": "وست بتتكلم في التليفون، بهدوء.",
+   "start": 568.78,
+   "end": 572.66
+  },
+  {
+   "n": 107,
+   "speaker": "Omar",
+   "en": "Et un enfant toussait, sans arrêter.",
+   "ar": "وعيل بيكحّ، من غير ما يوقف.",
+   "start": 573.56,
+   "end": 577.08
+  },
+  {
+   "n": 108,
+   "speaker": "Omar",
+   "en": "Je regardais la porte, et j'attendais mon nom.",
+   "ar": "كنت ببص على الباب، ومستني اسمي.",
+   "start": 577.98,
+   "end": 581.54
+  },
+  {
+   "n": 109,
+   "speaker": "Omar",
+   "en": "Le médecin était plus jeune que moi.",
+   "ar": "الدكتور كان أصغر مني.",
+   "start": 582.44,
+   "end": 585.92
+  },
+  {
+   "n": 110,
+   "speaker": "Omar",
+   "en": "Il m'a demandé : « qu'est-ce qui ne va pas ? »",
+   "ar": "سألني: «إيه اللي مش مظبوط؟»",
+   "start": 586.82,
+   "end": 589.42
+  },
+  {
+   "n": 111,
+   "speaker": "Omar",
+   "en": "Et j'ai répondu : « je suis fatigué, et j'ai mal au dos ».",
+   "ar": "فردّيت: «أنا تعبان، وضهري بيوجعني».",
+   "start": 590.32,
+   "end": 595.0
+  },
+  {
+   "n": 112,
+   "speaker": "Omar",
+   "en": "Il a écouté mon cœur, et il a pris ma tension.",
+   "ar": "سمع على قلبي، وقاس ضغطي.",
+   "start": 595.9,
+   "end": 600.38
+  },
+  {
+   "n": 113,
+   "speaker": "Omar",
+   "en": "Il a dit : « votre tension est un peu haute, mais pas grave ».",
+   "ar": "قال: «ضغطك عالي شويّة، بس مش خطير في الوقت الحالي».",
+   "start": 601.28,
+   "end": 606.52
+  },
+  {
+   "n": 114,
+   "speaker": "Omar",
+   "en": "Ensuite, il a regardé mon poids, et il n'a rien dit.",
+   "ar": "بعد كده بص على وزني، ومقالش حاجة.",
+   "start": 607.42,
+   "end": 611.26
+  },
+  {
+   "n": 115,
+   "speaker": "Omar",
+   "en": "Le silence du médecin est un message.",
+   "ar": "سكوت الدكتور رسالة.",
+   "start": 612.16,
+   "end": 616.0
+  },
+  {
+   "n": 116,
+   "speaker": "Omar",
+   "en": "Il a écrit trois choses sur une feuille.",
+   "ar": "كتب تلات حاجات في ورقة.",
+   "start": 616.9,
+   "end": 620.46
+  },
+  {
+   "n": 117,
+   "speaker": "Omar",
+   "en": "Et il me l'a donnée en disant : « lisez ça ce soir ».",
+   "ar": "واداها لي وقال: «اقراها بالليل».",
+   "start": 621.36,
+   "end": 625.96
+  },
+  {
+   "n": 118,
+   "speaker": "Omar",
+   "en": "Sur la feuille, il y avait : « marchez trente minutes par jour ».",
+   "ar": "على الورقة كان مكتوب: «امشِ تلاتين دقيقة في اليوم».",
+   "start": 626.86,
+   "end": 632.06
+  },
+  {
+   "n": 119,
+   "speaker": "Omar",
+   "en": "« Dormez sept heures, et couchez-vous avant minuit ».",
+   "ar": "«نم سبع ساعات، ونام قبل نص الليل».",
+   "start": 632.96,
+   "end": 637.12
+  },
+  {
+   "n": 120,
+   "speaker": "Omar",
+   "en": "« Évitez le café après midi, et mangez moins le soir ».",
+   "ar": "«ابعد عن القهوة بعد الضهر، وكل أقل بالليل».",
+   "start": 638.02,
+   "end": 643.06
+  },
+  {
+   "n": 121,
+   "speaker": "Omar",
+   "en": "Trois phrases, et trois ordres à l'impératif.",
+   "ar": "تلات جمل، وتلات أوامر بصيغة الأمر.",
+   "start": 643.96,
+   "end": 648.0
+  },
+  {
+   "n": 122,
+   "speaker": "Omar",
+   "en": "J'ai dit : « c'est difficile avec mon travail ».",
+   "ar": "قلت: «ده صعب مع شغلي».",
+   "start": 648.9,
+   "end": 652.66
+  },
+  {
+   "n": 123,
+   "speaker": "Omar",
+   "en": "Il a souri, et il a répondu : « je sais, tout le monde dit ça ».",
+   "ar": "ابتسم، وردّ: «عارف، كل الناس بتقول كده».",
+   "start": 653.56,
+   "end": 658.52
+  },
+  {
+   "n": 124,
+   "speaker": "Omar",
+   "en": "Puis il a ajouté : « commencez par une chose, pas par trois ».",
+   "ar": "بعدين زاد: «ابدأ بحاجة واحدة، مش بتلاتة، وارجع لي بعد تلات شهور».",
+   "start": 659.42,
+   "end": 664.98
+  },
+  {
+   "n": 125,
+   "speaker": "Omar",
+   "en": "J'ai choisi la marche, parce que c'est la plus simple.",
+   "ar": "أنا اخترت المشي، لأنه الأسهل.",
+   "start": 665.88,
+   "end": 669.72
+  },
+  {
+   "n": 126,
+   "speaker": "Omar",
+   "en": "Il a dit : « bien, et revenez dans trois mois ».",
+   "ar": "قال: «طيب، وارجع بعد تلات شهور».",
+   "start": 670.62,
+   "end": 674.3
+  },
+  {
+   "n": 127,
+   "speaker": "Omar",
+   "en": "Puis il a écrit une ordonnance pour une prise de sang.",
+   "ar": "وبعدين كتب روشتة لتحليل دم.",
+   "start": 675.2,
+   "end": 679.16
+  },
+  {
+   "n": 128,
+   "speaker": "Omar",
+   "en": "Je suis allé au laboratoire le même jour, à midi.",
+   "ar": "رحت المعمل نفس اليوم، الضهر.",
+   "start": 680.06,
+   "end": 684.46
+  },
+  {
+   "n": 129,
+   "speaker": "Omar",
+   "en": "L'infirmière m'a dit : « asseyez-vous, et respirez ».",
+   "ar": "الممرضة قالتلي: «اقعد، واتنفس».",
+   "start": 685.36,
+   "end": 689.84
+  },
+  {
+   "n": 130,
+   "speaker": "Omar",
+   "en": "Elle a pris mon bras, et elle a cherché la veine.",
+   "ar": "خدت دراعي، ودوّرت على العرق.",
+   "start": 690.74,
+   "end": 694.78
+  },
+  {
+   "n": 131,
+   "speaker": "Omar",
+   "en": "Ça a duré une minute, et je n'ai rien senti.",
+   "ar": "خدت دقيقة، ومحسّتش بحاجة.",
+   "start": 695.68,
+   "end": 699.56
+  },
+  {
+   "n": 132,
+   "speaker": "Omar",
+   "en": "Ensuite, je suis allé chez le dentiste.",
+   "ar": "بعد كده، رحت لدكتور الأسنان.",
+   "start": 700.46,
+   "end": 704.06
+  },
+  {
+   "n": 133,
+   "speaker": "Omar",
+   "en": "Il a dit : « vous avez attendu trop longtemps ».",
+   "ar": "قال: «انت استنيت كتير أوي».",
+   "start": 704.96,
+   "end": 708.44
+  },
+  {
+   "n": 134,
+   "speaker": "Omar",
+   "en": "J'ai répondu : « je sais, j'avais peur ».",
+   "ar": "ردّيت: «عارف، كنت خايف».",
+   "start": 709.34,
+   "end": 712.82
+  },
+  {
+   "n": 135,
+   "speaker": "Omar",
+   "en": "Il a répondu : « tout le monde a peur, asseyez-vous ».",
+   "ar": "ردّ: «كل الناس خايفة، اقعد».",
+   "start": 713.72,
+   "end": 717.76
+  },
+  {
+   "n": 136,
+   "speaker": "Omar",
+   "en": "Il a répondu : « tout le monde a peur, asseyez-vous, on va voir ».",
+   "ar": "ردّ: «كل الناس خايفة، اقعد، وبعد عشرين دقيقة هتكون برّه».",
+   "start": 718.66,
+   "end": 723.66
+  },
+  {
+   "n": 137,
+   "speaker": "Omar",
+   "en": "Une heure après, j'étais dehors, et ce n'était pas grave.",
+   "ar": "ساعة بعدها، كنت برّه، ومكانش حاجة خطيرة.",
+   "start": 724.56,
+   "end": 728.36
+  },
+  {
+   "n": 138,
+   "speaker": "Omar",
+   "en": "Le soir, j'ai lu les résultats du sang sur mon téléphone.",
+   "ar": "بالليل، قريت نتيجة الدم على الموبايل.",
+   "start": 729.26,
+   "end": 734.54
+  },
+  {
+   "n": 139,
+   "speaker": "Omar",
+   "en": "Tout était normal, sauf le sucre, un peu haut.",
+   "ar": "كل حاجة طبيعية، ما عدا السكر، عالي شويّة.",
+   "start": 735.44,
+   "end": 739.92
+  },
+  {
+   "n": 140,
+   "speaker": "Omar",
+   "en": "Tout était normal, sauf le sucre, un peu haut, et ce mot-là m'a réveillé plus qu'un café.",
+   "ar": "كل حاجة طبيعية، ما عدا السكر، عالي شويّة، والكلمة دي صحّتني أكتر من قهوة.",
+   "start": 740.82,
+   "end": 748.58
+  },
+  {
+   "n": 141,
+   "speaker": "Omar",
+   "en": "Ce n'est pas une maladie, c'est un avertissement.",
+   "ar": "ده مش مرض، ده إنذار.",
+   "start": 749.48,
+   "end": 753.08
+  },
+  {
+   "n": 142,
+   "speaker": "Omar",
+   "en": "Et un avertissement, ça se lit à temps.",
+   "ar": "والإنذار، بيتقري في وقته.",
+   "start": 753.98,
+   "end": 757.14
+  },
+  {
+   "n": 143,
+   "speaker": "Omar",
+   "en": "Voilà ma journée de santé, et elle a changé quelque chose.",
+   "ar": "دي يوم صحتي، وهو غيّر حاجة.",
+   "start": 758.04,
+   "end": 762.44
+  },
+  {
+   "n": 144,
+   "speaker": "Omar",
+   "en": "Maintenant, la grammaire, avec des phrases simples et utiles.",
+   "ar": "دلوقتي، القواعد، بجمل بسيطة ومفيدة.",
+   "start": 763.34,
+   "end": 767.54
+  },
+  {
+   "n": 145,
+   "speaker": "Omar",
+   "en": "Pour dire qu'une chose est nécessaire, on a deux outils.",
+   "ar": "عشان نقول إن حاجة ضرورية، عندنا أداتين.",
+   "start": 768.44,
+   "end": 771.96
+  },
+  {
+   "n": 146,
+   "speaker": "Omar",
+   "en": "Devoir : je dois, tu dois, il doit, nous devons.",
+   "ar": "«devoir»: «je dois»، «tu dois»، «il doit»، «nous devons».",
+   "start": 772.86,
+   "end": 779.98
+  },
+  {
+   "n": 147,
+   "speaker": "Omar",
+   "en": "Et il faut, qui ne change jamais : il faut dormir.",
+   "ar": "و«il faut»، اللي ما بتتغيّرش: «il faut dormir».",
+   "start": 780.88,
+   "end": 786.96
+  },
+  {
+   "n": 148,
+   "speaker": "Omar",
+   "en": "Il faut est plus général, et devoir est plus personnel.",
+   "ar": "«il faut» أعم، و«devoir» أكثر شخصية.",
+   "start": 787.86,
+   "end": 793.42
+  },
+  {
+   "n": 149,
+   "speaker": "Omar",
+   "en": "Il faut est général, devoir est personnel : une règle, une décision.",
+   "ar": "«il faut» أعم، و«devoir» أكثر شخصية، وده الفرق بين قاعدة وقرار.",
+   "start": 794.32,
+   "end": 801.64
+  },
+  {
+   "n": 150,
+   "speaker": "Omar",
+   "en": "Il faut dormir sept heures, c'est une règle.",
+   "ar": "«il faut dormir sept heures»، دي قاعدة.",
+   "start": 802.54,
+   "end": 806.26
+  },
+  {
+   "n": 151,
+   "speaker": "Omar",
+   "en": "Je dois dormir sept heures, c'est ma décision.",
+   "ar": "«je dois dormir sept heures»، ده قراري أنا.",
+   "start": 807.16,
+   "end": 810.84
+  },
+  {
+   "n": 152,
+   "speaker": "Omar",
+   "en": "Pour parler de demain, on utilise le futur.",
+   "ar": "وعشان نتكلم عن بكره، بنستخدم المستقبل.",
+   "start": 811.74,
+   "end": 815.34
+  },
+  {
+   "n": 153,
+   "speaker": "Omar",
+   "en": "Pour parler de demain, il y a le futur simple.",
+   "ar": "وعشان نتكلم عن بكره، بنستخدم المستقبل، والمستقبل بيتكوّن بحرف «r» في آخر الفعل.",
+   "start": 816.24,
+   "end": 819.48
+  },
+  {
+   "n": 154,
+   "speaker": "Omar",
+   "en": "Je marcherai, tu marcheras, il marchera.",
+   "ar": "«je marcherai»، «tu marcheras»، «il marchera».",
+   "start": 820.38,
+   "end": 825.3
+  },
+  {
+   "n": 155,
+   "speaker": "Omar",
+   "en": "Je dormirai, je mangerai, j'irai, je ferai.",
+   "ar": "«je dormirai»، «je mangerai»، «j'irai»، «je ferai».",
+   "start": 826.2,
+   "end": 833.4
+  },
+  {
+   "n": 156,
+   "speaker": "Omar",
+   "en": "Pour donner un ordre, on utilise l'impératif.",
+   "ar": "وعشان ندي أمر، بنستخدم صيغة الأمر.",
+   "start": 834.3,
+   "end": 837.98
+  },
+  {
+   "n": 157,
+   "speaker": "Omar",
+   "en": "Marchez, dormez, mangez moins, évitez le café.",
+   "ar": "«marchez»، «dormez»، «mangez moins»، «évitez le café».",
+   "start": 838.88,
+   "end": 845.48
+  },
+  {
+   "n": 158,
+   "speaker": "Omar",
+   "en": "L'impératif est direct, et c'est pour ça qu'il est utile chez le médecin.",
+   "ar": "صيغة الأمر مباشرة، وعشان كده مفيدة عند الدكتور.",
+   "start": 846.38,
+   "end": 851.1
+  },
+  {
+   "n": 159,
+   "speaker": "Omar",
+   "en": "Pour dire comment on fait une chose, on utilise le gérondif.",
+   "ar": "وعشان نقول إزاي بنعمل حاجة، بنستخدم «en + اسم الفاعل».",
+   "start": 852.0,
+   "end": 857.0
+  },
+  {
+   "n": 160,
+   "speaker": "Omar",
+   "en": "En marchant, je respire mieux.",
+   "ar": "«en marchant»، بتنفس أحسن.",
+   "start": 857.9,
+   "end": 860.98
+  },
+  {
+   "n": 161,
+   "speaker": "Omar",
+   "en": "En dormant sept heures, je suis moins fatigué.",
+   "ar": "«en dormant sept heures»، بكون أقل تعب.",
+   "start": 861.88,
+   "end": 865.6
+  },
+  {
+   "n": 162,
+   "speaker": "Omar",
+   "en": "En mangeant lentement, je mange moins.",
+   "ar": "«en mangeant lentement»، بأكل أقل.",
+   "start": 866.5,
+   "end": 869.78
+  },
+  {
+   "n": 163,
+   "speaker": "Omar",
+   "en": "Le gérondif, c'est le mot de la méthode, pas le mot du résultat.",
+   "ar": "الصيغة دي كلمة الطريقة، مش كلمة النتيجة.",
+   "start": 870.68,
+   "end": 876.08
+  },
+  {
+   "n": 164,
+   "speaker": "Omar",
+   "en": "Attention : le gérondif a le même sujet que la phrase principale.",
+   "ar": "خدوا بالكم: الفاعل واحد في الجزئين.",
+   "start": 876.98,
+   "end": 882.26
+  },
+  {
+   "n": 165,
+   "speaker": "Omar",
+   "en": "On dit : en marchant, je pense. Pas : en marchant, il pense.",
+   "ar": "بنقول: «en marchant, je pense»، مش «en marchant, il pense».",
+   "start": 883.16,
+   "end": 889.16
+  },
+  {
+   "n": 166,
+   "speaker": "Omar",
+   "en": "Maintenant, à vous. Trois exercices, à voix haute.",
+   "ar": "دلوقتي، دوركم. تلات تمارين، بصوت عالي.",
+   "start": 890.06,
+   "end": 894.78
+  },
+  {
+   "n": 167,
+   "speaker": "Omar",
+   "en": "Premier exercice : dites deux choses que vous devez faire demain.",
+   "ar": "التمرين الأول: قولوا حاجتين لازم تعملوهم بكره.",
+   "start": 895.68,
+   "end": 900.88
+  },
+  {
+   "n": 168,
+   "speaker": "Omar",
+   "en": "Avec devoir : je dois… et je dois…",
+   "ar": "بـ«devoir»: «je dois…» و«je dois…».",
+   "start": 901.78,
+   "end": 906.58
+  },
+  {
+   "n": 169,
+   "speaker": "Omar",
+   "en": "Deuxième exercice : dites trois choses que vous ferez cette semaine.",
+   "ar": "التمرين التاني: قولوا تلات حاجات هتعملوها الأسبوع ده.",
+   "start": 907.48,
+   "end": 912.84
+  },
+  {
+   "n": 170,
+   "speaker": "Omar",
+   "en": "Avec le futur : je marcherai, je dormirai, je mangerai…",
+   "ar": "بالمستقبل: «je marcherai»، «je dormirai»، «je mangerai»…",
+   "start": 913.74,
+   "end": 920.9
+  },
+  {
+   "n": 171,
+   "speaker": "Omar",
+   "en": "Troisième exercice : donnez un ordre à un ami, doucement.",
+   "ar": "التمرين التالت: ادّوا أمر لصاحبكم، بهدوء.",
+   "start": 921.8,
+   "end": 926.6
+  },
+  {
+   "n": 172,
+   "speaker": "Omar",
+   "en": "Avec l'impératif : marche un peu, dors plus, mange moins.",
+   "ar": "بصيغة الأمر: «marche un peu»، «dors plus»، «mange moins».",
+   "start": 927.5,
+   "end": 933.94
+  },
+  {
+   "n": 173,
+   "speaker": "Omar",
+   "en": "Et si vous voulez être poli, ajoutez s'il te plaît.",
+   "ar": "ولو عايزين تكونوا مؤدبين، زيدوا «s'il te plaît».",
+   "start": 934.84,
+   "end": 939.04
+  },
+  {
+   "n": 174,
+   "speaker": "Omar",
+   "en": "Faites les trois exercices lentement, et répétez-les demain.",
+   "ar": "اعملوا التلات تمارين بهدوء، وكرّروها بكره.",
+   "start": 939.94,
+   "end": 945.58
+  },
+  {
+   "n": 175,
+   "speaker": "Omar",
+   "en": "Une langue s'apprend en parlant, et la santé s'améliore en marchant.",
+   "ar": "اللغة بتتعلم بالكلام، والصحة بتتحسن بالمشي.",
+   "start": 946.48,
+   "end": 951.88
+  },
+  {
+   "n": 176,
+   "speaker": "Omar",
+   "en": "Une langue s'apprend en parlant, et la santé s'améliore en marchant, et les deux demandent la même patience.",
+   "ar": "اللغة بتتعلم بالكلام، والصحة بتتحسن بالمشي.",
+   "start": 952.78,
+   "end": 961.06
+  },
+  {
+   "n": 177,
+   "speaker": "Omar",
+   "en": "Deux choses lentes, et deux choses qui durent.",
+   "ar": "حاجتين بطيئتين، وحاجتين بيفضلوا.",
+   "start": 961.96,
+   "end": 966.36
+  },
+  {
+   "n": 178,
+   "speaker": "Omar",
+   "en": "Voilà pour la grammaire d'aujourd'hui.",
+   "ar": "ده كل حاجة عن قواعد النهارده.",
+   "start": 967.26,
+   "end": 969.7
+  },
+  {
+   "n": 179,
+   "speaker": "Omar",
+   "en": "Répétons maintenant les dix phrases importantes de l'épisode.",
+   "ar": "نكرّر دلوقتي العشر جمل المهمين في الحلقة.",
+   "start": 970.6,
+   "end": 974.84
+  },
+  {
+   "n": 180,
+   "speaker": "Omar",
+   "en": "Écoutez-les une fois, puis répétez après moi.",
+   "ar": "اسمعوهم مرة، وبعدين كرّروا ورايا.",
+   "start": 975.74,
+   "end": 979.74
+  },
+  {
+   "n": 181,
+   "speaker": "Omar",
+   "en": "Prêt ? On commence.",
+   "ar": "مستعدين؟ نبدأ.",
+   "start": 980.64,
+   "end": 982.64
+  },
+  {
+   "n": 182,
+   "speaker": "Omar",
+   "en": "Une chose à la fois, et tous les jours.",
+   "ar": "حاجة واحدة كل مرة، وكل يوم.",
+   "start": 983.54,
+   "end": 986.82
+  },
+  {
+   "n": 183,
+   "speaker": "Omar",
+   "en": "C'est la seule méthode qui marche vraiment.",
+   "ar": "دي الطريقة الوحيدة اللي بتنجح بجد.",
+   "start": 987.72,
+   "end": 990.88
+  },
+  {
+   "n": 184,
+   "speaker": "Omar",
+   "en": "Et elle est gratuite.",
+   "ar": "وهي ببلاش.",
+   "start": 991.78,
+   "end": 993.26
+  },
+  {
+   "n": 185,
+   "speaker": "Omar",
+   "en": "Bonne chance à vous, et à moi aussi.",
+   "ar": "بالتوفيق ليكم، وليّا كمان.",
+   "start": 994.16,
+   "end": 997.04
+  },
+  {
+   "n": 186,
+   "speaker": "Omar",
+   "en": "Je dois marcher vingt minutes, et il faut dormir sept heures.",
+   "ar": "لازم أمشي عشرين دقيقة، ولازم أنام سبع ساعات.",
+   "start": 997.94,
+   "end": 1003.26
+  },
+  {
+   "n": 187,
+   "speaker": "Omar",
+   "en": "Demain, je marcherai après le dîner, même si je suis fatigué.",
+   "ar": "بكره، همشي بعد العشا، حتى لو كنت تعبان.",
+   "start": 1004.16,
+   "end": 1009.48
+  },
+  {
+   "n": 188,
+   "speaker": "Omar",
+   "en": "Le médecin m'a dit : « marchez, dormez, et mangez moins le soir ».",
+   "ar": "الدكتور قاللي: «امشِ، ونم، وكل أقل بالليل».",
+   "start": 1010.38,
+   "end": 1016.98
+  },
+  {
+   "n": 189,
+   "speaker": "Omar",
+   "en": "En dormant mieux, je serai moins fatigué le matin.",
+   "ar": "لما أنام أحسن، هكون أقل تعب الصبح.",
+   "start": 1017.88,
+   "end": 1022.2
+  },
+  {
+   "n": 190,
+   "speaker": "Omar",
+   "en": "Je boirai moins de café, parce que le café me fatigue le soir.",
+   "ar": "هشرب قهوة أقل، لأن القهوة بتعبني بالليل.",
+   "start": 1023.1,
+   "end": 1027.9
+  },
+  {
+   "n": 191,
+   "speaker": "Omar",
+   "en": "J'ai attendu quarante minutes dans la salle d'attente.",
+   "ar": "استنيت أربعين دقيقة في غرفة الانتظار.",
+   "start": 1028.8,
+   "end": 1032.4
+  },
+  {
+   "n": 192,
+   "speaker": "Omar",
+   "en": "Ma tension est un peu haute, mais ce n'est pas grave.",
+   "ar": "ضغطي عالي شويّة، بس مش خطير.",
+   "start": 1033.3,
+   "end": 1037.18
+  },
+  {
+   "n": 193,
+   "speaker": "Omar",
+   "en": "Mon fils m'a dit : « je vais te surveiller », et il le fera.",
+   "ar": "ابني قاللي: «أنا هراقبك»، وهو هيعملها.",
+   "start": 1038.08,
+   "end": 1042.84
+  },
+  {
+   "n": 194,
+   "speaker": "Omar",
+   "en": "Les petites résolutions durent plus longtemps que les grandes.",
+   "ar": "القرارات الصغيرة بتعيش أكتر من الكبيرة.",
+   "start": 1043.74,
+   "end": 1048.26
+  },
+  {
+   "n": 195,
+   "speaker": "Omar",
+   "en": "Une chose à la fois, et tous les jours : c'est la méthode.",
+   "ar": "حاجة واحدة كل مرة، وكل يوم: دي الطريقة.",
+   "start": 1049.16,
+   "end": 1053.64
+  },
+  {
+   "n": 196,
+   "speaker": "Omar",
+   "en": "Aujourd'hui, je vous ai parlé de ma santé et de mes résolutions.",
+   "ar": "النهارده اتكلمت معاكم عن صحتي وقراراتي.",
+   "start": 1054.54,
+   "end": 1059.3
+  },
+  {
+   "n": 197,
+   "speaker": "Omar",
+   "en": "Dans le prochain épisode, Sara écrit une lettre à son amie française.",
+   "ar": "في الحلقة الجاية، سارة بتكتب خطاب لصاحبتها الفرنساوية.",
+   "start": 1060.2,
+   "end": 1065.96
+  },
+  {
+   "n": 198,
+   "speaker": "Omar",
+   "en": "Ce podcast fait partie de votre voyage en français avec vos vidéos quotidiennes.",
+   "ar": "البودكاست ده جزء من رحلتكم في الفرنساوي مع فيديوهاتكم اليومية.",
+   "start": 1066.86,
+   "end": 1072.14
+  },
+  {
+   "n": 199,
+   "speaker": "Omar",
+   "en": "Regardez votre vidéo chaque jour, enregistrez vos phrases et écoutez le podcast.",
+   "ar": "اتفرجوا على الفيديو كل يوم، احفظوا جملكم، واسمعوا البودكاست.",
+   "start": 1073.04,
+   "end": 1080.2
+  },
+  {
+   "n": 200,
+   "speaker": "Omar",
+   "en": "Petit à petit, jour après jour, vous allez parler français.",
+   "ar": "شويّة شويّة، يوم بعد يوم، هتتكلموا فرنساوي.",
+   "start": 1081.1,
+   "end": 1086.1
+  },
+  {
+   "n": 201,
+   "speaker": "Omar",
+   "en": "Merci d'avoir écouté Français Facile, niveau A2.",
+   "ar": "شكراً إنكم سمعتوا «فرنسي فاسيل»، المستوى A2.",
+   "start": 1087.0,
+   "end": 1091.6
+  },
+  {
+   "n": 202,
+   "speaker": "Omar",
+   "en": "Continuez à pratiquer, continuez à sourire, et à très bientôt.",
+   "ar": "كمّلوا تمرين، وكمّلوا ابتسامة، وأشوفكم قريب.",
+   "start": 1092.5,
+   "end": 1097.58
+  },
+  {
+   "n": 203,
+   "speaker": "Omar",
+   "en": "Une dernière fois, notre devise : écouter, répéter, mémoriser.",
+   "ar": "آخر مرة، شعارنا: اسمع، كرّر، احفظ.",
+   "start": 1098.48,
+   "end": 1105.12
+  },
+  {
+   "n": 204,
+   "speaker": "Omar",
+   "en": "Écouter. Répéter. Mémoriser.",
+   "ar": "اسمع. كرّر. احفظ.",
+   "start": 1106.02,
+   "end": 1110.06
+  },
+  {
+   "n": 205,
+   "speaker": "Omar",
+   "en": "À la prochaine sur Français Facile.",
+   "ar": "لحد الحلقة الجاية على «فرنسي فاسيل».",
+   "start": 1110.96,
+   "end": 1113.64
+  }
+ ],
+ "lineAudio": {
+  "base": "https://raw.githubusercontent.com/ahmedelzeaky85/french-podcasts-a2/main/ep18/lines/",
+  "ext": "mp3",
+  "count": 205,
+  "ver": "1045909d",
+  "prefix": "fr-a2-ep18",
+  "bytes": 7580553
+ }
+}
